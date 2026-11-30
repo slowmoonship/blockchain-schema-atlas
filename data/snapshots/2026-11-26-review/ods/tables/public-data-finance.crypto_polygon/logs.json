@@ -1,0 +1,97 @@
+{
+  "creationTime": "1704884458781",
+  "description": "Similar to the token_transfers table, the logs table contains data for smart contract events. However, it contains all log data, not only ERC20 token transfers.\nThis table is generally useful for reporting on any logged event type on the Polygon  blockchain.\nData is exported using https://github.com/blockchain-etl/polygon-etl",
+  "etag": "3d04bp05t8OHjuudAY80/Q==",
+  "id": "public-data-finance:crypto_polygon.logs",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1725260519823",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "13582763640998",
+  "numCurrentPhysicalBytes": "1727900326204",
+  "numLongTermBytes": "13582763640998",
+  "numLongTermLogicalBytes": "13582763640998",
+  "numLongTermPhysicalBytes": "1727900326204",
+  "numPartitions": "1539",
+  "numRows": "20744012575",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "13582763640998",
+  "numTotalPhysicalBytes": "1727900326204",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "Integer of the log index position in the block",
+        "mode": "REQUIRED",
+        "name": "log_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Hash of the transactions this log was created from",
+        "mode": "REQUIRED",
+        "name": "transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Integer of the transactions index position log was created from",
+        "mode": "REQUIRED",
+        "name": "transaction_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Address from which this log originated",
+        "mode": "NULLABLE",
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "description": "Contains one or more 32 Bytes non-indexed arguments of the log",
+        "mode": "NULLABLE",
+        "name": "data",
+        "type": "STRING"
+      },
+      {
+        "description": "Indexed log arguments (0 to 4 32-byte hex strings). (In solidity: The first topic is the hash of the signature of the event (e.g. Deposit(address,bytes32,uint256)), except you declared the event with the anonymous specifier.)",
+        "mode": "REPEATED",
+        "name": "topics",
+        "type": "STRING"
+      },
+      {
+        "description": "Timestamp of the block where this log was in",
+        "mode": "REQUIRED",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The block number where this log was in",
+        "mode": "REQUIRED",
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Hash of the block where this log was in",
+        "mode": "REQUIRED",
+        "name": "block_hash",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/public-data-finance/datasets/crypto_polygon/tables/logs",
+  "tableReference": {
+    "datasetId": "crypto_polygon",
+    "projectId": "public-data-finance",
+    "tableId": "logs"
+  },
+  "timePartitioning": {
+    "field": "block_timestamp",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

@@ -1,0 +1,35 @@
+{
+  "creationTime": "1719920549929",
+  "etag": "LtkuFXsTx23SpdAwwBkYqg==",
+  "id": "nodely-data-pub:algorand_mainnet_daily.v_sample_queries_inside",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1719920651382",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numRows": "0",
+  "numTotalLogicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "mode": "NULLABLE",
+        "name": "see_details",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/nodely-data-pub/datasets/algorand_mainnet_daily/tables/v_sample_queries_inside",
+  "tableReference": {
+    "datasetId": "algorand_mainnet_daily",
+    "projectId": "nodely-data-pub",
+    "tableId": "v_sample_queries_inside"
+  },
+  "type": "VIEW",
+  "view": {
+    "privacyPolicy": {},
+    "query": "select 'view the source for some example queries' as see_details;\n\n-- Q: top10 proposers in 2023\n\n-- with top10 as (\n--   SELECT proposer_addr_id,count(*) proposed_blocks\n--   FROM `nodely-data-pub.algorand_mainnet_daily.blocks` \n--   WHERE TIMESTAMP_TRUNC(block_timestamp, MONTH) between TIMESTAMP(\"2023-01-01\") and TIMESTAMP(\"2024-01-01\") \n--   group by proposer_addr_id\n--   order by proposed_blocks desc\n--   limit 10\n-- ) select \n--   a.address, top10.proposed_blocks \n--   from top10 join `nodely-data-pub.algorand_mainnet_daily.accounts` a on proposer_addr_id = addr_id",
+    "useLegacySql": false
+  }
+}

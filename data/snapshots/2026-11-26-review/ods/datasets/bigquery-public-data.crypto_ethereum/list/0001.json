@@ -1,0 +1,128 @@
+{
+  "etag": "41Hk59/yZzjinc9pUayEKA==",
+  "kind": "bigquery#tableList",
+  "tables": [
+    {
+      "creationTime": "1788287474125",
+      "id": "bigquery-public-data:crypto_ethereum.amended_tokens",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_ethereum",
+        "projectId": "bigquery-public-data",
+        "tableId": "amended_tokens"
+      },
+      "type": "VIEW"
+    },
+    {
+      "creationTime": "1788287482248",
+      "id": "bigquery-public-data:crypto_ethereum.balances",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_ethereum",
+        "projectId": "bigquery-public-data",
+        "tableId": "balances"
+      },
+      "type": "VIEW"
+    },
+    {
+      "creationTime": "1788287490423",
+      "id": "bigquery-public-data:crypto_ethereum.blocks",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_ethereum",
+        "projectId": "bigquery-public-data",
+        "tableId": "blocks"
+      },
+      "type": "VIEW"
+    },
+    {
+      "creationTime": "1788287498202",
+      "id": "bigquery-public-data:crypto_ethereum.contracts",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_ethereum",
+        "projectId": "bigquery-public-data",
+        "tableId": "contracts"
+      },
+      "type": "VIEW"
+    },
+    {
+      "creationTime": "1788287505978",
+      "id": "bigquery-public-data:crypto_ethereum.logs",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_ethereum",
+        "projectId": "bigquery-public-data",
+        "tableId": "logs"
+      },
+      "type": "VIEW"
+    },
+    {
+      "creationTime": "1788287535999",
+      "id": "bigquery-public-data:crypto_ethereum.token_supply_latest",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_ethereum",
+        "projectId": "bigquery-public-data",
+        "tableId": "token_supply_latest"
+      },
+      "type": "VIEW"
+    },
+    {
+      "creationTime": "1788287544794",
+      "id": "bigquery-public-data:crypto_ethereum.token_transfers",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_ethereum",
+        "projectId": "bigquery-public-data",
+        "tableId": "token_transfers"
+      },
+      "type": "VIEW"
+    },
+    {
+      "creationTime": "1788287528250",
+      "id": "bigquery-public-data:crypto_ethereum.tokens",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_ethereum",
+        "projectId": "bigquery-public-data",
+        "tableId": "tokens"
+      },
+      "type": "VIEW"
+    },
+    {
+      "creationTime": "1788287517081",
+      "id": "bigquery-public-data:crypto_ethereum.tokens_latest",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_ethereum",
+        "projectId": "bigquery-public-data",
+        "tableId": "tokens_latest"
+      },
+      "type": "VIEW"
+    },
+    {
+      "creationTime": "1788287559369",
+      "id": "bigquery-public-data:crypto_ethereum.traces",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_ethereum",
+        "projectId": "bigquery-public-data",
+        "tableId": "traces"
+      },
+      "type": "VIEW"
+    },
+    {
+      "creationTime": "1788287567368",
+      "id": "bigquery-public-data:crypto_ethereum.transactions",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_ethereum",
+        "projectId": "bigquery-public-data",
+        "tableId": "transactions"
+      },
+      "type": "VIEW"
+    }
+  ],
+  "totalItems": 11
+}

@@ -1,0 +1,60 @@
+{
+  "creationTime": "1760428636084",
+  "etag": "ZY6+f/76/p68WmGdBosi9g==",
+  "id": "web3-publicgoods:ens._tmp_registration_sample",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1760428636084",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "356158",
+  "numCurrentPhysicalBytes": "176345",
+  "numLongTermBytes": "356158",
+  "numLongTermLogicalBytes": "356158",
+  "numLongTermPhysicalBytes": "176345",
+  "numRows": "6000",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "356158",
+  "numTotalPhysicalBytes": "176345",
+  "schema": {
+    "fields": [
+      {
+        "mode": "NULLABLE",
+        "name": "name",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "label",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "labelhash",
+        "type": "FLOAT"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "registrant",
+        "type": "FLOAT"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "expiryDate",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "registrationDate",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/web3-publicgoods/datasets/ens/tables/_tmp_registration_sample",
+  "tableReference": {
+    "datasetId": "ens",
+    "projectId": "web3-publicgoods",
+    "tableId": "_tmp_registration_sample"
+  },
+  "type": "TABLE"
+}

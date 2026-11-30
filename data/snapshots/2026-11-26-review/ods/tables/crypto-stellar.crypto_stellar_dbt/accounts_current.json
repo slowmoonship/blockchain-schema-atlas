@@ -1,0 +1,161 @@
+{
+  "creationTime": "1726696325118",
+  "description": "The `accounts_current` table is a nightly snapshotted table that represents the current state of account ledger entries. The table returns the latest account entry, which is defined as the highest `last_modified_ledger` per account on the Stellar Network. Deleted accounts are included in the table. For full state history, please use the `accounts` table.\n\n**The `accounts_current` table is only updated nightly. Intraday ledger state changes are not captured in the table.**\n\nAs a reminder, account ledger entries store detailed information for a given account, including current account status, preconditions for transaction authorization, security settings and account balance. The balance reported in the accounts table reflects the account’s XLM balance only. All other asset balances are reported in the `trust_lines` table.",
+  "etag": "fb7N6mK7tr2C1uRYC/r9GQ==",
+  "id": "crypto-stellar:crypto_stellar_dbt.accounts_current",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795691289922",
+  "location": "US",
+  "numActiveLogicalBytes": "5435199536",
+  "numActivePhysicalBytes": "209133666647",
+  "numBytes": "5435199536",
+  "numCurrentPhysicalBytes": "1210309141",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "20871588",
+  "numTimeTravelPhysicalBytes": "207923357506",
+  "numTotalLogicalBytes": "5435199536",
+  "numTotalPhysicalBytes": "209133666647",
+  "schema": {
+    "fields": [
+      {
+        "description": "The unique identifier of the account.",
+        "name": "account_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The earliest `batch_run_date` on which the account appears in the accounts state history, used as the account's creation date. An account older than the captured history gets the date of the first captured batch.",
+        "name": "account_creation_date",
+        "type": "DATETIME"
+      },
+      {
+        "description": "The lowest `sequence_number` observed for the account across its state history. A new account's sequence number encodes the ledger it was created in, so this approximates the creation ledger.",
+        "name": "min_sequence_number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The number of units of XLM held by the account\n\n- Required Field\n\n#### Notes:\n\nThe `accounts` table only reports monetary balances for XLM. Any other asset class is reported in the `trust_lines` table.",
+        "name": "balance",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The sum of all buy offers owned by this account for XLM only\n\n- Required Field\n\n#### Notes:\n\nThe `accounts` table only reports monetary balances for XLM. Any other asset class is reported in the `trust_lines` table. For buy offers, the account must hold the amount of asset to complete the transaction",
+        "name": "buying_liabilities",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The sum of all sell offers owned by this account for XLM only\n\n- Required Field\n\n#### Notes:\n\nThe `accounts` table only reports monetary balances for XLM. Any other asset class is reported in the `trust_lines` table.",
+        "name": "selling_liabilities",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The account's current sequence number. The sequence number controls operations applied to an account. Operations must submit a unique sequence number that is incremented by 1 in order to apply the operation to the account so that account changes will not collide within a ledger.\n\n- Natural Key\n- Required Field",
+        "name": "sequence_number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The total number of ledger entries connected to this account. Ledger entries include: trustlines, offers, signers, and data entries. (Claimable balances are counted under sponsoring entries, not subentries). Any newly created trustline, offer, signer or data entry will increase the number of subentries by 1. Accounts may have up to 1,000 subentries\n\n- Required Field\n\n#### Notes:\n\nEach entry on a ledger takes up space, which is expensive to store on the blockchain. For each entry, an account is required to hold a [minimum XLM balance](https://developers.stellar.org/docs/fundamentals-and-concepts/lumens#minimum-balance). The reserve is calculated by (2 + num_subentries - num_sponsoring + num_sponsored) * 0.5XLM",
+        "name": "num_subentries",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The number of reserves sponsored by this account. Entries sponsored by this account incur a reserve requirement.\n\n#### Notes:\n\nDefaults to 0\nAccounts, offers, trustlines, data and signers can be optionally sponsored. Claimable Balances must be sponsored. See more information on sponsorship [here](https://developers.stellar.org/docs/encyclopedia/sponsored-reserves).",
+        "name": "num_sponsoring",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The number of reserves sponsored for this account (meaning another account is paying for the minimum balance). Sponsored entries do not incur any reserve requirement on the account that owns the entry.\n\n#### Notes:\n\nDefaults to 0\nAccounts, offers, trustlines, data and signers can be optionally sponsored. Claimable Balances must be sponsored. See more information on sponsorship [here](https://developers.stellar.org/docs/encyclopedia/sponsored-reserves).",
+        "name": "num_sponsored",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Deprecated: The account address to receive an inflation payment when they are disbursed on the network.\n\n#### Notes:\n\nInflation was discontinued in 2019 by validator vote.",
+        "name": "inflation_destination",
+        "type": "STRING"
+      },
+      {
+        "description": "Denotes the enabling and disabling of certain asset issuer privileges.\n\n- Required Field\n\n#### Notes:\n\nFlags are set on the issuer accounts for an asset. When user accounts trust an asset, the flags applied to the asset originate from this account. Depending on the state table, flags can have various meanings.\n\n#### `accounts` and `claimable_balances`:\n\n| Flag    | Meaning                |\n|----------|----------------------------|\n| 0        | None - Default             |\n| 1        | Auth Required (all trustlines by default are untrusted and require manual trust established)            |\n| 2        | Auth Revocable (allows trustlines to be revoked if account no longer trusts asset) |\n| 4        | Auth Immutable (all auth flags are read only when set)         |\n| 8        | Auth Clawback Enabled (asset can be clawed back from the user) |",
+        "name": "flags",
+        "type": "INTEGER"
+      },
+      {
+        "description": "URL of home domain linked to wallet",
+        "name": "home_domain",
+        "type": "STRING"
+      },
+      {
+        "description": "The weight of the master key, which is the private key for this account. If a master key is '0', the account is locked and cannot be used.\n\n- Required Field\n\n| Accepted Values        |\n| ---------------------- |\n| Integers from 1 to 255 |",
+        "name": "master_weight",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The sum of the weight of all signatures that sign a transaction for the low threshold operation. The weight must exceed the set threshold for the operation to succeed.\n\n- Required Field\n\n#### Notes:\n\nEach operation falls under a specific threshold category: low, medium or high. Thresholds define the level of privilege an operation needs in order to succeed (this is a security measure)\n\n| Security | Operations                                                                   |\n| -------- | ---------------------------------------------------------------------------- |\n| Low      | Allow Trust, Set Trust Line Flags, Bump Sequence and Claim Claimable Balance |\n| Medium   | Everything Else                                                              |\n| High     | Account Merge, Set Options                                                   |",
+        "name": "threshold_low",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The sum of the weight of all signatures that sign a transaction for the medium threshold operation. The weight must exceed the set threshold for the operation to succeed.\n\n- Required Field\n\n#### Notes:\n\nEach operation falls under a specific threshold category: low, medium or high. Thresholds define the level of privilege an operation needs in order to succeed (this is a security measure)\n\n| Security | Operations                                                                   |\n| -------- | ---------------------------------------------------------------------------- |\n| Low      | Allow Trust, Set Trust Line Flags, Bump Sequence and Claim Claimable Balance |\n| Medium   | Everything Else                                                              |\n| High     | Account Merge, Set Options                                                   |",
+        "name": "threshold_medium",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The sum of the weight of all signatures that sign a transaction for the high threshold operation. The weight must exceed the set threshold for the operation to succeed.\n\n- Required Field\n\n#### Notes:\n\nEach operation falls under a specific threshold category: low, medium or high. Thresholds define the level of privilege an operation needs in order to succeed (this is a security measure)\n\n| Security | Operations                                                                   |\n| -------- | ---------------------------------------------------------------------------- |\n| Low      | Allow Trust, Set Trust Line Flags, Bump Sequence and Claim Claimable Balance |\n| Medium   | Everything Else                                                              |\n| High     | Account Merge, Set Options                                                   |",
+        "name": "threshold_high",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The ledger sequence number when the ledger entry was last modified. Deletions do not count as a modification and will report the prior modification sequence number\n\n- Natural Key\n- Cluster Field\n- Required Field\n\n#### Notes:\n\nAs an example, if an account updates a signer's weight at sequence 1234 and then decides to delete the signer at 2345, the deleted record will still have a modified sequence of 1234. The `last_modified_ledger` **is not** a proxy for entry deletion time and should not be used in such a manner. Deletion times can be approximated with `batch_run_date`.",
+        "name": "last_modified_ledger",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Code that describes the ledger entry change type that was applied to the ledger entry.\n\n- Required Field\n\n#### Notes:\n\nNot every ledger entry can be updated, some are only created or deleted. Pay attention to types that are not valid for certain ledger entries.\n\n| Value | Description          | **Not** Valid For  |\n| ----- | -------------------- | ------------------ |\n| 0     | Ledger Entry Created |                    |\n| 1     | Ledger Entry Updated | claimable balances |\n| 2     | Ledger Entry Deleted |                    |",
+        "name": "ledger_entry_change",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Timestamp in UTC when this ledger closed and committed to the network. Ledgers are expected to close ~every 5 seconds",
+        "name": "closed_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Indicates whether the ledger entry (account, claimable balance, trust line, offer, liquidity pool) has been deleted or not. Once an entry is deleted, it cannot be recovered.\n\nAll state tables maintain history for deleted ledger entries.\n\n- Required Field",
+        "name": "deleted",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "The account address of the sponsor who is paying the reserves for this ledger entry.\n\nThe following ledger entry types can be sponsored:\n\n- accounts\n- account signers\n- claimable balances\n- trust lines\n\n#### Notes:\n\nSponsors of claimable balances are the accounts that created the balance.",
+        "name": "sponsor",
+        "type": "STRING"
+      },
+      {
+        "description": "The unsigned 32-bit ledger number of the sequence number's age.\n\n#### Notes:\n\nReflects the last time an account touched its sequence number. Note that even if the Bump Sequence operation has no effect, eg it does not increase the sequence number, it still counts as a \"touch\"",
+        "name": "sequence_ledger",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The UNIX timestamp of the sequence number's age.\n\n#### Notes:\n\nReflects the last time an account touched its sequence number. Note that even if the Bump Sequence operation has no effect, eg it does not increase the sequence number, it still counts as a \"touch\"",
+        "name": "sequence_time",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The start date for the batch interval. When taken with the date in the batch_id, the date represents the interval of ledgers processed. The batch run date can be seen as a proxy of closed_at for a ledger.",
+        "name": "batch_run_date",
+        "type": "DATETIME"
+      },
+      {
+        "description": "The timestamp when the airflow job starts. The airflow job writes data to the\nbigquery tables. This can be used to know if data was added as backfill. Example; When close_date is old, however airflow_start_ts is recent.",
+        "name": "airflow_start_ts",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar_dbt/tables/accounts_current",
+  "tableReference": {
+    "datasetId": "crypto_stellar_dbt",
+    "projectId": "crypto-stellar",
+    "tableId": "accounts_current"
+  },
+  "type": "TABLE"
+}

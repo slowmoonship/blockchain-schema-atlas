@@ -1,0 +1,50 @@
+{
+  "creationTime": "1795665619414",
+  "etag": "3noLh6sZsGBX7j/dp3cmlw==",
+  "id": "web3-publicgoods:ens.resolutions",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795665619415",
+  "location": "US",
+  "numActiveLogicalBytes": "541893115",
+  "numActivePhysicalBytes": "1238458838",
+  "numBytes": "541893115",
+  "numCurrentPhysicalBytes": "154017666",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "1906689",
+  "numTimeTravelPhysicalBytes": "1084441172",
+  "numTotalLogicalBytes": "541893115",
+  "numTotalPhysicalBytes": "1238458838",
+  "schema": {
+    "fields": [
+      {
+        "name": "node",
+        "type": "STRING"
+      },
+      {
+        "name": "name",
+        "type": "STRING"
+      },
+      {
+        "name": "addr",
+        "type": "STRING"
+      },
+      {
+        "name": "texts",
+        "type": "STRING"
+      },
+      {
+        "name": "addresses",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/web3-publicgoods/datasets/ens/tables/resolutions",
+  "tableReference": {
+    "datasetId": "ens",
+    "projectId": "web3-publicgoods",
+    "tableId": "resolutions"
+  },
+  "type": "TABLE"
+}

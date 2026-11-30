@@ -1,0 +1,78 @@
+{
+  "creationTime": "1793204192859",
+  "description": "account_signers partitioned by closed_at (day). Reads crypto_stellar.account_signers_v2.",
+  "etag": "bMRNQGZqbKjvbf/7kjCzOA==",
+  "id": "crypto-stellar:crypto_stellar_views.account_signers",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1793204192859",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numRows": "0",
+  "numTotalLogicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "name": "account_id",
+        "type": "STRING"
+      },
+      {
+        "name": "signer",
+        "type": "STRING"
+      },
+      {
+        "name": "weight",
+        "type": "FLOAT"
+      },
+      {
+        "name": "sponsor",
+        "type": "STRING"
+      },
+      {
+        "name": "last_modified_ledger",
+        "type": "INTEGER"
+      },
+      {
+        "name": "ledger_entry_change",
+        "type": "INTEGER"
+      },
+      {
+        "name": "deleted",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "batch_id",
+        "type": "STRING"
+      },
+      {
+        "name": "batch_run_date",
+        "type": "DATETIME"
+      },
+      {
+        "name": "batch_insert_ts",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "closed_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "ledger_sequence",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar_views/tables/account_signers",
+  "tableReference": {
+    "datasetId": "crypto_stellar_views",
+    "projectId": "crypto-stellar",
+    "tableId": "account_signers"
+  },
+  "type": "VIEW",
+  "view": {
+    "query": "SELECT * FROM `crypto-stellar.crypto_stellar.account_signers_v2`",
+    "useLegacySql": false
+  }
+}

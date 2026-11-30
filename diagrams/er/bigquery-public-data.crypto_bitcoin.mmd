@@ -1,0 +1,11 @@
+flowchart LR
+  nba12aacd9ab9["blocks · VIEW"]
+  n43dd95c00a58["inputs · VIEW"]
+  na9cb101bbbf7["outputs · VIEW"]
+  ne2e24f1369d7["transactions · VIEW"]
+  ne2e24f1369d7 -.->|"INFERRED · block_hash → hash"| nba12aacd9ab9
+  na9cb101bbbf7 -.->|"INFERRED · block_hash → hash"| nba12aacd9ab9
+  n43dd95c00a58 -.->|"INFERRED · spent_transaction_hash, spent_output_index → transaction_hash, index"| na9cb101bbbf7
+  n43dd95c00a58 -.->|"INFERRED · block_hash → hash"| nba12aacd9ab9
+  na9cb101bbbf7 -.->|"INFERRED · transaction_hash → hash"| ne2e24f1369d7
+  n43dd95c00a58 -.->|"INFERRED · transaction_hash → hash"| ne2e24f1369d7

@@ -1,0 +1,364 @@
+{
+  "clustering": {
+    "fields": [
+      "timestamp"
+    ]
+  },
+  "creationTime": "1698649702275",
+  "description": "Operations (transactions and transactions results).",
+  "etag": "6wq5Gx0wzpYhriCwoIJl4A==",
+  "id": "bigquery-public-data:crypto_multiversx_mainnet_eu.operations",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1790936699650",
+  "location": "EU",
+  "numActiveLogicalBytes": "482544494831",
+  "numActivePhysicalBytes": "92429348274",
+  "numBytes": "482544494831",
+  "numCurrentPhysicalBytes": "92429348274",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "629908489",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "482544494831",
+  "numTotalPhysicalBytes": "92429348274",
+  "schema": {
+    "fields": [
+      {
+        "description": "The transaction or smart contract result hash.",
+        "mode": "NULLABLE",
+        "name": "_id",
+        "type": "STRING"
+      },
+      {
+        "description": "Call type (for smart contract results).",
+        "mode": "NULLABLE",
+        "name": "callType",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "canBeIgnored",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "The contract code (for smart contract deployments and upgrades).",
+        "mode": "NULLABLE",
+        "name": "code",
+        "type": "STRING"
+      },
+      {
+        "description": "Additional information for a transaction. It can contain a simple message, a function call, an ESDT transfer payload, and so on.",
+        "mode": "NULLABLE",
+        "name": "data",
+        "type": "STRING"
+      },
+      {
+        "description": "A list of ESDT values that are transferred. Values are expressed in atomic units.",
+        "mode": "REPEATED",
+        "name": "esdtValues",
+        "type": "STRING"
+      },
+      {
+        "description": "The amount of EGLD the sender paid for the transaction, expressed in atomic units.",
+        "mode": "NULLABLE",
+        "name": "fee",
+        "type": "STRING"
+      },
+      {
+        "description": "See `fee` field.",
+        "mode": "NULLABLE",
+        "name": "feeNum",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The name of the function that is called in case of a smart contract call.",
+        "mode": "NULLABLE",
+        "name": "function",
+        "type": "STRING"
+      },
+      {
+        "description": "The maximum gas units the sender is willing to pay for.",
+        "mode": "NULLABLE",
+        "name": "gasLimit",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The amount to be paid for each gas unit.",
+        "mode": "NULLABLE",
+        "name": "gasPrice",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The amount of gas used by the transaction.",
+        "mode": "NULLABLE",
+        "name": "gasUsed",
+        "type": "FLOAT"
+      },
+      {
+        "description": "Whether the transaction has smart contract results.",
+        "mode": "NULLABLE",
+        "name": "hasOperations",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "Whether the transaction has smart contract results.",
+        "mode": "NULLABLE",
+        "name": "hasScResults",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "Whether the transaction has event logs.",
+        "mode": "NULLABLE",
+        "name": "hasLogs",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "The initial amount of EGLD the sender paid for the transaction, before the refund.",
+        "mode": "NULLABLE",
+        "name": "initialPaidFee",
+        "type": "STRING"
+      },
+      {
+        "description": "Whether the transaction is a relayed transaction.",
+        "mode": "NULLABLE",
+        "name": "isRelayed",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "Whether the transaction is a smart contract call.",
+        "mode": "NULLABLE",
+        "name": "isScCall",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "The hash of the miniblock in which the transaction was included.",
+        "mode": "NULLABLE",
+        "name": "miniBlockHash",
+        "type": "STRING"
+      },
+      {
+        "description": "The transaction sequence number of the sender.",
+        "mode": "NULLABLE",
+        "name": "nonce",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "The operation of the transaction, given the data field.",
+        "mode": "NULLABLE",
+        "name": "operation",
+        "type": "STRING"
+      },
+      {
+        "description": "The sender of the original transaction.",
+        "mode": "NULLABLE",
+        "name": "originalSender",
+        "type": "STRING"
+      },
+      {
+        "description": "The hash of the original transaction.",
+        "mode": "NULLABLE",
+        "name": "originalTxHash",
+        "type": "STRING"
+      },
+      {
+        "description": "The hash of the previous transaction (for smart contract results).",
+        "mode": "NULLABLE",
+        "name": "prevTxHash",
+        "type": "STRING"
+      },
+      {
+        "description": "The receiver address.",
+        "mode": "NULLABLE",
+        "name": "receiver",
+        "type": "STRING"
+      },
+      {
+        "description": "The shard of the receiver address.",
+        "mode": "NULLABLE",
+        "name": "receiverShard",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "A list of receiver addresses (one element for now).",
+        "mode": "REPEATED",
+        "name": "receivers",
+        "type": "STRING"
+      },
+      {
+        "description": "A list of receiver addresses shard IDs (one element for now).",
+        "mode": "REPEATED",
+        "name": "receiversShardIDs",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "The username of the receiver address.",
+        "mode": "NULLABLE",
+        "name": "receiverUserName",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "relayedValue",
+        "type": "STRING"
+      },
+      {
+        "description": "The address of the relayer.",
+        "mode": "NULLABLE",
+        "name": "relayerAddr",
+        "type": "STRING"
+      },
+      {
+        "description": "The return message (for smart contract calls).",
+        "mode": "NULLABLE",
+        "name": "returnMessage",
+        "type": "STRING"
+      },
+      {
+        "description": "The round of the block when the transaction was executed.",
+        "mode": "NULLABLE",
+        "name": "round",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "searchOrder",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "The address of the transaction sender.",
+        "mode": "NULLABLE",
+        "name": "sender",
+        "type": "STRING"
+      },
+      {
+        "description": "The shard of the sender address.",
+        "mode": "NULLABLE",
+        "name": "senderShard",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "The username of the sender address.",
+        "mode": "NULLABLE",
+        "name": "senderUserName",
+        "type": "STRING"
+      },
+      {
+        "description": "The signature of the transaction, hex-encoded.",
+        "mode": "NULLABLE",
+        "name": "signature",
+        "type": "STRING"
+      },
+      {
+        "description": "The status of the transaction.",
+        "mode": "NULLABLE",
+        "name": "status",
+        "type": "STRING"
+      },
+      {
+        "description": "The timestamp of the block in which the transaction was executed.",
+        "mode": "NULLABLE",
+        "name": "timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "A list of ESDT tokens that are transferred by the transaction.",
+        "mode": "REPEATED",
+        "name": "tokens",
+        "type": "STRING"
+      },
+      {
+        "description": "The operation type: `normal` in case of a user-signed transaction and `unsigned` in case of a smart contract result.",
+        "mode": "NULLABLE",
+        "name": "type",
+        "type": "STRING"
+      },
+      {
+        "description": "The amount of EGLD transferred, in atomic units. E.g. '1500000000000000000' means 1.5 EGLD.",
+        "mode": "NULLABLE",
+        "name": "value",
+        "type": "STRING"
+      },
+      {
+        "description": "The version (for `normal` transactions).",
+        "mode": "NULLABLE",
+        "name": "version",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "See `value` field. This value is expressed in EGLD.",
+        "mode": "NULLABLE",
+        "name": "valueNum",
+        "type": "FLOAT"
+      },
+      {
+        "description": "See `esdtValues` field.",
+        "mode": "REPEATED",
+        "name": "esdtValuesNum",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The guardian address, if the sender has a guardian.",
+        "mode": "NULLABLE",
+        "name": "guardian",
+        "type": "STRING"
+      },
+      {
+        "description": "The signature of the guardian.",
+        "mode": "NULLABLE",
+        "name": "guardianSignature",
+        "type": "STRING"
+      },
+      {
+        "description": "Whether the transaction has an event that indicates an error.",
+        "name": "errorEvent",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "Whether the transaction has an event that indicates completion.",
+        "name": "completedEvent",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "Whether the transaction has a refund.",
+        "name": "hadRefund",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "The address of the relayer.",
+        "name": "relayer",
+        "type": "STRING"
+      },
+      {
+        "description": "The signature of the relayer.",
+        "name": "relayerSignature",
+        "type": "STRING"
+      },
+      {
+        "description": "Unique identifier used for ES queries.",
+        "name": "uuid",
+        "type": "STRING"
+      },
+      {
+        "description": "The epoch the operation belongs to.",
+        "name": "epoch",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "The timestamp of the block in which the transaction was executed, in milliseconds.",
+        "name": "timestampMs",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_multiversx_mainnet_eu/tables/operations",
+  "tableReference": {
+    "datasetId": "crypto_multiversx_mainnet_eu",
+    "projectId": "bigquery-public-data",
+    "tableId": "operations"
+  },
+  "type": "TABLE"
+}

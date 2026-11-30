@@ -1,0 +1,161 @@
+{
+  "clustering": {
+    "fields": [
+      "contract_id"
+    ]
+  },
+  "creationTime": "1720750035927",
+  "etag": "ItyYdblzRACx35LYxoF4eA==",
+  "id": "crypto-stellar:crypto_stellar.history_contract_events",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795693348439",
+  "location": "US",
+  "numActiveLogicalBytes": "34120022365275",
+  "numActivePhysicalBytes": "3200424353270",
+  "numBytes": "34120022365275",
+  "numCurrentPhysicalBytes": "3200424353270",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numPartitions": "136",
+  "numRows": "47460549048",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "34120022365275",
+  "numTotalPhysicalBytes": "3200424353270",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "closed_at"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "A hex-encoded SHA-256 hash of this transaction's XDR-encoded form.",
+        "mode": "NULLABLE",
+        "name": "transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "A unique identifier for this transaction.",
+        "mode": "NULLABLE",
+        "name": "transaction_id",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Indicates if this transaction was successful or not",
+        "mode": "NULLABLE",
+        "name": "successful",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "Indicates whether or not the event is in a successful contract call",
+        "mode": "NULLABLE",
+        "name": "in_successful_contract_call",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "Soroban contract id",
+        "mode": "NULLABLE",
+        "name": "contract_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The operation type that caused the event to be emitted. Check [hubble-docs](https://developers.stellar.org/docs/data/analytics/hubble/data-catalog/data-dictionary/history-operations#column-details) to get list of operation types.",
+        "mode": "NULLABLE",
+        "name": "type",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The string event type",
+        "mode": "NULLABLE",
+        "name": "type_string",
+        "type": "STRING"
+      },
+      {
+        "description": "The topics part of an event contains identifying information and metadata for the event and generally what the event signifies. For example, for SAC this could be a \"transfer\" event signifying token value movement. The addresses that the token value is being transferred between will also be within the topics as 'to' and 'from' fields.",
+        "mode": "NULLABLE",
+        "name": "topics",
+        "type": "JSON"
+      },
+      {
+        "description": "Decoded, human readable version of the event topic",
+        "mode": "NULLABLE",
+        "name": "topics_decoded",
+        "type": "JSON"
+      },
+      {
+        "description": "The data part of an event is an object that contains the value(s) significant to an event. For example, for SAC this could be the \"amount\" of the token movement from a \"transfer\" event.",
+        "mode": "NULLABLE",
+        "name": "data",
+        "type": "JSON"
+      },
+      {
+        "description": "Decoded, human readable version of the event data object",
+        "mode": "NULLABLE",
+        "name": "data_decoded",
+        "type": "JSON"
+      },
+      {
+        "description": "The base64 encoded XDR of the event",
+        "mode": "NULLABLE",
+        "name": "contract_event_xdr",
+        "type": "STRING"
+      },
+      {
+        "description": "String representation of the run id for a given DAG in Airflow. Takes the form of \"scheduled__<batch_end_date>-<dag_alias>\". Batch ids are unique to the batch and help with monitoring and rerun capabilities",
+        "mode": "NULLABLE",
+        "name": "batch_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The start date for the batch interval. When taken with the date in the batch_id, the date represents the interval of ledgers processed. The batch run date can be seen as a proxy of closed_at for a ledger.",
+        "mode": "NULLABLE",
+        "name": "batch_run_date",
+        "type": "DATETIME"
+      },
+      {
+        "description": "The timestamp in UTC when a batch of records was inserted into the database. This field can help identify if a batch executed in real time or as part of a backfill. The timestamp should not be used during ad hoc analysis and is useful for data engineering purposes.",
+        "mode": "NULLABLE",
+        "name": "batch_insert_ts",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Timestamp in UTC when this ledger closed and committed to the network. Ledgers are expected to close ~every 5 seconds",
+        "mode": "NULLABLE",
+        "name": "closed_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Ledger close time in milliseconds since the Unix epoch",
+        "mode": "NULLABLE",
+        "name": "closed_at_ms",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The sequence number of this ledger. It represents the order of the ledger within the Stellar blockchain. Each ledger has a unique sequence number that increments with every new ledger, ensuring that ledgers are processed in the correct order.",
+        "mode": "NULLABLE",
+        "name": "ledger_sequence",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Unique identifier for an operation.",
+        "mode": "NULLABLE",
+        "name": "operation_id",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar/tables/history_contract_events",
+  "tableReference": {
+    "datasetId": "crypto_stellar",
+    "projectId": "crypto-stellar",
+    "tableId": "history_contract_events"
+  },
+  "timePartitioning": {
+    "field": "closed_at",
+    "type": "MONTH"
+  },
+  "type": "TABLE"
+}

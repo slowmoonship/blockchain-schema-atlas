@@ -1,0 +1,16 @@
+{
+  "datasets": [
+    {
+      "datasetReference": {
+        "datasetId": "algorand_mainnet_daily",
+        "projectId": "nodely-data-pub"
+      },
+      "id": "nodely-data-pub:algorand_mainnet_daily",
+      "kind": "bigquery#dataset",
+      "location": "US",
+      "type": "DEFAULT"
+    }
+  ],
+  "etag": "FOZLZx0IGPPHnJ1Oolfcig==",
+  "kind": "bigquery#datasetList"
+}

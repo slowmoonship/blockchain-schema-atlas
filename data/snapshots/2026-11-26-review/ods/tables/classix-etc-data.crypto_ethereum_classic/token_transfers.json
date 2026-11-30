@@ -1,0 +1,93 @@
+{
+  "creationTime": "1790241725109",
+  "etag": "8uxFnuinbFGuWKoYmKc3qg==",
+  "id": "classix-etc-data:crypto_ethereum_classic.token_transfers",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795693376331",
+  "location": "US",
+  "numActiveLogicalBytes": "1795899034",
+  "numActivePhysicalBytes": "251817517",
+  "numBytes": "1795899034",
+  "numCurrentPhysicalBytes": "251817517",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numPartitions": "135",
+  "numRows": "5722454",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "1795899034",
+  "numTotalPhysicalBytes": "251817517",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "ERC20 token address",
+        "mode": "REQUIRED",
+        "name": "token_address",
+        "type": "STRING"
+      },
+      {
+        "description": "Address of the sender",
+        "name": "from_address",
+        "type": "STRING"
+      },
+      {
+        "description": "Address of the receiver",
+        "name": "to_address",
+        "type": "STRING"
+      },
+      {
+        "description": "Amount of tokens transferred (ERC20) / id of the token transferred (ERC721). Use safe_cast for casting to NUMERIC or FLOAT64",
+        "name": "value",
+        "type": "STRING"
+      },
+      {
+        "description": "Transaction hash",
+        "mode": "REQUIRED",
+        "name": "transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Log index in the transaction receipt",
+        "mode": "REQUIRED",
+        "name": "log_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Timestamp of the block where this transfer was in",
+        "mode": "REQUIRED",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Block number where this transfer was in",
+        "mode": "REQUIRED",
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Hash of the block where this transfer was in",
+        "mode": "REQUIRED",
+        "name": "block_hash",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/classix-etc-data/datasets/crypto_ethereum_classic/tables/token_transfers",
+  "tableReference": {
+    "datasetId": "crypto_ethereum_classic",
+    "projectId": "classix-etc-data",
+    "tableId": "token_transfers"
+  },
+  "timePartitioning": {
+    "field": "block_timestamp",
+    "type": "MONTH"
+  },
+  "type": "TABLE"
+}

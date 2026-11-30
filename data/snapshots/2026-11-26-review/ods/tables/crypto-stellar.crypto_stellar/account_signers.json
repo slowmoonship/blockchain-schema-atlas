@@ -1,0 +1,127 @@
+{
+  "clustering": {
+    "fields": [
+      "account_id",
+      "signer",
+      "last_modified_ledger"
+    ]
+  },
+  "creationTime": "1725497212051",
+  "etag": "2+1Yv78PI6GyCrJg8IA4yQ==",
+  "id": "crypto-stellar:crypto_stellar.account_signers",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795693298190",
+  "location": "US",
+  "numActiveLogicalBytes": "20062810403",
+  "numActivePhysicalBytes": "3023694895",
+  "numBytes": "20062810403",
+  "numCurrentPhysicalBytes": "3023694895",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numPartitions": "136",
+  "numRows": "86807977",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "20062810403",
+  "numTotalPhysicalBytes": "3023694895",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "batch_run_date"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "The unique identifier of the account.",
+        "mode": "NULLABLE",
+        "name": "account_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The address of the account that is allowed to authorize (sign) transactions for another account. This process is called multi-sig.",
+        "mode": "NULLABLE",
+        "name": "signer",
+        "type": "STRING"
+      },
+      {
+        "description": "The numeric weight of the signer. All weights on a transaction are added up and used to determine if a transaction meets the threshold requirements to complete the transaction.",
+        "mode": "NULLABLE",
+        "name": "weight",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The account address of the sponsor who is paying the reserves for this ledger entry.",
+        "mode": "NULLABLE",
+        "name": "sponsor",
+        "type": "STRING"
+      },
+      {
+        "description": "The ledger sequence number when the ledger entry was last modified. Deletions do not count as a modification and will report the prior modification sequence number",
+        "mode": "NULLABLE",
+        "name": "last_modified_ledger",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Code that describes the ledger entry change type that was applied to the ledger entry.",
+        "mode": "NULLABLE",
+        "name": "ledger_entry_change",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Indicates whether the ledger entry (account, claimable balance, trust line, offer, liquidity pool) has been deleted or not. Once an entry is deleted, it cannot be recovered.",
+        "mode": "NULLABLE",
+        "name": "deleted",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "String representation of the run id for a given DAG in Airflow. Takes the form of \"scheduled__<batch_end_date>-<dag_alias>\". Batch ids are unique to the batch and help with monitoring and rerun capabilities",
+        "mode": "NULLABLE",
+        "name": "batch_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The start date for the batch interval. When taken with the date in the batch_id, the date represents the interval of ledgers processed. The batch run date can be seen as a proxy of closed_at for a ledger.",
+        "mode": "NULLABLE",
+        "name": "batch_run_date",
+        "type": "DATETIME"
+      },
+      {
+        "description": "The timestamp in UTC when a batch of records was inserted into the database. This field can help identify if a batch executed in real time or as part of a backfill. The timestamp should not be used during ad hoc analysis and is useful for data engineering purposes.",
+        "mode": "NULLABLE",
+        "name": "batch_insert_ts",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Timestamp in UTC when this ledger closed and committed to the network. Ledgers are expected to close ~every 5 seconds",
+        "mode": "NULLABLE",
+        "name": "closed_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Ledger close time in milliseconds since the Unix epoch",
+        "mode": "NULLABLE",
+        "name": "closed_at_ms",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The sequence number of this ledger. It represents the order of the ledger within the Stellar blockchain. Each ledger has a unique sequence number that increments with every new ledger, ensuring that ledgers are processed in the correct order.",
+        "mode": "NULLABLE",
+        "name": "ledger_sequence",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar/tables/account_signers",
+  "tableReference": {
+    "datasetId": "crypto_stellar",
+    "projectId": "crypto-stellar",
+    "tableId": "account_signers"
+  },
+  "timePartitioning": {
+    "field": "batch_run_date",
+    "type": "MONTH"
+  },
+  "type": "TABLE"
+}

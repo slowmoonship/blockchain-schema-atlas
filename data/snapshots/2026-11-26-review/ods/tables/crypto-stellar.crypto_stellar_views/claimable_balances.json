@@ -1,0 +1,454 @@
+{
+  "creationTime": "1793204194478",
+  "description": "claimable_balances partitioned by closed_at (day). Reads crypto_stellar.claimable_balances_v2.",
+  "etag": "dipIq39W2FkbWcyunhCH9g==",
+  "id": "crypto-stellar:crypto_stellar_views.claimable_balances",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1793204194478",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numRows": "0",
+  "numTotalLogicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "name": "balance_id",
+        "type": "STRING"
+      },
+      {
+        "fields": [
+          {
+            "name": "destination",
+            "type": "STRING"
+          },
+          {
+            "fields": [
+              {
+                "name": "unconditional",
+                "type": "BOOLEAN"
+              },
+              {
+                "name": "abs_before",
+                "type": "STRING"
+              },
+              {
+                "name": "rel_before",
+                "type": "INTEGER"
+              },
+              {
+                "name": "abs_before_epoch",
+                "type": "INTEGER"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "abs_before",
+                    "type": "STRING"
+                  },
+                  {
+                    "name": "rel_before",
+                    "type": "INTEGER"
+                  },
+                  {
+                    "name": "unconditional",
+                    "type": "BOOLEAN"
+                  },
+                  {
+                    "name": "abs_before_epoch",
+                    "type": "INTEGER"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "abs_before",
+                        "type": "STRING"
+                      },
+                      {
+                        "name": "rel_before",
+                        "type": "INTEGER"
+                      },
+                      {
+                        "name": "unconditional",
+                        "type": "BOOLEAN"
+                      },
+                      {
+                        "name": "abs_before_epoch",
+                        "type": "INTEGER"
+                      }
+                    ],
+                    "mode": "REPEATED",
+                    "name": "not",
+                    "type": "RECORD"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "abs_before",
+                        "type": "STRING"
+                      },
+                      {
+                        "name": "rel_before",
+                        "type": "INTEGER"
+                      },
+                      {
+                        "name": "unconditional",
+                        "type": "BOOLEAN"
+                      },
+                      {
+                        "name": "abs_before_epoch",
+                        "type": "INTEGER"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "abs_before",
+                            "type": "STRING"
+                          },
+                          {
+                            "name": "rel_before",
+                            "type": "INTEGER"
+                          },
+                          {
+                            "name": "unconditional",
+                            "type": "BOOLEAN"
+                          },
+                          {
+                            "name": "abs_before_epoch",
+                            "type": "INTEGER"
+                          }
+                        ],
+                        "mode": "REPEATED",
+                        "name": "or",
+                        "type": "RECORD"
+                      }
+                    ],
+                    "mode": "REPEATED",
+                    "name": "or",
+                    "type": "RECORD"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "abs_before",
+                        "type": "STRING"
+                      },
+                      {
+                        "name": "rel_before",
+                        "type": "INTEGER"
+                      },
+                      {
+                        "name": "unconditional",
+                        "type": "BOOLEAN"
+                      },
+                      {
+                        "name": "abs_before_epoch",
+                        "type": "INTEGER"
+                      }
+                    ],
+                    "mode": "REPEATED",
+                    "name": "and",
+                    "type": "RECORD"
+                  }
+                ],
+                "mode": "REPEATED",
+                "name": "and",
+                "type": "RECORD"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "abs_before",
+                    "type": "STRING"
+                  },
+                  {
+                    "name": "rel_before",
+                    "type": "INTEGER"
+                  },
+                  {
+                    "name": "unconditional",
+                    "type": "BOOLEAN"
+                  },
+                  {
+                    "name": "abs_before_epoch",
+                    "type": "INTEGER"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "abs_before",
+                        "type": "STRING"
+                      },
+                      {
+                        "name": "rel_before",
+                        "type": "INTEGER"
+                      },
+                      {
+                        "name": "unconditional",
+                        "type": "BOOLEAN"
+                      },
+                      {
+                        "name": "abs_before_epoch",
+                        "type": "INTEGER"
+                      }
+                    ],
+                    "mode": "REPEATED",
+                    "name": "and",
+                    "type": "RECORD"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "abs_before",
+                        "type": "STRING"
+                      },
+                      {
+                        "name": "rel_before",
+                        "type": "INTEGER"
+                      },
+                      {
+                        "name": "unconditional",
+                        "type": "BOOLEAN"
+                      },
+                      {
+                        "name": "abs_before_epoch",
+                        "type": "INTEGER"
+                      }
+                    ],
+                    "mode": "REPEATED",
+                    "name": "or",
+                    "type": "RECORD"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "abs_before",
+                        "type": "STRING"
+                      },
+                      {
+                        "name": "rel_before",
+                        "type": "INTEGER"
+                      },
+                      {
+                        "name": "unconditional",
+                        "type": "BOOLEAN"
+                      },
+                      {
+                        "name": "abs_before_epoch",
+                        "type": "INTEGER"
+                      }
+                    ],
+                    "mode": "REPEATED",
+                    "name": "not",
+                    "type": "RECORD"
+                  }
+                ],
+                "mode": "REPEATED",
+                "name": "not",
+                "type": "RECORD"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "abs_before",
+                    "type": "STRING"
+                  },
+                  {
+                    "name": "rel_before",
+                    "type": "INTEGER"
+                  },
+                  {
+                    "name": "abs_before_epoch",
+                    "type": "INTEGER"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "abs_before",
+                        "type": "STRING"
+                      },
+                      {
+                        "name": "rel_before",
+                        "type": "INTEGER"
+                      },
+                      {
+                        "name": "unconditional",
+                        "type": "BOOLEAN"
+                      },
+                      {
+                        "name": "abs_before_epoch",
+                        "type": "INTEGER"
+                      }
+                    ],
+                    "mode": "REPEATED",
+                    "name": "not",
+                    "type": "RECORD"
+                  },
+                  {
+                    "name": "unconditional",
+                    "type": "BOOLEAN"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "abs_before",
+                        "type": "STRING"
+                      },
+                      {
+                        "name": "rel_before",
+                        "type": "INTEGER"
+                      },
+                      {
+                        "name": "unconditional",
+                        "type": "BOOLEAN"
+                      },
+                      {
+                        "name": "abs_before_epoch",
+                        "type": "INTEGER"
+                      }
+                    ],
+                    "mode": "REPEATED",
+                    "name": "or",
+                    "type": "RECORD"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "abs_before",
+                        "type": "STRING"
+                      },
+                      {
+                        "name": "rel_before",
+                        "type": "INTEGER"
+                      },
+                      {
+                        "name": "unconditional",
+                        "type": "BOOLEAN"
+                      },
+                      {
+                        "name": "abs_before_epoch",
+                        "type": "INTEGER"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "abs_before",
+                            "type": "STRING"
+                          },
+                          {
+                            "name": "rel_before",
+                            "type": "INTEGER"
+                          },
+                          {
+                            "name": "unconditional",
+                            "type": "BOOLEAN"
+                          },
+                          {
+                            "name": "abs_before_epoch",
+                            "type": "INTEGER"
+                          }
+                        ],
+                        "mode": "REPEATED",
+                        "name": "not",
+                        "type": "RECORD"
+                      }
+                    ],
+                    "mode": "REPEATED",
+                    "name": "and",
+                    "type": "RECORD"
+                  }
+                ],
+                "mode": "REPEATED",
+                "name": "or",
+                "type": "RECORD"
+              }
+            ],
+            "mode": "REPEATED",
+            "name": "predicate",
+            "type": "RECORD"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "claimants",
+        "type": "RECORD"
+      },
+      {
+        "name": "asset_type",
+        "type": "STRING"
+      },
+      {
+        "name": "asset_code",
+        "type": "STRING"
+      },
+      {
+        "name": "asset_issuer",
+        "type": "STRING"
+      },
+      {
+        "name": "asset_id",
+        "type": "INTEGER"
+      },
+      {
+        "name": "asset_amount",
+        "type": "FLOAT"
+      },
+      {
+        "name": "sponsor",
+        "type": "STRING"
+      },
+      {
+        "name": "flags",
+        "type": "INTEGER"
+      },
+      {
+        "name": "last_modified_ledger",
+        "type": "INTEGER"
+      },
+      {
+        "name": "ledger_entry_change",
+        "type": "INTEGER"
+      },
+      {
+        "name": "deleted",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "batch_id",
+        "type": "STRING"
+      },
+      {
+        "name": "batch_run_date",
+        "type": "DATETIME"
+      },
+      {
+        "name": "batch_insert_ts",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "closed_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "ledger_sequence",
+        "type": "INTEGER"
+      },
+      {
+        "name": "balance_id_strkey",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar_views/tables/claimable_balances",
+  "tableReference": {
+    "datasetId": "crypto_stellar_views",
+    "projectId": "crypto-stellar",
+    "tableId": "claimable_balances"
+  },
+  "type": "VIEW",
+  "view": {
+    "query": "SELECT * FROM `crypto-stellar.crypto_stellar.claimable_balances_v2`",
+    "useLegacySql": false
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "creationTime": "1765969844643",
+  "etag": "UPzINp5aztkav54zYEGJyA==",
+  "id": "web3-publicgoods:ens._decoded_controller_NameRegistered_v1",
+  "kind": "bigquery#table",
+  "labels": {
+    "dataplex-data-documentation-published-location": "us-central1",
+    "dataplex-data-documentation-published-project": "web3-publicgoods",
+    "dataplex-data-documentation-published-scan": "aab461db9-4ac0-46da-85b8-8a69c0fe9afd"
+  },
+  "lastModifiedTime": "1770082052427",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "920801798",
+  "numCurrentPhysicalBytes": "352442284",
+  "numLongTermBytes": "920801798",
+  "numLongTermLogicalBytes": "920801798",
+  "numLongTermPhysicalBytes": "352442284",
+  "numRows": "3069065",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "920801798",
+  "numTotalPhysicalBytes": "352442284",
+  "schema": {
+    "fields": [
+      {
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "name": "log_index",
+        "type": "INTEGER"
+      },
+      {
+        "name": "transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "name": "label",
+        "type": "STRING"
+      },
+      {
+        "name": "owner",
+        "type": "STRING"
+      },
+      {
+        "name": "name",
+        "type": "STRING"
+      },
+      {
+        "name": "cost",
+        "type": "BIGNUMERIC"
+      },
+      {
+        "name": "base_cost",
+        "type": "BIGNUMERIC"
+      },
+      {
+        "name": "premium",
+        "type": "BIGNUMERIC"
+      },
+      {
+        "name": "expires",
+        "type": "INTEGER"
+      },
+      {
+        "name": "referrer",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/web3-publicgoods/datasets/ens/tables/_decoded_controller_NameRegistered_v1",
+  "tableReference": {
+    "datasetId": "ens",
+    "projectId": "web3-publicgoods",
+    "tableId": "_decoded_controller_NameRegistered_v1"
+  },
+  "type": "TABLE"
+}

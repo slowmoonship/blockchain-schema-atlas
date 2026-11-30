@@ -1,0 +1,246 @@
+{
+  "etag": "6/ziugY7R8Fnfw9z+jyDsw==",
+  "kind": "bigquery#tableList",
+  "tables": [
+    {
+      "creationTime": "1739964250958",
+      "id": "bigquery-public-data:crypto_near_mainnet_us.account_changes",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_near_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "account_changes"
+      },
+      "timePartitioning": {
+        "field": "block_date",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1739984253721",
+      "id": "bigquery-public-data:crypto_near_mainnet_us.accounts",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_near_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "accounts"
+      },
+      "type": "VIEW"
+    },
+    {
+      "creationTime": "1739964251481",
+      "id": "bigquery-public-data:crypto_near_mainnet_us.blocks",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_near_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "blocks"
+      },
+      "timePartitioning": {
+        "field": "block_date",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1739964252003",
+      "id": "bigquery-public-data:crypto_near_mainnet_us.chunks",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_near_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "chunks"
+      },
+      "timePartitioning": {
+        "field": "block_date",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1739964252525",
+      "id": "bigquery-public-data:crypto_near_mainnet_us.circulating_supply",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_near_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "circulating_supply"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1739964252936",
+      "id": "bigquery-public-data:crypto_near_mainnet_us.execution_outcomes",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_near_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "execution_outcomes"
+      },
+      "timePartitioning": {
+        "field": "block_date",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "account_id"
+        ]
+      },
+      "creationTime": "1739964253420",
+      "id": "bigquery-public-data:crypto_near_mainnet_us.ft_balances_daily",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_near_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "ft_balances_daily"
+      },
+      "timePartitioning": {
+        "field": "epoch_date",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "contract_account_id"
+        ]
+      },
+      "creationTime": "1739964253893",
+      "id": "bigquery-public-data:crypto_near_mainnet_us.ft_events",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_near_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "ft_events"
+      },
+      "timePartitioning": {
+        "field": "block_date",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1739967538671",
+      "id": "bigquery-public-data:crypto_near_mainnet_us.ft_events_contracts_by_account",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_near_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "ft_events_contracts_by_account"
+      },
+      "type": "MATERIALIZED_VIEW"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "contract_account_id"
+        ]
+      },
+      "creationTime": "1739964254321",
+      "id": "bigquery-public-data:crypto_near_mainnet_us.nft_events",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_near_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "nft_events"
+      },
+      "timePartitioning": {
+        "field": "block_date",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1739967539731",
+      "id": "bigquery-public-data:crypto_near_mainnet_us.nft_events_contracts_by_account",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_near_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "nft_events_contracts_by_account"
+      },
+      "type": "MATERIALIZED_VIEW"
+    },
+    {
+      "creationTime": "1739964254858",
+      "id": "bigquery-public-data:crypto_near_mainnet_us.receipt_actions",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_near_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "receipt_actions"
+      },
+      "timePartitioning": {
+        "field": "block_date",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1739964255346",
+      "id": "bigquery-public-data:crypto_near_mainnet_us.receipt_details",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_near_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "receipt_details"
+      },
+      "timePartitioning": {
+        "field": "block_date",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1739964255804",
+      "id": "bigquery-public-data:crypto_near_mainnet_us.receipt_origin_transaction",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_near_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "receipt_origin_transaction"
+      },
+      "timePartitioning": {
+        "field": "block_date",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1739964256272",
+      "id": "bigquery-public-data:crypto_near_mainnet_us.transaction_actions",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_near_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "transaction_actions"
+      },
+      "timePartitioning": {
+        "field": "block_date",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1739964256740",
+      "id": "bigquery-public-data:crypto_near_mainnet_us.transactions",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_near_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "transactions"
+      },
+      "timePartitioning": {
+        "field": "block_date",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    }
+  ],
+  "totalItems": 16
+}

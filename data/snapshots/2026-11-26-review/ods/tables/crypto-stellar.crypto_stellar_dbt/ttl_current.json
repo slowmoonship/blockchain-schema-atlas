@@ -1,0 +1,86 @@
+{
+  "clustering": {
+    "fields": [
+      "key_hash"
+    ]
+  },
+  "creationTime": "1769653205406",
+  "description": "This table maps a given key_hash (contract_id or wasm_hash ledgerKey hash) with its live until ledger sequence.",
+  "etag": "lGLsI3W7+xfnljRfbJLG/Q==",
+  "id": "crypto-stellar:crypto_stellar_dbt.ttl_current",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795691628398",
+  "location": "US",
+  "numActiveLogicalBytes": "142278608460",
+  "numActivePhysicalBytes": "6346039256039",
+  "numBytes": "142278608460",
+  "numCurrentPhysicalBytes": "37983890204",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "786069660",
+  "numTimeTravelPhysicalBytes": "6308055365835",
+  "numTotalLogicalBytes": "142278608460",
+  "numTotalPhysicalBytes": "6346039256039",
+  "schema": {
+    "fields": [
+      {
+        "description": "Either contract_id or contract_code_hash",
+        "name": "key_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Ledger sequence the contract or wasm will live unitl",
+        "name": "live_until_ledger_seq",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The sequence number of this ledger. It represents the order of the ledger within the Stellar blockchain. Each ledger has a unique sequence number that increments with every new ledger, ensuring that ledgers are processed in the correct order.\n\n- Cluster Field\n- Required Field",
+        "name": "ledger_sequence",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The ledger sequence number when the ledger entry was last modified. Deletions do not count as a modification and will report the prior modification sequence number\n\n- Natural Key\n- Cluster Field\n- Required Field\n\n#### Notes:\n\nAs an example, if an account updates a signer's weight at sequence 1234 and then decides to delete the signer at 2345, the deleted record will still have a modified sequence of 1234. The `last_modified_ledger` **is not** a proxy for entry deletion time and should not be used in such a manner. Deletion times can be approximated with `batch_run_date`.",
+        "name": "last_modified_ledger",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Code that describes the ledger entry change type that was applied to the ledger entry.\n\n- Required Field\n\n#### Notes:\n\nNot every ledger entry can be updated, some are only created or deleted. Pay attention to types that are not valid for certain ledger entries.\n\n| Value | Description          | **Not** Valid For  |\n| ----- | -------------------- | ------------------ |\n| 0     | Ledger Entry Created |                    |\n| 1     | Ledger Entry Updated | claimable balances |\n| 2     | Ledger Entry Deleted |                    |",
+        "name": "ledger_entry_change",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Timestamp in UTC when this ledger closed and committed to the network. Ledgers are expected to close ~every 5 seconds",
+        "name": "closed_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Indicates whether the ledger entry (account, claimable balance, trust line, offer, liquidity pool) has been deleted or not. Once an entry is deleted, it cannot be recovered.\n\nAll state tables maintain history for deleted ledger entries.\n\n- Required Field",
+        "name": "deleted",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "String representation of the run id for a given DAG in Airflow. Takes the form of \"scheduled__<batch_end_date>-<dag_alias>\". Batch ids are unique to the batch and help with monitoring and rerun capabilities",
+        "name": "batch_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The start date for the batch interval. When taken with the date in the batch_id, the date represents the interval of ledgers processed. The batch run date can be seen as a proxy of closed_at for a ledger.",
+        "name": "batch_run_date",
+        "type": "DATETIME"
+      },
+      {
+        "description": "The timestamp when the airflow job starts. The airflow job writes data to the\nbigquery tables. This can be used to know if data was added as backfill. Example; When close_date is old, however airflow_start_ts is recent.",
+        "name": "airflow_start_ts",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar_dbt/tables/ttl_current",
+  "tableReference": {
+    "datasetId": "crypto_stellar_dbt",
+    "projectId": "crypto-stellar",
+    "tableId": "ttl_current"
+  },
+  "type": "TABLE"
+}

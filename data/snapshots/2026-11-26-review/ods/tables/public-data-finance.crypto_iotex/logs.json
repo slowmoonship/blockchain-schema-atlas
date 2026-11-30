@@ -1,0 +1,84 @@
+{
+  "creationTime": "1598868381769",
+  "etag": "Td7oNt0gRCn5k6L1C2zN9w==",
+  "id": "public-data-finance:crypto_iotex.logs",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1734400953129",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "50157616657",
+  "numCurrentPhysicalBytes": "7152333251",
+  "numLongTermBytes": "50157616657",
+  "numLongTermLogicalBytes": "50157616657",
+  "numLongTermPhysicalBytes": "7152333251",
+  "numPartitions": "1768",
+  "numRows": "192705046",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "50157616657",
+  "numTotalPhysicalBytes": "7152333251",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "height",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "action_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "contract_address",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REPEATED",
+        "name": "topics",
+        "type": "BYTES"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "data",
+        "type": "BYTES"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "index",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/public-data-finance/datasets/crypto_iotex/tables/logs",
+  "tableReference": {
+    "datasetId": "crypto_iotex",
+    "projectId": "public-data-finance",
+    "tableId": "logs"
+  },
+  "timePartitioning": {
+    "field": "timestamp",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

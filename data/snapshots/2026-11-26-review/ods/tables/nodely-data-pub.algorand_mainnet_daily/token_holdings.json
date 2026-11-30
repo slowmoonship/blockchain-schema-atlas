@@ -1,0 +1,176 @@
+{
+  "clustering": {
+    "fields": [
+      "token_id",
+      "addr_id"
+    ]
+  },
+  "creationTime": "1795651918619",
+  "description": "Native tokens holdings. Use v_token_holding_last_state to render latest state. See: https://nodely.io/docs/public/bigquery",
+  "etag": "FbbC6/diYjK+m+mXZWlzKQ==",
+  "id": "nodely-data-pub:algorand_mainnet_daily.token_holdings",
+  "kind": "bigquery#table",
+  "labels": {
+    "status": "production"
+  },
+  "lastModifiedTime": "1795651938378",
+  "location": "US",
+  "numActiveLogicalBytes": "11855530282",
+  "numActivePhysicalBytes": "1404323627",
+  "numBytes": "11855530282",
+  "numCurrentPhysicalBytes": "1404323627",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numPartitions": "85",
+  "numRows": "116872456",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "11855530282",
+  "numTotalPhysicalBytes": "1404323627",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "ID of the token / NFT",
+        "mode": "REQUIRED",
+        "name": "token_id",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Holder address id",
+        "mode": "REQUIRED",
+        "name": "addr_id",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Total number of tokens minted",
+        "mode": "REQUIRED",
+        "name": "token_total",
+        "precision": "20",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "Balance without decimal shift",
+        "mode": "REQUIRED",
+        "name": "balance_int",
+        "precision": "20",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "Balance , decimal shifter",
+        "mode": "REQUIRED",
+        "name": "balance_float",
+        "type": "FLOAT"
+      },
+      {
+        "description": "Unit name (ticker)",
+        "mode": "REQUIRED",
+        "name": "unit_name",
+        "type": "STRING"
+      },
+      {
+        "description": "Does this balance count towards circulating supply",
+        "mode": "REQUIRED",
+        "name": "is_circulating",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "Is the token frozen",
+        "mode": "REQUIRED",
+        "name": "is_frozen",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "Is the holding deleted",
+        "mode": "REQUIRED",
+        "name": "is_deleted",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "Block number when address opted-in to the token",
+        "mode": "REQUIRED",
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Opt-in timestamp",
+        "mode": "REQUIRED",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Block number holding got deleted (opted-out)",
+        "mode": "NULLABLE",
+        "name": "closed_at",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Opt-out timestamp",
+        "mode": "NULLABLE",
+        "name": "closed_at_ts",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Row version",
+        "mode": "REQUIRED",
+        "name": "row_ver",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/nodely-data-pub/datasets/algorand_mainnet_daily/tables/token_holdings",
+  "tableConstraints": {
+    "foreignKeys": [
+      {
+        "columnReferences": [
+          {
+            "referencedColumn": "addr_id",
+            "referencingColumn": "addr_id"
+          }
+        ],
+        "name": "fk$1",
+        "referencedTable": {
+          "datasetId": "algorand_mainnet_daily",
+          "projectId": "nodely-data-pub",
+          "tableId": "accounts"
+        }
+      },
+      {
+        "columnReferences": [
+          {
+            "referencedColumn": "token_id",
+            "referencingColumn": "token_id"
+          }
+        ],
+        "name": "fk$2",
+        "referencedTable": {
+          "datasetId": "algorand_mainnet_daily",
+          "projectId": "nodely-data-pub",
+          "tableId": "tokens"
+        }
+      }
+    ],
+    "primaryKey": {
+      "columns": [
+        "token_id",
+        "addr_id"
+      ]
+    }
+  },
+  "tableReference": {
+    "datasetId": "algorand_mainnet_daily",
+    "projectId": "nodely-data-pub",
+    "tableId": "token_holdings"
+  },
+  "timePartitioning": {
+    "field": "block_timestamp",
+    "type": "MONTH"
+  },
+  "type": "TABLE"
+}

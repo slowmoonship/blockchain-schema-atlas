@@ -1,0 +1,13 @@
+[project]
+name = "blockchain-schema-atlas"
+version = "0.1.0"
+description = "An open atlas of blockchain data schemas, data models, and warehouse design patterns."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["google-cloud-bigquery>=3.30,<4", "requests>=2.31,<3", "pyarrow>=17,<30"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.scripts]
+atlas = "atlas.__main__:main"

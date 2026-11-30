@@ -1,0 +1,56 @@
+{
+  "creationTime": "1795611915186",
+  "description": "This table captures historical snapshots of various configuration settings from the Stellar network. It unpivots different metric values from the `config_settings` table and tracks their validity over time.\n\nEach metric represents a specific setting related to transaction limits, ledger constraints, fees, and other network parameters. The `valid_from` and `valid_to` timestamps help in identifying when each setting was active.",
+  "etag": "5GRRlE/BQkk7z0+jdax1mg==",
+  "id": "crypto-stellar:crypto_stellar_dbt.config_settings_snapshot",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795611916937",
+  "location": "US",
+  "numActiveLogicalBytes": "18887",
+  "numActivePhysicalBytes": "31636",
+  "numBytes": "18887",
+  "numCurrentPhysicalBytes": "3967",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "382",
+  "numTimeTravelPhysicalBytes": "27669",
+  "numTotalLogicalBytes": "18887",
+  "numTotalPhysicalBytes": "31636",
+  "schema": {
+    "fields": [
+      {
+        "description": "The name of the configuration setting (metric) extracted from the source table. Each row represents a different setting tracked over time.",
+        "name": "config_setting_name",
+        "type": "STRING"
+      },
+      {
+        "description": "The numeric value associated with the configuration setting. This value represents the active limit, fee, or constraint set by the network.",
+        "name": "setting_value",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The timestamp when this snapshot row was first inserted and became effective. This helps in tracking changes over time.",
+        "name": "valid_from",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The timestamp when this row is no longer valid. If `null`, the setting is currently active.",
+        "name": "valid_to",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Boolean flag indicating if the setting is currently in effect (`true` if `valid_to` is null).",
+        "name": "is_current_setting",
+        "type": "BOOLEAN"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar_dbt/tables/config_settings_snapshot",
+  "tableReference": {
+    "datasetId": "crypto_stellar_dbt",
+    "projectId": "crypto-stellar",
+    "tableId": "config_settings_snapshot"
+  },
+  "type": "TABLE"
+}

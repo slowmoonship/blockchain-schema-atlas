@@ -1,0 +1,82 @@
+{
+  "etag": "Pblh0itrNXgsYVap9ES5Fg==",
+  "kind": "bigquery#tableList",
+  "tables": [
+    {
+      "creationTime": "1787350386269",
+      "id": "bigquery-public-data:goog_blockchain_tron_mainnet_us.blocks",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "goog_blockchain_tron_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "blocks"
+      },
+      "type": "VIEW",
+      "view": {
+        "privacyPolicy": {}
+      }
+    },
+    {
+      "creationTime": "1787350392246",
+      "id": "bigquery-public-data:goog_blockchain_tron_mainnet_us.decoded_events",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "goog_blockchain_tron_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "decoded_events"
+      },
+      "type": "VIEW"
+    },
+    {
+      "creationTime": "1787350397989",
+      "id": "bigquery-public-data:goog_blockchain_tron_mainnet_us.logs",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "goog_blockchain_tron_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "logs"
+      },
+      "type": "VIEW"
+    },
+    {
+      "creationTime": "1787350403915",
+      "id": "bigquery-public-data:goog_blockchain_tron_mainnet_us.receipts",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "goog_blockchain_tron_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "receipts"
+      },
+      "type": "VIEW"
+    },
+    {
+      "creationTime": "1787350409756",
+      "id": "bigquery-public-data:goog_blockchain_tron_mainnet_us.transactions",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "goog_blockchain_tron_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "transactions"
+      },
+      "type": "VIEW",
+      "view": {
+        "privacyPolicy": {}
+      }
+    },
+    {
+      "creationTime": "1787350415626",
+      "id": "bigquery-public-data:goog_blockchain_tron_mainnet_us.tron_internal_transactions",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "goog_blockchain_tron_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "tron_internal_transactions"
+      },
+      "type": "VIEW",
+      "view": {
+        "privacyPolicy": {}
+      }
+    }
+  ],
+  "totalItems": 6
+}

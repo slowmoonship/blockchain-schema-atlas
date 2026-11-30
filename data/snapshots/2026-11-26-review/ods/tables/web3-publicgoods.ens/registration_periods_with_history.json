@@ -1,0 +1,85 @@
+{
+  "creationTime": "1778496078579",
+  "etag": "TAN/wsaqVdLMAgDPwViozA==",
+  "id": "web3-publicgoods:ens.registration_periods_with_history",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1778496078579",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numRows": "0",
+  "numTotalLogicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "name": "labelhash",
+        "type": "STRING"
+      },
+      {
+        "name": "label",
+        "type": "STRING"
+      },
+      {
+        "name": "event_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "start_time",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "end_time",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "cost",
+        "type": "FLOAT"
+      },
+      {
+        "name": "event",
+        "type": "STRING"
+      },
+      {
+        "name": "transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "name": "duration_years",
+        "type": "FLOAT"
+      },
+      {
+        "name": "base_cost_usd_per_year",
+        "type": "FLOAT"
+      },
+      {
+        "name": "base_cost_usd",
+        "type": "FLOAT"
+      },
+      {
+        "name": "eth_usd_rate",
+        "type": "FLOAT"
+      },
+      {
+        "name": "premium",
+        "type": "FLOAT"
+      },
+      {
+        "name": "premium_usd",
+        "type": "FLOAT"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/web3-publicgoods/datasets/ens/tables/registration_periods_with_history",
+  "tableReference": {
+    "datasetId": "ens",
+    "projectId": "web3-publicgoods",
+    "tableId": "registration_periods_with_history"
+  },
+  "type": "VIEW",
+  "view": {
+    "query": "SELECT\n  labelhash,\n  label,\n  event_timestamp,\n  start_time,\n  end_time,\n  cost,\n  event,\n  transaction_hash,\n  duration_years,\n  base_cost_usd_per_year,\n  base_cost_usd,\n  eth_usd_rate,\n  premium,\n  premium_usd\nFROM `web3-publicgoods.ens.registration_periods`\n\nUNION ALL\n\nSELECT\n  labelhash,\n  label,\n  finalized_at AS event_timestamp,\n  finalized_at AS start_time,\n  CAST(NULL AS TIMESTAMP) AS end_time,\n  CAST(value_wei AS FLOAT64) / 1e18 AS cost,\n  'auctioned' AS event,\n  finalize_tx AS transaction_hash,\n  CAST(NULL AS FLOAT64) AS duration_years,\n  CAST(NULL AS FLOAT64) AS base_cost_usd_per_year,\n  CAST(NULL AS FLOAT64) AS base_cost_usd,\n  CAST(NULL AS FLOAT64) AS eth_usd_rate,\n  CAST(NULL AS FLOAT64) AS premium,\n  CAST(NULL AS FLOAT64) AS premium_usd\nFROM `web3-publicgoods.ens.historical_vickrey_registrations`",
+    "useLegacySql": false
+  }
+}

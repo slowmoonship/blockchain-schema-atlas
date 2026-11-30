@@ -1,0 +1,86 @@
+{
+  "creationTime": "1795664733757",
+  "etag": "a7LmiLaw2TrmLE1iPTfMKw==",
+  "id": "web3-publicgoods:ens.registration_periods",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795664733758",
+  "location": "US",
+  "numActiveLogicalBytes": "1272253634",
+  "numActivePhysicalBytes": "3580603677",
+  "numBytes": "1272253634",
+  "numCurrentPhysicalBytes": "448313316",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "5339497",
+  "numTimeTravelPhysicalBytes": "3132290361",
+  "numTotalLogicalBytes": "1272253634",
+  "numTotalPhysicalBytes": "3580603677",
+  "schema": {
+    "fields": [
+      {
+        "name": "labelhash",
+        "type": "STRING"
+      },
+      {
+        "name": "label",
+        "type": "STRING"
+      },
+      {
+        "name": "event_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "start_time",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "end_time",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "cost",
+        "type": "FLOAT"
+      },
+      {
+        "name": "event",
+        "type": "STRING"
+      },
+      {
+        "name": "transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "name": "duration_years",
+        "type": "FLOAT"
+      },
+      {
+        "name": "base_cost_usd_per_year",
+        "type": "FLOAT"
+      },
+      {
+        "name": "base_cost_usd",
+        "type": "FLOAT"
+      },
+      {
+        "name": "eth_usd_rate",
+        "type": "FLOAT"
+      },
+      {
+        "name": "premium",
+        "type": "FLOAT"
+      },
+      {
+        "name": "premium_usd",
+        "type": "FLOAT"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/web3-publicgoods/datasets/ens/tables/registration_periods",
+  "tableReference": {
+    "datasetId": "ens",
+    "projectId": "web3-publicgoods",
+    "tableId": "registration_periods"
+  },
+  "type": "TABLE"
+}

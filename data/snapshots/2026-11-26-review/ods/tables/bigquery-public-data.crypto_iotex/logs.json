@@ -1,0 +1,84 @@
+{
+  "creationTime": "1662446587519",
+  "etag": "my9MKIR+vLg5TQFI6K/YwA==",
+  "id": "bigquery-public-data:crypto_iotex.logs",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1662446587519",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "20897448187",
+  "numCurrentPhysicalBytes": "3000484175",
+  "numLongTermBytes": "20897448187",
+  "numLongTermLogicalBytes": "20897448187",
+  "numLongTermPhysicalBytes": "3000484175",
+  "numPartitions": "1234",
+  "numRows": "83153079",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "20897448187",
+  "numTotalPhysicalBytes": "3000484175",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "height",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "action_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "contract_address",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REPEATED",
+        "name": "topics",
+        "type": "BYTES"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "data",
+        "type": "BYTES"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "index",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_iotex/tables/logs",
+  "tableReference": {
+    "datasetId": "crypto_iotex",
+    "projectId": "bigquery-public-data",
+    "tableId": "logs"
+  },
+  "timePartitioning": {
+    "field": "timestamp",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

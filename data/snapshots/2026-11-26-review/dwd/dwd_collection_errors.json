@@ -1,0 +1,826 @@
+[
+  {
+    "collected_at": "2026-11-26T11:46:22+00:00",
+    "error_id": "000001",
+    "http_status": 403,
+    "operation": "fetch_source",
+    "reason": "HTTPError",
+    "target": "aleo_listing"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:22+00:00",
+    "error_id": "000002",
+    "http_status": 429,
+    "operation": "fetch_source",
+    "reason": "HTTPError",
+    "target": "solana_rpc"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:47+00:00",
+    "error_id": "000003",
+    "http_status": 403,
+    "operation": "get_dataset",
+    "reason": "accessDenied",
+    "target": "1035301635708.tektonic_x402"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:47+00:00",
+    "error_id": "000004",
+    "http_status": 403,
+    "operation": "get_dataset",
+    "reason": "accessDenied",
+    "target": "871317139806.crypto_aleo_mainnet"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:47+00:00",
+    "error_id": "000005",
+    "http_status": 403,
+    "operation": "get_dataset",
+    "reason": "accessDenied",
+    "target": "938420344946.arbitrum_one_eu"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:47+00:00",
+    "error_id": "000006",
+    "http_status": 403,
+    "operation": "get_dataset",
+    "reason": "accessDenied",
+    "target": "938420344946.arbitrum_one_us"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:47+00:00",
+    "error_id": "000007",
+    "http_status": 403,
+    "operation": "get_dataset",
+    "reason": "accessDenied",
+    "target": "938420344946.avalanche_contract_chain_eu"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:47+00:00",
+    "error_id": "000008",
+    "http_status": 403,
+    "operation": "get_dataset",
+    "reason": "accessDenied",
+    "target": "938420344946.avalanche_contract_chain_us"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:47+00:00",
+    "error_id": "000009",
+    "http_status": 403,
+    "operation": "get_dataset",
+    "reason": "accessDenied",
+    "target": "938420344946.cronos_mainnet_eu"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:47+00:00",
+    "error_id": "000010",
+    "http_status": 403,
+    "operation": "get_dataset",
+    "reason": "accessDenied",
+    "target": "938420344946.cronos_mainnet_us"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:48+00:00",
+    "error_id": "000011",
+    "http_status": 403,
+    "operation": "get_dataset",
+    "reason": "accessDenied",
+    "target": "938420344946.ethereum_goerli_eu"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:48+00:00",
+    "error_id": "000012",
+    "http_status": 403,
+    "operation": "get_dataset",
+    "reason": "accessDenied",
+    "target": "938420344946.ethereum_goerli_us"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:48+00:00",
+    "error_id": "000013",
+    "http_status": 403,
+    "operation": "get_dataset",
+    "reason": "accessDenied",
+    "target": "938420344946.ethereum_mainnet_eu"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:48+00:00",
+    "error_id": "000014",
+    "http_status": 403,
+    "operation": "get_dataset",
+    "reason": "accessDenied",
+    "target": "938420344946.ethereum_mainnet_us"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:48+00:00",
+    "error_id": "000015",
+    "http_status": 403,
+    "operation": "get_dataset",
+    "reason": "accessDenied",
+    "target": "938420344946.fantom_opera_eu"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:48+00:00",
+    "error_id": "000016",
+    "http_status": 403,
+    "operation": "get_dataset",
+    "reason": "accessDenied",
+    "target": "938420344946.fantom_opera_us"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:48+00:00",
+    "error_id": "000017",
+    "http_status": 403,
+    "operation": "get_dataset",
+    "reason": "accessDenied",
+    "target": "938420344946.optimism_mainnet_eu"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:48+00:00",
+    "error_id": "000018",
+    "http_status": 403,
+    "operation": "get_dataset",
+    "reason": "accessDenied",
+    "target": "938420344946.optimism_mainnet_us"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:49+00:00",
+    "error_id": "000019",
+    "http_status": 403,
+    "operation": "get_dataset",
+    "reason": "accessDenied",
+    "target": "938420344946.polygon_mainnet_eu"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:49+00:00",
+    "error_id": "000020",
+    "http_status": 403,
+    "operation": "get_dataset",
+    "reason": "accessDenied",
+    "target": "938420344946.polygon_mainnet_us"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:49+00:00",
+    "error_id": "000021",
+    "http_status": 403,
+    "operation": "get_dataset",
+    "reason": "accessDenied",
+    "target": "938420344946.tron_mainnet_eu"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:49+00:00",
+    "error_id": "000022",
+    "http_status": 403,
+    "operation": "get_dataset",
+    "reason": "accessDenied",
+    "target": "938420344946.tron_mainnet_us"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:49+00:00",
+    "error_id": "000023",
+    "http_status": 403,
+    "operation": "get_dataset",
+    "reason": "accessDenied",
+    "target": "base-data-pdp.base_mainnet"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:49+00:00",
+    "error_id": "000024",
+    "http_status": 404,
+    "operation": "get_dataset",
+    "reason": "notFound",
+    "target": "bigquery-public-data.0g_mainnet"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:49+00:00",
+    "error_id": "000025",
+    "http_status": 404,
+    "operation": "get_dataset",
+    "reason": "notFound",
+    "target": "bigquery-public-data.aleo_blockchain"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:50+00:00",
+    "error_id": "000026",
+    "http_status": 404,
+    "operation": "get_dataset",
+    "reason": "notFound",
+    "target": "bigquery-public-data.crypto_avalanche"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:52+00:00",
+    "error_id": "000027",
+    "http_status": 404,
+    "operation": "get_dataset",
+    "reason": "notFound",
+    "target": "bigquery-public-data.crypto_near_mainnet"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:52+00:00",
+    "error_id": "000028",
+    "http_status": 404,
+    "operation": "get_dataset",
+    "reason": "notFound",
+    "target": "bigquery-public-data.crypto_polygon_mumbai"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:54+00:00",
+    "error_id": "000029",
+    "http_status": 404,
+    "operation": "get_dataset",
+    "reason": "notFound",
+    "target": "bigquery-public-data.mantra_mainnet"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:55+00:00",
+    "error_id": "000030",
+    "http_status": 403,
+    "operation": "get_dataset",
+    "reason": "accessDenied",
+    "target": "goog-blockchain.arbitrum_one_eu"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:54+00:00",
+    "error_id": "000031",
+    "http_status": 403,
+    "operation": "get_dataset",
+    "reason": "accessDenied",
+    "target": "goog-blockchain.arbitrum_one_us"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:55+00:00",
+    "error_id": "000032",
+    "http_status": 403,
+    "operation": "get_dataset",
+    "reason": "accessDenied",
+    "target": "goog-blockchain.avalanche_contract_chain_eu"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:55+00:00",
+    "error_id": "000033",
+    "http_status": 403,
+    "operation": "get_dataset",
+    "reason": "accessDenied",
+    "target": "goog-blockchain.avalanche_contract_chain_us"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:55+00:00",
+    "error_id": "000034",
+    "http_status": 403,
+    "operation": "get_dataset",
+    "reason": "accessDenied",
+    "target": "goog-blockchain.cronos_mainnet_eu"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:55+00:00",
+    "error_id": "000035",
+    "http_status": 403,
+    "operation": "get_dataset",
+    "reason": "accessDenied",
+    "target": "goog-blockchain.cronos_mainnet_us"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:55+00:00",
+    "error_id": "000036",
+    "http_status": 403,
+    "operation": "get_dataset",
+    "reason": "accessDenied",
+    "target": "goog-blockchain.ethereum_goerli_eu"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:55+00:00",
+    "error_id": "000037",
+    "http_status": 403,
+    "operation": "get_dataset",
+    "reason": "accessDenied",
+    "target": "goog-blockchain.ethereum_goerli_us"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:56+00:00",
+    "error_id": "000038",
+    "http_status": 403,
+    "operation": "get_dataset",
+    "reason": "accessDenied",
+    "target": "goog-blockchain.ethereum_mainnet_eu"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:56+00:00",
+    "error_id": "000039",
+    "http_status": 403,
+    "operation": "get_dataset",
+    "reason": "accessDenied",
+    "target": "goog-blockchain.ethereum_mainnet_us"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:56+00:00",
+    "error_id": "000040",
+    "http_status": 403,
+    "operation": "get_dataset",
+    "reason": "accessDenied",
+    "target": "goog-blockchain.fantom_opera_eu"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:56+00:00",
+    "error_id": "000041",
+    "http_status": 403,
+    "operation": "get_dataset",
+    "reason": "accessDenied",
+    "target": "goog-blockchain.fantom_opera_us"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:56+00:00",
+    "error_id": "000042",
+    "http_status": 403,
+    "operation": "get_dataset",
+    "reason": "accessDenied",
+    "target": "goog-blockchain.optimism_mainnet_eu"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:56+00:00",
+    "error_id": "000043",
+    "http_status": 403,
+    "operation": "get_dataset",
+    "reason": "accessDenied",
+    "target": "goog-blockchain.optimism_mainnet_us"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:57+00:00",
+    "error_id": "000044",
+    "http_status": 403,
+    "operation": "get_dataset",
+    "reason": "accessDenied",
+    "target": "goog-blockchain.polygon_mainnet_eu"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:56+00:00",
+    "error_id": "000045",
+    "http_status": 403,
+    "operation": "get_dataset",
+    "reason": "accessDenied",
+    "target": "goog-blockchain.polygon_mainnet_us"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:57+00:00",
+    "error_id": "000046",
+    "http_status": 403,
+    "operation": "get_dataset",
+    "reason": "accessDenied",
+    "target": "goog-blockchain.tron_mainnet_eu"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:57+00:00",
+    "error_id": "000047",
+    "http_status": 403,
+    "operation": "get_dataset",
+    "reason": "accessDenied",
+    "target": "goog-blockchain.tron_mainnet_us"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:57+00:00",
+    "error_id": "000048",
+    "http_status": 404,
+    "operation": "get_dataset",
+    "reason": "notFound",
+    "target": "lakehouse-public-data.crypto_ethereum"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:57+00:00",
+    "error_id": "000049",
+    "http_status": 403,
+    "operation": "get_dataset",
+    "reason": "accessDenied",
+    "target": "nansen-public-data.crypto_celo"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:57+00:00",
+    "error_id": "000050",
+    "http_status": 403,
+    "operation": "get_dataset",
+    "reason": "accessDenied",
+    "target": "nansen-public-data.crypto_fantom"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:59+00:00",
+    "error_id": "000051",
+    "http_status": 403,
+    "operation": "get_dataset",
+    "reason": "accessDenied",
+    "target": "web3-publicgoods.tektonic_x402"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:28+00:00",
+    "error_id": "000052",
+    "http_status": 404,
+    "operation": "list_datasets",
+    "reason": "notFound",
+    "target": "lakehouse-public-data"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:47+00:00",
+    "error_id": "000053",
+    "http_status": 403,
+    "operation": "list_tables",
+    "reason": "accessDenied",
+    "target": "1035301635708.tektonic_x402"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:47+00:00",
+    "error_id": "000054",
+    "http_status": 403,
+    "operation": "list_tables",
+    "reason": "accessDenied",
+    "target": "871317139806.crypto_aleo_mainnet"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:48+00:00",
+    "error_id": "000055",
+    "http_status": 403,
+    "operation": "list_tables",
+    "reason": "accessDenied",
+    "target": "938420344946.arbitrum_one_eu"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:47+00:00",
+    "error_id": "000056",
+    "http_status": 403,
+    "operation": "list_tables",
+    "reason": "accessDenied",
+    "target": "938420344946.arbitrum_one_us"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:48+00:00",
+    "error_id": "000057",
+    "http_status": 403,
+    "operation": "list_tables",
+    "reason": "accessDenied",
+    "target": "938420344946.avalanche_contract_chain_eu"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:47+00:00",
+    "error_id": "000058",
+    "http_status": 403,
+    "operation": "list_tables",
+    "reason": "accessDenied",
+    "target": "938420344946.avalanche_contract_chain_us"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:48+00:00",
+    "error_id": "000059",
+    "http_status": 403,
+    "operation": "list_tables",
+    "reason": "accessDenied",
+    "target": "938420344946.cronos_mainnet_eu"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:47+00:00",
+    "error_id": "000060",
+    "http_status": 403,
+    "operation": "list_tables",
+    "reason": "accessDenied",
+    "target": "938420344946.cronos_mainnet_us"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:49+00:00",
+    "error_id": "000061",
+    "http_status": 403,
+    "operation": "list_tables",
+    "reason": "accessDenied",
+    "target": "938420344946.ethereum_goerli_eu"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:48+00:00",
+    "error_id": "000062",
+    "http_status": 403,
+    "operation": "list_tables",
+    "reason": "accessDenied",
+    "target": "938420344946.ethereum_goerli_us"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:49+00:00",
+    "error_id": "000063",
+    "http_status": 403,
+    "operation": "list_tables",
+    "reason": "accessDenied",
+    "target": "938420344946.ethereum_mainnet_eu"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:48+00:00",
+    "error_id": "000064",
+    "http_status": 403,
+    "operation": "list_tables",
+    "reason": "accessDenied",
+    "target": "938420344946.ethereum_mainnet_us"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:49+00:00",
+    "error_id": "000065",
+    "http_status": 403,
+    "operation": "list_tables",
+    "reason": "accessDenied",
+    "target": "938420344946.fantom_opera_eu"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:49+00:00",
+    "error_id": "000066",
+    "http_status": 403,
+    "operation": "list_tables",
+    "reason": "accessDenied",
+    "target": "938420344946.fantom_opera_us"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:49+00:00",
+    "error_id": "000067",
+    "http_status": 403,
+    "operation": "list_tables",
+    "reason": "accessDenied",
+    "target": "938420344946.optimism_mainnet_eu"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:49+00:00",
+    "error_id": "000068",
+    "http_status": 403,
+    "operation": "list_tables",
+    "reason": "accessDenied",
+    "target": "938420344946.optimism_mainnet_us"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:50+00:00",
+    "error_id": "000069",
+    "http_status": 403,
+    "operation": "list_tables",
+    "reason": "accessDenied",
+    "target": "938420344946.polygon_mainnet_eu"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:49+00:00",
+    "error_id": "000070",
+    "http_status": 403,
+    "operation": "list_tables",
+    "reason": "accessDenied",
+    "target": "938420344946.polygon_mainnet_us"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:50+00:00",
+    "error_id": "000071",
+    "http_status": 403,
+    "operation": "list_tables",
+    "reason": "accessDenied",
+    "target": "938420344946.tron_mainnet_eu"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:50+00:00",
+    "error_id": "000072",
+    "http_status": 403,
+    "operation": "list_tables",
+    "reason": "accessDenied",
+    "target": "938420344946.tron_mainnet_us"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:50+00:00",
+    "error_id": "000073",
+    "http_status": 403,
+    "operation": "list_tables",
+    "reason": "accessDenied",
+    "target": "base-data-pdp.base_mainnet"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:50+00:00",
+    "error_id": "000074",
+    "http_status": 404,
+    "operation": "list_tables",
+    "reason": "notFound",
+    "target": "bigquery-public-data.0g_mainnet"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:50+00:00",
+    "error_id": "000075",
+    "http_status": 404,
+    "operation": "list_tables",
+    "reason": "notFound",
+    "target": "bigquery-public-data.aleo_blockchain"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:51+00:00",
+    "error_id": "000076",
+    "http_status": 404,
+    "operation": "list_tables",
+    "reason": "notFound",
+    "target": "bigquery-public-data.crypto_avalanche"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:52+00:00",
+    "error_id": "000077",
+    "http_status": 400,
+    "operation": "list_tables",
+    "reason": "linked_dataset_unlinked",
+    "target": "bigquery-public-data.crypto_kusama"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:52+00:00",
+    "error_id": "000078",
+    "http_status": 404,
+    "operation": "list_tables",
+    "reason": "notFound",
+    "target": "bigquery-public-data.crypto_near_mainnet"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:52+00:00",
+    "error_id": "000079",
+    "http_status": 400,
+    "operation": "list_tables",
+    "reason": "linked_dataset_unlinked",
+    "target": "bigquery-public-data.crypto_polkadot"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:53+00:00",
+    "error_id": "000080",
+    "http_status": 404,
+    "operation": "list_tables",
+    "reason": "notFound",
+    "target": "bigquery-public-data.crypto_polygon_mumbai"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:55+00:00",
+    "error_id": "000081",
+    "http_status": 404,
+    "operation": "list_tables",
+    "reason": "notFound",
+    "target": "bigquery-public-data.mantra_mainnet"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:55+00:00",
+    "error_id": "000082",
+    "http_status": 403,
+    "operation": "list_tables",
+    "reason": "accessDenied",
+    "target": "goog-blockchain.arbitrum_one_eu"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:55+00:00",
+    "error_id": "000083",
+    "http_status": 403,
+    "operation": "list_tables",
+    "reason": "accessDenied",
+    "target": "goog-blockchain.arbitrum_one_us"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:56+00:00",
+    "error_id": "000084",
+    "http_status": 403,
+    "operation": "list_tables",
+    "reason": "accessDenied",
+    "target": "goog-blockchain.avalanche_contract_chain_eu"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:55+00:00",
+    "error_id": "000085",
+    "http_status": 403,
+    "operation": "list_tables",
+    "reason": "accessDenied",
+    "target": "goog-blockchain.avalanche_contract_chain_us"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:56+00:00",
+    "error_id": "000086",
+    "http_status": 403,
+    "operation": "list_tables",
+    "reason": "accessDenied",
+    "target": "goog-blockchain.cronos_mainnet_eu"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:56+00:00",
+    "error_id": "000087",
+    "http_status": 403,
+    "operation": "list_tables",
+    "reason": "accessDenied",
+    "target": "goog-blockchain.cronos_mainnet_us"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:56+00:00",
+    "error_id": "000088",
+    "http_status": 403,
+    "operation": "list_tables",
+    "reason": "accessDenied",
+    "target": "goog-blockchain.ethereum_goerli_eu"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:56+00:00",
+    "error_id": "000089",
+    "http_status": 403,
+    "operation": "list_tables",
+    "reason": "accessDenied",
+    "target": "goog-blockchain.ethereum_goerli_us"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:56+00:00",
+    "error_id": "000090",
+    "http_status": 403,
+    "operation": "list_tables",
+    "reason": "accessDenied",
+    "target": "goog-blockchain.ethereum_mainnet_eu"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:56+00:00",
+    "error_id": "000091",
+    "http_status": 403,
+    "operation": "list_tables",
+    "reason": "accessDenied",
+    "target": "goog-blockchain.ethereum_mainnet_us"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:57+00:00",
+    "error_id": "000092",
+    "http_status": 403,
+    "operation": "list_tables",
+    "reason": "accessDenied",
+    "target": "goog-blockchain.fantom_opera_eu"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:57+00:00",
+    "error_id": "000093",
+    "http_status": 403,
+    "operation": "list_tables",
+    "reason": "accessDenied",
+    "target": "goog-blockchain.fantom_opera_us"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:57+00:00",
+    "error_id": "000094",
+    "http_status": 403,
+    "operation": "list_tables",
+    "reason": "accessDenied",
+    "target": "goog-blockchain.optimism_mainnet_eu"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:57+00:00",
+    "error_id": "000095",
+    "http_status": 403,
+    "operation": "list_tables",
+    "reason": "accessDenied",
+    "target": "goog-blockchain.optimism_mainnet_us"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:58+00:00",
+    "error_id": "000096",
+    "http_status": 403,
+    "operation": "list_tables",
+    "reason": "accessDenied",
+    "target": "goog-blockchain.polygon_mainnet_eu"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:57+00:00",
+    "error_id": "000097",
+    "http_status": 403,
+    "operation": "list_tables",
+    "reason": "accessDenied",
+    "target": "goog-blockchain.polygon_mainnet_us"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:58+00:00",
+    "error_id": "000098",
+    "http_status": 403,
+    "operation": "list_tables",
+    "reason": "accessDenied",
+    "target": "goog-blockchain.tron_mainnet_eu"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:57+00:00",
+    "error_id": "000099",
+    "http_status": 403,
+    "operation": "list_tables",
+    "reason": "accessDenied",
+    "target": "goog-blockchain.tron_mainnet_us"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:57+00:00",
+    "error_id": "000100",
+    "http_status": 404,
+    "operation": "list_tables",
+    "reason": "notFound",
+    "target": "lakehouse-public-data.crypto_ethereum"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:58+00:00",
+    "error_id": "000101",
+    "http_status": 403,
+    "operation": "list_tables",
+    "reason": "accessDenied",
+    "target": "nansen-public-data.crypto_celo"
+  },
+  {
+    "collected_at": "2026-11-26T11:46:58+00:00",
+    "error_id": "000102",
+    "http_status": 403,
+    "operation": "list_tables",
+    "reason": "accessDenied",
+    "target": "nansen-public-data.crypto_fantom"
+  },
+  {
+    "collected_at": "2026-11-26T11:47:00+00:00",
+    "error_id": "000103",
+    "http_status": 403,
+    "operation": "list_tables",
+    "reason": "accessDenied",
+    "target": "web3-publicgoods.tektonic_x402"
+  }
+]

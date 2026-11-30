@@ -1,0 +1,102 @@
+{
+  "clustering": {
+    "fields": [
+      "key_hash"
+    ]
+  },
+  "creationTime": "1793134241014",
+  "etag": "WrWVsbMEtPmaSfewh95vEA==",
+  "id": "crypto-stellar:crypto_stellar.ttl_v2",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795693322162",
+  "location": "US",
+  "numActiveLogicalBytes": "205103075975",
+  "numActivePhysicalBytes": "41352672624",
+  "numBytes": "205103075975",
+  "numCurrentPhysicalBytes": "41352672624",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numPartitions": "1009",
+  "numRows": "1172017577",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "205103075975",
+  "numTotalPhysicalBytes": "41352672624",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "closed_at"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "mode": "NULLABLE",
+        "name": "key_hash",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "live_until_ledger_seq",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "last_modified_ledger",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "ledger_entry_change",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "deleted",
+        "type": "BOOLEAN"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "batch_id",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "batch_run_date",
+        "type": "DATETIME"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "batch_insert_ts",
+        "type": "TIMESTAMP"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "closed_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "closed_at_ms",
+        "type": "TIMESTAMP"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "ledger_sequence",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar/tables/ttl_v2",
+  "tableReference": {
+    "datasetId": "crypto_stellar",
+    "projectId": "crypto-stellar",
+    "tableId": "ttl_v2"
+  },
+  "timePartitioning": {
+    "field": "closed_at",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

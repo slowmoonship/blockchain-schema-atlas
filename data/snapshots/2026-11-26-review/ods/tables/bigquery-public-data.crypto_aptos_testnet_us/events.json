@@ -1,0 +1,145 @@
+{
+  "clustering": {
+    "fields": [
+      "block_timestamp",
+      "tx_version",
+      "event_type",
+      "address"
+    ]
+  },
+  "creationTime": "1713443566285",
+  "etag": "TsRFXufT2ZrlMHVi57s7Iw==",
+  "id": "bigquery-public-data:crypto_aptos_testnet_us.events",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795654821369",
+  "location": "US",
+  "numActiveLogicalBytes": "882433118629",
+  "numActivePhysicalBytes": "125778704697",
+  "numBytes": "6089590212312",
+  "numCurrentPhysicalBytes": "925172724249",
+  "numLongTermBytes": "5207157093683",
+  "numLongTermLogicalBytes": "5207157093683",
+  "numLongTermPhysicalBytes": "799394019552",
+  "numPartitions": "668",
+  "numRows": "18821517208",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "6089590212312",
+  "numTotalPhysicalBytes": "925172724249",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_height"
+      }
+    ]
+  },
+  "rangePartitioning": {
+    "field": "block_height",
+    "range": {
+      "end": "4000000000",
+      "interval": "1000000",
+      "start": "0"
+    }
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "The block height this event occurred during.",
+        "mode": "REQUIRED",
+        "name": "block_height",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The timestamp of when the block this event occurred during was finalized.",
+        "mode": "REQUIRED",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The unix timestamp of when the block was finalized.",
+        "fields": [
+          {
+            "description": "The number of seconds since the unix epoch.",
+            "mode": "REQUIRED",
+            "name": "seconds",
+            "type": "INTEGER"
+          },
+          {
+            "description": "The number of nanoseconds that have elapsed since the beginning of the second specified in the seconds field.",
+            "mode": "REQUIRED",
+            "name": "nanos",
+            "type": "INTEGER"
+          }
+        ],
+        "mode": "REQUIRED",
+        "name": "block_unixtimestamp",
+        "type": "RECORD"
+      },
+      {
+        "description": "The transaction version that this event occurred during.",
+        "mode": "REQUIRED",
+        "name": "tx_version",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The transaction hash that this event occurred during.",
+        "mode": "REQUIRED",
+        "name": "tx_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Only applicable with changes occuring during a `user` transactions, represents the `n` transaction committed by the account, and is incremented each time an account commits a transaction.  Can be used as an unique identifier for a transaction among a singular user. ",
+        "mode": "NULLABLE",
+        "name": "tx_sequence_number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The index of the events within the transaction.",
+        "mode": "REQUIRED",
+        "name": "event_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "A hex encoded 32 byte Aptos account address represented as a 64 character string, left-padded with zeros.",
+        "mode": "REQUIRED",
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "description": "64bit unsigned incremental integer for events on each address.",
+        "mode": "REQUIRED",
+        "name": "creation_num",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Sequence number as an unsigned integer within an event.",
+        "mode": "REQUIRED",
+        "name": "sequence_number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "String representation of an on-chain Move type tag that is exposed in transaction payload. Values: `bool`, `u8`, `u16`, `u32`, `u64`, `u128`, `u256`, `address`, `signer`, vectors as `vector<{non-reference MoveTypeId}>`, and structs as `{address}::{module_name}::{struct_name}::<{generic types}>`.  Note addresses will be standardized to a 64 character string, left-padded with zeros.",
+        "mode": "REQUIRED",
+        "name": "event_type",
+        "type": "STRING"
+      },
+      {
+        "description": "The event data.",
+        "mode": "REQUIRED",
+        "name": "data",
+        "type": "JSON"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "tx_sequence_number_big",
+        "type": "NUMERIC"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_aptos_testnet_us/tables/events",
+  "tableReference": {
+    "datasetId": "crypto_aptos_testnet_us",
+    "projectId": "bigquery-public-data",
+    "tableId": "events"
+  },
+  "type": "TABLE"
+}

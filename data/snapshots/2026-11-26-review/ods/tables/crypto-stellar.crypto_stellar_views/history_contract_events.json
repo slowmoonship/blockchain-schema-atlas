@@ -1,0 +1,102 @@
+{
+  "creationTime": "1793204197425",
+  "description": "history_contract_events partitioned by closed_at (day). Reads crypto_stellar.history_contract_events_v2.",
+  "etag": "FYQkAhmDIHwmsVwg8uKKqQ==",
+  "id": "crypto-stellar:crypto_stellar_views.history_contract_events",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1793204197425",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numRows": "0",
+  "numTotalLogicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "name": "transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "name": "transaction_id",
+        "type": "INTEGER"
+      },
+      {
+        "name": "successful",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "in_successful_contract_call",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "contract_id",
+        "type": "STRING"
+      },
+      {
+        "name": "type",
+        "type": "INTEGER"
+      },
+      {
+        "name": "type_string",
+        "type": "STRING"
+      },
+      {
+        "name": "topics",
+        "type": "JSON"
+      },
+      {
+        "name": "topics_decoded",
+        "type": "JSON"
+      },
+      {
+        "name": "data",
+        "type": "JSON"
+      },
+      {
+        "name": "data_decoded",
+        "type": "JSON"
+      },
+      {
+        "name": "contract_event_xdr",
+        "type": "STRING"
+      },
+      {
+        "name": "batch_id",
+        "type": "STRING"
+      },
+      {
+        "name": "batch_run_date",
+        "type": "DATETIME"
+      },
+      {
+        "name": "batch_insert_ts",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "closed_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "ledger_sequence",
+        "type": "INTEGER"
+      },
+      {
+        "name": "operation_id",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar_views/tables/history_contract_events",
+  "tableReference": {
+    "datasetId": "crypto_stellar_views",
+    "projectId": "crypto-stellar",
+    "tableId": "history_contract_events"
+  },
+  "type": "VIEW",
+  "view": {
+    "query": "SELECT * FROM `crypto-stellar.crypto_stellar.history_contract_events_v2`",
+    "useLegacySql": false
+  }
+}

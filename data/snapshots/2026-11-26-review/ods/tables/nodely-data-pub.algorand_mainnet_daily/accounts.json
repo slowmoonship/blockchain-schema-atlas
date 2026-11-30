@@ -1,0 +1,184 @@
+{
+  "clustering": {
+    "fields": [
+      "addr_id"
+    ]
+  },
+  "creationTime": "1795651886329",
+  "description": "Account state. Use v_accounts_last_state to render latest state. See: https://nodely.io/docs/public/bigquery",
+  "etag": "BY9pj1n/PTED65RU3C8LKA==",
+  "id": "nodely-data-pub:algorand_mainnet_daily.accounts",
+  "kind": "bigquery#table",
+  "labels": {
+    "status": "production"
+  },
+  "lastModifiedTime": "1795651920584",
+  "location": "US",
+  "numActiveLogicalBytes": "8982303249",
+  "numActivePhysicalBytes": "2627894314",
+  "numBytes": "8982303249",
+  "numCurrentPhysicalBytes": "2627894314",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numPartitions": "90",
+  "numRows": "54079745",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "8982303249",
+  "numTotalPhysicalBytes": "2627894314",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "id of the address",
+        "mode": "REQUIRED",
+        "name": "addr_id",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Algorand string representation of the account address",
+        "mode": "REQUIRED",
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "description": "Account microAlgo balance",
+        "mode": "REQUIRED",
+        "name": "balance_micro",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "Account type : sig|msig|contract. sig/msig detection needs at least one outflow",
+        "mode": "NULLABLE",
+        "name": "type",
+        "type": "STRING"
+      },
+      {
+        "description": "Is account closed",
+        "mode": "REQUIRED",
+        "name": "is_deleted",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "Is account registered to vote",
+        "mode": "REQUIRED",
+        "name": "is_online",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "Block of the first inflow that created the account",
+        "mode": "REQUIRED",
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Timestamp of the first inflow that created the account",
+        "mode": "REQUIRED",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Block of the last account close operation",
+        "mode": "NULLABLE",
+        "name": "last_closed_at",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Timestamp of the last account close operation",
+        "mode": "NULLABLE",
+        "name": "last_closed_at_ts",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Address id of account that is solely authorized to sign for this account",
+        "mode": "NULLABLE",
+        "name": "rekeyed_to_addr_id",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Id of smart contract that owns this account",
+        "mode": "NULLABLE",
+        "name": "contract_id",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Number of different tokens with total numner == 1 this account holds",
+        "mode": "REQUIRED",
+        "name": "nft_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Number of different tokens (of any type) this account holds",
+        "mode": "REQUIRED",
+        "name": "token_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "USD value of all stable USD tokens this account holds",
+        "mode": "REQUIRED",
+        "name": "usd_stables_balance",
+        "type": "FLOAT"
+      },
+      {
+        "description": "First block this account can vote on",
+        "mode": "NULLABLE",
+        "name": "voting_from_block",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Last block this account can vote on",
+        "mode": "NULLABLE",
+        "name": "voting_until_block",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Microalgos locked in this account as 'minimum balance'",
+        "mode": "REQUIRED",
+        "name": "mbr_micro",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Number of K/V storage entries in this account",
+        "mode": "REQUIRED",
+        "name": "boxes",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Id of smart contract that can spend from this account",
+        "mode": "NULLABLE",
+        "name": "rekeyed_to_contract_id",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Row version (block number), use the latest one",
+        "mode": "REQUIRED",
+        "name": "row_ver",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/nodely-data-pub/datasets/algorand_mainnet_daily/tables/accounts",
+  "tableConstraints": {
+    "primaryKey": {
+      "columns": [
+        "addr_id"
+      ]
+    }
+  },
+  "tableReference": {
+    "datasetId": "algorand_mainnet_daily",
+    "projectId": "nodely-data-pub",
+    "tableId": "accounts"
+  },
+  "timePartitioning": {
+    "field": "block_timestamp",
+    "type": "MONTH"
+  },
+  "type": "TABLE"
+}

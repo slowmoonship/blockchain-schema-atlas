@@ -1,0 +1,151 @@
+{
+  "creationTime": "1739964256740",
+  "description": "Transaction is the main way of interraction between a user and a blockchain. Transaction contains: Signer account ID, Receiver account ID, and Actions.",
+  "etag": "oiniDUiEPK6Sb7sHpWZ20A==",
+  "id": "bigquery-public-data:crypto_near_mainnet_us.transactions",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795691229243",
+  "location": "us-east1",
+  "numActiveLogicalBytes": "32048514863",
+  "numActivePhysicalBytes": "13555033663",
+  "numBytes": "2583727565514",
+  "numCurrentPhysicalBytes": "1016218531914",
+  "numLongTermBytes": "2551679050651",
+  "numLongTermLogicalBytes": "2551679050651",
+  "numLongTermPhysicalBytes": "1002663498251",
+  "numPartitions": "2308",
+  "numRows": "5494935493",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "2583727565514",
+  "numTotalPhysicalBytes": "1016218531914",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_date"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "The date of the Block. Used to partition the table",
+        "mode": "NULLABLE",
+        "name": "block_date",
+        "type": "DATE"
+      },
+      {
+        "description": "The height of the Block",
+        "mode": "NULLABLE",
+        "name": "block_height",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The timestamp of the Block in nanoseconds",
+        "mode": "NULLABLE",
+        "name": "block_timestamp",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The timestamp of the Block in UTC",
+        "mode": "NULLABLE",
+        "name": "block_timestamp_utc",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The hash of the Block",
+        "mode": "NULLABLE",
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The hash of the Chunk",
+        "mode": "NULLABLE",
+        "name": "chunk_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The shard ID of the Chunk",
+        "mode": "NULLABLE",
+        "name": "shard_id",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The transaction hash",
+        "mode": "NULLABLE",
+        "name": "transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The index in the Chunk",
+        "mode": "NULLABLE",
+        "name": "index_in_chunk",
+        "type": "INTEGER"
+      },
+      {
+        "description": "An account on which behalf transaction is signed",
+        "mode": "NULLABLE",
+        "name": "signer_account_id",
+        "type": "STRING"
+      },
+      {
+        "description": "An access key which was used to sign a transaction",
+        "mode": "NULLABLE",
+        "name": "signer_public_key",
+        "type": "STRING"
+      },
+      {
+        "description": "Nonce is used to determine order of transaction in the pool. It increments for a combination of `signer_id` and `public_key`",
+        "mode": "NULLABLE",
+        "name": "nonce",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Receiver account for this transaction",
+        "mode": "NULLABLE",
+        "name": "receiver_account_id",
+        "type": "STRING"
+      },
+      {
+        "description": "A signature of a hash of the Borsh-serialized Transaction",
+        "mode": "NULLABLE",
+        "name": "signature",
+        "type": "STRING"
+      },
+      {
+        "description": "Transaction status",
+        "mode": "NULLABLE",
+        "name": "status",
+        "type": "STRING"
+      },
+      {
+        "description": "Receipt ID that the transaction was converted.",
+        "mode": "NULLABLE",
+        "name": "converted_into_receipt_id",
+        "type": "STRING"
+      },
+      {
+        "description": "Gas burnt in the receipt conversion",
+        "mode": "NULLABLE",
+        "name": "receipt_conversion_gas_burnt",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Tokens burnt in the receipt conversion",
+        "mode": "NULLABLE",
+        "name": "receipt_conversion_tokens_burnt",
+        "type": "FLOAT"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_near_mainnet_us/tables/transactions",
+  "tableReference": {
+    "datasetId": "crypto_near_mainnet_us",
+    "projectId": "bigquery-public-data",
+    "tableId": "transactions"
+  },
+  "timePartitioning": {
+    "field": "block_date",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

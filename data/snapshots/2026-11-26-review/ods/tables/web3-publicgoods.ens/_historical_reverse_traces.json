@@ -1,0 +1,58 @@
+{
+  "creationTime": "1756830301159",
+  "etag": "Uvw+9+bIl+ERbDiziqhUVw==",
+  "id": "web3-publicgoods:ens._historical_reverse_traces",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1756830301160",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "140496494",
+  "numCurrentPhysicalBytes": "47861126",
+  "numLongTermBytes": "140496494",
+  "numLongTermLogicalBytes": "140496494",
+  "numLongTermPhysicalBytes": "47861126",
+  "numRows": "610081",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "140496494",
+  "numTotalPhysicalBytes": "47861126",
+  "schema": {
+    "fields": [
+      {
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "name": "resolver_address",
+        "type": "STRING"
+      },
+      {
+        "name": "node",
+        "type": "STRING"
+      },
+      {
+        "name": "domain_name",
+        "type": "STRING"
+      },
+      {
+        "name": "source",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/web3-publicgoods/datasets/ens/tables/_historical_reverse_traces",
+  "tableReference": {
+    "datasetId": "ens",
+    "projectId": "web3-publicgoods",
+    "tableId": "_historical_reverse_traces"
+  },
+  "type": "TABLE"
+}

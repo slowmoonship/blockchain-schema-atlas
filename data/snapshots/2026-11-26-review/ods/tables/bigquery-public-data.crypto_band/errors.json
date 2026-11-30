@@ -1,0 +1,41 @@
+{
+  "creationTime": "1662446537909",
+  "description": "Band ETL Streaming Errors",
+  "etag": "gWEgaEP2sum9K1vI+XLtFQ==",
+  "id": "bigquery-public-data:crypto_band.errors",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1662446537909",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "77701",
+  "numCurrentPhysicalBytes": "14988",
+  "numLongTermBytes": "77701",
+  "numLongTermLogicalBytes": "77701",
+  "numLongTermPhysicalBytes": "14988",
+  "numRows": "113",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "77701",
+  "numTotalPhysicalBytes": "14988",
+  "schema": {
+    "fields": [
+      {
+        "description": "Failed TableRow serialized to json string",
+        "name": "tableRow",
+        "type": "STRING"
+      },
+      {
+        "description": "Insert errors serialized to json string",
+        "name": "errors",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_band/tables/errors",
+  "tableReference": {
+    "datasetId": "crypto_band",
+    "projectId": "bigquery-public-data",
+    "tableId": "errors"
+  },
+  "type": "TABLE"
+}

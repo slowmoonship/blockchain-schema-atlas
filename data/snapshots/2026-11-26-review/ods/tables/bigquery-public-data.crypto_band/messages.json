@@ -1,0 +1,921 @@
+{
+  "creationTime": "1662446550969",
+  "etag": "2MpkWoRlafSlj/YGyx6ElQ==",
+  "id": "bigquery-public-data:crypto_band.messages",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1662446550969",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "142663952796",
+  "numCurrentPhysicalBytes": "26098634792",
+  "numLongTermBytes": "142663952796",
+  "numLongTermLogicalBytes": "142663952796",
+  "numLongTermPhysicalBytes": "26098634792",
+  "numPartitions": "327",
+  "numRows": "241732228",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "142663952796",
+  "numTotalPhysicalBytes": "26098634792",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_timestamp_truncated"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "block_height",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "block_timestamp",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "block_timestamp_truncated",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "txhash",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "message_type",
+        "type": "STRING"
+      },
+      {
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "validator",
+            "type": "STRING"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "oracle_Activate",
+        "type": "RECORD"
+      },
+      {
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "reporter",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "validator",
+            "type": "STRING"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "oracle_AddReporter",
+        "type": "RECORD"
+      },
+      {
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "executable",
+            "type": "BYTES"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "description",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "name",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "sender",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "owner",
+            "type": "STRING"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "oracle_CreateDataSource",
+        "type": "RECORD"
+      },
+      {
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "sender",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "schema",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "description",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "name",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "code",
+            "type": "BYTES"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "owner",
+            "type": "STRING"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "oracle_CreateOracleScript",
+        "type": "RECORD"
+      },
+      {
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "sender",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "executable",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "description",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "name",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "owner",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "data_source_id",
+            "type": "INTEGER"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "oracle_EditDataSource",
+        "type": "RECORD"
+      },
+      {
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "sender",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "source_code_url",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "schema",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "description",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "name",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "code",
+            "type": "BYTES"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "owner",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "oracle_script_id",
+            "type": "INTEGER"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "oracle_EditOracleScript",
+        "type": "RECORD"
+      },
+      {
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "validator",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "reporter",
+            "type": "STRING"
+          },
+          {
+            "fields": [
+              {
+                "mode": "NULLABLE",
+                "name": "exit_code",
+                "type": "INTEGER"
+              },
+              {
+                "mode": "NULLABLE",
+                "name": "data",
+                "type": "STRING"
+              },
+              {
+                "mode": "NULLABLE",
+                "name": "external_id",
+                "type": "INTEGER"
+              }
+            ],
+            "mode": "REPEATED",
+            "name": "raw_reports",
+            "type": "RECORD"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "request_id",
+            "type": "INTEGER"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "oracle_Report",
+        "type": "RECORD"
+      },
+      {
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "sender",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "ask_count",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "calldata",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "min_count",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "oracle_script_id",
+            "type": "INTEGER"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "oracle_Request",
+        "type": "RECORD"
+      },
+      {
+        "fields": [
+          {
+            "fields": [
+              {
+                "mode": "NULLABLE",
+                "name": "amount",
+                "type": "INTEGER"
+              },
+              {
+                "mode": "NULLABLE",
+                "name": "denom",
+                "type": "STRING"
+              }
+            ],
+            "mode": "NULLABLE",
+            "name": "amount",
+            "type": "RECORD"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "validator_address",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "delegator_address",
+            "type": "STRING"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "cosmos_sdk_MsgDelegate",
+        "type": "RECORD"
+      },
+      {
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "commission_rate",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "address",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "min_self_delegation",
+            "type": "STRING"
+          },
+          {
+            "fields": [
+              {
+                "mode": "NULLABLE",
+                "name": "details",
+                "type": "STRING"
+              },
+              {
+                "mode": "NULLABLE",
+                "name": "security_contact",
+                "type": "STRING"
+              },
+              {
+                "mode": "NULLABLE",
+                "name": "website",
+                "type": "STRING"
+              },
+              {
+                "mode": "NULLABLE",
+                "name": "identity",
+                "type": "STRING"
+              },
+              {
+                "mode": "NULLABLE",
+                "name": "moniker",
+                "type": "STRING"
+              }
+            ],
+            "mode": "NULLABLE",
+            "name": "description",
+            "type": "RECORD"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "cosmos_sdk_MsgEditValidator",
+        "type": "RECORD"
+      },
+      {
+        "fields": [
+          {
+            "fields": [
+              {
+                "fields": [
+                  {
+                    "mode": "NULLABLE",
+                    "name": "amount",
+                    "type": "INTEGER"
+                  },
+                  {
+                    "mode": "NULLABLE",
+                    "name": "denom",
+                    "type": "STRING"
+                  }
+                ],
+                "mode": "REPEATED",
+                "name": "coins",
+                "type": "RECORD"
+              },
+              {
+                "mode": "NULLABLE",
+                "name": "address",
+                "type": "STRING"
+              }
+            ],
+            "mode": "REPEATED",
+            "name": "outputs",
+            "type": "RECORD"
+          },
+          {
+            "fields": [
+              {
+                "fields": [
+                  {
+                    "mode": "NULLABLE",
+                    "name": "amount",
+                    "type": "INTEGER"
+                  },
+                  {
+                    "mode": "NULLABLE",
+                    "name": "denom",
+                    "type": "STRING"
+                  }
+                ],
+                "mode": "REPEATED",
+                "name": "coins",
+                "type": "RECORD"
+              },
+              {
+                "mode": "NULLABLE",
+                "name": "address",
+                "type": "STRING"
+              }
+            ],
+            "mode": "REPEATED",
+            "name": "inputs",
+            "type": "RECORD"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "cosmos_sdk_MsgMultiSend",
+        "type": "RECORD"
+      },
+      {
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "to_address",
+            "type": "STRING"
+          },
+          {
+            "fields": [
+              {
+                "mode": "NULLABLE",
+                "name": "amount",
+                "type": "INTEGER"
+              },
+              {
+                "mode": "NULLABLE",
+                "name": "denom",
+                "type": "STRING"
+              }
+            ],
+            "mode": "REPEATED",
+            "name": "amount",
+            "type": "RECORD"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "from_address",
+            "type": "STRING"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "cosmos_sdk_MsgSend",
+        "type": "RECORD"
+      },
+      {
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "validator",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "reporter",
+            "type": "STRING"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "oracle_RemoveReporter",
+        "type": "RECORD"
+      },
+      {
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "delegator_address",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "validator_src_address",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "validator_dst_address",
+            "type": "STRING"
+          },
+          {
+            "fields": [
+              {
+                "mode": "NULLABLE",
+                "name": "amount",
+                "type": "INTEGER"
+              },
+              {
+                "mode": "NULLABLE",
+                "name": "denom",
+                "type": "STRING"
+              }
+            ],
+            "mode": "NULLABLE",
+            "name": "amount",
+            "type": "RECORD"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "cosmos_sdk_MsgBeginRedelegate",
+        "type": "RECORD"
+      },
+      {
+        "fields": [
+          {
+            "fields": [
+              {
+                "mode": "NULLABLE",
+                "name": "moniker",
+                "type": "STRING"
+              },
+              {
+                "mode": "NULLABLE",
+                "name": "identity",
+                "type": "STRING"
+              },
+              {
+                "mode": "NULLABLE",
+                "name": "website",
+                "type": "STRING"
+              },
+              {
+                "mode": "NULLABLE",
+                "name": "security_contact",
+                "type": "STRING"
+              },
+              {
+                "mode": "NULLABLE",
+                "name": "details",
+                "type": "STRING"
+              }
+            ],
+            "mode": "NULLABLE",
+            "name": "description",
+            "type": "RECORD"
+          },
+          {
+            "fields": [
+              {
+                "mode": "NULLABLE",
+                "name": "rate",
+                "type": "STRING"
+              },
+              {
+                "mode": "NULLABLE",
+                "name": "max_rate",
+                "type": "STRING"
+              },
+              {
+                "mode": "NULLABLE",
+                "name": "max_change_rate",
+                "type": "STRING"
+              }
+            ],
+            "mode": "NULLABLE",
+            "name": "commission",
+            "type": "RECORD"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "min_self_delegation",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "delegator_address",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "validator_address",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "pubkey",
+            "type": "STRING"
+          },
+          {
+            "fields": [
+              {
+                "mode": "NULLABLE",
+                "name": "amount",
+                "type": "INTEGER"
+              },
+              {
+                "mode": "NULLABLE",
+                "name": "denom",
+                "type": "STRING"
+              }
+            ],
+            "mode": "NULLABLE",
+            "name": "value",
+            "type": "RECORD"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "cosmos_sdk_MsgCreateValidator",
+        "type": "RECORD"
+      },
+      {
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "proposal_id",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "depositor",
+            "type": "STRING"
+          },
+          {
+            "fields": [
+              {
+                "mode": "NULLABLE",
+                "name": "amount",
+                "type": "INTEGER"
+              },
+              {
+                "mode": "NULLABLE",
+                "name": "denom",
+                "type": "STRING"
+              }
+            ],
+            "mode": "NULLABLE",
+            "name": "amount",
+            "type": "RECORD"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "cosmos_sdk_MsgDeposit",
+        "type": "RECORD"
+      },
+      {
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "depositor",
+            "type": "STRING"
+          },
+          {
+            "fields": [
+              {
+                "mode": "NULLABLE",
+                "name": "amount",
+                "type": "INTEGER"
+              },
+              {
+                "mode": "NULLABLE",
+                "name": "denom",
+                "type": "STRING"
+              }
+            ],
+            "mode": "NULLABLE",
+            "name": "amount",
+            "type": "RECORD"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "cosmos_sdk_MsgFundCommunityPool",
+        "type": "RECORD"
+      },
+      {
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "delegator_address",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "withdraw_address",
+            "type": "STRING"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "cosmos_sdk_MsgModifyWithdrawAddress",
+        "type": "RECORD"
+      },
+      {
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "submitter",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "evidence",
+            "type": "STRING"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "cosmos_sdk_MsgSubmitEvidence",
+        "type": "RECORD"
+      },
+      {
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "content",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "proposer",
+            "type": "STRING"
+          },
+          {
+            "fields": [
+              {
+                "mode": "NULLABLE",
+                "name": "amount",
+                "type": "INTEGER"
+              },
+              {
+                "mode": "NULLABLE",
+                "name": "denom",
+                "type": "STRING"
+              }
+            ],
+            "mode": "NULLABLE",
+            "name": "initial_deposit",
+            "type": "RECORD"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "cosmos_sdk_MsgSubmitProposal",
+        "type": "RECORD"
+      },
+      {
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "delegator_address",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "validator_address",
+            "type": "STRING"
+          },
+          {
+            "fields": [
+              {
+                "mode": "NULLABLE",
+                "name": "amount",
+                "type": "INTEGER"
+              },
+              {
+                "mode": "NULLABLE",
+                "name": "denom",
+                "type": "STRING"
+              }
+            ],
+            "mode": "NULLABLE",
+            "name": "amount",
+            "type": "RECORD"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "cosmos_sdk_MsgUndelegate",
+        "type": "RECORD"
+      },
+      {
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "address",
+            "type": "STRING"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "cosmos_sdk_MsgUnjail",
+        "type": "RECORD"
+      },
+      {
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "sender",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "invariant_module_name",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "invariant_route",
+            "type": "STRING"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "cosmos_sdk_MsgVerifyInvariant",
+        "type": "RECORD"
+      },
+      {
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "proposal_id",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "voter",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "option",
+            "type": "INTEGER"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "cosmos_sdk_MsgVote",
+        "type": "RECORD"
+      },
+      {
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "delegator_address",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "validator_address",
+            "type": "STRING"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "cosmos_sdk_MsgWithdrawDelegationReward",
+        "type": "RECORD"
+      },
+      {
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "validator_address",
+            "type": "STRING"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "cosmos_sdk_MsgWithdrawValidatorCommission",
+        "type": "RECORD"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_band/tables/messages",
+  "tableReference": {
+    "datasetId": "crypto_band",
+    "projectId": "bigquery-public-data",
+    "tableId": "messages"
+  },
+  "timePartitioning": {
+    "field": "block_timestamp_truncated",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

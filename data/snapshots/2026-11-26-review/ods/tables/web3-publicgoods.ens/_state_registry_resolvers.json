@@ -1,0 +1,50 @@
+{
+  "creationTime": "1795662911002",
+  "etag": "RgvI5dpHkz8IGYwExlUuzw==",
+  "id": "web3-publicgoods:ens._state_registry_resolvers",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795662911003",
+  "location": "US",
+  "numActiveLogicalBytes": "789051116",
+  "numActivePhysicalBytes": "2284311090",
+  "numBytes": "789051116",
+  "numCurrentPhysicalBytes": "285194809",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "4025771",
+  "numTimeTravelPhysicalBytes": "1999116281",
+  "numTotalLogicalBytes": "789051116",
+  "numTotalPhysicalBytes": "2284311090",
+  "schema": {
+    "fields": [
+      {
+        "name": "node",
+        "type": "STRING"
+      },
+      {
+        "name": "resolver",
+        "type": "STRING"
+      },
+      {
+        "name": "last_updated_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "last_updated_block",
+        "type": "INTEGER"
+      },
+      {
+        "name": "last_updated_tx",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/web3-publicgoods/datasets/ens/tables/_state_registry_resolvers",
+  "tableReference": {
+    "datasetId": "ens",
+    "projectId": "web3-publicgoods",
+    "tableId": "_state_registry_resolvers"
+  },
+  "type": "TABLE"
+}

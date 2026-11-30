@@ -1,0 +1,74 @@
+{
+  "creationTime": "1739984253721",
+  "description": "It's recomended to select only the columns and partitions (block_date) needed to avoid unecessary query costs. This view filters the receipt_actions table to have the latest account state based on action_kind CREATE_ACCOUNT, TRANSFER, and DELETE_ACCOUNT.",
+  "etag": "nQm0TrhHHPmfVZjfCPB1Eg==",
+  "id": "bigquery-public-data:crypto_near_mainnet_us.accounts",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1739984333253",
+  "location": "us-east1",
+  "numActiveLogicalBytes": "0",
+  "numBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numRows": "0",
+  "numTotalLogicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "name": "block_date",
+        "type": "DATE"
+      },
+      {
+        "name": "block_height",
+        "type": "INTEGER"
+      },
+      {
+        "name": "block_timestamp",
+        "type": "INTEGER"
+      },
+      {
+        "name": "block_timestamp_utc",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "name": "chunk_hash",
+        "type": "STRING"
+      },
+      {
+        "name": "shard_id",
+        "type": "INTEGER"
+      },
+      {
+        "name": "index_in_action_receipt",
+        "type": "INTEGER"
+      },
+      {
+        "name": "receipt_id",
+        "type": "STRING"
+      },
+      {
+        "name": "account_id",
+        "type": "STRING"
+      },
+      {
+        "name": "action_kind",
+        "type": "STRING"
+      },
+      {
+        "name": "is_active",
+        "type": "BOOLEAN"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_near_mainnet_us/tables/accounts",
+  "tableReference": {
+    "datasetId": "crypto_near_mainnet_us",
+    "projectId": "bigquery-public-data",
+    "tableId": "accounts"
+  },
+  "type": "VIEW"
+}

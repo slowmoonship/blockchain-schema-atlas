@@ -1,0 +1,126 @@
+{
+  "creationTime": "1739819200159",
+  "description": "This table stores comprehensive information about Ethereum transactions observed in the Ethereum public mempool. It captures details about transaction initiation, execution parameters, and network inclusion. The data supports analysis of transaction flow, network congestion, and fee dynamics. It provides a historical record of unconfirmed and recently confirmed transactions.",
+  "etag": "Nqxd6O7/pcX08k3U68p1Gw==",
+  "id": "web3-publicgoods:mempool_dumpster.transactions",
+  "kind": "bigquery#table",
+  "labels": {
+    "dataplex-data-documentation-published-location": "us-central1",
+    "dataplex-data-documentation-published-project": "web3-publicgoods",
+    "dataplex-data-documentation-published-scan": "a166bb4fe-a08e-407b-bad3-5cd2f08d3e22"
+  },
+  "lastModifiedTime": "1795665660338",
+  "location": "US",
+  "numActiveLogicalBytes": "6880748245927",
+  "numActivePhysicalBytes": "1649339123610",
+  "numBytes": "6880748245927",
+  "numCurrentPhysicalBytes": "1649339123610",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "25338300794",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "6880748245927",
+  "numTotalPhysicalBytes": "1649339123610",
+  "schema": {
+    "fields": [
+      {
+        "description": "The timestamp in milliseconds when the transaction was observed.",
+        "name": "timestamp_ms",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The unique identifier for the transaction.",
+        "name": "hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The identifier of the blockchain network where the transaction originated.",
+        "name": "chain_id",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The address of the sender of the transaction.",
+        "name": "from",
+        "type": "STRING"
+      },
+      {
+        "description": "The address of the recipient of the transaction.",
+        "name": "to",
+        "type": "STRING"
+      },
+      {
+        "description": "The amount of cryptocurrency transferred in the transaction.",
+        "name": "value",
+        "type": "STRING"
+      },
+      {
+        "description": "The transaction count for the sender's address.",
+        "name": "nonce",
+        "type": "STRING"
+      },
+      {
+        "description": "The maximum amount of gas the sender is willing to spend for the transaction.",
+        "name": "gas",
+        "type": "STRING"
+      },
+      {
+        "description": "The price of gas offered for the transaction.",
+        "name": "gas_price",
+        "type": "STRING"
+      },
+      {
+        "description": "The maximum tip per gas unit the sender is willing to pay.",
+        "name": "gas_tip_cap",
+        "type": "STRING"
+      },
+      {
+        "description": "The maximum total fee per gas unit the sender is willing to pay.",
+        "name": "gas_fee_cap",
+        "type": "STRING"
+      },
+      {
+        "description": "The size of the transaction's input data.",
+        "name": "data_size",
+        "type": "STRING"
+      },
+      {
+        "description": "The first four bytes of the transaction's input data.",
+        "name": "data_4bytes",
+        "type": "STRING"
+      },
+      {
+        "description": "The sources from which the transaction was observed.",
+        "name": "sources",
+        "type": "STRING"
+      },
+      {
+        "description": "The block number at which the transaction was included.",
+        "name": "included_at_block_height",
+        "type": "STRING"
+      },
+      {
+        "description": "The timestamp in milliseconds when the block including the transaction was created.",
+        "name": "included_block_timestamp_ms",
+        "type": "STRING"
+      },
+      {
+        "description": "The time in milliseconds between observation and inclusion of the transaction.",
+        "name": "inclusion_delay_ms",
+        "type": "STRING"
+      },
+      {
+        "description": "The type of the transaction.",
+        "name": "tx_type",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/web3-publicgoods/datasets/mempool_dumpster/tables/transactions",
+  "tableReference": {
+    "datasetId": "mempool_dumpster",
+    "projectId": "web3-publicgoods",
+    "tableId": "transactions"
+  },
+  "type": "TABLE"
+}

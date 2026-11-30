@@ -1,0 +1,16 @@
+digraph model {
+  graph [rankdir=LR, bgcolor="#ffffff", pad=0.25, nodesep=0.33, ranksep=0.65, labelloc=t, labeljust=l, fontname="Noto Sans CJK SC", fontsize=16];
+  label="Stellar · 数据仓库模型\nP 协议   D 声明   I 推测   W 仓库   L 文档";
+  node [shape=box, style="rounded,filled", color="#335a76", fillcolor="#eef4f8", fontcolor="#17324a", fontname="Noto Sans CJK SC", fontsize=12, margin="0.18,0.10"];
+  edge [fontname="Noto Sans CJK SC", fontsize=10, arrowsize=0.66];
+  na9f06ab18973 [label="history_ledgers\n区块与共识"];
+  n898bb5c5409f [label="history_transactions\n交易"];
+  n6957df9973a6 [label="history_operations\n交易操作"];
+  n6579e62d53a4 [label="history_operations_v2\n交易操作"];
+  n3fdab7862926 [label="history_effects\n执行结果"];
+  n221f64c75b39 [label="accounts\n账户状态"];
+  na9f06ab18973 -> n898bb5c5409f [label="L · 发布方描述账本和交易", color="#465a70", fontcolor="#465a70", style=solid];
+  n898bb5c5409f -> n6957df9973a6 [label="L · 交易拥有操作", color="#465a70", fontcolor="#465a70", style=solid];
+  n6957df9973a6 -> n3fdab7862926 [label="L · 操作效果的数据关系", color="#465a70", fontcolor="#465a70", style=solid];
+  n6957df9973a6 -> n6579e62d53a4 [label="W · 并行版本；物理设计变化", color="#6a4977", fontcolor="#6a4977", style=solid];
+}

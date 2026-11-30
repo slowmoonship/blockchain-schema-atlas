@@ -1,0 +1,134 @@
+{
+  "creationTime": "1793204193706",
+  "description": "accounts partitioned by closed_at (day). Reads crypto_stellar.accounts_v2.",
+  "etag": "UM4CSfqw80Xtk7bm7rpzgg==",
+  "id": "crypto-stellar:crypto_stellar_views.accounts",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1793204193706",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numRows": "0",
+  "numTotalLogicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "name": "account_id",
+        "type": "STRING"
+      },
+      {
+        "name": "balance",
+        "type": "FLOAT"
+      },
+      {
+        "name": "buying_liabilities",
+        "type": "FLOAT"
+      },
+      {
+        "name": "selling_liabilities",
+        "type": "FLOAT"
+      },
+      {
+        "name": "sequence_number",
+        "type": "INTEGER"
+      },
+      {
+        "name": "num_subentries",
+        "type": "INTEGER"
+      },
+      {
+        "name": "inflation_destination",
+        "type": "STRING"
+      },
+      {
+        "name": "flags",
+        "type": "INTEGER"
+      },
+      {
+        "name": "home_domain",
+        "type": "STRING"
+      },
+      {
+        "name": "master_weight",
+        "type": "INTEGER"
+      },
+      {
+        "name": "threshold_low",
+        "type": "INTEGER"
+      },
+      {
+        "name": "threshold_medium",
+        "type": "INTEGER"
+      },
+      {
+        "name": "threshold_high",
+        "type": "INTEGER"
+      },
+      {
+        "name": "last_modified_ledger",
+        "type": "INTEGER"
+      },
+      {
+        "name": "ledger_entry_change",
+        "type": "INTEGER"
+      },
+      {
+        "name": "deleted",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "batch_id",
+        "type": "STRING"
+      },
+      {
+        "name": "batch_run_date",
+        "type": "DATETIME"
+      },
+      {
+        "name": "batch_insert_ts",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "sponsor",
+        "type": "STRING"
+      },
+      {
+        "name": "num_sponsored",
+        "type": "INTEGER"
+      },
+      {
+        "name": "num_sponsoring",
+        "type": "INTEGER"
+      },
+      {
+        "name": "sequence_ledger",
+        "type": "INTEGER"
+      },
+      {
+        "name": "sequence_time",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "closed_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "ledger_sequence",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar_views/tables/accounts",
+  "tableReference": {
+    "datasetId": "crypto_stellar_views",
+    "projectId": "crypto-stellar",
+    "tableId": "accounts"
+  },
+  "type": "VIEW",
+  "view": {
+    "query": "SELECT * FROM `crypto-stellar.crypto_stellar.accounts_v2`",
+    "useLegacySql": false
+  }
+}

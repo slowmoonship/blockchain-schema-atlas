@@ -1,0 +1,27 @@
+flowchart LR
+  ne6391a372136["account_changes · TABLE"]
+  n2e096adf88a2["accounts · VIEW"]
+  ndd6b209bb82b["blocks · TABLE"]
+  n360524f91ad0["chunks · TABLE"]
+  n16702cfb7767["circulating_supply · TABLE"]
+  nfc763663ddae["execution_outcomes · TABLE"]
+  nbd66667c6481["ft_balances_daily · TABLE"]
+  n48a561898082["ft_events · TABLE"]
+  n34d131f9b123["ft_events_contracts_by_account · MATERIALIZED_VIEW"]
+  neaac3b8f47de["nft_events · TABLE"]
+  n47b10347c86b["nft_events_contracts_by_account · MATERIALIZED_VIEW"]
+  n78d92bfb134f["receipt_actions · TABLE"]
+  nb7da3a52d97f["receipt_details · TABLE"]
+  n4fea72177d60["receipt_origin_transaction · TABLE"]
+  nba6983327b0e["transaction_actions · TABLE"]
+  ndf1175f0cea9["transactions · TABLE"]
+  n78d92bfb134f -.->|"INFERRED · block_hash → block_hash"| ndd6b209bb82b
+  ndf1175f0cea9 -.->|"INFERRED · block_hash → block_hash"| ndd6b209bb82b
+  nfc763663ddae -.->|"INFERRED · block_hash → block_hash"| ndd6b209bb82b
+  ne6391a372136 -.->|"INFERRED · block_hash → block_hash"| ndd6b209bb82b
+  n48a561898082 -.->|"INFERRED · block_hash → block_hash"| ndd6b209bb82b
+  neaac3b8f47de -.->|"INFERRED · block_hash → block_hash"| ndd6b209bb82b
+  nba6983327b0e -.->|"INFERRED · transaction_hash → transaction_hash"| ndf1175f0cea9
+  n360524f91ad0 -.->|"INFERRED · block_hash → block_hash"| ndd6b209bb82b
+  n2e096adf88a2 -.->|"INFERRED · block_hash → block_hash"| ndd6b209bb82b
+  nb7da3a52d97f -.->|"INFERRED · block_hash → block_hash"| ndd6b209bb82b

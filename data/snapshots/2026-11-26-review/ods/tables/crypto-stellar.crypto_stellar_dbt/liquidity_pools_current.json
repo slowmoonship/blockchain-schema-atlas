@@ -1,0 +1,139 @@
+{
+  "clustering": {
+    "fields": [
+      "asset_a_code",
+      "asset_a_issuer",
+      "asset_b_code",
+      "asset_b_issuer"
+    ]
+  },
+  "creationTime": "1726695164324",
+  "description": "The `liquidity_pools_current` table is a nightly snapshotted table that represents the current status of all liquidity pools. The table returns the latest pool entry, which is defined as the highest `last_modified_ledger` per liquidity pool on the Stellar Network. Deleted pools are included in the table. For full state history, please use the `liquidity_pools` table.\n\n**The `liquidity_pools_current` table is only updated nightly. Intraday ledger state changes are not captured in the table.**",
+  "etag": "3Ax3eJ6kGFwTe0dfWU8Arw==",
+  "id": "crypto-stellar:crypto_stellar_dbt.liquidity_pools_current",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795691087927",
+  "location": "US",
+  "numActiveLogicalBytes": "26861750",
+  "numActivePhysicalBytes": "1400211514",
+  "numBytes": "26861750",
+  "numCurrentPhysicalBytes": "8293556",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "69855",
+  "numTimeTravelPhysicalBytes": "1391917958",
+  "numTotalLogicalBytes": "26861750",
+  "numTotalPhysicalBytes": "1400211514",
+  "schema": {
+    "fields": [
+      {
+        "description": "Unique identifier for a liquidity pool. There cannot be duplicate pools for the same asset pair. Once a pool has been created for the asset pair, another cannot be created.\n\n- Natural Key\n- Cluster Field\n- Required Field\n\n#### Notes:\n\nThere is a good primer on AMMs [here](https://developers.stellar.org/docs/glossary/liquidity-pool?q=glossary+liquidity+pool).",
+        "name": "liquidity_pool_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The number of basis points charged as a percentage of the trade in order to complete the transaction. The fees earned on all trades are divided amongst pool shareholders and distributed as an incentive to keep money in the pools\n\n- Required Field\n\n#### Notes:\n\nFees are distributed immediately to accounts as the transaction completes. There is no schedule for fee distribution\n\n| Default Value |\n| ------------- |\n| 30            |",
+        "name": "fee",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Total number of accounts with trustlines authorized to the pool. To create a trustline, an account must trust both base assets before trusting a pool with the asset pair.\n\n- Required Field\n\n#### Notes:\n\nIf the issuer of A or B revokes authorization on the trustline, the account will automatically withdraw from every liquidity pool containing that asset and those pool trustlines will be deleted.",
+        "name": "trustline_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Participation in a liquidity pool is represented by a pool share.\nThe total number of pool shares is calculated by a constant product formula and is an arbitrary number representing the amount of participation in the pool.\n\n- Required Field\n\n#### Notes:\n\nShares are not transferable; the only way to increase the number of pool shares held is to deposit into a liquidity pool. Conversely, decreasing pools shares can only be accomplished through a withdraw operation. Shares cannot be sent in payments or sold using offers.",
+        "name": "pool_share_count",
+        "type": "FLOAT"
+      },
+      {
+        "description": "A concatenated representation of the pair of assets in the liquidity pool, in the form `asset_a_code:asset_b_code`. In the case when the pool contains `XLM`, `XLM` is written as an asset code even though the native asset normally has a null asset code. Asset pair intends to make a human readable name for a pool, but does **not** represent a unique pool id. Different asset issuers can mint asset codes of the same name. In these cases, there will be duplicate `asset_pair` names. The pool ids are unique.",
+        "name": "asset_pair",
+        "type": "STRING"
+      },
+      {
+        "description": "The 4 or 12 character code of the sold asset within a trade\nNotes:\n\nAsset codes have no guarantees of uniqueness. The combination of asset code, issuer and type represents a distinct asset",
+        "name": "asset_a_code",
+        "type": "STRING"
+      },
+      {
+        "description": "The account address of the original asset issuer for the sold asset within a trade",
+        "name": "asset_a_issuer",
+        "type": "STRING"
+      },
+      {
+        "description": "The identifier for type of asset code used for the sold asset within the trade\nNotes:\n\nXLM is the native asset to the network. XLM has no asset code or issuer representation and will instead be displayed with an asset type of 'native'",
+        "name": "asset_a_type",
+        "type": "STRING"
+      },
+      {
+        "description": "The 4 or 12 character code of the bought asset within a trade\nNotes:\n\nAsset codes have no guarantees of uniqueness. The combination of asset code, issuer and type represents a distinct asset",
+        "name": "asset_b_code",
+        "type": "STRING"
+      },
+      {
+        "description": "The account address of the original asset issuer for the bought asset within a trade",
+        "name": "asset_b_issuer",
+        "type": "STRING"
+      },
+      {
+        "description": "The identifier for type of asset code used for the bought asset within the trade\nNotes:\n\nXLM is the native asset to the network. XLM has no asset code or issuer representation and will instead be displayed with an asset type of 'native'",
+        "name": "asset_b_type",
+        "type": "STRING"
+      },
+      {
+        "description": "The raw number of tokens locked in the pool for one of the two asset pairs in the liquidity pool.\n\n- Required Field",
+        "name": "asset_a_amount",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The raw number of tokens locked in the pool for one of the two asset pairs in the liquidity pool.\n\n- Required Field",
+        "name": "asset_b_amount",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The ledger sequence number when the ledger entry was last modified. Deletions do not count as a modification and will report the prior modification sequence number\n\n- Natural Key\n- Cluster Field\n- Required Field\n\n#### Notes:\n\nAs an example, if an account updates a signer's weight at sequence 1234 and then decides to delete the signer at 2345, the deleted record will still have a modified sequence of 1234. The `last_modified_ledger` **is not** a proxy for entry deletion time and should not be used in such a manner. Deletion times can be approximated with `batch_run_date`.",
+        "name": "last_modified_ledger",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Code that describes the ledger entry change type that was applied to the ledger entry.\n\n- Required Field\n\n#### Notes:\n\nNot every ledger entry can be updated, some are only created or deleted. Pay attention to types that are not valid for certain ledger entries.\n\n| Value | Description          | **Not** Valid For  |\n| ----- | -------------------- | ------------------ |\n| 0     | Ledger Entry Created |                    |\n| 1     | Ledger Entry Updated | claimable balances |\n| 2     | Ledger Entry Deleted |                    |",
+        "name": "ledger_entry_change",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Timestamp in UTC when this ledger closed and committed to the network. Ledgers are expected to close ~every 5 seconds",
+        "name": "closed_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Indicates whether the ledger entry (account, claimable balance, trust line, offer, liquidity pool) has been deleted or not. Once an entry is deleted, it cannot be recovered.\n\nAll state tables maintain history for deleted ledger entries.\n\n- Required Field",
+        "name": "deleted",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "The start date for the batch interval. When taken with the date in the batch_id, the date represents the interval of ledgers processed. The batch run date can be seen as a proxy of closed_at for a ledger.",
+        "name": "batch_run_date",
+        "type": "DATETIME"
+      },
+      {
+        "description": "The timestamp when the airflow job starts. The airflow job writes data to the\nbigquery tables. This can be used to know if data was added as backfill. Example; When close_date is old, however airflow_start_ts is recent.",
+        "name": "airflow_start_ts",
+        "type": "STRING"
+      },
+      {
+        "description": "The liquidity pool identifier encoded as a strkey, a base32 string starting with `L`. This is the form Horizon and the SDKs use; `liquidity_pool_id` holds the same identifier as hex.",
+        "name": "liquidity_pool_id_strkey",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar_dbt/tables/liquidity_pools_current",
+  "tableReference": {
+    "datasetId": "crypto_stellar_dbt",
+    "projectId": "crypto-stellar",
+    "tableId": "liquidity_pools_current"
+  },
+  "type": "TABLE"
+}

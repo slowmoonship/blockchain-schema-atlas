@@ -1,0 +1,65 @@
+{
+  "etag": "xGM2wuRUiGaFh77mosUyFA==",
+  "kind": "bigquery#tableList",
+  "tables": [
+    {
+      "creationTime": "1547201899319",
+      "id": "bigquery-public-data:crypto_zcash.blocks",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_zcash",
+        "projectId": "bigquery-public-data",
+        "tableId": "blocks"
+      },
+      "timePartitioning": {
+        "field": "timestamp_month",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1547202381347",
+      "id": "bigquery-public-data:crypto_zcash.inputs",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_zcash",
+        "projectId": "bigquery-public-data",
+        "tableId": "inputs"
+      },
+      "type": "VIEW",
+      "view": {
+        "useLegacySql": false
+      }
+    },
+    {
+      "creationTime": "1547202372526",
+      "id": "bigquery-public-data:crypto_zcash.outputs",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_zcash",
+        "projectId": "bigquery-public-data",
+        "tableId": "outputs"
+      },
+      "type": "VIEW",
+      "view": {
+        "useLegacySql": false
+      }
+    },
+    {
+      "creationTime": "1547202351064",
+      "id": "bigquery-public-data:crypto_zcash.transactions",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_zcash",
+        "projectId": "bigquery-public-data",
+        "tableId": "transactions"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp_month",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    }
+  ],
+  "totalItems": 4
+}

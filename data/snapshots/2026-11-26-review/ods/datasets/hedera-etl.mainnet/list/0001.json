@@ -1,0 +1,60 @@
+{
+  "etag": "he/ETk2de2DV21ePGRU+Ew==",
+  "kind": "bigquery#tableList",
+  "tables": [
+    {
+      "creationTime": "1591035158355",
+      "id": "hedera-etl:mainnet.dedupe_state",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "mainnet",
+        "projectId": "hedera-etl",
+        "tableId": "dedupe_state"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1591035157010",
+      "id": "hedera-etl:mainnet.errors",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "mainnet",
+        "projectId": "hedera-etl",
+        "tableId": "errors"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1591035159707",
+      "id": "hedera-etl:mainnet.transaction_types",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "mainnet",
+        "projectId": "hedera-etl",
+        "tableId": "transaction_types"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "transactionType"
+        ]
+      },
+      "creationTime": "1591035155674",
+      "id": "hedera-etl:mainnet.transactions",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "mainnet",
+        "projectId": "hedera-etl",
+        "tableId": "transactions"
+      },
+      "timePartitioning": {
+        "field": "consensusTimestampTruncated",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    }
+  ],
+  "totalItems": 4
+}

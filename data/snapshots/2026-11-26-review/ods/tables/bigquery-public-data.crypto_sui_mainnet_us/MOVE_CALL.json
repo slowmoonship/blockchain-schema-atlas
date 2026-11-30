@@ -1,0 +1,99 @@
+{
+  "cloneDefinition": {
+    "baseTableReference": {
+      "datasetId": "crypto_sui_mainnet_backup",
+      "projectId": "sui-data-pdp",
+      "tableId": "MOVE_CALL_TEMP"
+    },
+    "cloneTime": "2026-03-31T22:20:34.734Z"
+  },
+  "clustering": {
+    "fields": [
+      "transaction_digest"
+    ]
+  },
+  "creationTime": "1774995639321",
+  "description": "Partitioned by Integer range. Clustered by transaction_digest.",
+  "etag": "iVg82Uz2oesGmzPpx/MjkA==",
+  "id": "bigquery-public-data:crypto_sui_mainnet_us.MOVE_CALL",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795693511800",
+  "location": "US",
+  "numActiveLogicalBytes": "487716614465",
+  "numActivePhysicalBytes": "74227756573",
+  "numBytes": "2677921366928",
+  "numCurrentPhysicalBytes": "433901026715",
+  "numLongTermBytes": "2190204752463",
+  "numLongTermLogicalBytes": "2190204752463",
+  "numLongTermPhysicalBytes": "359673270142",
+  "numPartitions": "133",
+  "numRows": "16146083948",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "2677921366928",
+  "numTotalPhysicalBytes": "433901026715",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "epoch"
+      }
+    ]
+  },
+  "rangePartitioning": {
+    "field": "epoch",
+    "range": {
+      "end": "100000",
+      "interval": "10",
+      "start": "0"
+    }
+  },
+  "schema": {
+    "fields": [
+      {
+        "mode": "REQUIRED",
+        "name": "transaction_digest",
+        "type": "STRING"
+      },
+      {
+        "name": "cmd_idx",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "checkpoint",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "epoch",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "timestamp_ms",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "package",
+        "type": "STRING"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "module",
+        "type": "STRING"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "function_",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_sui_mainnet_us/tables/MOVE_CALL",
+  "tableReference": {
+    "datasetId": "crypto_sui_mainnet_us",
+    "projectId": "bigquery-public-data",
+    "tableId": "MOVE_CALL"
+  },
+  "type": "TABLE"
+}

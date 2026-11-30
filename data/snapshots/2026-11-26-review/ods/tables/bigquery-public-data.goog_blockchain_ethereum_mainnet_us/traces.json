@@ -1,0 +1,178 @@
+{
+  "creationTime": "1787066577290",
+  "etag": "uyEIGrvP6wxZD4teK/r35w==",
+  "id": "bigquery-public-data:goog_blockchain_ethereum_mainnet_us.traces",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1787066775468",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numRows": "0",
+  "numTotalLogicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "description": "Hash of the block this trace was created from.",
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Number of the block this trace was created from.",
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Unix timestamp when the block was added to the blockchain.",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Hash of the transaction.",
+        "name": "transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The transaction's index position in the block.",
+        "name": "transaction_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Trace type. One of \"create\", \"suicide\", \"call\" or \"reward\".",
+        "name": "trace_type",
+        "type": "STRING"
+      },
+      {
+        "description": "A sequence of indices that uniquely identifies this trace within the call tree. Available only for transaction-scoped traces.",
+        "mode": "REPEATED",
+        "name": "trace_address",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Number of subtraces of this trace.",
+        "name": "subtrace_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Action being carried out by this trace.",
+        "fields": [
+          {
+            "description": "Address of the sender. Null for \"suicide\" and \"reward\" traces.",
+            "name": "from_address",
+            "type": "STRING"
+          },
+          {
+            "description": "Address of the receiver. Null for \"suicide\" and \"reward\" traces.",
+            "name": "to_address",
+            "type": "STRING"
+          },
+          {
+            "description": "Trace call type. One of \"call\", \"callcode\", \"staticcall\" or \"delegatecall\". Available only for \"call\" traces.",
+            "name": "call_type",
+            "type": "STRING"
+          },
+          {
+            "description": "Amount of gas provided by the sender.",
+            "name": "gas",
+            "type": "INTEGER"
+          },
+          {
+            "description": "Input sent along with the transaction. Available only for \"call\" traces.",
+            "name": "input",
+            "type": "STRING"
+          },
+          {
+            "description": "Value transferred by this trace in Wei. A decimal number represented as a BIGNUMERIC to preserve up to 128-bit numeric precision. Available only for \"call\" traces.",
+            "name": "value",
+            "type": "BIGNUMERIC"
+          },
+          {
+            "description": "Value transferred by this trace in Wei. A decimal number represented in STRING format to preserve full 256-bit numeric precision. Available only for \"call\" traces.",
+            "name": "value_lossless",
+            "type": "STRING"
+          },
+          {
+            "description": "Input sent along with the transaction that deploys the contract. Available only for \"create\" traces.",
+            "name": "init",
+            "type": "STRING"
+          },
+          {
+            "description": "Recipient of the block or uncle reward. Available only for \"reward\" traces.",
+            "name": "author",
+            "type": "STRING"
+          },
+          {
+            "description": "Reward type. One of \"block\" or \"uncle\". Available only for \"reward\" traces.",
+            "name": "reward_type",
+            "type": "STRING"
+          },
+          {
+            "description": "Address to which the remaining balance of a suicided contract was transferred. Value is set only for \"suicide\" traces.",
+            "name": "refund_address",
+            "type": "STRING"
+          },
+          {
+            "description": "Refund balance in Wei for a suicided contract. A decimal number represented as a BIGNUMERIC to preserve up to 128-bit numeric precision. Available only for \"suicide\" traces.",
+            "name": "refund_balance",
+            "type": "BIGNUMERIC"
+          },
+          {
+            "description": "Refund balance in Wei for a suicided contract. A decimal number represented in STRING format to preserve full 256-bit numeric precision. Available only for \"suicide\" traces.",
+            "name": "refund_balance_lossless",
+            "type": "STRING"
+          },
+          {
+            "description": "Address of the contract being self-destructed. Available only for \"suicide\" traces.",
+            "name": "self_destructed_address",
+            "type": "STRING"
+          }
+        ],
+        "name": "action",
+        "type": "RECORD"
+      },
+      {
+        "description": "Result of this trace.",
+        "fields": [
+          {
+            "description": "Gas used by this trace alone.",
+            "name": "gas_used",
+            "type": "INTEGER"
+          },
+          {
+            "description": "Value returned by the contract call. Empty if the RETURN method was not executed.",
+            "name": "output",
+            "type": "STRING"
+          },
+          {
+            "description": "Address of the deployed smart contract. Available only for \"create\" traces.",
+            "name": "address",
+            "type": "STRING"
+          },
+          {
+            "description": "Code of the deployed smart contract. Available only for \"create\" traces.",
+            "name": "code",
+            "type": "STRING"
+          }
+        ],
+        "name": "result",
+        "type": "RECORD"
+      },
+      {
+        "description": "Error message of this trace, if any.",
+        "name": "error",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/goog_blockchain_ethereum_mainnet_us/tables/traces",
+  "tableReference": {
+    "datasetId": "goog_blockchain_ethereum_mainnet_us",
+    "projectId": "bigquery-public-data",
+    "tableId": "traces"
+  },
+  "type": "VIEW",
+  "view": {
+    "privacyPolicy": {}
+  }
+}

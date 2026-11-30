@@ -1,0 +1,65 @@
+{
+  "etag": "lZJIrqQvafl6o0knPwsxDw==",
+  "kind": "bigquery#tableList",
+  "tables": [
+    {
+      "creationTime": "1547202874611",
+      "id": "bigquery-public-data:crypto_dogecoin.blocks",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_dogecoin",
+        "projectId": "bigquery-public-data",
+        "tableId": "blocks"
+      },
+      "timePartitioning": {
+        "field": "timestamp_month",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1547203096512",
+      "id": "bigquery-public-data:crypto_dogecoin.inputs",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_dogecoin",
+        "projectId": "bigquery-public-data",
+        "tableId": "inputs"
+      },
+      "type": "VIEW",
+      "view": {
+        "useLegacySql": false
+      }
+    },
+    {
+      "creationTime": "1547203095908",
+      "id": "bigquery-public-data:crypto_dogecoin.outputs",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_dogecoin",
+        "projectId": "bigquery-public-data",
+        "tableId": "outputs"
+      },
+      "type": "VIEW",
+      "view": {
+        "useLegacySql": false
+      }
+    },
+    {
+      "creationTime": "1547203069391",
+      "id": "bigquery-public-data:crypto_dogecoin.transactions",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_dogecoin",
+        "projectId": "bigquery-public-data",
+        "tableId": "transactions"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp_month",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    }
+  ],
+  "totalItems": 4
+}

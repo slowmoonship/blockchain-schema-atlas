@@ -1,0 +1,54 @@
+{
+  "creationTime": "1795664421409",
+  "etag": "Bnv8syPXlPbn2FT5bsZzfQ==",
+  "id": "web3-publicgoods:ens.registry",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795664421410",
+  "location": "US",
+  "numActiveLogicalBytes": "1558054661",
+  "numActivePhysicalBytes": "3538433248",
+  "numBytes": "1558054661",
+  "numCurrentPhysicalBytes": "442086900",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "4915927",
+  "numTimeTravelPhysicalBytes": "3096346348",
+  "numTotalLogicalBytes": "1558054661",
+  "numTotalPhysicalBytes": "3538433248",
+  "schema": {
+    "fields": [
+      {
+        "name": "node",
+        "type": "STRING"
+      },
+      {
+        "name": "labelHash",
+        "type": "STRING"
+      },
+      {
+        "name": "parentNode",
+        "type": "STRING"
+      },
+      {
+        "name": "owner",
+        "type": "STRING"
+      },
+      {
+        "name": "resolver",
+        "type": "STRING"
+      },
+      {
+        "name": "name",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/web3-publicgoods/datasets/ens/tables/registry",
+  "tableReference": {
+    "datasetId": "ens",
+    "projectId": "web3-publicgoods",
+    "tableId": "registry"
+  },
+  "type": "TABLE"
+}

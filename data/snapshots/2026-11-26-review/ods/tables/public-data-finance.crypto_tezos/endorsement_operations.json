@@ -1,0 +1,120 @@
+{
+  "creationTime": "1598858476455",
+  "etag": "29/s2Vrr9xzPYiZAY0I86Q==",
+  "id": "public-data-finance:crypto_tezos.endorsement_operations",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1671588160749",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "63080837932",
+  "numCurrentPhysicalBytes": "20845454713",
+  "numLongTermBytes": "63080837932",
+  "numLongTermLogicalBytes": "63080837932",
+  "numLongTermPhysicalBytes": "20845454713",
+  "numPartitions": "1294",
+  "numRows": "187210916",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "63080837932",
+  "numTotalPhysicalBytes": "20845454713",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "Block level",
+        "mode": "REQUIRED",
+        "name": "level",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Block timestamp",
+        "mode": "REQUIRED",
+        "name": "timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Block hash",
+        "mode": "REQUIRED",
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Branch",
+        "mode": "NULLABLE",
+        "name": "branch",
+        "type": "STRING"
+      },
+      {
+        "description": "Operation signature",
+        "mode": "NULLABLE",
+        "name": "signature",
+        "type": "STRING"
+      },
+      {
+        "description": "Operation hash",
+        "mode": "REQUIRED",
+        "name": "operation_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Operation group index",
+        "mode": "REQUIRED",
+        "name": "operation_group_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Operation index",
+        "mode": "REQUIRED",
+        "name": "operation_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Operation content index",
+        "mode": "REQUIRED",
+        "name": "content_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "If operation is found in internal operation results, this field contains internal operation index",
+        "mode": "NULLABLE",
+        "name": "internal_operation_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "delegate",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "public_key",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REPEATED",
+        "name": "slots",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/public-data-finance/datasets/crypto_tezos/tables/endorsement_operations",
+  "tableReference": {
+    "datasetId": "crypto_tezos",
+    "projectId": "public-data-finance",
+    "tableId": "endorsement_operations"
+  },
+  "timePartitioning": {
+    "field": "timestamp",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

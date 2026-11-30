@@ -1,0 +1,42 @@
+flowchart LR
+  n0f2d8467b564["solana-data-sandbox.crypto_solana_mainnet_us.Transactions"]
+  n221f64c75b39["accounts · RECORD · REPEATED"]
+  n0f2d8467b564 --> n221f64c75b39
+  n805b78172b81["pubkey · STRING · NULLABLE"]
+  n221f64c75b39 --> n805b78172b81
+  nf91e5e29a01b["signer · BOOLEAN · NULLABLE"]
+  n221f64c75b39 --> nf91e5e29a01b
+  n945e720fa14f["writable · BOOLEAN · NULLABLE"]
+  n221f64c75b39 --> n945e720fa14f
+  n3f286d1d59c4["balance_changes · RECORD · REPEATED"]
+  n0f2d8467b564 --> n3f286d1d59c4
+  nb61d0c9fb29f["account · STRING · NULLABLE"]
+  n3f286d1d59c4 --> nb61d0c9fb29f
+  ne674d9b2968e["after · NUMERIC · NULLABLE"]
+  n3f286d1d59c4 --> ne674d9b2968e
+  n5a7b9437c79e["before · NUMERIC · NULLABLE"]
+  n3f286d1d59c4 --> n5a7b9437c79e
+  ne464005e8237["post_token_balances · RECORD · REPEATED"]
+  n0f2d8467b564 --> ne464005e8237
+  nd305eef193de["account_index · INTEGER · NULLABLE"]
+  ne464005e8237 --> nd305eef193de
+  n9f040b258cee["amount · BIGNUMERIC · NULLABLE"]
+  ne464005e8237 --> n9f040b258cee
+  nffe23693c028["decimals · INTEGER · NULLABLE"]
+  ne464005e8237 --> nffe23693c028
+  nd29dba136c12["mint · STRING · NULLABLE"]
+  ne464005e8237 --> nd29dba136c12
+  n0846fb7d2240["owner · STRING · NULLABLE"]
+  ne464005e8237 --> n0846fb7d2240
+  n59dccbb1d229["pre_token_balances · RECORD · REPEATED"]
+  n0f2d8467b564 --> n59dccbb1d229
+  nab6a057a5e15["account_index · INTEGER · NULLABLE"]
+  n59dccbb1d229 --> nab6a057a5e15
+  nd1e5a8c606d5["amount · BIGNUMERIC · NULLABLE"]
+  n59dccbb1d229 --> nd1e5a8c606d5
+  nb4b70bfe6fd1["decimals · INTEGER · NULLABLE"]
+  n59dccbb1d229 --> nb4b70bfe6fd1
+  nd57c61957354["mint · STRING · NULLABLE"]
+  n59dccbb1d229 --> nd57c61957354
+  nb5bf7bdba919["owner · STRING · NULLABLE"]
+  n59dccbb1d229 --> nb5bf7bdba919

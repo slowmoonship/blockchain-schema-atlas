@@ -1,0 +1,174 @@
+{
+  "clustering": {
+    "fields": [
+      "contract_id",
+      "asset"
+    ]
+  },
+  "creationTime": "1747853858210",
+  "etag": "c2ftPSKglqvt8fA/ZiEOOg==",
+  "id": "crypto-stellar:crypto_stellar.token_transfers_raw",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795693330649",
+  "location": "US",
+  "numActiveLogicalBytes": "10183131295989",
+  "numActivePhysicalBytes": "937167172401",
+  "numBytes": "10183131295989",
+  "numCurrentPhysicalBytes": "937167172401",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numPartitions": "4054",
+  "numRows": "25026208504",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "10183131295989",
+  "numTotalPhysicalBytes": "937167172401",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "closed_at"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "A hex-encoded SHA-256 hash of this transaction's XDR-encoded form.",
+        "mode": "REQUIRED",
+        "name": "transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "A unique identifier for this transaction.",
+        "mode": "REQUIRED",
+        "name": "transaction_id",
+        "type": "INTEGER"
+      },
+      {
+        "description": "A unique identifier for this transaction.",
+        "mode": "NULLABLE",
+        "name": "operation_id",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The action type applied to the token.",
+        "mode": "REQUIRED",
+        "name": "event_topic",
+        "type": "STRING"
+      },
+      {
+        "description": "The source address for the token transfer event amount",
+        "mode": "NULLABLE",
+        "name": "from",
+        "type": "STRING"
+      },
+      {
+        "description": "The destination address for the token transfer event amount",
+        "mode": "NULLABLE",
+        "name": "to",
+        "type": "STRING"
+      },
+      {
+        "description": "The concatentation of asset information into `asset_type:asset_code:asset_issuer`",
+        "mode": "REQUIRED",
+        "name": "asset",
+        "type": "STRING"
+      },
+      {
+        "description": "The identifier for type of asset code, can be an alphanumeric with 4 characters, 12 characters or the native asset to the network, XLM.",
+        "mode": "REQUIRED",
+        "name": "asset_type",
+        "type": "STRING"
+      },
+      {
+        "description": "The 4 or 12 character code representation of the asset on the network.",
+        "mode": "NULLABLE",
+        "name": "asset_code",
+        "type": "STRING"
+      },
+      {
+        "description": "The account address of the original asset issuer that created the asset.",
+        "mode": "NULLABLE",
+        "name": "asset_issuer",
+        "type": "STRING"
+      },
+      {
+        "description": "DEPRECATED, prefer amount_raw. Applies a fixed 7-decimal scale (amount_raw * 0.0000001) to every event regardless of the token's declared decimal precision, so it is incorrect for any non-7-decimal token (off by 10^(7 - real_decimals)). Use amount_raw and scale by the token's declared decimals.",
+        "mode": "REQUIRED",
+        "name": "amount",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The raw stroop amount of the asset",
+        "mode": "REQUIRED",
+        "name": "amount_raw",
+        "type": "STRING"
+      },
+      {
+        "description": "Soroban contract id",
+        "mode": "REQUIRED",
+        "name": "contract_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The sequence number of this ledger. It represents the order of the ledger within the Stellar blockchain. Each ledger has a unique sequence number that increments with every new ledger, ensuring that ledgers are processed in the correct order.",
+        "mode": "REQUIRED",
+        "name": "ledger_sequence",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Timestamp in UTC when this ledger closed and committed to the network. Ledgers are expected to close ~every 5 seconds",
+        "mode": "REQUIRED",
+        "name": "closed_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Ledger close time in milliseconds since the Unix epoch",
+        "mode": "NULLABLE",
+        "name": "closed_at_ms",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The multiplexed strkey representation of the `to` address.",
+        "mode": "NULLABLE",
+        "name": "to_muxed",
+        "type": "STRING"
+      },
+      {
+        "description": "The multiplexed ID used to generate the multiplexed strkey representation of the `to` address.",
+        "mode": "NULLABLE",
+        "name": "to_muxed_id",
+        "type": "STRING"
+      },
+      {
+        "description": "String representation of the run id for a given DAG in Airflow. Takes the form of \"scheduled__<batch_end_date>-<dag_alias>\". Batch ids are unique to the batch and help with monitoring and rerun capabilities",
+        "mode": "REQUIRED",
+        "name": "batch_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The start date for the batch interval. When taken with the date in the batch_id, the date represents the interval of ledgers processed. The batch run date can be seen as a proxy of closed_at for a ledger.",
+        "mode": "REQUIRED",
+        "name": "batch_run_date",
+        "type": "DATETIME"
+      },
+      {
+        "description": "The timestamp in UTC when a batch of records was inserted into the database. This field can help identify if a batch executed in real time or as part of a backfill. The timestamp should not be used during ad hoc analysis and is useful for data engineering purposes.",
+        "mode": "REQUIRED",
+        "name": "batch_insert_ts",
+        "type": "TIMESTAMP"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar/tables/token_transfers_raw",
+  "tableReference": {
+    "datasetId": "crypto_stellar",
+    "projectId": "crypto-stellar",
+    "tableId": "token_transfers_raw"
+  },
+  "timePartitioning": {
+    "field": "closed_at",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

@@ -1,0 +1,260 @@
+{
+  "clustering": {
+    "fields": [
+      "block_timestamp",
+      "tx_version",
+      "name",
+      "address"
+    ]
+  },
+  "creationTime": "1713443547317",
+  "etag": "jzosYPAIk0t/G2naK5+uww==",
+  "id": "bigquery-public-data:crypto_aptos_mainnet_us.modules",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795658419077",
+  "location": "US",
+  "numActiveLogicalBytes": "29255244",
+  "numActivePhysicalBytes": "10585453",
+  "numBytes": "768802508",
+  "numCurrentPhysicalBytes": "141618087",
+  "numLongTermBytes": "739547264",
+  "numLongTermLogicalBytes": "739547264",
+  "numLongTermPhysicalBytes": "132696581",
+  "numPartitions": "1105",
+  "numRows": "139773",
+  "numTimeTravelPhysicalBytes": "1663947",
+  "numTotalLogicalBytes": "768802508",
+  "numTotalPhysicalBytes": "143282034",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_height"
+      }
+    ]
+  },
+  "rangePartitioning": {
+    "field": "block_height",
+    "range": {
+      "end": "4000000000",
+      "interval": "1000000",
+      "start": "0"
+    }
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "The block height when the module was written/modified/deleted.",
+        "mode": "REQUIRED",
+        "name": "block_height",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The timestamp of when the block that contains the module was written/modified/deleted.",
+        "mode": "REQUIRED",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The unix timestamp of when the block was finalized.",
+        "fields": [
+          {
+            "description": "The number of seconds since the unix epoch.",
+            "mode": "REQUIRED",
+            "name": "seconds",
+            "type": "INTEGER"
+          },
+          {
+            "description": "The number of nanoseconds that have elapsed since the beginning of the second specified in the seconds field.",
+            "mode": "REQUIRED",
+            "name": "nanos",
+            "type": "INTEGER"
+          }
+        ],
+        "mode": "REQUIRED",
+        "name": "block_unixtimestamp",
+        "type": "RECORD"
+      },
+      {
+        "description": "The transaction version when the written/modified/deleted.",
+        "mode": "REQUIRED",
+        "name": "tx_version",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The hash of the transaction when the module was written/modified/deleted.",
+        "mode": "REQUIRED",
+        "name": "tx_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The index of the change in the transaction where the module was written/modified/deleted.",
+        "mode": "REQUIRED",
+        "name": "change_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The bytecode associated with this module.",
+        "mode": "REQUIRED",
+        "name": "bytecode",
+        "type": "BYTES"
+      },
+      {
+        "description": "A hex encoded 32 byte Aptos account address represented as a 64 character string, left-padded with zeros.",
+        "mode": "REQUIRED",
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "description": "The name of the module, may not be available if missing ABI info.",
+        "mode": "NULLABLE",
+        "name": "name",
+        "type": "STRING"
+      },
+      {
+        "description": "Friends of the module, may be empty if missing ABI info.",
+        "fields": [
+          {
+            "description": "A hex encoded 32 byte Aptos account address represented as a 64 character string, left-padded with zeros.",
+            "mode": "REQUIRED",
+            "name": "address",
+            "type": "STRING"
+          },
+          {
+            "description": "The name of the friend.",
+            "mode": "REQUIRED",
+            "name": "name",
+            "type": "STRING"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "friends",
+        "type": "RECORD"
+      },
+      {
+        "description": "Records of the public functions of the modules, may be empty if missing ABI info.",
+        "fields": [
+          {
+            "description": "The name of the exposed function.",
+            "mode": "REQUIRED",
+            "name": "name",
+            "type": "STRING"
+          },
+          {
+            "description": "Move function visibility.  Should be `private`, `public`, or `friend`.",
+            "mode": "REQUIRED",
+            "name": "visibility",
+            "type": "STRING"
+          },
+          {
+            "description": "Whether the function can be called as an entry function directly in a transaction.",
+            "mode": "REQUIRED",
+            "name": "is_entry",
+            "type": "BOOLEAN"
+          },
+          {
+            "description": "The generic type parameters' constraints.",
+            "fields": [
+              {
+                "description": "The constraints associated with the parameter.",
+                "mode": "REPEATED",
+                "name": "constraints",
+                "type": "STRING"
+              }
+            ],
+            "mode": "REPEATED",
+            "name": "generic_type_params",
+            "type": "RECORD"
+          },
+          {
+            "description": "Parameters associated with the move function.",
+            "mode": "REPEATED",
+            "name": "params",
+            "type": "STRING"
+          },
+          {
+            "description": "Return type of the function.",
+            "mode": "REPEATED",
+            "name": "return",
+            "type": "STRING"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "exposed_functions",
+        "type": "RECORD"
+      },
+      {
+        "description": "Structs of the module, may be empty if missing ABI info.",
+        "fields": [
+          {
+            "description": "Name of the struct in the module.",
+            "mode": "REQUIRED",
+            "name": "name",
+            "type": "STRING"
+          },
+          {
+            "description": "Whether the struct is native struct of the module.",
+            "mode": "REQUIRED",
+            "name": "is_native",
+            "type": "BOOLEAN"
+          },
+          {
+            "description": "Abilities associated with the struct in the module.",
+            "mode": "REPEATED",
+            "name": "abilities",
+            "type": "STRING"
+          },
+          {
+            "description": "The generic type parameters' constraints.",
+            "fields": [
+              {
+                "description": "The constraints associated with the parameter.",
+                "mode": "REPEATED",
+                "name": "constraints",
+                "type": "STRING"
+              },
+              {
+                "description": "Whether represents a phantom field",
+                "mode": "REQUIRED",
+                "name": "is_phantom",
+                "type": "BOOLEAN"
+              }
+            ],
+            "mode": "REPEATED",
+            "name": "generic_type_params",
+            "type": "RECORD"
+          },
+          {
+            "description": "Field names associated with the struct in the module.",
+            "fields": [
+              {
+                "description": "The name of the field.",
+                "mode": "REQUIRED",
+                "name": "name",
+                "type": "STRING"
+              },
+              {
+                "description": "The field type.",
+                "mode": "REQUIRED",
+                "name": "type",
+                "type": "STRING"
+              }
+            ],
+            "mode": "REPEATED",
+            "name": "fields",
+            "type": "RECORD"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "structs",
+        "type": "RECORD"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_aptos_mainnet_us/tables/modules",
+  "tableReference": {
+    "datasetId": "crypto_aptos_mainnet_us",
+    "projectId": "bigquery-public-data",
+    "tableId": "modules"
+  },
+  "type": "TABLE"
+}

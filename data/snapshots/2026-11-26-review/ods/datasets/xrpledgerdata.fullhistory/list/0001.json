@@ -1,0 +1,29 @@
+{
+  "etag": "DxarXshq/avvW+dTKQhrHQ==",
+  "kind": "bigquery#tableList",
+  "tables": [
+    {
+      "creationTime": "1538413815143",
+      "id": "xrpledgerdata:fullhistory.ledgers",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "fullhistory",
+        "projectId": "xrpledgerdata",
+        "tableId": "ledgers"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1538129796726",
+      "id": "xrpledgerdata:fullhistory.transactions",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "fullhistory",
+        "projectId": "xrpledgerdata",
+        "tableId": "transactions"
+      },
+      "type": "TABLE"
+    }
+  ],
+  "totalItems": 2
+}

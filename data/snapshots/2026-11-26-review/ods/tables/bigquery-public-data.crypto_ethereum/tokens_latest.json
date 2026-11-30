@@ -1,0 +1,177 @@
+{
+  "creationTime": "1788287517081",
+  "etag": "ZYLL38PMgUd+44Vo0jNK5A==",
+  "id": "bigquery-public-data:crypto_ethereum.tokens_latest",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1788287517081",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numRows": "0",
+  "numTotalLogicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "description": "The token contract address",
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "description": "The symbol the contract reported when last probed",
+        "name": "symbol",
+        "type": "STRING"
+      },
+      {
+        "description": "The name the contract reported when last probed",
+        "name": "name",
+        "type": "STRING"
+      },
+      {
+        "description": "Decimals as reported, as a string. Use safe_cast for casting to NUMERIC or FLOAT64",
+        "name": "decimals",
+        "type": "STRING"
+      },
+      {
+        "description": "Decimals as an integer where the reported value is a sane decimal, else NULL",
+        "name": "decimals_int",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The freshest known total supply: the latest reading when it is at least as recent as the metadata probe, else the probe's own value. NULL by design for pure ERC-1155 contracts",
+        "name": "total_supply",
+        "type": "STRING"
+      },
+      {
+        "description": "The same supply as BIGNUMERIC where it fits, for arithmetic without casting",
+        "name": "total_supply_bignumeric",
+        "type": "BIGNUMERIC"
+      },
+      {
+        "description": "The block total_supply was read at - the freshness handle the compat shape cannot carry",
+        "name": "total_supply_block_number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Timestamp of the block total_supply was read at",
+        "name": "total_supply_block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Block the metadata (symbol/name/decimals/standards) was probed at",
+        "name": "metadata_block_number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Timestamp of the metadata probe block",
+        "name": "metadata_block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Hash of the metadata probe block, the EIP-1898 reference the probe pinned",
+        "name": "metadata_block_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The most specific standard the contract satisfies: ERC1155, ERC721 or ERC20",
+        "name": "token_standard",
+        "type": "STRING"
+      },
+      {
+        "description": "Every standard the contract satisfies, from bytecode evidence unioned with ERC-165 answers",
+        "mode": "REPEATED",
+        "name": "token_standards",
+        "type": "STRING"
+      },
+      {
+        "description": "Protocol tags, lowercase - the extension point for standards beyond the launch set",
+        "mode": "REPEATED",
+        "name": "protocols",
+        "type": "STRING"
+      },
+      {
+        "description": "The deployed bytecode satisfies the ERC-20 selector predicate",
+        "name": "is_erc20",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "The deployed bytecode satisfies the ERC-721 selector predicate",
+        "name": "is_erc721",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "The deployed bytecode satisfies the ERC-1155 selector predicate",
+        "name": "is_erc1155",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "The contract answered the ERC-165 ERC-721 interface id",
+        "name": "supports_erc721_interface",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "The contract answered the ERC-165 ERC-1155 interface id",
+        "name": "supports_erc1155_interface",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "The address had runtime code at the metadata probe block",
+        "name": "has_code_at_metadata_block",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "For proxies, the implementation the contract delegates to",
+        "name": "implementation_address",
+        "type": "STRING"
+      },
+      {
+        "description": "How implementation_address was determined: eip1167 or eip1967",
+        "name": "proxy_standard",
+        "type": "STRING"
+      },
+      {
+        "description": "Provenance of THIS probe row: what admitted the address on an admission row, or what triggered the re-probe on an upgrade/redeployment/sweep row (creation_bytecode, first_transfer_log, protocol_event, reconciliation_sweep). Read with probe_reason, which says which of the two it is",
+        "name": "admitted_by",
+        "type": "STRING"
+      },
+      {
+        "description": "Why this probe ran: admission, upgrade, redeployment, sweep or protocol_added",
+        "name": "probe_reason",
+        "type": "STRING"
+      },
+      {
+        "description": "The address that deployed the contract",
+        "name": "creator_address",
+        "type": "STRING"
+      },
+      {
+        "description": "Hash of the transaction that deployed the contract",
+        "name": "creation_transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Timestamp of the block where this token was created",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Block number where this token was created",
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Hash of the block where this token was created",
+        "name": "block_hash",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_ethereum/tables/tokens_latest",
+  "tableReference": {
+    "datasetId": "crypto_ethereum",
+    "projectId": "bigquery-public-data",
+    "tableId": "tokens_latest"
+  },
+  "type": "VIEW"
+}

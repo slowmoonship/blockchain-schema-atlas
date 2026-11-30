@@ -1,0 +1,43 @@
+{
+  "creationTime": "1579787245638",
+  "description": "This table contains Ether balances of all addresses, updated daily.\nData is exported using https://github.com/medvedev1088/ethereum-etl",
+  "etag": "odF3102FnlQNE/FJcjwlcA==",
+  "id": "bigquery-public-data:crypto_ethereum_classic.balances",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1606139534380",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "5592029520",
+  "numCurrentPhysicalBytes": "2118970722",
+  "numLongTermBytes": "5592029520",
+  "numLongTermLogicalBytes": "5592029520",
+  "numLongTermPhysicalBytes": "2118970722",
+  "numRows": "93200492",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "5592029520",
+  "numTotalPhysicalBytes": "2118970722",
+  "schema": {
+    "fields": [
+      {
+        "description": "Address",
+        "mode": "REQUIRED",
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "description": "Ether balance",
+        "mode": "NULLABLE",
+        "name": "eth_balance",
+        "type": "NUMERIC"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_ethereum_classic/tables/balances",
+  "tableReference": {
+    "datasetId": "crypto_ethereum_classic",
+    "projectId": "bigquery-public-data",
+    "tableId": "balances"
+  },
+  "type": "TABLE"
+}

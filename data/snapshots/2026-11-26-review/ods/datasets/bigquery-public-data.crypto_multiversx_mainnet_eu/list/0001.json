@@ -1,0 +1,254 @@
+{
+  "etag": "8caeypTVHj3dmrWinhXdJQ==",
+  "kind": "bigquery#tableList",
+  "tables": [
+    {
+      "creationTime": "1698650393921",
+      "id": "bigquery-public-data:crypto_multiversx_mainnet_eu.accounts",
+      "kind": "bigquery#table",
+      "labels": {
+        "dataplex-data-documentation-published-location": "europe-west1",
+        "dataplex-data-documentation-published-project": "multiversx-blockchain-etl",
+        "dataplex-data-documentation-published-scan": "ad8d8beac-d8a0-4916-aebf-7911d401b5a9"
+      },
+      "tableReference": {
+        "datasetId": "crypto_multiversx_mainnet_eu",
+        "projectId": "bigquery-public-data",
+        "tableId": "accounts"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1698650395178",
+      "id": "bigquery-public-data:crypto_multiversx_mainnet_eu.accountsesdt",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_multiversx_mainnet_eu",
+        "projectId": "bigquery-public-data",
+        "tableId": "accountsesdt"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "timestamp"
+        ]
+      },
+      "creationTime": "1698649702348",
+      "id": "bigquery-public-data:crypto_multiversx_mainnet_eu.accountsesdthistory",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_multiversx_mainnet_eu",
+        "projectId": "bigquery-public-data",
+        "tableId": "accountsesdthistory"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "timestamp"
+        ]
+      },
+      "creationTime": "1698649702307",
+      "id": "bigquery-public-data:crypto_multiversx_mainnet_eu.accountshistory",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_multiversx_mainnet_eu",
+        "projectId": "bigquery-public-data",
+        "tableId": "accountshistory"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "timestamp"
+        ]
+      },
+      "creationTime": "1698649701193",
+      "id": "bigquery-public-data:crypto_multiversx_mainnet_eu.blocks",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_multiversx_mainnet_eu",
+        "projectId": "bigquery-public-data",
+        "tableId": "blocks"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1698650394160",
+      "id": "bigquery-public-data:crypto_multiversx_mainnet_eu.delegators",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_multiversx_mainnet_eu",
+        "projectId": "bigquery-public-data",
+        "tableId": "delegators"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1698650394655",
+      "id": "bigquery-public-data:crypto_multiversx_mainnet_eu.epochinfo",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_multiversx_mainnet_eu",
+        "projectId": "bigquery-public-data",
+        "tableId": "epochinfo"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1751035380741",
+      "id": "bigquery-public-data:crypto_multiversx_mainnet_eu.events",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_multiversx_mainnet_eu",
+        "projectId": "bigquery-public-data",
+        "tableId": "events"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "timestamp"
+        ]
+      },
+      "creationTime": "1789646123946",
+      "id": "bigquery-public-data:crypto_multiversx_mainnet_eu.executionresults",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_multiversx_mainnet_eu",
+        "projectId": "bigquery-public-data",
+        "tableId": "executionresults"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "timestamp"
+        ]
+      },
+      "creationTime": "1698649702219",
+      "id": "bigquery-public-data:crypto_multiversx_mainnet_eu.miniblocks",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_multiversx_mainnet_eu",
+        "projectId": "bigquery-public-data",
+        "tableId": "miniblocks"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "timestamp"
+        ]
+      },
+      "creationTime": "1698649702275",
+      "id": "bigquery-public-data:crypto_multiversx_mainnet_eu.operations",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_multiversx_mainnet_eu",
+        "projectId": "bigquery-public-data",
+        "tableId": "operations"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "timestamp"
+        ]
+      },
+      "creationTime": "1698649700848",
+      "id": "bigquery-public-data:crypto_multiversx_mainnet_eu.receipts",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_multiversx_mainnet_eu",
+        "projectId": "bigquery-public-data",
+        "tableId": "receipts"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "timestamp"
+        ]
+      },
+      "creationTime": "1698649702294",
+      "id": "bigquery-public-data:crypto_multiversx_mainnet_eu.rounds",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_multiversx_mainnet_eu",
+        "projectId": "bigquery-public-data",
+        "tableId": "rounds"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1698650395564",
+      "id": "bigquery-public-data:crypto_multiversx_mainnet_eu.scdeploys",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_multiversx_mainnet_eu",
+        "projectId": "bigquery-public-data",
+        "tableId": "scdeploys"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1698650395304",
+      "id": "bigquery-public-data:crypto_multiversx_mainnet_eu.tokens",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_multiversx_mainnet_eu",
+        "projectId": "bigquery-public-data",
+        "tableId": "tokens"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1698650394558",
+      "id": "bigquery-public-data:crypto_multiversx_mainnet_eu.validators",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_multiversx_mainnet_eu",
+        "projectId": "bigquery-public-data",
+        "tableId": "validators"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1751895439984",
+      "id": "bigquery-public-data:crypto_multiversx_mainnet_eu.view_scresults",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_multiversx_mainnet_eu",
+        "projectId": "bigquery-public-data",
+        "tableId": "view_scresults"
+      },
+      "type": "VIEW"
+    },
+    {
+      "creationTime": "1751894844863",
+      "id": "bigquery-public-data:crypto_multiversx_mainnet_eu.view_transactions",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_multiversx_mainnet_eu",
+        "projectId": "bigquery-public-data",
+        "tableId": "view_transactions"
+      },
+      "type": "VIEW"
+    }
+  ],
+  "totalItems": 18
+}

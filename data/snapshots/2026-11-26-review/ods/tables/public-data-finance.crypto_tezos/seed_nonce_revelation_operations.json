@@ -1,0 +1,108 @@
+{
+  "creationTime": "1598858441994",
+  "etag": "oyDQ3GYa/iV6+aXPf63gNA==",
+  "id": "public-data-finance:crypto_tezos.seed_nonce_revelation_operations",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1671588146624",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "18412575",
+  "numCurrentPhysicalBytes": "7469441",
+  "numLongTermBytes": "18412575",
+  "numLongTermLogicalBytes": "18412575",
+  "numLongTermPhysicalBytes": "7469441",
+  "numPartitions": "605",
+  "numRows": "69413",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "18412575",
+  "numTotalPhysicalBytes": "7469441",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "Block level",
+        "mode": "REQUIRED",
+        "name": "level",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Block timestamp",
+        "mode": "REQUIRED",
+        "name": "timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Block hash",
+        "mode": "REQUIRED",
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Branch",
+        "mode": "NULLABLE",
+        "name": "branch",
+        "type": "STRING"
+      },
+      {
+        "description": "Operation signature",
+        "mode": "NULLABLE",
+        "name": "signature",
+        "type": "STRING"
+      },
+      {
+        "description": "Operation hash",
+        "mode": "REQUIRED",
+        "name": "operation_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Operation group index",
+        "mode": "REQUIRED",
+        "name": "operation_group_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Operation index",
+        "mode": "REQUIRED",
+        "name": "operation_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Operation content index",
+        "mode": "REQUIRED",
+        "name": "content_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "If operation is found in internal operation results, this field contains internal operation index",
+        "mode": "NULLABLE",
+        "name": "internal_operation_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "nonce",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/public-data-finance/datasets/crypto_tezos/tables/seed_nonce_revelation_operations",
+  "tableReference": {
+    "datasetId": "crypto_tezos",
+    "projectId": "public-data-finance",
+    "tableId": "seed_nonce_revelation_operations"
+  },
+  "timePartitioning": {
+    "field": "timestamp",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

@@ -1,0 +1,126 @@
+{
+  "creationTime": "1793204203183",
+  "description": "offers partitioned by closed_at (day). Reads crypto_stellar.offers_v2.",
+  "etag": "FOzoXwykc/Y1CAtoyP/o/Q==",
+  "id": "crypto-stellar:crypto_stellar_views.offers",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1793204203183",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numRows": "0",
+  "numTotalLogicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "name": "seller_id",
+        "type": "STRING"
+      },
+      {
+        "name": "offer_id",
+        "type": "INTEGER"
+      },
+      {
+        "name": "selling_asset_type",
+        "type": "STRING"
+      },
+      {
+        "name": "selling_asset_code",
+        "type": "STRING"
+      },
+      {
+        "name": "selling_asset_issuer",
+        "type": "STRING"
+      },
+      {
+        "name": "selling_asset_id",
+        "type": "INTEGER"
+      },
+      {
+        "name": "buying_asset_type",
+        "type": "STRING"
+      },
+      {
+        "name": "buying_asset_code",
+        "type": "STRING"
+      },
+      {
+        "name": "buying_asset_issuer",
+        "type": "STRING"
+      },
+      {
+        "name": "buying_asset_id",
+        "type": "INTEGER"
+      },
+      {
+        "name": "amount",
+        "type": "FLOAT"
+      },
+      {
+        "name": "pricen",
+        "type": "INTEGER"
+      },
+      {
+        "name": "priced",
+        "type": "INTEGER"
+      },
+      {
+        "name": "price",
+        "type": "FLOAT"
+      },
+      {
+        "name": "flags",
+        "type": "INTEGER"
+      },
+      {
+        "name": "last_modified_ledger",
+        "type": "INTEGER"
+      },
+      {
+        "name": "ledger_entry_change",
+        "type": "INTEGER"
+      },
+      {
+        "name": "deleted",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "sponsor",
+        "type": "STRING"
+      },
+      {
+        "name": "batch_id",
+        "type": "STRING"
+      },
+      {
+        "name": "batch_run_date",
+        "type": "DATETIME"
+      },
+      {
+        "name": "batch_insert_ts",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "closed_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "ledger_sequence",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar_views/tables/offers",
+  "tableReference": {
+    "datasetId": "crypto_stellar_views",
+    "projectId": "crypto-stellar",
+    "tableId": "offers"
+  },
+  "type": "VIEW",
+  "view": {
+    "query": "SELECT * FROM `crypto-stellar.crypto_stellar.offers_v2`",
+    "useLegacySql": false
+  }
+}

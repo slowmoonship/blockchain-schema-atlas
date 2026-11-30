@@ -1,0 +1,288 @@
+{
+  "etag": "rLoTSvv+C6ocV13oF3MFiw==",
+  "kind": "bigquery#tableList",
+  "tables": [
+    {
+      "creationTime": "1662446605888",
+      "id": "bigquery-public-data:crypto_tezos.activate_account_operations",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_tezos",
+        "projectId": "bigquery-public-data",
+        "tableId": "activate_account_operations"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1662446620317",
+      "id": "bigquery-public-data:crypto_tezos.balance_updates",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_tezos",
+        "projectId": "bigquery-public-data",
+        "tableId": "balance_updates"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1662446563216",
+      "id": "bigquery-public-data:crypto_tezos.ballot_operations",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_tezos",
+        "projectId": "bigquery-public-data",
+        "tableId": "ballot_operations"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1662446626289",
+      "id": "bigquery-public-data:crypto_tezos.blocks",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_tezos",
+        "projectId": "bigquery-public-data",
+        "tableId": "blocks"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1662446610083",
+      "id": "bigquery-public-data:crypto_tezos.delegation_operations",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_tezos",
+        "projectId": "bigquery-public-data",
+        "tableId": "delegation_operations"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1662446546460",
+      "id": "bigquery-public-data:crypto_tezos.double_baking_evidence_operations",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_tezos",
+        "projectId": "bigquery-public-data",
+        "tableId": "double_baking_evidence_operations"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1662446545049",
+      "id": "bigquery-public-data:crypto_tezos.double_endorsement_evidence_operations",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_tezos",
+        "projectId": "bigquery-public-data",
+        "tableId": "double_endorsement_evidence_operations"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1662446544766",
+      "id": "bigquery-public-data:crypto_tezos.double_preendorsement_evidence_operations",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_tezos",
+        "projectId": "bigquery-public-data",
+        "tableId": "double_preendorsement_evidence_operations"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1662446608824",
+      "id": "bigquery-public-data:crypto_tezos.endorsement_operations",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_tezos",
+        "projectId": "bigquery-public-data",
+        "tableId": "endorsement_operations"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1662446564449",
+      "id": "bigquery-public-data:crypto_tezos.endorsement_with_slot_operations",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_tezos",
+        "projectId": "bigquery-public-data",
+        "tableId": "endorsement_with_slot_operations"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1662446545132",
+      "id": "bigquery-public-data:crypto_tezos.migrations",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_tezos",
+        "projectId": "bigquery-public-data",
+        "tableId": "migrations"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1662446623929",
+      "id": "bigquery-public-data:crypto_tezos.origination_operations",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_tezos",
+        "projectId": "bigquery-public-data",
+        "tableId": "origination_operations"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1662446551193",
+      "id": "bigquery-public-data:crypto_tezos.preendorsement_operations",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_tezos",
+        "projectId": "bigquery-public-data",
+        "tableId": "preendorsement_operations"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1662446556508",
+      "id": "bigquery-public-data:crypto_tezos.proposals_operations",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_tezos",
+        "projectId": "bigquery-public-data",
+        "tableId": "proposals_operations"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1662446545310",
+      "id": "bigquery-public-data:crypto_tezos.register_global_constant_operations",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_tezos",
+        "projectId": "bigquery-public-data",
+        "tableId": "register_global_constant_operations"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1662446620639",
+      "id": "bigquery-public-data:crypto_tezos.reveal_operations",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_tezos",
+        "projectId": "bigquery-public-data",
+        "tableId": "reveal_operations"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1662446572059",
+      "id": "bigquery-public-data:crypto_tezos.seed_nonce_revelation_operations",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_tezos",
+        "projectId": "bigquery-public-data",
+        "tableId": "seed_nonce_revelation_operations"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1662446550281",
+      "id": "bigquery-public-data:crypto_tezos.set_deposits_limit_operations",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_tezos",
+        "projectId": "bigquery-public-data",
+        "tableId": "set_deposits_limit_operations"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1662446773443",
+      "id": "bigquery-public-data:crypto_tezos.transaction_operations",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_tezos",
+        "projectId": "bigquery-public-data",
+        "tableId": "transaction_operations"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    }
+  ],
+  "totalItems": 19
+}

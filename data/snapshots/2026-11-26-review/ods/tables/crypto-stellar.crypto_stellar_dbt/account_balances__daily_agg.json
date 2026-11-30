@@ -1,0 +1,109 @@
+{
+  "clustering": {
+    "fields": [
+      "account_id",
+      "contract_id"
+    ]
+  },
+  "creationTime": "1787842999931",
+  "description": "Table containing the daily aggregate of account balances.\n\nFor contract tokens, `asset_code` is resolved via `int_asset_metadata`: it coalesces the asset_code from SAC token transfer events with the SEP-41 `symbol` from contract storage metadata. The value is null when a contract publishes neither.",
+  "etag": "AAs6qdjhNvKe4HSZPpQYjw==",
+  "id": "crypto-stellar:crypto_stellar_dbt.account_balances__daily_agg",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795613119337",
+  "location": "US",
+  "numActiveLogicalBytes": "8735065900783",
+  "numActivePhysicalBytes": "964459533916",
+  "numBytes": "15037549677757",
+  "numCurrentPhysicalBytes": "1810198433961",
+  "numLongTermBytes": "6302483776974",
+  "numLongTermLogicalBytes": "6302483776974",
+  "numLongTermPhysicalBytes": "852689943585",
+  "numPartitions": "4075",
+  "numRows": "68435837521",
+  "numTimeTravelPhysicalBytes": "6951043540",
+  "numTotalLogicalBytes": "15037549677757",
+  "numTotalPhysicalBytes": "1817149477501",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "day"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "Date by which all metrics are aggregated. In the agg_network_stats table, all aggregations are daily.",
+        "mode": "NULLABLE",
+        "name": "day",
+        "type": "DATE"
+      },
+      {
+        "description": "The unique identifier of the account.",
+        "mode": "NULLABLE",
+        "name": "account_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The identifier for type of asset code, can be an alphanumeric with 4 characters, 12 characters or the native asset to the network, XLM.\n\n- Required Field\n\n#### Notes:\n\nXLM is the native asset to the network. XLM has no asset code or issuer representation and will instead be displayed with an asset type of 'native'",
+        "mode": "NULLABLE",
+        "name": "asset_type",
+        "type": "STRING"
+      },
+      {
+        "description": "The 4 or 12 character code representation of the asset on the network.\n\n#### Notes:\n\nAsset codes have no guarantees of uniqueness. The combination of asset code, issuer and type represents a distinct asset.\n\nFor contract tokens, `asset_code` is resolved via `int_asset_metadata` (defined in `stellar-dbt-public`), which coalesces the asset_code from SAC transfer events with the SEP-41 `symbol` from contract storage metadata. The value is null when a contract publishes neither a SAC asset_code nor a SEP-41 `symbol`; recognized assets are enriched upstream in the `recognized_assets` seed, so a null `asset_code` on a contract-token row means the contract publishes no on-chain identifying metadata.",
+        "mode": "NULLABLE",
+        "name": "asset_code",
+        "type": "STRING"
+      },
+      {
+        "description": "The account address of the original asset issuer that created the asset.",
+        "mode": "NULLABLE",
+        "name": "asset_issuer",
+        "type": "STRING"
+      },
+      {
+        "description": "Soroban contract id",
+        "mode": "NULLABLE",
+        "name": "contract_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The sum of balances across all liquidity pools for a given asset.",
+        "mode": "NULLABLE",
+        "name": "liquidity_pool_balance",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The sum of balances across all selling liabilities(SDEX only) for a given asset.",
+        "mode": "NULLABLE",
+        "name": "offer_balance",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The sum of trustline balance for a given asset.",
+        "mode": "NULLABLE",
+        "name": "trustline_balance",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The sum of contract balance for a given asset.",
+        "mode": "NULLABLE",
+        "name": "contract_balance",
+        "type": "FLOAT"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar_dbt/tables/account_balances__daily_agg",
+  "tableReference": {
+    "datasetId": "crypto_stellar_dbt",
+    "projectId": "crypto-stellar",
+    "tableId": "account_balances__daily_agg"
+  },
+  "timePartitioning": {
+    "field": "day",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

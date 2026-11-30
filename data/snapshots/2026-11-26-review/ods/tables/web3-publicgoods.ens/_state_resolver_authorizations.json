@@ -1,0 +1,55 @@
+{
+  "creationTime": "1795662329271",
+  "etag": "rXjdmW20HIZCmb8ZbbTQfQ==",
+  "id": "web3-publicgoods:ens._state_resolver_authorizations",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795662329272",
+  "location": "US",
+  "numActiveLogicalBytes": "92192",
+  "numActivePhysicalBytes": "247463",
+  "numBytes": "92192",
+  "numCurrentPhysicalBytes": "30953",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "426",
+  "numTimeTravelPhysicalBytes": "216510",
+  "numTotalLogicalBytes": "92192",
+  "numTotalPhysicalBytes": "247463",
+  "schema": {
+    "fields": [
+      {
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "name": "node",
+        "type": "STRING"
+      },
+      {
+        "name": "owner",
+        "type": "STRING"
+      },
+      {
+        "mode": "REPEATED",
+        "name": "authorized_targets",
+        "type": "STRING"
+      },
+      {
+        "name": "last_updated_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "last_updated_block",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/web3-publicgoods/datasets/ens/tables/_state_resolver_authorizations",
+  "tableReference": {
+    "datasetId": "ens",
+    "projectId": "web3-publicgoods",
+    "tableId": "_state_resolver_authorizations"
+  },
+  "type": "TABLE"
+}

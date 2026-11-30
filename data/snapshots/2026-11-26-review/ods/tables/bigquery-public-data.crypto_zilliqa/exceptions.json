@@ -1,0 +1,78 @@
+{
+  "creationTime": "1662725345590",
+  "etag": "U/cePqg/n3FemQf7SL+Wrw==",
+  "id": "bigquery-public-data:crypto_zilliqa.exceptions",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1662725345590",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "306708981",
+  "numCurrentPhysicalBytes": "31741544",
+  "numLongTermBytes": "306708981",
+  "numLongTermLogicalBytes": "306708981",
+  "numLongTermPhysicalBytes": "31741544",
+  "numPartitions": "843",
+  "numRows": "2209678",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "306708981",
+  "numTotalPhysicalBytes": "31741544",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "transaction_id",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "line",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "message",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_zilliqa/tables/exceptions",
+  "tableReference": {
+    "datasetId": "crypto_zilliqa",
+    "projectId": "bigquery-public-data",
+    "tableId": "exceptions"
+  },
+  "timePartitioning": {
+    "field": "block_timestamp",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

@@ -1,0 +1,77 @@
+{
+  "clustering": {
+    "fields": [
+      "timestamp"
+    ]
+  },
+  "creationTime": "1698649700848",
+  "description": "Transaction receipts.",
+  "etag": "7sxdnDOV0dRJxMv0efQM6g==",
+  "id": "bigquery-public-data:crypto_multiversx_mainnet_eu.receipts",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1790936694965",
+  "location": "EU",
+  "numActiveLogicalBytes": "523062498",
+  "numActivePhysicalBytes": "168742606",
+  "numBytes": "523062498",
+  "numCurrentPhysicalBytes": "168742606",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "2245956",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "523062498",
+  "numTotalPhysicalBytes": "168742606",
+  "schema": {
+    "fields": [
+      {
+        "description": "The receipt hash.",
+        "mode": "NULLABLE",
+        "name": "_id",
+        "type": "STRING"
+      },
+      {
+        "description": "A message with the reason why the receipt was generated.",
+        "mode": "NULLABLE",
+        "name": "data",
+        "type": "STRING"
+      },
+      {
+        "description": "The sender of the transaction that generated the receipt.",
+        "mode": "NULLABLE",
+        "name": "sender",
+        "type": "STRING"
+      },
+      {
+        "description": "The timestamp of the block in which the receipt was generated.",
+        "mode": "NULLABLE",
+        "name": "timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The hash of the transaction that generated the receipt.",
+        "mode": "NULLABLE",
+        "name": "txHash",
+        "type": "STRING"
+      },
+      {
+        "description": "The amount of EGLD that was refunded/penalized from the transaction fee.",
+        "mode": "NULLABLE",
+        "name": "value",
+        "type": "STRING"
+      },
+      {
+        "description": "The timestamp of the block in which the receipt was generated, in milliseconds.",
+        "name": "timestampMs",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_multiversx_mainnet_eu/tables/receipts",
+  "tableReference": {
+    "datasetId": "crypto_multiversx_mainnet_eu",
+    "projectId": "bigquery-public-data",
+    "tableId": "receipts"
+  },
+  "type": "TABLE"
+}

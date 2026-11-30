@@ -1,0 +1,29 @@
+{
+  "etag": "qynZhB+2eo5ZQSLo5p+pZg==",
+  "kind": "bigquery#tableList",
+  "tables": [
+    {
+      "creationTime": "1662446548332",
+      "id": "bigquery-public-data:crypto_theta.blocks_and_transactions",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_theta",
+        "projectId": "bigquery-public-data",
+        "tableId": "blocks_and_transactions"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1662446546264",
+      "id": "bigquery-public-data:crypto_theta.blocks_and_transactions_error_records",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_theta",
+        "projectId": "bigquery-public-data",
+        "tableId": "blocks_and_transactions_error_records"
+      },
+      "type": "TABLE"
+    }
+  ],
+  "totalItems": 2
+}

@@ -1,0 +1,113 @@
+{
+  "clustering": {
+    "fields": [
+      "account_id",
+      "signer"
+    ]
+  },
+  "creationTime": "1793134234744",
+  "etag": "Cdw0C4NpvysmIZLhnLZQ7A==",
+  "id": "crypto-stellar:crypto_stellar.account_signers_v2",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795693300439",
+  "location": "US",
+  "numActiveLogicalBytes": "20062810403",
+  "numActivePhysicalBytes": "2971917852",
+  "numBytes": "20062810403",
+  "numCurrentPhysicalBytes": "2971917852",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numPartitions": "4050",
+  "numRows": "86807977",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "20062810403",
+  "numTotalPhysicalBytes": "2971917852",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "closed_at"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "mode": "NULLABLE",
+        "name": "account_id",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "signer",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "weight",
+        "type": "FLOAT"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "sponsor",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "last_modified_ledger",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "ledger_entry_change",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "deleted",
+        "type": "BOOLEAN"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "batch_id",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "batch_run_date",
+        "type": "DATETIME"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "batch_insert_ts",
+        "type": "TIMESTAMP"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "closed_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "closed_at_ms",
+        "type": "TIMESTAMP"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "ledger_sequence",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar/tables/account_signers_v2",
+  "tableReference": {
+    "datasetId": "crypto_stellar",
+    "projectId": "crypto-stellar",
+    "tableId": "account_signers_v2"
+  },
+  "timePartitioning": {
+    "field": "closed_at",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

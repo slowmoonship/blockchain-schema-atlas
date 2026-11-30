@@ -1,0 +1,122 @@
+{
+  "creationTime": "1793204196188",
+  "description": "contract_data partitioned by closed_at (day). Reads crypto_stellar.contract_data_v2.",
+  "etag": "Z/SSHg41PTO9385i5rbv0g==",
+  "id": "crypto-stellar:crypto_stellar_views.contract_data",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1793204196188",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numRows": "0",
+  "numTotalLogicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "name": "contract_id",
+        "type": "STRING"
+      },
+      {
+        "name": "contract_key_type",
+        "type": "STRING"
+      },
+      {
+        "name": "contract_durability",
+        "type": "STRING"
+      },
+      {
+        "name": "asset_code",
+        "type": "STRING"
+      },
+      {
+        "name": "asset_issuer",
+        "type": "STRING"
+      },
+      {
+        "name": "asset_type",
+        "type": "STRING"
+      },
+      {
+        "name": "balance_holder",
+        "type": "STRING"
+      },
+      {
+        "name": "balance",
+        "type": "STRING"
+      },
+      {
+        "name": "last_modified_ledger",
+        "type": "INTEGER"
+      },
+      {
+        "name": "ledger_entry_change",
+        "type": "INTEGER"
+      },
+      {
+        "name": "deleted",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "batch_id",
+        "type": "STRING"
+      },
+      {
+        "name": "batch_run_date",
+        "type": "DATETIME"
+      },
+      {
+        "name": "batch_insert_ts",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "closed_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "ledger_sequence",
+        "type": "INTEGER"
+      },
+      {
+        "name": "ledger_key_hash",
+        "type": "STRING"
+      },
+      {
+        "name": "key",
+        "type": "JSON"
+      },
+      {
+        "name": "key_decoded",
+        "type": "JSON"
+      },
+      {
+        "name": "val",
+        "type": "JSON"
+      },
+      {
+        "name": "val_decoded",
+        "type": "JSON"
+      },
+      {
+        "name": "contract_data_xdr",
+        "type": "STRING"
+      },
+      {
+        "name": "ledger_key_hash_base_64",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar_views/tables/contract_data",
+  "tableReference": {
+    "datasetId": "crypto_stellar_views",
+    "projectId": "crypto-stellar",
+    "tableId": "contract_data"
+  },
+  "type": "VIEW",
+  "view": {
+    "query": "SELECT * FROM `crypto-stellar.crypto_stellar.contract_data_v2`",
+    "useLegacySql": false
+  }
+}

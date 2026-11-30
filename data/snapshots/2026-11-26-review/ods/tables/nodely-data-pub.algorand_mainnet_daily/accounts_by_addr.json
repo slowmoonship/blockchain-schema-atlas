@@ -1,0 +1,128 @@
+{
+  "clustering": {
+    "fields": [
+      "address"
+    ]
+  },
+  "creationTime": "1795651919681",
+  "etag": "nIeCJnIRNslfUOvi3sbDIw==",
+  "id": "nodely-data-pub:algorand_mainnet_daily.accounts_by_addr",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795651926627",
+  "location": "US",
+  "materializedView": {
+    "enableRefresh": true,
+    "lastRefreshTime": "1795651920289",
+    "query": "select * from `nodely-data-pub.algorand_mainnet_daily.accounts`",
+    "refreshIntervalMs": "1800000"
+  },
+  "materializedViewStatus": {
+    "refreshWatermark": "2026-11-26T00:12:00.289Z"
+  },
+  "numActiveLogicalBytes": "8982303249",
+  "numActivePhysicalBytes": "9065138957",
+  "numBytes": "8982303249",
+  "numCurrentPhysicalBytes": "3022833911",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "54079745",
+  "numTimeTravelPhysicalBytes": "6042305046",
+  "numTotalLogicalBytes": "8982303249",
+  "numTotalPhysicalBytes": "9065138957",
+  "schema": {
+    "fields": [
+      {
+        "name": "addr_id",
+        "type": "INTEGER"
+      },
+      {
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "name": "balance_micro",
+        "type": "NUMERIC"
+      },
+      {
+        "name": "type",
+        "type": "STRING"
+      },
+      {
+        "name": "is_deleted",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "is_online",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "last_closed_at",
+        "type": "INTEGER"
+      },
+      {
+        "name": "last_closed_at_ts",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "rekeyed_to_addr_id",
+        "type": "INTEGER"
+      },
+      {
+        "name": "contract_id",
+        "type": "INTEGER"
+      },
+      {
+        "name": "nft_count",
+        "type": "INTEGER"
+      },
+      {
+        "name": "token_count",
+        "type": "INTEGER"
+      },
+      {
+        "name": "usd_stables_balance",
+        "type": "FLOAT"
+      },
+      {
+        "name": "voting_from_block",
+        "type": "INTEGER"
+      },
+      {
+        "name": "voting_until_block",
+        "type": "INTEGER"
+      },
+      {
+        "name": "mbr_micro",
+        "type": "INTEGER"
+      },
+      {
+        "name": "boxes",
+        "type": "INTEGER"
+      },
+      {
+        "name": "rekeyed_to_contract_id",
+        "type": "INTEGER"
+      },
+      {
+        "name": "row_ver",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/nodely-data-pub/datasets/algorand_mainnet_daily/tables/accounts_by_addr",
+  "tableReference": {
+    "datasetId": "algorand_mainnet_daily",
+    "projectId": "nodely-data-pub",
+    "tableId": "accounts_by_addr"
+  },
+  "type": "MATERIALIZED_VIEW"
+}

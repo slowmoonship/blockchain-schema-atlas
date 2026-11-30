@@ -1,0 +1,272 @@
+{
+  "clustering": {
+    "fields": [
+      "transaction_digest"
+    ]
+  },
+  "creationTime": "1764785836451",
+  "etag": "5zkYZFySEZeOHup1Es4P1w==",
+  "id": "bigquery-public-data:crypto_sui_mainnet_us.TRANSACTION",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795693535457",
+  "location": "US",
+  "numActiveLogicalBytes": "6053530683810",
+  "numActivePhysicalBytes": "923647210410",
+  "numBytes": "45131765561164",
+  "numCurrentPhysicalBytes": "8543674167621",
+  "numLongTermBytes": "39078234877354",
+  "numLongTermLogicalBytes": "39078234877354",
+  "numLongTermPhysicalBytes": "7620026957211",
+  "numPartitions": "134",
+  "numRows": "6788948156",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "45131765561164",
+  "numTotalPhysicalBytes": "8543674167621",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "epoch"
+      }
+    ]
+  },
+  "rangePartitioning": {
+    "field": "epoch",
+    "range": {
+      "end": "100000",
+      "interval": "10",
+      "start": "0"
+    }
+  },
+  "schema": {
+    "fields": [
+      {
+        "mode": "REQUIRED",
+        "name": "transaction_digest",
+        "type": "STRING"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "checkpoint",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "epoch",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "timestamp_ms",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "sender",
+        "type": "STRING"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "transaction_kind",
+        "type": "STRING"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "is_system_txn",
+        "type": "BOOLEAN"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "is_sponsored_tx",
+        "type": "BOOLEAN"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "transaction_count",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "execution_success",
+        "type": "BOOLEAN"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "input",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "shared_input",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "gas_coins",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "created",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "mutated",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "deleted",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "transfers",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "split_coins",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "merge_coins",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "publish",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "upgrade",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "others",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "move_calls",
+        "type": "INTEGER"
+      },
+      {
+        "name": "packages",
+        "type": "STRING"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "gas_owner",
+        "type": "STRING"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "gas_object_id",
+        "type": "STRING"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "gas_object_sequence",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "gas_object_digest",
+        "type": "STRING"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "gas_budget",
+        "type": "NUMERIC"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "total_gas_cost",
+        "type": "NUMERIC"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "computation_cost",
+        "type": "NUMERIC"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "storage_cost",
+        "type": "NUMERIC"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "storage_rebate",
+        "type": "NUMERIC"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "non_refundable_storage_fee",
+        "type": "NUMERIC"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "gas_price",
+        "type": "NUMERIC"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "raw_transaction",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "has_zklogin_sig",
+        "type": "BOOLEAN"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "has_upgraded_multisig",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "transaction_json",
+        "type": "JSON"
+      },
+      {
+        "name": "effects_json",
+        "type": "JSON"
+      },
+      {
+        "name": "transaction_position",
+        "type": "INTEGER"
+      },
+      {
+        "name": "events_digest",
+        "type": "STRING"
+      },
+      {
+        "name": "transaction_data_bcs_length",
+        "type": "INTEGER"
+      },
+      {
+        "name": "effects_bcs_length",
+        "type": "INTEGER"
+      },
+      {
+        "name": "events_bcs_length",
+        "type": "INTEGER"
+      },
+      {
+        "name": "signatures_bcs_length",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_sui_mainnet_us/tables/TRANSACTION",
+  "tableReference": {
+    "datasetId": "crypto_sui_mainnet_us",
+    "projectId": "bigquery-public-data",
+    "tableId": "TRANSACTION"
+  },
+  "type": "TABLE"
+}

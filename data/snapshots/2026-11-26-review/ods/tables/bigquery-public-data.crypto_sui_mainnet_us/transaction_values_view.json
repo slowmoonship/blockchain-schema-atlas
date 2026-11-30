@@ -1,0 +1,42 @@
+{
+  "creationTime": "1764787421669",
+  "etag": "NxR0bTWOEr99I7bpfaQd0w==",
+  "id": "bigquery-public-data:crypto_sui_mainnet_us.transaction_values_view",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795692942769",
+  "location": "US",
+  "numActiveLogicalBytes": "16966829806",
+  "numActivePhysicalBytes": "9393967903",
+  "numBytes": "16966829806",
+  "numCurrentPhysicalBytes": "9393967903",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "242574212",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "16966829806",
+  "numTotalPhysicalBytes": "9393967903",
+  "schema": {
+    "fields": [
+      {
+        "name": "transaction_digest",
+        "type": "STRING"
+      },
+      {
+        "name": "epoch",
+        "type": "INTEGER"
+      },
+      {
+        "name": "value",
+        "type": "NUMERIC"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_sui_mainnet_us/tables/transaction_values_view",
+  "tableReference": {
+    "datasetId": "crypto_sui_mainnet_us",
+    "projectId": "bigquery-public-data",
+    "tableId": "transaction_values_view"
+  },
+  "type": "MATERIALIZED_VIEW"
+}

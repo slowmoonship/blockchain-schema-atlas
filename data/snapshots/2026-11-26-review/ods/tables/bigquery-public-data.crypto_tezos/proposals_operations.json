@@ -1,0 +1,120 @@
+{
+  "creationTime": "1662446556508",
+  "etag": "1u0dQI3M8FBkFWdYaj3B2Q==",
+  "id": "bigquery-public-data:crypto_tezos.proposals_operations",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1662446556508",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "601870",
+  "numCurrentPhysicalBytes": "1072381",
+  "numLongTermBytes": "601870",
+  "numLongTermLogicalBytes": "601870",
+  "numLongTermPhysicalBytes": "1072381",
+  "numPartitions": "179",
+  "numRows": "1518",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "601870",
+  "numTotalPhysicalBytes": "1072381",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "Block level",
+        "mode": "REQUIRED",
+        "name": "level",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Block timestamp",
+        "mode": "REQUIRED",
+        "name": "timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Block hash",
+        "mode": "REQUIRED",
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Branch",
+        "mode": "NULLABLE",
+        "name": "branch",
+        "type": "STRING"
+      },
+      {
+        "description": "Operation signature",
+        "mode": "NULLABLE",
+        "name": "signature",
+        "type": "STRING"
+      },
+      {
+        "description": "Operation hash",
+        "mode": "REQUIRED",
+        "name": "operation_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Operation group index",
+        "mode": "REQUIRED",
+        "name": "operation_group_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Operation index",
+        "mode": "REQUIRED",
+        "name": "operation_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Operation content index",
+        "mode": "REQUIRED",
+        "name": "content_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "If operation is found in internal operation results, this field contains internal operation index",
+        "mode": "NULLABLE",
+        "name": "internal_operation_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "source",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REPEATED",
+        "name": "proposals",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "period",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_tezos/tables/proposals_operations",
+  "tableReference": {
+    "datasetId": "crypto_tezos",
+    "projectId": "bigquery-public-data",
+    "tableId": "proposals_operations"
+  },
+  "timePartitioning": {
+    "field": "timestamp",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

@@ -1,0 +1,169 @@
+{
+  "creationTime": "1662446553267",
+  "etag": "RNs/t9Pb6TykWQLq8UVbeA==",
+  "id": "bigquery-public-data:crypto_band.blocks",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1662446553267",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "54538862747",
+  "numCurrentPhysicalBytes": "4865789169",
+  "numLongTermBytes": "54538862747",
+  "numLongTermLogicalBytes": "54538862747",
+  "numLongTermPhysicalBytes": "4865789169",
+  "numPartitions": "344",
+  "numRows": "13599895",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "54538862747",
+  "numTotalPhysicalBytes": "4865789169",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_timestamp_truncated"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "block_height",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "block_timestamp",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "block_timestamp_truncated",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "proposer_address",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "last_commit_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "data_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "validators_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "next_validators_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "consensus_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "app_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "last_results_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "evidence_hash",
+        "type": "STRING"
+      },
+      {
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "block_id_flag",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "validator_address",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "timestamp",
+            "type": "TIMESTAMP"
+          },
+          {
+            "fields": [
+              {
+                "mode": "NULLABLE",
+                "name": "block_id_flag",
+                "type": "INTEGER"
+              },
+              {
+                "mode": "NULLABLE",
+                "name": "validator_address",
+                "type": "STRING"
+              },
+              {
+                "mode": "NULLABLE",
+                "name": "timestamp",
+                "type": "TIMESTAMP"
+              },
+              {
+                "mode": "NULLABLE",
+                "name": "signature",
+                "type": "STRING"
+              }
+            ],
+            "mode": "NULLABLE",
+            "name": "signatures",
+            "type": "RECORD"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "signatures",
+        "type": "RECORD"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_band/tables/blocks",
+  "tableReference": {
+    "datasetId": "crypto_band",
+    "projectId": "bigquery-public-data",
+    "tableId": "blocks"
+  },
+  "timePartitioning": {
+    "field": "block_timestamp_truncated",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

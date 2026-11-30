@@ -1,0 +1,182 @@
+{
+  "clustering": {
+    "fields": [
+      "account_id"
+    ]
+  },
+  "creationTime": "1793134229877",
+  "etag": "iBZQgnN3LcFN7rHGE2h7qw==",
+  "id": "crypto-stellar:crypto_stellar.accounts_v2",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795693281106",
+  "location": "US",
+  "numActiveLogicalBytes": "3633584048177",
+  "numActivePhysicalBytes": "214314972372",
+  "numBytes": "3633584048177",
+  "numCurrentPhysicalBytes": "214314972372",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numPartitions": "4054",
+  "numRows": "12928558736",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "3633584048177",
+  "numTotalPhysicalBytes": "214314972372",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "closed_at"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "mode": "NULLABLE",
+        "name": "account_id",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "balance",
+        "type": "FLOAT"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "buying_liabilities",
+        "type": "FLOAT"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "selling_liabilities",
+        "type": "FLOAT"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "sequence_number",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "num_subentries",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "inflation_destination",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "flags",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "home_domain",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "master_weight",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "threshold_low",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "threshold_medium",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "threshold_high",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "last_modified_ledger",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "ledger_entry_change",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "deleted",
+        "type": "BOOLEAN"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "batch_id",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "batch_run_date",
+        "type": "DATETIME"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "batch_insert_ts",
+        "type": "TIMESTAMP"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "sponsor",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "num_sponsored",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "num_sponsoring",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "sequence_ledger",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "sequence_time",
+        "type": "TIMESTAMP"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "closed_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "closed_at_ms",
+        "type": "TIMESTAMP"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "ledger_sequence",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar/tables/accounts_v2",
+  "tableReference": {
+    "datasetId": "crypto_stellar",
+    "projectId": "crypto-stellar",
+    "tableId": "accounts_v2"
+  },
+  "timePartitioning": {
+    "field": "closed_at",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

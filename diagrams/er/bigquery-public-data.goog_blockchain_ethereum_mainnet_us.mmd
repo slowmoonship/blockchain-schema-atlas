@@ -1,0 +1,32 @@
+flowchart LR
+  naafc85ad8999["accounts · VIEW"]
+  nea7fa24df25d["accounts_state · VIEW"]
+  nd78b7e03d6a4["accounts_state_by_address · VIEW"]
+  n66164f20cbdf["blocks · VIEW"]
+  nf8fd710e2718["decoded_events · VIEW"]
+  n75ec78c794b1["logs · VIEW"]
+  n2a7a790ce22c["receipts · VIEW"]
+  nfb6ae6c722b7["token_transfers · VIEW"]
+  nb6e820b3e579["traces · VIEW"]
+  n2816bb57ef3e["transactions · VIEW"]
+  n373a04af24a2["transactions_by_from_address · VIEW"]
+  nf5989bd69fb3["transactions_by_to_address · VIEW"]
+  n75ec78c794b1 -.->|"INFERRED · block_hash → block_hash"| n66164f20cbdf
+  nd78b7e03d6a4 -.->|"INFERRED · block_hash → block_hash"| n66164f20cbdf
+  nf5989bd69fb3 -.->|"INFERRED · transaction_hash → transaction_hash"| n2816bb57ef3e
+  n2816bb57ef3e -->|"DOCUMENTED · block_number → block_number"| n66164f20cbdf
+  n75ec78c794b1 -.->|"INFERRED · transaction_hash → transaction_hash"| n2816bb57ef3e
+  nfb6ae6c722b7 -.->|"INFERRED · block_hash → block_hash"| n66164f20cbdf
+  n2816bb57ef3e -.->|"INFERRED · block_hash → block_hash"| n66164f20cbdf
+  nf8fd710e2718 -.->|"INFERRED · block_hash → block_hash"| n66164f20cbdf
+  n373a04af24a2 -.->|"INFERRED · block_hash → block_hash"| n66164f20cbdf
+  nfb6ae6c722b7 -.->|"INFERRED · transaction_hash → transaction_hash"| n2816bb57ef3e
+  n2a7a790ce22c -->|"DOCUMENTED · block_number, transaction_hash → block_number, transaction_hash"| n2816bb57ef3e
+  nea7fa24df25d -.->|"INFERRED · block_hash → block_hash"| n66164f20cbdf
+  n2a7a790ce22c -.->|"INFERRED · transaction_hash → transaction_hash"| n2816bb57ef3e
+  nf8fd710e2718 -.->|"INFERRED · transaction_hash → transaction_hash"| n2816bb57ef3e
+  n373a04af24a2 -.->|"INFERRED · transaction_hash → transaction_hash"| n2816bb57ef3e
+  n2a7a790ce22c -.->|"INFERRED · block_hash → block_hash"| n66164f20cbdf
+  nb6e820b3e579 -.->|"INFERRED · block_hash → block_hash"| n66164f20cbdf
+  nb6e820b3e579 -.->|"INFERRED · transaction_hash → transaction_hash"| n2816bb57ef3e
+  nf5989bd69fb3 -.->|"INFERRED · block_hash → block_hash"| n66164f20cbdf

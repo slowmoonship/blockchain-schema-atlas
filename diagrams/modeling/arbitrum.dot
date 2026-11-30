@@ -1,0 +1,23 @@
+digraph model {
+  graph [rankdir=LR, bgcolor="#ffffff", pad=0.25, nodesep=0.33, ranksep=0.65, labelloc=t, labeljust=l, fontname="Noto Sans CJK SC", fontsize=16];
+  label="Arbitrum · 数据仓库模型\nP 协议   D 声明   I 推测   W 仓库   L 文档";
+  node [shape=box, style="rounded,filled", color="#335a76", fillcolor="#eef4f8", fontcolor="#17324a", fontname="Noto Sans CJK SC", fontsize=12, margin="0.18,0.10"];
+  edge [fontname="Noto Sans CJK SC", fontsize=10, arrowsize=0.66];
+  n86353e9c60d2 [label="blocks\n区块与共识"];
+  n200e0224a26e [label="transactions\n交易"];
+  nb1c22367b405 [label="receipts\n执行结果"];
+  na05264829bc6 [label="logs\n事件与日志"];
+  n7419510055d9 [label="difficulty\nRECORD NULLABLE", fillcolor="#fff4dc", color="#9a651c"];
+  n731a69f5ad7f [label="total_difficulty\nRECORD NULLABLE", fillcolor="#fff4dc", color="#9a651c"];
+  n2e52279d0983 [label="access_list\nRECORD REPEATED", fillcolor="#fff4dc", color="#9a651c"];
+  nd428c6c28e78 [label="gas_price\nRECORD NULLABLE", fillcolor="#fff4dc", color="#9a651c"];
+  n86353e9c60d2 -> n7419510055d9 [label="W · 同一对象中的字段结构", color="#6a4977", fontcolor="#6a4977", style=solid];
+  n86353e9c60d2 -> n731a69f5ad7f [label="W · 同一对象中的字段结构", color="#6a4977", fontcolor="#6a4977", style=solid];
+  n200e0224a26e -> n2e52279d0983 [label="W · 同一对象中的字段结构", color="#6a4977", fontcolor="#6a4977", style=solid];
+  n200e0224a26e -> nd428c6c28e78 [label="W · 同一对象中的字段结构", color="#6a4977", fontcolor="#6a4977", style=solid];
+  na05264829bc6 -> n200e0224a26e [label="I · 候选键 transaction_hash", color="#876320", fontcolor="#876320", style=dashed, constraint=false];
+  nb1c22367b405 -> n86353e9c60d2 [label="I · 候选键 block_hash", color="#876320", fontcolor="#876320", style=dashed, constraint=false];
+  nb1c22367b405 -> n200e0224a26e [label="I · 候选键 transaction_hash", color="#876320", fontcolor="#876320", style=dashed, constraint=false];
+  na05264829bc6 -> n86353e9c60d2 [label="I · 候选键 block_hash", color="#876320", fontcolor="#876320", style=dashed, constraint=false];
+  n200e0224a26e -> n86353e9c60d2 [label="I · 候选键 block_hash", color="#876320", fontcolor="#876320", style=dashed, constraint=false];
+}

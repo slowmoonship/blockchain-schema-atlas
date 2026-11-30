@@ -1,0 +1,130 @@
+{
+  "creationTime": "1581059113644",
+  "description": "Live Ethereum data in bigquery-public-data.crypto_ethereum dataset",
+  "etag": "vZGt68mraaM7BXbROhf9HA==",
+  "id": "bigquery-public-data:ethereum_blockchain.live_token_traces",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1581059113777",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "0",
+  "numCurrentPhysicalBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "0",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "0",
+  "numTotalPhysicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "mode": "NULLABLE",
+        "name": "transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "transaction_index",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "from_address",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "to_address",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "value",
+        "type": "NUMERIC"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "input",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "output",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "trace_type",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "call_type",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "reward_type",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "gas",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "gas_used",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "subtraces",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "trace_address",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "error",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "status",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "block_hash",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/ethereum_blockchain/tables/live_token_traces",
+  "tableReference": {
+    "datasetId": "ethereum_blockchain",
+    "projectId": "bigquery-public-data",
+    "tableId": "live_token_traces"
+  },
+  "type": "VIEW",
+  "view": {
+    "query": "SELECT * FROM `bigquery-public-data.crypto_ethereum.traces`",
+    "useLegacySql": false
+  }
+}

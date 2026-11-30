@@ -1,0 +1,15 @@
+flowchart LR
+  na7fdc94ad014["blocks · TABLE"]
+  n209c99ca65f6["changes · TABLE"]
+  nb8099d7e8eaa["events · TABLE"]
+  nf14656ec273e["modules · TABLE"]
+  n8254d11af678["resources · TABLE"]
+  nf418f984031e["signatures · TABLE"]
+  n5e2027d7e219["table_items · TABLE"]
+  nc30f5c2c8c44["transactions · TABLE"]
+  nf418f984031e -.->|"INFERRED · tx_hash → tx_hash"| nc30f5c2c8c44
+  n5e2027d7e219 -.->|"INFERRED · tx_hash → tx_hash"| nc30f5c2c8c44
+  n209c99ca65f6 -.->|"INFERRED · tx_hash → tx_hash"| nc30f5c2c8c44
+  nb8099d7e8eaa -.->|"INFERRED · tx_hash → tx_hash"| nc30f5c2c8c44
+  nf14656ec273e -.->|"INFERRED · tx_hash → tx_hash"| nc30f5c2c8c44
+  n8254d11af678 -.->|"INFERRED · tx_hash → tx_hash"| nc30f5c2c8c44

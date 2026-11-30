@@ -1,0 +1,67 @@
+{
+  "clustering": {
+    "fields": [
+      "labelhash"
+    ]
+  },
+  "creationTime": "1778495393407",
+  "etag": "+gYw//JDP76k02nDaZqkkA==",
+  "id": "web3-publicgoods:ens.historical_vickrey_registrations",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1778495393408",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "67746005",
+  "numCurrentPhysicalBytes": "23877120",
+  "numLongTermBytes": "67746005",
+  "numLongTermLogicalBytes": "67746005",
+  "numLongTermPhysicalBytes": "23877120",
+  "numRows": "274717",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "67746005",
+  "numTotalPhysicalBytes": "23877120",
+  "schema": {
+    "fields": [
+      {
+        "name": "labelhash",
+        "type": "STRING"
+      },
+      {
+        "name": "label",
+        "type": "STRING"
+      },
+      {
+        "name": "owner",
+        "type": "STRING"
+      },
+      {
+        "name": "registration_date",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "value_wei",
+        "type": "BIGNUMERIC"
+      },
+      {
+        "name": "finalized_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "finalize_tx",
+        "type": "STRING"
+      },
+      {
+        "name": "log_index",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/web3-publicgoods/datasets/ens/tables/historical_vickrey_registrations",
+  "tableReference": {
+    "datasetId": "ens",
+    "projectId": "web3-publicgoods",
+    "tableId": "historical_vickrey_registrations"
+  },
+  "type": "TABLE"
+}

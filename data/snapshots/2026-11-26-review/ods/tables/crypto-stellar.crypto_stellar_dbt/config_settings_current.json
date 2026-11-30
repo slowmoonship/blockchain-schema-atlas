@@ -1,0 +1,388 @@
+{
+  "creationTime": "1726610493439",
+  "description": "This table maps a given config_setting_id with its current network setting value.",
+  "etag": "6FriTe/vubjIC/ewCWq7qA==",
+  "id": "crypto-stellar:crypto_stellar_dbt.config_settings_current",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795691065751",
+  "location": "US",
+  "numActiveLogicalBytes": "11606",
+  "numActivePhysicalBytes": "521736",
+  "numBytes": "11606",
+  "numCurrentPhysicalBytes": "27101",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "19",
+  "numTimeTravelPhysicalBytes": "494635",
+  "numTotalLogicalBytes": "11606",
+  "numTotalPhysicalBytes": "521736",
+  "schema": {
+    "fields": [
+      {
+        "description": "Config setting id types",
+        "name": "config_setting_id",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Max size of contract",
+        "name": "contract_max_size_bytes",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Max instructions per ledger",
+        "name": "ledger_max_instructions",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Max instructions per transaction",
+        "name": "tx_max_instructions",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Fee for instructions increment",
+        "name": "fee_rate_per_instructions_increment",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Transaction memory limit",
+        "name": "tx_memory_limit",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Max read ledger entries per ledger",
+        "name": "ledger_max_read_ledger_entries",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Max read bytes per ledger",
+        "name": "ledger_max_read_bytes",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Max write ledger entries per ledger",
+        "name": "ledger_max_write_ledger_entries",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Max write bytes per ledger",
+        "name": "ledger_max_write_bytes",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Max read ledger entries per transaction",
+        "name": "tx_max_read_ledger_entries",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Max read bytes per transaction",
+        "name": "tx_max_read_bytes",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Max write ledger entries per transaction",
+        "name": "tx_max_write_ledger_entries",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Max write bytes per transaction",
+        "name": "tx_max_write_bytes",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Fee for read ledger entry",
+        "name": "fee_read_ledger_entry",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Fee for write ledger entry",
+        "name": "fee_write_ledger_entry",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Fee per 1kb read",
+        "name": "fee_read_1kb",
+        "type": "INTEGER"
+      },
+      {
+        "description": "bucket list target size",
+        "name": "bucket_list_target_size_bytes",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Write fee for bucket list per 1kb",
+        "name": "write_fee_1kb_bucket_list_low",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Write fee for bucket list per 1kb",
+        "name": "write_fee_1kb_bucket_list_high",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Write growth fee for bucket list",
+        "name": "bucket_list_write_fee_growth_factor",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Fee for historical storage per 1kb",
+        "name": "fee_historical_1kb",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Max transaction contract event size",
+        "name": "tx_max_contract_events_size_bytes",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Fee for contract event size per 1kb",
+        "name": "fee_contract_events_1kb",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Max ledger transaction size",
+        "name": "ledger_max_txs_size_bytes",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Max transaction size",
+        "name": "tx_max_size_bytes",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Fee for transaction size per 1kb",
+        "name": "fee_tx_size_1kb",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Constant and linear model parameters for cost parameters for cpu",
+        "fields": [
+          {
+            "name": "ExtV",
+            "type": "STRING"
+          },
+          {
+            "name": "ConstTerm",
+            "type": "STRING"
+          },
+          {
+            "name": "LinearTerm",
+            "type": "STRING"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "contract_cost_params_cpu_insns",
+        "type": "RECORD"
+      },
+      {
+        "description": "Constant and linear model parameters for cost parameters for memory",
+        "fields": [
+          {
+            "name": "ExtV",
+            "type": "STRING"
+          },
+          {
+            "name": "ConstTerm",
+            "type": "STRING"
+          },
+          {
+            "name": "LinearTerm",
+            "type": "STRING"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "contract_cost_params_mem_bytes",
+        "type": "RECORD"
+      },
+      {
+        "description": "Max size of contract data keys",
+        "name": "contract_data_key_size_bytes",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Max size of contract data entries",
+        "name": "contract_data_entry_size_bytes",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Max ttl that can be set for an entry (sequence created at + this)",
+        "name": "max_entry_ttl",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The minimum number of entries for which a temporary entry can live on the ledger.",
+        "name": "min_temporary_ttl",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The minimum number of entries for which a persisted entry can live on the ledger.",
+        "name": "min_persistent_ttl",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Automatic bump ledgers amount",
+        "name": "auto_bump_ledgers",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Persistent entry rent rate denominator",
+        "name": "persistent_rent_rate_denominator",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Temporary entry rent rate denominator",
+        "name": "temp_rent_rate_denominator",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Maximum number of entries that emit archival meta in a single ledger",
+        "name": "max_entries_to_archive",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Bucket list size window sample size",
+        "name": "bucket_list_size_window_sample_size",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Eviction scan size",
+        "name": "eviction_scan_size",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Starting eviction scan level",
+        "name": "starting_eviction_scan_level",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Max transactions in a ledger",
+        "name": "ledger_max_tx_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Bucket list size window",
+        "mode": "REPEATED",
+        "name": "bucket_list_size_window",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The ledger sequence number when the ledger entry was last modified. Deletions do not count as a modification and will report the prior modification sequence number\n\n- Natural Key\n- Cluster Field\n- Required Field\n\n#### Notes:\n\nAs an example, if an account updates a signer's weight at sequence 1234 and then decides to delete the signer at 2345, the deleted record will still have a modified sequence of 1234. The `last_modified_ledger` **is not** a proxy for entry deletion time and should not be used in such a manner. Deletion times can be approximated with `batch_run_date`.",
+        "name": "last_modified_ledger",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Code that describes the ledger entry change type that was applied to the ledger entry.\n\n- Required Field\n\n#### Notes:\n\nNot every ledger entry can be updated, some are only created or deleted. Pay attention to types that are not valid for certain ledger entries.\n\n| Value | Description          | **Not** Valid For  |\n| ----- | -------------------- | ------------------ |\n| 0     | Ledger Entry Created |                    |\n| 1     | Ledger Entry Updated | claimable balances |\n| 2     | Ledger Entry Deleted |                    |",
+        "name": "ledger_entry_change",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The sequence number of this ledger. It represents the order of the ledger within the Stellar blockchain. Each ledger has a unique sequence number that increments with every new ledger, ensuring that ledgers are processed in the correct order.\n\n- Cluster Field\n- Required Field",
+        "name": "ledger_sequence",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Timestamp in UTC when this ledger closed and committed to the network. Ledgers are expected to close ~every 5 seconds",
+        "name": "closed_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Indicates whether the ledger entry (account, claimable balance, trust line, offer, liquidity pool) has been deleted or not. Once an entry is deleted, it cannot be recovered.\n\nAll state tables maintain history for deleted ledger entries.\n\n- Required Field",
+        "name": "deleted",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "String representation of the run id for a given DAG in Airflow. Takes the form of \"scheduled__<batch_end_date>-<dag_alias>\". Batch ids are unique to the batch and help with monitoring and rerun capabilities",
+        "name": "batch_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The start date for the batch interval. When taken with the date in the batch_id, the date represents the interval of ledgers processed. The batch run date can be seen as a proxy of closed_at for a ledger.",
+        "name": "batch_run_date",
+        "type": "DATETIME"
+      },
+      {
+        "description": "The timestamp when the airflow job starts. The airflow job writes data to the\nbigquery tables. This can be used to know if data was added as backfill. Example; When close_date is old, however airflow_start_ts is recent.",
+        "name": "airflow_start_ts",
+        "type": "STRING"
+      },
+      {
+        "description": "Maximum number of dependent transaction clusters per ledger (P23 parallel compute setting)",
+        "name": "ledger_max_dependent_tx_clusters",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Maximum number of footprint entries per transaction (P23 ledger cost extension)",
+        "name": "tx_max_footprint_entries",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Target ledger close time in milliseconds (P23 SCP timing setting)",
+        "name": "ledger_target_close_time_milliseconds",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Initial SCP nomination timeout in milliseconds (P23 SCP timing setting)",
+        "name": "nomination_timeout_initial_milliseconds",
+        "type": "INTEGER"
+      },
+      {
+        "description": "SCP nomination timeout increment in milliseconds (P23 SCP timing setting)",
+        "name": "nomination_timeout_increment_milliseconds",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Initial SCP ballot timeout in milliseconds (P23 SCP timing setting)",
+        "name": "ballot_timeout_initial_milliseconds",
+        "type": "INTEGER"
+      },
+      {
+        "description": "SCP ballot timeout increment in milliseconds (P23 SCP timing setting)",
+        "name": "ballot_timeout_increment_milliseconds",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Array of base64-encoded ledger keys frozen by validator governance (P26 CAP-77)",
+        "mode": "REPEATED",
+        "name": "frozen_ledger_keys",
+        "type": "STRING"
+      },
+      {
+        "description": "Array of base64-encoded ledger keys to freeze in this delta update (P26 CAP-77)",
+        "mode": "REPEATED",
+        "name": "frozen_ledger_keys_to_freeze",
+        "type": "STRING"
+      },
+      {
+        "description": "Array of base64-encoded ledger keys to unfreeze in this delta update (P26 CAP-77)",
+        "mode": "REPEATED",
+        "name": "frozen_ledger_keys_to_unfreeze",
+        "type": "STRING"
+      },
+      {
+        "description": "Array of hex-encoded transaction hashes that bypass frozen key restrictions (P26 CAP-77)",
+        "mode": "REPEATED",
+        "name": "freeze_bypass_txs",
+        "type": "STRING"
+      },
+      {
+        "description": "Array of hex-encoded transaction hashes to add to the freeze bypass list (P26 CAP-77)",
+        "mode": "REPEATED",
+        "name": "freeze_bypass_txs_to_add",
+        "type": "STRING"
+      },
+      {
+        "description": "Array of hex-encoded transaction hashes to remove from the freeze bypass list (P26 CAP-77)",
+        "mode": "REPEATED",
+        "name": "freeze_bypass_txs_to_remove",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar_dbt/tables/config_settings_current",
+  "tableReference": {
+    "datasetId": "crypto_stellar_dbt",
+    "projectId": "crypto-stellar",
+    "tableId": "config_settings_current"
+  },
+  "type": "TABLE"
+}

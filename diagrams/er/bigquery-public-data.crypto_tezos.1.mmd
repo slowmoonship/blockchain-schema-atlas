@@ -1,0 +1,28 @@
+flowchart LR
+  n1f041c9f2c1a["activate_account_operations · TABLE"]
+  n34c6d8ab49a6["balance_updates · TABLE"]
+  n748284a9ac96["ballot_operations · TABLE"]
+  nb279b2902fcc["blocks · TABLE"]
+  n40039925463d["delegation_operations · TABLE"]
+  nf077121b4301["double_baking_evidence_operations · TABLE"]
+  nea79e55651bf["double_endorsement_evidence_operations · TABLE"]
+  naa8591942ef2["double_preendorsement_evidence_operations · TABLE"]
+  ne17a7c668ddd["endorsement_operations · TABLE"]
+  n053ee02b081f["endorsement_with_slot_operations · TABLE"]
+  n472cd8bc4b87["migrations · TABLE"]
+  n068b520fabb3["origination_operations · TABLE"]
+  naccd590e052a["preendorsement_operations · TABLE"]
+  n81ec4a319ca9["proposals_operations · TABLE"]
+  n748284a9ac96 -.->|"INFERRED · block_hash → block_hash"| nb279b2902fcc
+  nea79e55651bf -.->|"INFERRED · block_hash → block_hash"| nb279b2902fcc
+  n81ec4a319ca9 -.->|"INFERRED · block_hash → block_hash"| nb279b2902fcc
+  nf077121b4301 -.->|"INFERRED · block_hash → block_hash"| nb279b2902fcc
+  n34c6d8ab49a6 -.->|"INFERRED · block_hash → block_hash"| nb279b2902fcc
+  n472cd8bc4b87 -.->|"INFERRED · block_hash → block_hash"| nb279b2902fcc
+  naccd590e052a -.->|"INFERRED · block_hash → block_hash"| nb279b2902fcc
+  n068b520fabb3 -.->|"INFERRED · block_hash → block_hash"| nb279b2902fcc
+  naa8591942ef2 -.->|"INFERRED · block_hash → block_hash"| nb279b2902fcc
+  ne17a7c668ddd -.->|"INFERRED · block_hash → block_hash"| nb279b2902fcc
+  n053ee02b081f -.->|"INFERRED · block_hash → block_hash"| nb279b2902fcc
+  n40039925463d -.->|"INFERRED · block_hash → block_hash"| nb279b2902fcc
+  n1f041c9f2c1a -.->|"INFERRED · block_hash → block_hash"| nb279b2902fcc

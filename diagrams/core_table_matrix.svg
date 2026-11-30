@@ -1,0 +1,1467 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="598" height="1034" viewBox="0 0 598 1034">
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="15" y="26" font-size="19" font-weight="600">Core table coverage by blockchain</text>
+<g font-family="sans-serif" font-size="11" fill="#172432">
+<text transform="translate(167.1,168) rotate(-60)">Blocks</text>
+<text transform="translate(189.1,168) rotate(-60)">Transactions</text>
+<text transform="translate(211.1,168) rotate(-60)">Inputs</text>
+<text transform="translate(233.1,168) rotate(-60)">Outputs</text>
+<text transform="translate(255.1,168) rotate(-60)">Receipts</text>
+<text transform="translate(277.1,168) rotate(-60)">Logs</text>
+<text transform="translate(299.1,168) rotate(-60)">Events</text>
+<text transform="translate(321.1,168) rotate(-60)">Traces</text>
+<text transform="translate(343.1,168) rotate(-60)">Instructions</text>
+<text transform="translate(365.1,168) rotate(-60)">Accounts</text>
+<text transform="translate(387.1,168) rotate(-60)">Balances</text>
+<text transform="translate(409.1,168) rotate(-60)">Tokens</text>
+<text transform="translate(431.1,168) rotate(-60)">Transfers</text>
+<text transform="translate(453.1,168) rotate(-60)">Contracts</text>
+<text transform="translate(475.1,168) rotate(-60)">Objects</text>
+<text transform="translate(497.1,168) rotate(-60)">Validators</text>
+<text transform="translate(519.1,168) rotate(-60)">Rewards</text>
+<text transform="translate(541.1,168) rotate(-60)">Staking</text>
+<text transform="translate(563.1,168) rotate(-60)">State changes</text>
+<text x="148" y="190.3" text-anchor="end">0G</text>
+<rect x="155" y="176" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="166.0" y="190.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="177" y="176" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="188.0" y="190.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="199" y="176" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="210.0" y="190.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="221" y="176" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="232.0" y="190.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="243" y="176" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="254.0" y="190.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="265" y="176" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="276.0" y="190.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="287" y="176" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="298.0" y="190.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="309" y="176" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="320.0" y="190.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="331" y="176" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="342.0" y="190.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="353" y="176" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="364.0" y="190.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="375" y="176" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="386.0" y="190.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="397" y="176" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="408.0" y="190.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="419" y="176" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="430.0" y="190.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="441" y="176" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="452.0" y="190.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="463" y="176" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="474.0" y="190.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="485" y="176" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="496.0" y="190.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="507" y="176" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="518.0" y="190.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="529" y="176" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="540.0" y="190.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="551" y="176" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="562.0" y="190.74" text-anchor="middle" fill="#172432">?</text>
+<text x="148" y="212.3" text-anchor="end">Aleo</text>
+<rect x="155" y="198" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="166.0" y="212.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="177" y="198" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="188.0" y="212.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="199" y="198" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="210.0" y="212.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="221" y="198" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="232.0" y="212.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="243" y="198" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="254.0" y="212.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="265" y="198" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="276.0" y="212.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="287" y="198" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="298.0" y="212.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="309" y="198" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="320.0" y="212.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="331" y="198" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="342.0" y="212.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="353" y="198" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="364.0" y="212.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="375" y="198" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="386.0" y="212.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="397" y="198" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="408.0" y="212.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="419" y="198" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="430.0" y="212.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="441" y="198" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="452.0" y="212.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="463" y="198" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="474.0" y="212.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="485" y="198" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="496.0" y="212.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="507" y="198" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="518.0" y="212.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="529" y="198" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="540.0" y="212.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="551" y="198" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="562.0" y="212.74" text-anchor="middle" fill="#172432">?</text>
+<text x="148" y="234.3" text-anchor="end">Algorand</text>
+<rect x="155" y="220" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="166.0" y="234.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="177" y="220" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="188.0" y="234.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="199" y="220" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="210.0" y="234.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="221" y="220" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="232.0" y="234.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="243" y="220" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="254.0" y="234.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="265" y="220" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="276.0" y="234.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="287" y="220" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="298.0" y="234.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="309" y="220" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="320.0" y="234.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="331" y="220" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="342.0" y="234.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="353" y="220" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="364.0" y="234.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="375" y="220" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="386.0" y="234.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="397" y="220" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="408.0" y="234.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="419" y="220" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="430.0" y="234.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="441" y="220" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="452.0" y="234.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="463" y="220" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="474.0" y="234.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="485" y="220" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="496.0" y="234.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="507" y="220" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="518.0" y="234.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="529" y="220" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="540.0" y="234.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="551" y="220" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="562.0" y="234.74" text-anchor="middle" fill="#172432">·</text>
+<text x="148" y="256.3" text-anchor="end">Aptos</text>
+<rect x="155" y="242" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="166.0" y="256.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="177" y="242" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="188.0" y="256.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="199" y="242" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="210.0" y="256.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="221" y="242" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="232.0" y="256.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="243" y="242" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="254.0" y="256.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="265" y="242" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="276.0" y="256.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="287" y="242" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="298.0" y="256.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="309" y="242" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="320.0" y="256.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="331" y="242" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="342.0" y="256.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="353" y="242" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="364.0" y="256.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="375" y="242" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="386.0" y="256.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="397" y="242" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="408.0" y="256.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="419" y="242" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="430.0" y="256.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="441" y="242" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="452.0" y="256.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="463" y="242" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="474.0" y="256.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="485" y="242" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="496.0" y="256.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="507" y="242" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="518.0" y="256.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="529" y="242" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="540.0" y="256.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="551" y="242" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="562.0" y="256.74" text-anchor="middle" fill="#fff">N</text>
+<text x="148" y="278.3" text-anchor="end">Arbitrum</text>
+<rect x="155" y="264" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="166.0" y="278.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="177" y="264" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="188.0" y="278.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="199" y="264" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="210.0" y="278.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="221" y="264" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="232.0" y="278.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="243" y="264" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="254.0" y="278.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="265" y="264" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="276.0" y="278.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="287" y="264" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="298.0" y="278.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="309" y="264" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="320.0" y="278.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="331" y="264" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="342.0" y="278.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="353" y="264" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="364.0" y="278.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="375" y="264" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="386.0" y="278.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="397" y="264" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="408.0" y="278.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="419" y="264" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="430.0" y="278.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="441" y="264" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="452.0" y="278.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="463" y="264" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="474.0" y="278.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="485" y="264" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="496.0" y="278.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="507" y="264" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="518.0" y="278.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="529" y="264" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="540.0" y="278.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="551" y="264" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="562.0" y="278.74" text-anchor="middle" fill="#172432">?</text>
+<text x="148" y="300.3" text-anchor="end">Avalanche</text>
+<rect x="155" y="286" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="166.0" y="300.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="177" y="286" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="188.0" y="300.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="199" y="286" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="210.0" y="300.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="221" y="286" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="232.0" y="300.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="243" y="286" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="254.0" y="300.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="265" y="286" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="276.0" y="300.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="287" y="286" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="298.0" y="300.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="309" y="286" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="320.0" y="300.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="331" y="286" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="342.0" y="300.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="353" y="286" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="364.0" y="300.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="375" y="286" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="386.0" y="300.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="397" y="286" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="408.0" y="300.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="419" y="286" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="430.0" y="300.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="441" y="286" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="452.0" y="300.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="463" y="286" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="474.0" y="300.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="485" y="286" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="496.0" y="300.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="507" y="286" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="518.0" y="300.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="529" y="286" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="540.0" y="300.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="551" y="286" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="562.0" y="300.74" text-anchor="middle" fill="#172432">?</text>
+<text x="148" y="322.3" text-anchor="end">Band Protocol</text>
+<rect x="155" y="308" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="166.0" y="322.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="177" y="308" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="188.0" y="322.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="199" y="308" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="210.0" y="322.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="221" y="308" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="232.0" y="322.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="243" y="308" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="254.0" y="322.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="265" y="308" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="276.0" y="322.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="287" y="308" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="298.0" y="322.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="309" y="308" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="320.0" y="322.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="331" y="308" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="342.0" y="322.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="353" y="308" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="364.0" y="322.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="375" y="308" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="386.0" y="322.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="397" y="308" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="408.0" y="322.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="419" y="308" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="430.0" y="322.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="441" y="308" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="452.0" y="322.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="463" y="308" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="474.0" y="322.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="485" y="308" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="496.0" y="322.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="507" y="308" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="518.0" y="322.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="529" y="308" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="540.0" y="322.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="551" y="308" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="562.0" y="322.74" text-anchor="middle" fill="#172432">·</text>
+<text x="148" y="344.3" text-anchor="end">Base</text>
+<rect x="155" y="330" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="166.0" y="344.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="177" y="330" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="188.0" y="344.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="199" y="330" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="210.0" y="344.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="221" y="330" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="232.0" y="344.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="243" y="330" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="254.0" y="344.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="265" y="330" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="276.0" y="344.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="287" y="330" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="298.0" y="344.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="309" y="330" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="320.0" y="344.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="331" y="330" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="342.0" y="344.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="353" y="330" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="364.0" y="344.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="375" y="330" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="386.0" y="344.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="397" y="330" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="408.0" y="344.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="419" y="330" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="430.0" y="344.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="441" y="330" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="452.0" y="344.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="463" y="330" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="474.0" y="344.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="485" y="330" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="496.0" y="344.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="507" y="330" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="518.0" y="344.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="529" y="330" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="540.0" y="344.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="551" y="330" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="562.0" y="344.74" text-anchor="middle" fill="#172432">?</text>
+<text x="148" y="366.3" text-anchor="end">Bitcoin</text>
+<rect x="155" y="352" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="166.0" y="366.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="177" y="352" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="188.0" y="366.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="199" y="352" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="210.0" y="366.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="221" y="352" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="232.0" y="366.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="243" y="352" width="21" height="21" fill="#f5f5f5"><title>NOT_APPLICABLE</title></rect>
+<text x="254.0" y="366.74" text-anchor="middle" fill="#172432">–</text>
+<rect x="265" y="352" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="276.0" y="366.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="287" y="352" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="298.0" y="366.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="309" y="352" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="320.0" y="366.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="331" y="352" width="21" height="21" fill="#f5f5f5"><title>NOT_APPLICABLE</title></rect>
+<text x="342.0" y="366.74" text-anchor="middle" fill="#172432">–</text>
+<rect x="353" y="352" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="364.0" y="366.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="375" y="352" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="386.0" y="366.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="397" y="352" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="408.0" y="366.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="419" y="352" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="430.0" y="366.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="441" y="352" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="452.0" y="366.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="463" y="352" width="21" height="21" fill="#f5f5f5"><title>NOT_APPLICABLE</title></rect>
+<text x="474.0" y="366.74" text-anchor="middle" fill="#172432">–</text>
+<rect x="485" y="352" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="496.0" y="366.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="507" y="352" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="518.0" y="366.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="529" y="352" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="540.0" y="366.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="551" y="352" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="562.0" y="366.74" text-anchor="middle" fill="#172432">·</text>
+<text x="148" y="388.3" text-anchor="end">Bitcoin Cash</text>
+<rect x="155" y="374" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="166.0" y="388.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="177" y="374" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="188.0" y="388.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="199" y="374" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="210.0" y="388.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="221" y="374" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="232.0" y="388.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="243" y="374" width="21" height="21" fill="#f5f5f5"><title>NOT_APPLICABLE</title></rect>
+<text x="254.0" y="388.74" text-anchor="middle" fill="#172432">–</text>
+<rect x="265" y="374" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="276.0" y="388.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="287" y="374" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="298.0" y="388.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="309" y="374" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="320.0" y="388.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="331" y="374" width="21" height="21" fill="#f5f5f5"><title>NOT_APPLICABLE</title></rect>
+<text x="342.0" y="388.74" text-anchor="middle" fill="#172432">–</text>
+<rect x="353" y="374" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="364.0" y="388.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="375" y="374" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="386.0" y="388.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="397" y="374" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="408.0" y="388.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="419" y="374" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="430.0" y="388.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="441" y="374" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="452.0" y="388.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="463" y="374" width="21" height="21" fill="#f5f5f5"><title>NOT_APPLICABLE</title></rect>
+<text x="474.0" y="388.74" text-anchor="middle" fill="#172432">–</text>
+<rect x="485" y="374" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="496.0" y="388.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="507" y="374" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="518.0" y="388.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="529" y="374" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="540.0" y="388.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="551" y="374" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="562.0" y="388.74" text-anchor="middle" fill="#172432">·</text>
+<text x="148" y="410.3" text-anchor="end">Celo</text>
+<rect x="155" y="396" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="166.0" y="410.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="177" y="396" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="188.0" y="410.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="199" y="396" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="210.0" y="410.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="221" y="396" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="232.0" y="410.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="243" y="396" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="254.0" y="410.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="265" y="396" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="276.0" y="410.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="287" y="396" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="298.0" y="410.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="309" y="396" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="320.0" y="410.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="331" y="396" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="342.0" y="410.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="353" y="396" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="364.0" y="410.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="375" y="396" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="386.0" y="410.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="397" y="396" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="408.0" y="410.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="419" y="396" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="430.0" y="410.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="441" y="396" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="452.0" y="410.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="463" y="396" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="474.0" y="410.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="485" y="396" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="496.0" y="410.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="507" y="396" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="518.0" y="410.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="529" y="396" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="540.0" y="410.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="551" y="396" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="562.0" y="410.74" text-anchor="middle" fill="#172432">?</text>
+<text x="148" y="432.3" text-anchor="end">Cronos</text>
+<rect x="155" y="418" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="166.0" y="432.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="177" y="418" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="188.0" y="432.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="199" y="418" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="210.0" y="432.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="221" y="418" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="232.0" y="432.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="243" y="418" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="254.0" y="432.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="265" y="418" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="276.0" y="432.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="287" y="418" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="298.0" y="432.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="309" y="418" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="320.0" y="432.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="331" y="418" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="342.0" y="432.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="353" y="418" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="364.0" y="432.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="375" y="418" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="386.0" y="432.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="397" y="418" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="408.0" y="432.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="419" y="418" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="430.0" y="432.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="441" y="418" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="452.0" y="432.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="463" y="418" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="474.0" y="432.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="485" y="418" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="496.0" y="432.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="507" y="418" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="518.0" y="432.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="529" y="418" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="540.0" y="432.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="551" y="418" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="562.0" y="432.74" text-anchor="middle" fill="#172432">?</text>
+<text x="148" y="454.3" text-anchor="end">Dash</text>
+<rect x="155" y="440" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="166.0" y="454.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="177" y="440" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="188.0" y="454.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="199" y="440" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="210.0" y="454.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="221" y="440" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="232.0" y="454.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="243" y="440" width="21" height="21" fill="#f5f5f5"><title>NOT_APPLICABLE</title></rect>
+<text x="254.0" y="454.74" text-anchor="middle" fill="#172432">–</text>
+<rect x="265" y="440" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="276.0" y="454.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="287" y="440" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="298.0" y="454.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="309" y="440" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="320.0" y="454.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="331" y="440" width="21" height="21" fill="#f5f5f5"><title>NOT_APPLICABLE</title></rect>
+<text x="342.0" y="454.74" text-anchor="middle" fill="#172432">–</text>
+<rect x="353" y="440" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="364.0" y="454.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="375" y="440" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="386.0" y="454.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="397" y="440" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="408.0" y="454.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="419" y="440" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="430.0" y="454.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="441" y="440" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="452.0" y="454.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="463" y="440" width="21" height="21" fill="#f5f5f5"><title>NOT_APPLICABLE</title></rect>
+<text x="474.0" y="454.74" text-anchor="middle" fill="#172432">–</text>
+<rect x="485" y="440" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="496.0" y="454.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="507" y="440" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="518.0" y="454.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="529" y="440" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="540.0" y="454.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="551" y="440" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="562.0" y="454.74" text-anchor="middle" fill="#172432">·</text>
+<text x="148" y="476.3" text-anchor="end">Dogecoin</text>
+<rect x="155" y="462" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="166.0" y="476.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="177" y="462" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="188.0" y="476.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="199" y="462" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="210.0" y="476.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="221" y="462" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="232.0" y="476.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="243" y="462" width="21" height="21" fill="#f5f5f5"><title>NOT_APPLICABLE</title></rect>
+<text x="254.0" y="476.74" text-anchor="middle" fill="#172432">–</text>
+<rect x="265" y="462" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="276.0" y="476.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="287" y="462" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="298.0" y="476.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="309" y="462" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="320.0" y="476.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="331" y="462" width="21" height="21" fill="#f5f5f5"><title>NOT_APPLICABLE</title></rect>
+<text x="342.0" y="476.74" text-anchor="middle" fill="#172432">–</text>
+<rect x="353" y="462" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="364.0" y="476.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="375" y="462" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="386.0" y="476.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="397" y="462" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="408.0" y="476.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="419" y="462" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="430.0" y="476.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="441" y="462" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="452.0" y="476.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="463" y="462" width="21" height="21" fill="#f5f5f5"><title>NOT_APPLICABLE</title></rect>
+<text x="474.0" y="476.74" text-anchor="middle" fill="#172432">–</text>
+<rect x="485" y="462" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="496.0" y="476.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="507" y="462" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="518.0" y="476.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="529" y="462" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="540.0" y="476.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="551" y="462" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="562.0" y="476.74" text-anchor="middle" fill="#172432">·</text>
+<text x="148" y="498.3" text-anchor="end">Ethereum</text>
+<rect x="155" y="484" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="166.0" y="498.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="177" y="484" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="188.0" y="498.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="199" y="484" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="210.0" y="498.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="221" y="484" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="232.0" y="498.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="243" y="484" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="254.0" y="498.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="265" y="484" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="276.0" y="498.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="287" y="484" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="298.0" y="498.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="309" y="484" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="320.0" y="498.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="331" y="484" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="342.0" y="498.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="353" y="484" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="364.0" y="498.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="375" y="484" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="386.0" y="498.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="397" y="484" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="408.0" y="498.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="419" y="484" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="430.0" y="498.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="441" y="484" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="452.0" y="498.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="463" y="484" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="474.0" y="498.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="485" y="484" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="496.0" y="498.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="507" y="484" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="518.0" y="498.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="529" y="484" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="540.0" y="498.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="551" y="484" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="562.0" y="498.74" text-anchor="middle" fill="#172432">?</text>
+<text x="148" y="520.3" text-anchor="end">Ethereum Classic</text>
+<rect x="155" y="506" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="166.0" y="520.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="177" y="506" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="188.0" y="520.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="199" y="506" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="210.0" y="520.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="221" y="506" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="232.0" y="520.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="243" y="506" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="254.0" y="520.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="265" y="506" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="276.0" y="520.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="287" y="506" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="298.0" y="520.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="309" y="506" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="320.0" y="520.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="331" y="506" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="342.0" y="520.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="353" y="506" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="364.0" y="520.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="375" y="506" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="386.0" y="520.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="397" y="506" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="408.0" y="520.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="419" y="506" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="430.0" y="520.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="441" y="506" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="452.0" y="520.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="463" y="506" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="474.0" y="520.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="485" y="506" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="496.0" y="520.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="507" y="506" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="518.0" y="520.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="529" y="506" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="540.0" y="520.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="551" y="506" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="562.0" y="520.74" text-anchor="middle" fill="#172432">·</text>
+<text x="148" y="542.3" text-anchor="end">Fantom</text>
+<rect x="155" y="528" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="166.0" y="542.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="177" y="528" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="188.0" y="542.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="199" y="528" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="210.0" y="542.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="221" y="528" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="232.0" y="542.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="243" y="528" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="254.0" y="542.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="265" y="528" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="276.0" y="542.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="287" y="528" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="298.0" y="542.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="309" y="528" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="320.0" y="542.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="331" y="528" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="342.0" y="542.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="353" y="528" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="364.0" y="542.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="375" y="528" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="386.0" y="542.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="397" y="528" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="408.0" y="542.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="419" y="528" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="430.0" y="542.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="441" y="528" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="452.0" y="542.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="463" y="528" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="474.0" y="542.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="485" y="528" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="496.0" y="542.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="507" y="528" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="518.0" y="542.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="529" y="528" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="540.0" y="542.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="551" y="528" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="562.0" y="542.74" text-anchor="middle" fill="#172432">?</text>
+<text x="148" y="564.3" text-anchor="end">Hedera</text>
+<rect x="155" y="550" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="166.0" y="564.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="177" y="550" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="188.0" y="564.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="199" y="550" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="210.0" y="564.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="221" y="550" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="232.0" y="564.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="243" y="550" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="254.0" y="564.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="265" y="550" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="276.0" y="564.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="287" y="550" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="298.0" y="564.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="309" y="550" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="320.0" y="564.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="331" y="550" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="342.0" y="564.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="353" y="550" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="364.0" y="564.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="375" y="550" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="386.0" y="564.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="397" y="550" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="408.0" y="564.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="419" y="550" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="430.0" y="564.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="441" y="550" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="452.0" y="564.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="463" y="550" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="474.0" y="564.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="485" y="550" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="496.0" y="564.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="507" y="550" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="518.0" y="564.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="529" y="550" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="540.0" y="564.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="551" y="550" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="562.0" y="564.74" text-anchor="middle" fill="#172432">·</text>
+<text x="148" y="586.3" text-anchor="end">IoTeX</text>
+<rect x="155" y="572" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="166.0" y="586.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="177" y="572" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="188.0" y="586.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="199" y="572" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="210.0" y="586.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="221" y="572" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="232.0" y="586.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="243" y="572" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="254.0" y="586.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="265" y="572" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="276.0" y="586.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="287" y="572" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="298.0" y="586.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="309" y="572" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="320.0" y="586.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="331" y="572" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="342.0" y="586.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="353" y="572" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="364.0" y="586.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="375" y="572" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="386.0" y="586.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="397" y="572" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="408.0" y="586.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="419" y="572" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="430.0" y="586.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="441" y="572" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="452.0" y="586.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="463" y="572" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="474.0" y="586.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="485" y="572" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="496.0" y="586.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="507" y="572" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="518.0" y="586.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="529" y="572" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="540.0" y="586.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="551" y="572" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="562.0" y="586.74" text-anchor="middle" fill="#172432">·</text>
+<text x="148" y="608.3" text-anchor="end">Klaytn / Kaia</text>
+<rect x="155" y="594" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="166.0" y="608.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="177" y="594" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="188.0" y="608.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="199" y="594" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="210.0" y="608.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="221" y="594" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="232.0" y="608.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="243" y="594" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="254.0" y="608.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="265" y="594" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="276.0" y="608.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="287" y="594" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="298.0" y="608.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="309" y="594" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="320.0" y="608.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="331" y="594" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="342.0" y="608.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="353" y="594" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="364.0" y="608.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="375" y="594" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="386.0" y="608.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="397" y="594" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="408.0" y="608.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="419" y="594" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="430.0" y="608.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="441" y="594" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="452.0" y="608.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="463" y="594" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="474.0" y="608.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="485" y="594" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="496.0" y="608.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="507" y="594" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="518.0" y="608.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="529" y="594" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="540.0" y="608.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="551" y="594" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="562.0" y="608.74" text-anchor="middle" fill="#172432">·</text>
+<text x="148" y="630.3" text-anchor="end">Kusama</text>
+<rect x="155" y="616" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="166.0" y="630.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="177" y="616" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="188.0" y="630.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="199" y="616" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="210.0" y="630.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="221" y="616" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="232.0" y="630.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="243" y="616" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="254.0" y="630.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="265" y="616" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="276.0" y="630.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="287" y="616" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="298.0" y="630.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="309" y="616" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="320.0" y="630.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="331" y="616" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="342.0" y="630.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="353" y="616" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="364.0" y="630.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="375" y="616" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="386.0" y="630.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="397" y="616" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="408.0" y="630.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="419" y="616" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="430.0" y="630.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="441" y="616" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="452.0" y="630.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="463" y="616" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="474.0" y="630.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="485" y="616" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="496.0" y="630.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="507" y="616" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="518.0" y="630.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="529" y="616" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="540.0" y="630.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="551" y="616" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="562.0" y="630.74" text-anchor="middle" fill="#172432">?</text>
+<text x="148" y="652.3" text-anchor="end">Litecoin</text>
+<rect x="155" y="638" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="166.0" y="652.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="177" y="638" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="188.0" y="652.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="199" y="638" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="210.0" y="652.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="221" y="638" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="232.0" y="652.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="243" y="638" width="21" height="21" fill="#f5f5f5"><title>NOT_APPLICABLE</title></rect>
+<text x="254.0" y="652.74" text-anchor="middle" fill="#172432">–</text>
+<rect x="265" y="638" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="276.0" y="652.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="287" y="638" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="298.0" y="652.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="309" y="638" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="320.0" y="652.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="331" y="638" width="21" height="21" fill="#f5f5f5"><title>NOT_APPLICABLE</title></rect>
+<text x="342.0" y="652.74" text-anchor="middle" fill="#172432">–</text>
+<rect x="353" y="638" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="364.0" y="652.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="375" y="638" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="386.0" y="652.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="397" y="638" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="408.0" y="652.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="419" y="638" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="430.0" y="652.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="441" y="638" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="452.0" y="652.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="463" y="638" width="21" height="21" fill="#f5f5f5"><title>NOT_APPLICABLE</title></rect>
+<text x="474.0" y="652.74" text-anchor="middle" fill="#172432">–</text>
+<rect x="485" y="638" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="496.0" y="652.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="507" y="638" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="518.0" y="652.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="529" y="638" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="540.0" y="652.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="551" y="638" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="562.0" y="652.74" text-anchor="middle" fill="#172432">·</text>
+<text x="148" y="674.3" text-anchor="end">MANTRA</text>
+<rect x="155" y="660" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="166.0" y="674.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="177" y="660" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="188.0" y="674.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="199" y="660" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="210.0" y="674.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="221" y="660" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="232.0" y="674.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="243" y="660" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="254.0" y="674.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="265" y="660" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="276.0" y="674.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="287" y="660" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="298.0" y="674.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="309" y="660" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="320.0" y="674.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="331" y="660" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="342.0" y="674.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="353" y="660" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="364.0" y="674.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="375" y="660" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="386.0" y="674.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="397" y="660" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="408.0" y="674.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="419" y="660" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="430.0" y="674.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="441" y="660" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="452.0" y="674.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="463" y="660" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="474.0" y="674.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="485" y="660" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="496.0" y="674.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="507" y="660" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="518.0" y="674.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="529" y="660" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="540.0" y="674.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="551" y="660" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="562.0" y="674.74" text-anchor="middle" fill="#172432">?</text>
+<text x="148" y="696.3" text-anchor="end">MultiversX</text>
+<rect x="155" y="682" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="166.0" y="696.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="177" y="682" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="188.0" y="696.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="199" y="682" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="210.0" y="696.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="221" y="682" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="232.0" y="696.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="243" y="682" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="254.0" y="696.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="265" y="682" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="276.0" y="696.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="287" y="682" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="298.0" y="696.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="309" y="682" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="320.0" y="696.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="331" y="682" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="342.0" y="696.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="353" y="682" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="364.0" y="696.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="375" y="682" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="386.0" y="696.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="397" y="682" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="408.0" y="696.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="419" y="682" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="430.0" y="696.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="441" y="682" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="452.0" y="696.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="463" y="682" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="474.0" y="696.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="485" y="682" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="496.0" y="696.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="507" y="682" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="518.0" y="696.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="529" y="682" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="540.0" y="696.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="551" y="682" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="562.0" y="696.74" text-anchor="middle" fill="#172432">·</text>
+<text x="148" y="718.3" text-anchor="end">NEAR</text>
+<rect x="155" y="704" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="166.0" y="718.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="177" y="704" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="188.0" y="718.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="199" y="704" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="210.0" y="718.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="221" y="704" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="232.0" y="718.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="243" y="704" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="254.0" y="718.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="265" y="704" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="276.0" y="718.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="287" y="704" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="298.0" y="718.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="309" y="704" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="320.0" y="718.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="331" y="704" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="342.0" y="718.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="353" y="704" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="364.0" y="718.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="375" y="704" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="386.0" y="718.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="397" y="704" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="408.0" y="718.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="419" y="704" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="430.0" y="718.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="441" y="704" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="452.0" y="718.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="463" y="704" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="474.0" y="718.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="485" y="704" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="496.0" y="718.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="507" y="704" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="518.0" y="718.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="529" y="704" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="540.0" y="718.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="551" y="704" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="562.0" y="718.74" text-anchor="middle" fill="#fff">N</text>
+<text x="148" y="740.3" text-anchor="end">Optimism</text>
+<rect x="155" y="726" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="166.0" y="740.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="177" y="726" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="188.0" y="740.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="199" y="726" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="210.0" y="740.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="221" y="726" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="232.0" y="740.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="243" y="726" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="254.0" y="740.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="265" y="726" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="276.0" y="740.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="287" y="726" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="298.0" y="740.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="309" y="726" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="320.0" y="740.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="331" y="726" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="342.0" y="740.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="353" y="726" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="364.0" y="740.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="375" y="726" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="386.0" y="740.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="397" y="726" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="408.0" y="740.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="419" y="726" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="430.0" y="740.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="441" y="726" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="452.0" y="740.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="463" y="726" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="474.0" y="740.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="485" y="726" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="496.0" y="740.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="507" y="726" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="518.0" y="740.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="529" y="726" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="540.0" y="740.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="551" y="726" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="562.0" y="740.74" text-anchor="middle" fill="#172432">?</text>
+<text x="148" y="762.3" text-anchor="end">Polkadot</text>
+<rect x="155" y="748" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="166.0" y="762.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="177" y="748" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="188.0" y="762.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="199" y="748" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="210.0" y="762.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="221" y="748" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="232.0" y="762.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="243" y="748" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="254.0" y="762.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="265" y="748" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="276.0" y="762.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="287" y="748" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="298.0" y="762.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="309" y="748" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="320.0" y="762.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="331" y="748" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="342.0" y="762.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="353" y="748" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="364.0" y="762.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="375" y="748" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="386.0" y="762.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="397" y="748" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="408.0" y="762.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="419" y="748" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="430.0" y="762.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="441" y="748" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="452.0" y="762.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="463" y="748" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="474.0" y="762.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="485" y="748" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="496.0" y="762.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="507" y="748" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="518.0" y="762.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="529" y="748" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="540.0" y="762.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="551" y="748" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="562.0" y="762.74" text-anchor="middle" fill="#172432">?</text>
+<text x="148" y="784.3" text-anchor="end">Polygon</text>
+<rect x="155" y="770" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="166.0" y="784.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="177" y="770" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="188.0" y="784.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="199" y="770" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="210.0" y="784.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="221" y="770" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="232.0" y="784.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="243" y="770" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="254.0" y="784.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="265" y="770" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="276.0" y="784.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="287" y="770" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="298.0" y="784.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="309" y="770" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="320.0" y="784.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="331" y="770" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="342.0" y="784.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="353" y="770" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="364.0" y="784.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="375" y="770" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="386.0" y="784.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="397" y="770" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="408.0" y="784.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="419" y="770" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="430.0" y="784.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="441" y="770" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="452.0" y="784.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="463" y="770" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="474.0" y="784.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="485" y="770" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="496.0" y="784.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="507" y="770" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="518.0" y="784.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="529" y="770" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="540.0" y="784.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="551" y="770" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="562.0" y="784.74" text-anchor="middle" fill="#172432">?</text>
+<text x="148" y="806.3" text-anchor="end">Solana</text>
+<rect x="155" y="792" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="166.0" y="806.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="177" y="792" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="188.0" y="806.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="199" y="792" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="210.0" y="806.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="221" y="792" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="232.0" y="806.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="243" y="792" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="254.0" y="806.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="265" y="792" width="21" height="21" fill="#e9a23b"><title>DERIVABLE</title></rect>
+<text x="276.0" y="806.74" text-anchor="middle" fill="#172432">D</text>
+<rect x="287" y="792" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="298.0" y="806.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="309" y="792" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="320.0" y="806.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="331" y="792" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="342.0" y="806.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="353" y="792" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="364.0" y="806.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="375" y="792" width="21" height="21" fill="#e9a23b"><title>DERIVABLE</title></rect>
+<text x="386.0" y="806.74" text-anchor="middle" fill="#172432">D</text>
+<rect x="397" y="792" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="408.0" y="806.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="419" y="792" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="430.0" y="806.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="441" y="792" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="452.0" y="806.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="463" y="792" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="474.0" y="806.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="485" y="792" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="496.0" y="806.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="507" y="792" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="518.0" y="806.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="529" y="792" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="540.0" y="806.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="551" y="792" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="562.0" y="806.74" text-anchor="middle" fill="#172432">·</text>
+<text x="148" y="828.3" text-anchor="end">Stellar</text>
+<rect x="155" y="814" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="166.0" y="828.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="177" y="814" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="188.0" y="828.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="199" y="814" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="210.0" y="828.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="221" y="814" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="232.0" y="828.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="243" y="814" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="254.0" y="828.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="265" y="814" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="276.0" y="828.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="287" y="814" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="298.0" y="828.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="309" y="814" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="320.0" y="828.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="331" y="814" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="342.0" y="828.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="353" y="814" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="364.0" y="828.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="375" y="814" width="21" height="21" fill="#e9a23b"><title>DERIVABLE</title></rect>
+<text x="386.0" y="828.74" text-anchor="middle" fill="#172432">D</text>
+<rect x="397" y="814" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="408.0" y="828.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="419" y="814" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="430.0" y="828.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="441" y="814" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="452.0" y="828.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="463" y="814" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="474.0" y="828.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="485" y="814" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="496.0" y="828.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="507" y="814" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="518.0" y="828.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="529" y="814" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="540.0" y="828.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="551" y="814" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="562.0" y="828.74" text-anchor="middle" fill="#172432">·</text>
+<text x="148" y="850.3" text-anchor="end">Sui</text>
+<rect x="155" y="836" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="166.0" y="850.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="177" y="836" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="188.0" y="850.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="199" y="836" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="210.0" y="850.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="221" y="836" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="232.0" y="850.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="243" y="836" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="254.0" y="850.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="265" y="836" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="276.0" y="850.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="287" y="836" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="298.0" y="850.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="309" y="836" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="320.0" y="850.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="331" y="836" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="342.0" y="850.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="353" y="836" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="364.0" y="850.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="375" y="836" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="386.0" y="850.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="397" y="836" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="408.0" y="850.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="419" y="836" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="430.0" y="850.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="441" y="836" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="452.0" y="850.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="463" y="836" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="474.0" y="850.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="485" y="836" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="496.0" y="850.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="507" y="836" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="518.0" y="850.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="529" y="836" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="540.0" y="850.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="551" y="836" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="562.0" y="850.74" text-anchor="middle" fill="#172432">·</text>
+<text x="148" y="872.3" text-anchor="end">Tezos</text>
+<rect x="155" y="858" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="166.0" y="872.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="177" y="858" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="188.0" y="872.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="199" y="858" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="210.0" y="872.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="221" y="858" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="232.0" y="872.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="243" y="858" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="254.0" y="872.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="265" y="858" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="276.0" y="872.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="287" y="858" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="298.0" y="872.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="309" y="858" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="320.0" y="872.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="331" y="858" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="342.0" y="872.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="353" y="858" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="364.0" y="872.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="375" y="858" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="386.0" y="872.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="397" y="858" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="408.0" y="872.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="419" y="858" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="430.0" y="872.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="441" y="858" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="452.0" y="872.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="463" y="858" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="474.0" y="872.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="485" y="858" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="496.0" y="872.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="507" y="858" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="518.0" y="872.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="529" y="858" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="540.0" y="872.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="551" y="858" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="562.0" y="872.74" text-anchor="middle" fill="#172432">·</text>
+<text x="148" y="894.3" text-anchor="end">Theta</text>
+<rect x="155" y="880" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="166.0" y="894.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="177" y="880" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="188.0" y="894.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="199" y="880" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="210.0" y="894.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="221" y="880" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="232.0" y="894.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="243" y="880" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="254.0" y="894.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="265" y="880" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="276.0" y="894.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="287" y="880" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="298.0" y="894.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="309" y="880" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="320.0" y="894.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="331" y="880" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="342.0" y="894.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="353" y="880" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="364.0" y="894.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="375" y="880" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="386.0" y="894.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="397" y="880" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="408.0" y="894.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="419" y="880" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="430.0" y="894.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="441" y="880" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="452.0" y="894.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="463" y="880" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="474.0" y="894.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="485" y="880" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="496.0" y="894.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="507" y="880" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="518.0" y="894.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="529" y="880" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="540.0" y="894.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="551" y="880" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="562.0" y="894.74" text-anchor="middle" fill="#172432">·</text>
+<text x="148" y="916.3" text-anchor="end">TRON</text>
+<rect x="155" y="902" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="166.0" y="916.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="177" y="902" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="188.0" y="916.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="199" y="902" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="210.0" y="916.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="221" y="902" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="232.0" y="916.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="243" y="902" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="254.0" y="916.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="265" y="902" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="276.0" y="916.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="287" y="902" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="298.0" y="916.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="309" y="902" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="320.0" y="916.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="331" y="902" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="342.0" y="916.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="353" y="902" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="364.0" y="916.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="375" y="902" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="386.0" y="916.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="397" y="902" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="408.0" y="916.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="419" y="902" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="430.0" y="916.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="441" y="902" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="452.0" y="916.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="463" y="902" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="474.0" y="916.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="485" y="902" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="496.0" y="916.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="507" y="902" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="518.0" y="916.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="529" y="902" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="540.0" y="916.74" text-anchor="middle" fill="#172432">?</text>
+<rect x="551" y="902" width="21" height="21" fill="#a779ad"><title>UNVERIFIABLE</title></rect>
+<text x="562.0" y="916.74" text-anchor="middle" fill="#172432">?</text>
+<text x="148" y="938.3" text-anchor="end">XRP Ledger</text>
+<rect x="155" y="924" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="166.0" y="938.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="177" y="924" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="188.0" y="938.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="199" y="924" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="210.0" y="938.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="221" y="924" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="232.0" y="938.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="243" y="924" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="254.0" y="938.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="265" y="924" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="276.0" y="938.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="287" y="924" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="298.0" y="938.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="309" y="924" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="320.0" y="938.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="331" y="924" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="342.0" y="938.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="353" y="924" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="364.0" y="938.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="375" y="924" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="386.0" y="938.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="397" y="924" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="408.0" y="938.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="419" y="924" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="430.0" y="938.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="441" y="924" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="452.0" y="938.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="463" y="924" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="474.0" y="938.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="485" y="924" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="496.0" y="938.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="507" y="924" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="518.0" y="938.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="529" y="924" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="540.0" y="938.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="551" y="924" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="562.0" y="938.74" text-anchor="middle" fill="#172432">·</text>
+<text x="148" y="960.3" text-anchor="end">Zcash</text>
+<rect x="155" y="946" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="166.0" y="960.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="177" y="946" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="188.0" y="960.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="199" y="946" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="210.0" y="960.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="221" y="946" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="232.0" y="960.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="243" y="946" width="21" height="21" fill="#f5f5f5"><title>NOT_APPLICABLE</title></rect>
+<text x="254.0" y="960.74" text-anchor="middle" fill="#172432">–</text>
+<rect x="265" y="946" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="276.0" y="960.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="287" y="946" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="298.0" y="960.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="309" y="946" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="320.0" y="960.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="331" y="946" width="21" height="21" fill="#f5f5f5"><title>NOT_APPLICABLE</title></rect>
+<text x="342.0" y="960.74" text-anchor="middle" fill="#172432">–</text>
+<rect x="353" y="946" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="364.0" y="960.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="375" y="946" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="386.0" y="960.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="397" y="946" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="408.0" y="960.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="419" y="946" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="430.0" y="960.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="441" y="946" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="452.0" y="960.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="463" y="946" width="21" height="21" fill="#f5f5f5"><title>NOT_APPLICABLE</title></rect>
+<text x="474.0" y="960.74" text-anchor="middle" fill="#172432">–</text>
+<rect x="485" y="946" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="496.0" y="960.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="507" y="946" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="518.0" y="960.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="529" y="946" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="540.0" y="960.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="551" y="946" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="562.0" y="960.74" text-anchor="middle" fill="#172432">·</text>
+<text x="148" y="982.3" text-anchor="end">Zilliqa</text>
+<rect x="155" y="968" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="166.0" y="982.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="177" y="968" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="188.0" y="982.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="199" y="968" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="210.0" y="982.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="221" y="968" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="232.0" y="982.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="243" y="968" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="254.0" y="982.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="265" y="968" width="21" height="21" fill="#147c77"><title>NATIVE</title></rect>
+<text x="276.0" y="982.74" text-anchor="middle" fill="#fff">N</text>
+<rect x="287" y="968" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="298.0" y="982.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="309" y="968" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="320.0" y="982.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="331" y="968" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="342.0" y="982.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="353" y="968" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="364.0" y="982.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="375" y="968" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="386.0" y="982.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="397" y="968" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="408.0" y="982.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="419" y="968" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="430.0" y="982.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="441" y="968" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="452.0" y="982.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="463" y="968" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="474.0" y="982.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="485" y="968" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="496.0" y="982.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="507" y="968" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="518.0" y="982.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="529" y="968" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="540.0" y="982.74" text-anchor="middle" fill="#172432">·</text>
+<rect x="551" y="968" width="21" height="21" fill="#cbd5e1"><title>NOT_DISCOVERED</title></rect>
+<text x="562.0" y="982.74" text-anchor="middle" fill="#172432">·</text>
+<text x="15" y="1019">N = native    D = derivable    · = not observed    – = not applicable    ? = unverifiable</text></g></svg>

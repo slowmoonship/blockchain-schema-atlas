@@ -1,0 +1,67 @@
+{
+  "creationTime": "1795663223346",
+  "etag": "Go7/+m9OdFnJyf1kln8R/Q==",
+  "id": "web3-publicgoods:ens._agg_resolver_activity",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795663223347",
+  "location": "US",
+  "numActiveLogicalBytes": "643352699",
+  "numActivePhysicalBytes": "1302777561",
+  "numBytes": "643352699",
+  "numCurrentPhysicalBytes": "162850287",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "3428271",
+  "numTimeTravelPhysicalBytes": "1139927274",
+  "numTotalLogicalBytes": "643352699",
+  "numTotalPhysicalBytes": "1302777561",
+  "schema": {
+    "fields": [
+      {
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "name": "node",
+        "type": "STRING"
+      },
+      {
+        "name": "total_events",
+        "type": "INTEGER"
+      },
+      {
+        "name": "unique_event_types",
+        "type": "INTEGER"
+      },
+      {
+        "name": "first_activity",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "last_activity",
+        "type": "TIMESTAMP"
+      },
+      {
+        "mode": "REPEATED",
+        "name": "event_types",
+        "type": "STRING"
+      },
+      {
+        "name": "activity_days",
+        "type": "INTEGER"
+      },
+      {
+        "name": "events_per_day",
+        "type": "FLOAT"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/web3-publicgoods/datasets/ens/tables/_agg_resolver_activity",
+  "tableReference": {
+    "datasetId": "ens",
+    "projectId": "web3-publicgoods",
+    "tableId": "_agg_resolver_activity"
+  },
+  "type": "TABLE"
+}

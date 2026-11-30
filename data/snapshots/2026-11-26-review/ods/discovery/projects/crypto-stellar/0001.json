@@ -1,0 +1,46 @@
+{
+  "datasets": [
+    {
+      "datasetReference": {
+        "datasetId": "crypto_stellar",
+        "projectId": "crypto-stellar"
+      },
+      "id": "crypto-stellar:crypto_stellar",
+      "kind": "bigquery#dataset",
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "crypto_stellar_dbt",
+        "projectId": "crypto-stellar"
+      },
+      "id": "crypto-stellar:crypto_stellar_dbt",
+      "kind": "bigquery#dataset",
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "crypto_stellar_views",
+        "projectId": "crypto-stellar"
+      },
+      "id": "crypto-stellar:crypto_stellar_views",
+      "kind": "bigquery#dataset",
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "snapshots",
+        "projectId": "crypto-stellar"
+      },
+      "id": "crypto-stellar:snapshots",
+      "kind": "bigquery#dataset",
+      "location": "US",
+      "type": "DEFAULT"
+    }
+  ],
+  "etag": "35R3BpFx0TlFyR16+FnTZw==",
+  "kind": "bigquery#datasetList"
+}

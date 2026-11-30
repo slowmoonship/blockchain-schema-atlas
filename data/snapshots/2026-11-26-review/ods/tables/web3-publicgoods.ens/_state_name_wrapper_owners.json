@@ -1,0 +1,50 @@
+{
+  "creationTime": "1795647702903",
+  "etag": "0ZMCKIwg8yp4+INylto+Hw==",
+  "id": "web3-publicgoods:ens._state_name_wrapper_owners",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795647702904",
+  "location": "US",
+  "numActiveLogicalBytes": "91623282",
+  "numActivePhysicalBytes": "326381519",
+  "numBytes": "91623282",
+  "numCurrentPhysicalBytes": "40788050",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "710258",
+  "numTimeTravelPhysicalBytes": "285593469",
+  "numTotalLogicalBytes": "91623282",
+  "numTotalPhysicalBytes": "326381519",
+  "schema": {
+    "fields": [
+      {
+        "name": "node",
+        "type": "STRING"
+      },
+      {
+        "name": "owner",
+        "type": "STRING"
+      },
+      {
+        "name": "is_wrapped",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "last_transfer_block",
+        "type": "INTEGER"
+      },
+      {
+        "name": "last_transfer_timestamp",
+        "type": "TIMESTAMP"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/web3-publicgoods/datasets/ens/tables/_state_name_wrapper_owners",
+  "tableReference": {
+    "datasetId": "ens",
+    "projectId": "web3-publicgoods",
+    "tableId": "_state_name_wrapper_owners"
+  },
+  "type": "TABLE"
+}

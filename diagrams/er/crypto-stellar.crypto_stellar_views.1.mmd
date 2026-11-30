@@ -1,0 +1,18 @@
+flowchart LR
+  na743c5aa1874["account_signers · VIEW"]
+  n4ac5eb91c5af["accounts · VIEW"]
+  n7525a6234764["claimable_balances · VIEW"]
+  n301cdbeba085["config_settings · VIEW"]
+  nb20001d87b76["contract_code · VIEW"]
+  n4451bd2663fe["contract_data · VIEW"]
+  n9865cf3bc9b3["enriched_history_operations · VIEW"]
+  naca8ef84f70c["history_assets · VIEW"]
+  nd108b0e5d902["history_assets_staging · VIEW"]
+  n2cb5c73d6f52["history_contract_events · VIEW"]
+  ne185c71dfbae["history_effects · VIEW"]
+  n017a9a1a5887["history_ledgers · VIEW"]
+  n59ed6f5c71c4["history_operations · VIEW"]
+  ne5719655cef7["history_trades · VIEW"]
+  nbf047fec1e22["crypto-stellar.crypto_stellar_views.history_transactions"]
+  n2cb5c73d6f52 -.->|"INFERRED · transaction_hash → transaction_hash"| nbf047fec1e22
+  n9865cf3bc9b3 -.->|"INFERRED · transaction_hash → transaction_hash"| nbf047fec1e22

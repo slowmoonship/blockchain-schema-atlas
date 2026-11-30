@@ -1,0 +1,130 @@
+{
+  "creationTime": "1627926539559",
+  "etag": "8rqogruD7Ai0tQj8/M1KVQ==",
+  "id": "public-data-finance:crypto_ethereum_kovan.transactions",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1629376470252",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "76193703202",
+  "numCurrentPhysicalBytes": "10439785557",
+  "numLongTermBytes": "76193703202",
+  "numLongTermLogicalBytes": "76193703202",
+  "numLongTermPhysicalBytes": "10439785557",
+  "numPartitions": "1631",
+  "numRows": "55201421",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "76193703202",
+  "numTotalPhysicalBytes": "10439785557",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "name": "hash",
+        "type": "STRING"
+      },
+      {
+        "name": "nonce",
+        "type": "INTEGER"
+      },
+      {
+        "name": "transaction_index",
+        "type": "INTEGER"
+      },
+      {
+        "name": "from_address",
+        "type": "STRING"
+      },
+      {
+        "name": "to_address",
+        "type": "STRING"
+      },
+      {
+        "name": "value",
+        "type": "NUMERIC"
+      },
+      {
+        "name": "gas",
+        "type": "INTEGER"
+      },
+      {
+        "name": "gas_price",
+        "type": "INTEGER"
+      },
+      {
+        "name": "input",
+        "type": "STRING"
+      },
+      {
+        "name": "receipt_cumulative_gas_used",
+        "type": "INTEGER"
+      },
+      {
+        "name": "receipt_gas_used",
+        "type": "INTEGER"
+      },
+      {
+        "name": "receipt_contract_address",
+        "type": "STRING"
+      },
+      {
+        "name": "receipt_root",
+        "type": "STRING"
+      },
+      {
+        "name": "receipt_status",
+        "type": "INTEGER"
+      },
+      {
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Total fee that covers both base and priority fees",
+        "name": "max_fee_per_gas",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Fee given to miners to incentivize them to include the transaction",
+        "name": "max_priority_fee_per_gas",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Transaction type",
+        "name": "transaction_type",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The actual value per gas deducted from the senders account. Replacement of gas_price after EIP-1559",
+        "name": "receipt_effective_gas_price",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/public-data-finance/datasets/crypto_ethereum_kovan/tables/transactions",
+  "tableReference": {
+    "datasetId": "crypto_ethereum_kovan",
+    "projectId": "public-data-finance",
+    "tableId": "transactions"
+  },
+  "timePartitioning": {
+    "field": "block_timestamp",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

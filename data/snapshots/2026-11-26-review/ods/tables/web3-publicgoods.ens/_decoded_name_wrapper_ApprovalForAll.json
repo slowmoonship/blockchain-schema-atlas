@@ -1,0 +1,66 @@
+{
+  "creationTime": "1795647698362",
+  "etag": "uWLbN6Kv/5y+C0Ci2gpk3g==",
+  "id": "web3-publicgoods:ens._decoded_name_wrapper_ApprovalForAll",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795647698363",
+  "location": "US",
+  "numActiveLogicalBytes": "12885847",
+  "numActivePhysicalBytes": "34576661",
+  "numBytes": "12885847",
+  "numCurrentPhysicalBytes": "4334109",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "43979",
+  "numTimeTravelPhysicalBytes": "30242552",
+  "numTotalLogicalBytes": "12885847",
+  "numTotalPhysicalBytes": "34576661",
+  "schema": {
+    "fields": [
+      {
+        "name": "transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "name": "log_index",
+        "type": "INTEGER"
+      },
+      {
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "name": "account",
+        "type": "STRING"
+      },
+      {
+        "name": "operator",
+        "type": "STRING"
+      },
+      {
+        "name": "approved",
+        "type": "BOOLEAN"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/web3-publicgoods/datasets/ens/tables/_decoded_name_wrapper_ApprovalForAll",
+  "tableReference": {
+    "datasetId": "ens",
+    "projectId": "web3-publicgoods",
+    "tableId": "_decoded_name_wrapper_ApprovalForAll"
+  },
+  "type": "TABLE"
+}

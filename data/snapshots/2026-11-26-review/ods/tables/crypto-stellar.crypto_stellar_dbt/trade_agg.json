@@ -1,0 +1,299 @@
+{
+  "clustering": {
+    "fields": [
+      "asset_a",
+      "asset_b"
+    ]
+  },
+  "creationTime": "1706655090814",
+  "description": "This table contains the aggregated values for the trades involving different pairs of selling/buying assets, over different time periods in the past.",
+  "etag": "VYTi+2cREUFYRBgIqAjZXQ==",
+  "id": "crypto-stellar:crypto_stellar_dbt.trade_agg",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795612636773",
+  "location": "US",
+  "numActiveLogicalBytes": "1342403938",
+  "numActivePhysicalBytes": "503493415",
+  "numBytes": "12840846717",
+  "numCurrentPhysicalBytes": "4746609705",
+  "numLongTermBytes": "11498442779",
+  "numLongTermLogicalBytes": "11498442779",
+  "numLongTermPhysicalBytes": "4243116290",
+  "numPartitions": "36",
+  "numRows": "25364742",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "12840846717",
+  "numTotalPhysicalBytes": "4746609705",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "day_agg"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "Date from which all metrics are aggregated. In the Trade Aggregations table, the day_agg represents the day in which the daily aggregations were built.",
+        "name": "day_agg",
+        "type": "DATE"
+      },
+      {
+        "description": "The identifier for type of asset code used for the sold asset within the trade\nNotes:\n\nXLM is the native asset to the network. XLM has no asset code or issuer representation and will instead be displayed with an asset type of 'native'",
+        "name": "asset_a_type",
+        "type": "STRING"
+      },
+      {
+        "description": "The 4 or 12 character code of the sold asset within a trade\nNotes:\n\nAsset codes have no guarantees of uniqueness. The combination of asset code, issuer and type represents a distinct asset",
+        "name": "asset_a_code",
+        "type": "STRING"
+      },
+      {
+        "description": "The account address of the original asset issuer for the sold asset within a trade",
+        "name": "asset_a_issuer",
+        "type": "STRING"
+      },
+      {
+        "description": "Hashed id for the selling_asset.",
+        "name": "asset_a",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The 4 or 12 character code of the sold asset within a trade\nNotes:\n\nAsset codes have no guarantees of uniqueness. The combination of asset code, issuer and type represents a distinct asset",
+        "name": "asset_b_code",
+        "type": "STRING"
+      },
+      {
+        "description": "The identifier for type of asset code used for the sold asset within the trade\nNotes:\n\nXLM is the native asset to the network. XLM has no asset code or issuer representation and will instead be displayed with an asset type of 'native'",
+        "name": "asset_b_type",
+        "type": "STRING"
+      },
+      {
+        "description": "The account address of the original asset issuer for the sold asset within a trade",
+        "name": "asset_b_issuer",
+        "type": "STRING"
+      },
+      {
+        "description": "Hashed id for the buying_asset.",
+        "name": "asset_b",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The count of trades executed against the network in a day.",
+        "name": "trade_count_daily",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The total raw amount of the asset being sold in all trades within that day.",
+        "name": "asset_a_volume_daily",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The total raw amount of the asset being bought in all trades within that day.",
+        "name": "asset_b_volume_daily",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The total amount of the asset being bought in all trades divided by the total amount of the asset being sold in all trades, within that day.",
+        "name": "avg_price_daily",
+        "type": "FLOAT"
+      },
+      {
+        "description": "the highest price obtained from the ratio between denominator and numerator for that day, for the selling:buying asset price.",
+        "name": "high_price_daily",
+        "type": "FLOAT"
+      },
+      {
+        "description": "the lowest price obtained from the ratio between denominator and numerator for that day, for the selling:buying asset price.",
+        "name": "low_price_daily",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The opening price of the numerator within that day, for the selling:buying asset prices ratio.",
+        "name": "open_n_daily",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The opening price of the denominator within that day, for the selling:buying asset prices ratio.",
+        "name": "open_d_daily",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The closing price of the numerator within that day, for the selling:buying asset prices ratio.",
+        "name": "close_n_daily",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The closing price of the denominator within that day, for the selling:buying asset prices ratio.",
+        "name": "close_d_daily",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The count of trades executed against the network during the past 7 days.",
+        "name": "trade_count_weekly",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The total amount of the asset being sold in all trades during the past 7 days.",
+        "name": "asset_a_volume_weekly",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The total amount of the asset being bought in all trades during the past 7 days.",
+        "name": "asset_b_volume_weekly",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The total amount of the asset being bought in all trades divided by the total amount of the asset being sold in all trades, during the past 7 days.",
+        "name": "avg_price_weekly",
+        "type": "FLOAT"
+      },
+      {
+        "description": "the highest price obtained from the ratio between denominator and numerator during the past 7 days, for the selling:buying asset price.",
+        "name": "high_price_weekly",
+        "type": "FLOAT"
+      },
+      {
+        "description": "the lowest price obtained from the ratio between denominator and numerator during the past 7 days, for the selling:buying asset price.",
+        "name": "low_price_weekly",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The opening price of the numerator during the past 7 days, for the selling:buying asset prices ratio.",
+        "name": "open_n_weekly",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The opening price of the denominator during the past 7 days, for the selling:buying asset prices ratio.",
+        "name": "open_d_weekly",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The closing price of the numerator during the past 7 days, for the selling:buying asset prices ratio.",
+        "name": "close_n_weekly",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The closing price of the denominator during the past 7 days, for the selling:buying asset prices ratio.",
+        "name": "close_d_weekly",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The count of trades executed against the network during the past 30 days.",
+        "name": "trade_count_monthly",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The total amount of the asset being sold in all trades during the past 30 days.",
+        "name": "asset_a_volume_monthly",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The total amount of the asset being bought in all trades during the past 30 days.",
+        "name": "asset_b_volume_monthly",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The total amount of the asset being bought in all trades divided by the total amount of the asset being sold in all trades, during the past 30 days.",
+        "name": "avg_price_monthly",
+        "type": "FLOAT"
+      },
+      {
+        "description": "the highest price obtained from the ratio between denominator and numerator during the past 30 days, for the selling:buying asset price.",
+        "name": "high_price_monthly",
+        "type": "FLOAT"
+      },
+      {
+        "description": "the lowest price obtained from the ratio between denominator and numerator during the past 30 days, for the selling:buying asset price.",
+        "name": "low_price_monthly",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The opening price of the numerator during the past 30 days, for the selling:buying asset prices ratio.",
+        "name": "open_n_monthly",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The opening price of the denominator during the past 30 days, for the selling:buying asset prices ratio.",
+        "name": "open_d_monthly",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The closing price of the numerator during the past 30 days, for the selling:buying asset prices ratio.",
+        "name": "close_n_monthly",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The closing price of the denominator during the past 30 days, for the selling:buying asset prices ratio.",
+        "name": "close_d_monthly",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The count of trades executed against the network during the past 365 days.",
+        "name": "trade_count_yearly",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The total amount of the asset being sold in all trades during the past 365 days.",
+        "name": "asset_a_volume_yearly",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The total amount of the asset being bought in all trades during the past 365 days.",
+        "name": "asset_b_volume_yearly",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The total amount of the asset being bought in all trades divided by the total amount of the asset being sold in all trades, during the past 365 days.",
+        "name": "avg_price_yearly",
+        "type": "FLOAT"
+      },
+      {
+        "description": "the highest price obtained from the ratio between denominator and numerator during the past 365 days, for the selling:buying asset price.",
+        "name": "high_price_yearly",
+        "type": "FLOAT"
+      },
+      {
+        "description": "the lowest price obtained from the ratio between denominator and numerator during the past 365 days, for the selling:buying asset price.",
+        "name": "low_price_yearly",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The opening price of the numerator during the past 365 days, for the selling:buying asset prices ratio.",
+        "name": "open_n_yearly",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The opening price of the denominator during the past 365 days, for the selling:buying asset prices ratio.",
+        "name": "open_d_yearly",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The closing price of the numerator during the past 365 days, for the selling:buying asset prices ratio.",
+        "name": "close_n_yearly",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The closing price of the denominator during the past 365 days, for the selling:buying asset prices ratio.",
+        "name": "close_d_yearly",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The timestamp when the airflow job starts. The airflow job writes data to the\nbigquery tables. This can be used to know if data was added as backfill. Example; When close_date is old, however airflow_start_ts is recent.",
+        "name": "airflow_start_ts",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar_dbt/tables/trade_agg",
+  "tableReference": {
+    "datasetId": "crypto_stellar_dbt",
+    "projectId": "crypto-stellar",
+    "tableId": "trade_agg"
+  },
+  "timePartitioning": {
+    "field": "day_agg",
+    "type": "MONTH"
+  },
+  "type": "TABLE"
+}

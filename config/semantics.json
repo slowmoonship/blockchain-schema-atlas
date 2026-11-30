@@ -1,0 +1,279 @@
+{
+  "fields": [
+    {
+      "datasets": [
+        "bigquery-public-data.goog_blockchain_ethereum_mainnet_us",
+        "bigquery-public-data.blockchain_analytics_ethereum_mainnet_us"
+      ],
+      "tables": [
+        "blocks",
+        "transactions",
+        "logs",
+        "traces",
+        "receipts",
+        "decoded_events",
+        "accounts_state"
+      ],
+      "paths": [
+        "block_timestamp"
+      ],
+      "source": "schema",
+      "note": "区块时间戳。API TIMESTAMP 是绝对时间点，Google 以该字段描述月粒度时间分区。"
+    },
+    {
+      "datasets": [
+        "bigquery-public-data.goog_blockchain_ethereum_mainnet_us",
+        "bigquery-public-data.blockchain_analytics_ethereum_mainnet_us"
+      ],
+      "tables": [
+        "transactions",
+        "transactions_by_from_address",
+        "transactions_by_to_address",
+        "accounts",
+        "accounts_state",
+        "accounts_state_by_address",
+        "logs",
+        "traces",
+        "receipts"
+      ],
+      "paths": [
+        "from_address",
+        "to_address",
+        "address",
+        "contract_address"
+      ],
+      "source": "schema",
+      "note": "Ethereum Analytics 把地址按小写索引。地址的发送方、接收方或合约角色须按表与原始说明读取。"
+    },
+    {
+      "datasets": [
+        "bigquery-public-data.goog_blockchain_ethereum_mainnet_us",
+        "bigquery-public-data.blockchain_analytics_ethereum_mainnet_us"
+      ],
+      "tables": [
+        "transactions",
+        "transactions_by_from_address",
+        "transactions_by_to_address",
+        "accounts_state",
+        "accounts_state_by_address",
+        "traces",
+        "blocks"
+      ],
+      "paths": [
+        "value_lossless",
+        "balance_lossless",
+        "withdrawals.amount_lossless"
+      ],
+      "source": "ethereum_model",
+      "note": "对应数值的无损十进制文本。按原字段的资产单位解读，避免先转浮点再比较。"
+    },
+    {
+      "datasets": [
+        "bigquery-public-data.goog_blockchain_ethereum_mainnet_us",
+        "bigquery-public-data.blockchain_analytics_ethereum_mainnet_us"
+      ],
+      "tables": [
+        "receipts"
+      ],
+      "paths": [
+        "gas_used",
+        "effective_gas_price"
+      ],
+      "source": "examples",
+      "note": "Google 的 EIP-1559 示例以 gas_used 表示 Gas 消耗量，以 effective_gas_price 表示有效 Gas 单价。两者计算总费用时须保留整数精度。"
+    },
+    {
+      "datasets": [
+        "bigquery-public-data.crypto_solana_mainnet_us",
+        "solana-data-sandbox.crypto_solana_mainnet_us"
+      ],
+      "tables": [
+        "Transactions"
+      ],
+      "paths": [
+        "fee"
+      ],
+      "source": "solana_rpc",
+      "inferred": true,
+      "note": "Solana RPC 同名交易元数据以 lamport 表示交易手续费。此处依字段角色映射，只有发布方原始定义明确时才可确认 ETL 单位。"
+    },
+    {
+      "datasets": [
+        "bigquery-public-data.crypto_solana_mainnet_us",
+        "solana-data-sandbox.crypto_solana_mainnet_us"
+      ],
+      "tables": [
+        "Transactions"
+      ],
+      "paths": [
+        "pre_token_balances",
+        "post_token_balances"
+      ],
+      "source": "solana_rpc",
+      "inferred": true,
+      "note": "协议 RPC 将交易前后代币余额分开报告。UI 金额、原始整数与精度须分别解读，并以实际子字段证据为准。"
+    }
+  ],
+  "grains": [
+    {
+      "datasets": [
+        "crypto-stellar.crypto_stellar",
+        "crypto-stellar.crypto_stellar_views"
+      ],
+      "tables": [
+        "history_ledgers",
+        "history_ledgers_v2"
+      ],
+      "source": "stellar_history",
+      "note": "账本关闭历史中的账本记录。v2 的唯一键与重复写入仍待核验。"
+    },
+    {
+      "datasets": [
+        "crypto-stellar.crypto_stellar",
+        "crypto-stellar.crypto_stellar_views"
+      ],
+      "tables": [
+        "history_trades",
+        "history_trades_v2"
+      ],
+      "source": "stellar_history",
+      "note": "Stellar 账本关闭历史中的成交记录；业务唯一键仍待核验。"
+    },
+    {
+      "datasets": [
+        "web3-publicgoods.mempool_dumpster"
+      ],
+      "tables": [
+        "transactions"
+      ],
+      "source": "flashbots",
+      "note": "mempool 观测的交易归档记录，包含待处理交易。"
+    }
+  ],
+  "publisher_glossary": [
+    {
+      "datasets": [
+        "bigquery-public-data.goog_blockchain_ethereum_mainnet_us",
+        "bigquery-public-data.blockchain_analytics_ethereum_mainnet_us"
+      ],
+      "tables": [
+        "traces"
+      ],
+      "paths": {
+        "action.author": [
+          "recipient of the block",
+          "区块或叔块奖励领受方，仅用于 reward 轨迹。"
+        ],
+        "action.init": [
+          "deploys the contract",
+          "合约部署交易附带的初始化输入，仅出现于 create 轨迹。"
+        ],
+        "action.refund_address": [
+          "remaining balance",
+          "接收自毁合约剩余余额的地址，仅用于对应轨迹。"
+        ],
+        "action.refund_balance": [
+          "refund balance in wei",
+          "自毁合约退回余额，单位 Wei，使用 BIGNUMERIC。"
+        ],
+        "action.refund_balance_lossless": [
+          "refund balance in wei",
+          "自毁合约退回余额，单位 Wei。该列采用无损十进制文本。"
+        ],
+        "action.self_destructed_address": [
+          "contract being self-destructed",
+          "自毁合约自身的地址。"
+        ],
+        "subtrace_count": [
+          "number of subtraces",
+          "本条轨迹的子轨迹数量。"
+        ]
+      }
+    },
+    {
+      "datasets": [
+        "bigquery-public-data.crypto_solana_mainnet_us",
+        "solana-data-sandbox.crypto_solana_mainnet_us"
+      ],
+      "tables": [
+        "Accounts",
+        "Block Rewards"
+      ],
+      "paths": {
+        "lamports": [
+          "in Lamports",
+          "SOL 最小计量单位 lamport。Accounts 表示账户余额，Block Rewards 表示奖励金额。"
+        ],
+        "post_balance": [
+          "after receiving the reward",
+          "收到区块奖励后账户的 lamport 余额。"
+        ],
+        "retrieval_timestamp": [
+          "was retrieved",
+          "账户数据被摄取或检索的时间点。"
+        ],
+        "node_pubkey": [
+          "base-58",
+          "验证者身份的 base58 编码公钥。"
+        ]
+      }
+    },
+    {
+      "datasets": [
+        "bigquery-public-data.crypto_solana_mainnet_us",
+        "solana-data-sandbox.crypto_solana_mainnet_us"
+      ],
+      "tables": [
+        "Tokens"
+      ],
+      "paths": {
+        "retrieval_timestamp": [
+          "data was retrieved",
+          "代币元数据被检索的时间点。"
+        ],
+        "seller_fee_basis_points": [
+          "basis points",
+          "卖方手续费率，单位为基点（1 基点为 0.01%）。"
+        ],
+        "creators.share": [
+          "as a percentage",
+          "创作者份额百分比。"
+        ]
+      }
+    },
+    {
+      "datasets": [
+        "crypto-stellar.crypto_stellar",
+        "crypto-stellar.crypto_stellar_views"
+      ],
+      "tables": [
+        "accounts",
+        "account_signers",
+        "claimable_balances",
+        "trust_lines"
+      ],
+      "paths": {
+        "batch_insert_ts": [
+          "timestamp in utc",
+          "批次写入数据库的 UTC 时点，与账本关闭时间独立。"
+        ],
+        "last_modified_ledger": [
+          "not count as a modification",
+          "账本条目最后修改时的账本序号。原定义不把删除作为修改。"
+        ],
+        "deleted": [
+          "indicates whether",
+          "标志账本条目是否已删除。"
+        ],
+        "buying_liabilities": [
+          "all buy offers",
+          "账户持有的 XLM 买单所产生的汇总买入负债。"
+        ],
+        "selling_liabilities": [
+          "all sell offers",
+          "账户持有的 XLM 卖单所产生的汇总卖出负债。"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "clustering": {
+    "fields": [
+      "block_timestamp"
+    ]
+  },
+  "creationTime": "1701414426965",
+  "etag": "ra44V54TcmoQ3HVIuCzp+A==",
+  "id": "bigquery-public-data:goog_blockchain_ethereum_goerli_us.receipts",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1711298204531",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "87705682192",
+  "numCurrentPhysicalBytes": "16377716473",
+  "numLongTermBytes": "87705682192",
+  "numLongTermLogicalBytes": "87705682192",
+  "numLongTermPhysicalBytes": "16377716473",
+  "numPartitions": "62",
+  "numRows": "322447361",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "87705682192",
+  "numTotalPhysicalBytes": "16377716473",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "Hash of the block in which this transaction was located.",
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Unix timestamp when the transaction was added to the blockchain.",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Hash of the transaction.",
+        "name": "transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The transaction's index position in the block.",
+        "name": "transaction_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Address of the sender.",
+        "name": "from_address",
+        "type": "STRING"
+      },
+      {
+        "description": "Address of the receiver.",
+        "name": "to_address",
+        "type": "STRING"
+      },
+      {
+        "description": "Hexadecimal-encoded address of new contract or absent if no contract was created.",
+        "name": "contract_address",
+        "type": "STRING"
+      },
+      {
+        "description": "Gas used by this and all preceding transactions in the block.",
+        "name": "cumulative_gas_used",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Gas used by this transaction alone.",
+        "name": "gas_used",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Actual value per gas deducted from the sender's account.",
+        "name": "effective_gas_price",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Post-transaction state root.",
+        "name": "root",
+        "type": "STRING"
+      },
+      {
+        "description": "Either 1 (success) or 0 (failure).",
+        "name": "status",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/goog_blockchain_ethereum_goerli_us/tables/receipts",
+  "tableReference": {
+    "datasetId": "goog_blockchain_ethereum_goerli_us",
+    "projectId": "bigquery-public-data",
+    "tableId": "receipts"
+  },
+  "timePartitioning": {
+    "field": "block_timestamp",
+    "type": "MONTH"
+  },
+  "type": "TABLE"
+}

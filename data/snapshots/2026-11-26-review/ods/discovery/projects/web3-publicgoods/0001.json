@@ -1,0 +1,36 @@
+{
+  "datasets": [
+    {
+      "datasetReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods"
+      },
+      "id": "web3-publicgoods:ens",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dataplex-data-documentation-published-location": "us-central1",
+        "dataplex-data-documentation-published-project": "web3-publicgoods",
+        "dataplex-data-documentation-published-scan": "a7a65c2f2-ebe5-47a2-86e3-9c4b3c9fe3d7"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "mempool_dumpster",
+        "projectId": "web3-publicgoods"
+      },
+      "id": "web3-publicgoods:mempool_dumpster",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dataplex-knowledge-engine-published-location": "us-central1",
+        "dataplex-knowledge-engine-published-project": "web3-publicgoods",
+        "dataplex-knowledge-engine-published-scan": "ab9eb7de0-1e15-4101-8434-3c0d3e6a9436"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    }
+  ],
+  "etag": "zV9iN1uFZp84S5CsY4azfg==",
+  "kind": "bigquery#datasetList"
+}

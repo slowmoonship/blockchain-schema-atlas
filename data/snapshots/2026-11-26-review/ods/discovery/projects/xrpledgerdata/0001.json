@@ -1,0 +1,16 @@
+{
+  "datasets": [
+    {
+      "datasetReference": {
+        "datasetId": "fullhistory",
+        "projectId": "xrpledgerdata"
+      },
+      "id": "xrpledgerdata:fullhistory",
+      "kind": "bigquery#dataset",
+      "location": "US",
+      "type": "DEFAULT"
+    }
+  ],
+  "etag": "oU0EyKxOoNd36qNqyc8gZA==",
+  "kind": "bigquery#datasetList"
+}

@@ -1,0 +1,114 @@
+{
+  "clustering": {
+    "fields": [
+      "last_modified_ledger",
+      "key_hash"
+    ]
+  },
+  "creationTime": "1725497276475",
+  "etag": "TaCpJIdLk/LYMuAx7L2vGQ==",
+  "id": "crypto-stellar:crypto_stellar.ttl",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795693287198",
+  "location": "US",
+  "numActiveLogicalBytes": "205103075975",
+  "numActivePhysicalBytes": "40469792086",
+  "numBytes": "205103075975",
+  "numCurrentPhysicalBytes": "40469792086",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numPartitions": "35",
+  "numRows": "1172017577",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "205103075975",
+  "numTotalPhysicalBytes": "40469792086",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "closed_at"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "Either contract_id or contract_code_hash",
+        "mode": "NULLABLE",
+        "name": "key_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Ledger sequence the contract or wasm will live unitl",
+        "mode": "NULLABLE",
+        "name": "live_until_ledger_seq",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The ledger sequence number when the ledger entry was last modified. Deletions do not count as a modification and will report the prior modification sequence number",
+        "mode": "NULLABLE",
+        "name": "last_modified_ledger",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Code that describes the ledger entry change type that was applied to the ledger entry.",
+        "mode": "NULLABLE",
+        "name": "ledger_entry_change",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Indicates whether the ledger entry (account, claimable balance, trust line, offer, liquidity pool) has been deleted or not. Once an entry is deleted, it cannot be recovered.",
+        "mode": "NULLABLE",
+        "name": "deleted",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "String representation of the run id for a given DAG in Airflow. Takes the form of \"scheduled__<batch_end_date>-<dag_alias>\". Batch ids are unique to the batch and help with monitoring and rerun capabilities",
+        "mode": "NULLABLE",
+        "name": "batch_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The start date for the batch interval. When taken with the date in the batch_id, the date represents the interval of ledgers processed. The batch run date can be seen as a proxy of closed_at for a ledger.",
+        "mode": "NULLABLE",
+        "name": "batch_run_date",
+        "type": "DATETIME"
+      },
+      {
+        "description": "The timestamp in UTC when a batch of records was inserted into the database. This field can help identify if a batch executed in real time or as part of a backfill. The timestamp should not be used during ad hoc analysis and is useful for data engineering purposes.",
+        "mode": "NULLABLE",
+        "name": "batch_insert_ts",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Timestamp in UTC when this ledger closed and committed to the network. Ledgers are expected to close ~every 5 seconds",
+        "mode": "NULLABLE",
+        "name": "closed_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Ledger close time in milliseconds since the Unix epoch",
+        "mode": "NULLABLE",
+        "name": "closed_at_ms",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The sequence number of this ledger. It represents the order of the ledger within the Stellar blockchain. Each ledger has a unique sequence number that increments with every new ledger, ensuring that ledgers are processed in the correct order.",
+        "mode": "NULLABLE",
+        "name": "ledger_sequence",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar/tables/ttl",
+  "tableReference": {
+    "datasetId": "crypto_stellar",
+    "projectId": "crypto-stellar",
+    "tableId": "ttl"
+  },
+  "timePartitioning": {
+    "field": "closed_at",
+    "type": "MONTH"
+  },
+  "type": "TABLE"
+}

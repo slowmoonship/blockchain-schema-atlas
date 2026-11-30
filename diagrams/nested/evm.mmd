@@ -1,0 +1,246 @@
+flowchart LR
+  neb42cdf0fcf3["public-data-finance.crypto_theta.blocks_and_transactions"]
+  n428329ae51e7["guardian_votes · RECORD · REPEATED"]
+  neb42cdf0fcf3 --> n428329ae51e7
+  n3d6fe5860fb5["Block · STRING · REQUIRED"]
+  n428329ae51e7 --> n3d6fe5860fb5
+  nc394ff4a833a["Gcp · STRING · REQUIRED"]
+  n428329ae51e7 --> nc394ff4a833a
+  n95a0fc9e75a2["Multiplies · NUMERIC · REPEATED"]
+  n428329ae51e7 --> n95a0fc9e75a2
+  n92f918c1c9be["Signature · RECORD · REQUIRED"]
+  n428329ae51e7 --> n92f918c1c9be
+  nc1c0979e4d4b["s · STRING · NULLABLE"]
+  n92f918c1c9be --> nc1c0979e4d4b
+  n86e2fac23d4f["type · STRING · REQUIRED"]
+  n428329ae51e7 --> n86e2fac23d4f
+  nba988a08a061["hcc · RECORD · NULLABLE"]
+  neb42cdf0fcf3 --> nba988a08a061
+  n7f486e05b865["BlockHash · STRING · REQUIRED"]
+  nba988a08a061 --> n7f486e05b865
+  nd2b1496cedd3["Votes · RECORD · REPEATED"]
+  nba988a08a061 --> nd2b1496cedd3
+  n00e4db79d415["Block · STRING · REQUIRED"]
+  nd2b1496cedd3 --> n00e4db79d415
+  n7d89d6327148["Epoch · NUMERIC · REQUIRED"]
+  nd2b1496cedd3 --> n7d89d6327148
+  n6828a1b19c42["Height · NUMERIC · REQUIRED"]
+  nd2b1496cedd3 --> n6828a1b19c42
+  n806ab049b508["ID · STRING · REQUIRED"]
+  nd2b1496cedd3 --> n806ab049b508
+  n27fdf9269f75["Signature · STRING · REQUIRED"]
+  nd2b1496cedd3 --> n27fdf9269f75
+  n4989785a7c09["type · STRING · REQUIRED"]
+  nd2b1496cedd3 --> n4989785a7c09
+  n2faa316fc9d2["type · STRING · REQUIRED"]
+  nba988a08a061 --> n2faa316fc9d2
+  n200e0224a26e["transactions · RECORD · REPEATED"]
+  neb42cdf0fcf3 --> n200e0224a26e
+  n1f96d8b153bf["hash · STRING · REQUIRED"]
+  n200e0224a26e --> n1f96d8b153bf
+  naeefe26e5b46["raw · RECORD · REQUIRED"]
+  n200e0224a26e --> naeefe26e5b46
+  n6b3bcd53b6d7["Purpose · NUMERIC · NULLABLE"]
+  naeefe26e5b46 --> n6b3bcd53b6d7
+  nc3106f90e927["block_height · STRING · NULLABLE"]
+  naeefe26e5b46 --> nc3106f90e927
+  n37b3653ef1ef["collateral · RECORD · NULLABLE"]
+  naeefe26e5b46 --> n37b3653ef1ef
+  n968880464761["tfuelwei · STRING · REQUIRED"]
+  n37b3653ef1ef --> n968880464761
+  n35af608128d5["thetawei · STRING · REQUIRED"]
+  n37b3653ef1ef --> n35af608128d5
+  n1af0c53761f5["type · STRING · REQUIRED"]
+  n37b3653ef1ef --> n1af0c53761f5
+  ncff922d066ba["data · BYTES · NULLABLE"]
+  naeefe26e5b46 --> ncff922d066ba
+  nc6385e283bd9["duration · STRING · NULLABLE"]
+  naeefe26e5b46 --> nc6385e283bd9
+  n6d54556e75c6["fee · RECORD · NULLABLE"]
+  naeefe26e5b46 --> n6d54556e75c6
+  nd4cdec344fe7["tfuelwei · STRING · REQUIRED"]
+  n6d54556e75c6 --> nd4cdec344fe7
+  n024b60f21986["thetawei · STRING · REQUIRED"]
+  n6d54556e75c6 --> n024b60f21986
+  nb526b93b4a01["type · STRING · REQUIRED"]
+  n6d54556e75c6 --> nb526b93b4a01
+  n5688a7bb8c2f["from · RECORD · NULLABLE"]
+  naeefe26e5b46 --> n5688a7bb8c2f
+  nc4edfdfa3ebd["address · STRING · REQUIRED"]
+  n5688a7bb8c2f --> nc4edfdfa3ebd
+  n1a7949d02179["coins · RECORD · REQUIRED"]
+  n5688a7bb8c2f --> n1a7949d02179
+  n84b15e06a06b["tfuelwei · STRING · REQUIRED"]
+  n1a7949d02179 --> n84b15e06a06b
+  nd92200bc2d05["thetawei · STRING · REQUIRED"]
+  n1a7949d02179 --> nd92200bc2d05
+  n7689b6bde7a7["type · STRING · REQUIRED"]
+  n1a7949d02179 --> n7689b6bde7a7
+  na2be277710a8["sequence · STRING · REQUIRED"]
+  n5688a7bb8c2f --> na2be277710a8
+  n5aba293fc7a9["signature · STRING · REQUIRED"]
+  n5688a7bb8c2f --> n5aba293fc7a9
+  n0a61c6fd50f5["type · STRING · REQUIRED"]
+  n5688a7bb8c2f --> n0a61c6fd50f5
+  n70e7db24adae["gas_limit · STRING · NULLABLE"]
+  naeefe26e5b46 --> n70e7db24adae
+  ne4f0b48e06c3["gas_price · STRING · NULLABLE"]
+  naeefe26e5b46 --> ne4f0b48e06c3
+  n26b0e8ac0efd["holder · RECORD · NULLABLE"]
+  naeefe26e5b46 --> n26b0e8ac0efd
+  n78091efcc454["address · STRING · REQUIRED"]
+  n26b0e8ac0efd --> n78091efcc454
+  nba77a19a3e19["coins · RECORD · REQUIRED"]
+  n26b0e8ac0efd --> nba77a19a3e19
+  n51af56a0065b["tfuelwei · STRING · REQUIRED"]
+  nba77a19a3e19 --> n51af56a0065b
+  nab64b7f43429["thetawei · STRING · REQUIRED"]
+  nba77a19a3e19 --> nab64b7f43429
+  n028cf347da48["type · STRING · REQUIRED"]
+  nba77a19a3e19 --> n028cf347da48
+  n045f242e3527["type · STRING · REQUIRED"]
+  n26b0e8ac0efd --> n045f242e3527
+  n72059600c914["initiator · RECORD · NULLABLE"]
+  naeefe26e5b46 --> n72059600c914
+  n0e23b88c0b7f["address · STRING · REQUIRED"]
+  n72059600c914 --> n0e23b88c0b7f
+  n9d3322a782c8["coins · RECORD · REQUIRED"]
+  n72059600c914 --> n9d3322a782c8
+  nda4add332a2a["tfuelwei · STRING · REQUIRED"]
+  n9d3322a782c8 --> nda4add332a2a
+  n010aca3ec26a["thetawei · STRING · REQUIRED"]
+  n9d3322a782c8 --> n010aca3ec26a
+  nd35256cf9946["type · STRING · REQUIRED"]
+  n9d3322a782c8 --> nd35256cf9946
+  n2aed06de124a["sequence · STRING · REQUIRED"]
+  n72059600c914 --> n2aed06de124a
+  n1726744034f2["signature · STRING · REQUIRED"]
+  n72059600c914 --> n1726744034f2
+  ndd45f4258054["type · STRING · REQUIRED"]
+  n72059600c914 --> ndd45f4258054
+  n00bff42c7aae["inputs · RECORD · REPEATED"]
+  naeefe26e5b46 --> n00bff42c7aae
+  nf36dc237bf49["address · STRING · REQUIRED"]
+  n00bff42c7aae --> nf36dc237bf49
+  ndab33159234f["coins · RECORD · REQUIRED"]
+  n00bff42c7aae --> ndab33159234f
+  n5666394982b2["tfuelwei · STRING · REQUIRED"]
+  ndab33159234f --> n5666394982b2
+  n2e8bf48129a3["thetawei · STRING · REQUIRED"]
+  ndab33159234f --> n2e8bf48129a3
+  nd6fe0baa56d0["type · STRING · REQUIRED"]
+  ndab33159234f --> nd6fe0baa56d0
+  n24873b124b5c["sequence · STRING · REQUIRED"]
+  n00bff42c7aae --> n24873b124b5c
+  nb80a1a3c51a1["signature · STRING · REQUIRED"]
+  n00bff42c7aae --> nb80a1a3c51a1
+  ne62d5595fc02["type · STRING · REQUIRED"]
+  n00bff42c7aae --> ne62d5595fc02
+  n25ed9308a48b["outputs · RECORD · REPEATED"]
+  naeefe26e5b46 --> n25ed9308a48b
+  n2259de73cf2d["address · STRING · REQUIRED"]
+  n25ed9308a48b --> n2259de73cf2d
+  need74df94fe6["coins · RECORD · REQUIRED"]
+  n25ed9308a48b --> need74df94fe6
+  n70c160583b1a["tfuelwei · STRING · REQUIRED"]
+  need74df94fe6 --> n70c160583b1a
+  ne67fb733e40c["thetawei · STRING · REQUIRED"]
+  need74df94fe6 --> ne67fb733e40c
+  nec7132b29347["type · STRING · REQUIRED"]
+  need74df94fe6 --> nec7132b29347
+  n0e622c5e4e19["type · STRING · REQUIRED"]
+  n25ed9308a48b --> n0e622c5e4e19
+  n1ad0aed86fda["payment_sequence · STRING · NULLABLE"]
+  naeefe26e5b46 --> n1ad0aed86fda
+  nfa29145ab9fe["proposer · RECORD · NULLABLE"]
+  naeefe26e5b46 --> nfa29145ab9fe
+  nf9d3c39e1801["address · STRING · REQUIRED"]
+  nfa29145ab9fe --> nf9d3c39e1801
+  na8b6f43311ff["coins · RECORD · REQUIRED"]
+  nfa29145ab9fe --> na8b6f43311ff
+  ndd7586b46a15["tfuelwei · STRING · REQUIRED"]
+  na8b6f43311ff --> ndd7586b46a15
+  nd036901085fa["thetawei · STRING · REQUIRED"]
+  na8b6f43311ff --> nd036901085fa
+  na1e47edbf597["type · STRING · REQUIRED"]
+  na8b6f43311ff --> na1e47edbf597
+  na9b703115ae0["sequence · STRING · REQUIRED"]
+  nfa29145ab9fe --> na9b703115ae0
+  n10ff0b17f0dd["signature · STRING · REQUIRED"]
+  nfa29145ab9fe --> n10ff0b17f0dd
+  n1d42bb8d7832["type · STRING · REQUIRED"]
+  nfa29145ab9fe --> n1d42bb8d7832
+  n84a90bb9cd90["reserve_sequence · STRING · NULLABLE"]
+  naeefe26e5b46 --> n84a90bb9cd90
+  n482870cbdd40["resource_id · STRING · NULLABLE"]
+  naeefe26e5b46 --> n482870cbdd40
+  nbc6ec61ad080["resource_ids · STRING · REPEATED"]
+  naeefe26e5b46 --> nbc6ec61ad080
+  ne1c29d53124b["slash_proof · STRING · NULLABLE"]
+  naeefe26e5b46 --> ne1c29d53124b
+  nf33f4844cb40["slashed_address · STRING · NULLABLE"]
+  naeefe26e5b46 --> nf33f4844cb40
+  n8f21f5e1e17b["source · RECORD · NULLABLE"]
+  naeefe26e5b46 --> n8f21f5e1e17b
+  n64cb5b0f1566["address · STRING · REQUIRED"]
+  n8f21f5e1e17b --> n64cb5b0f1566
+  nfdff983168e4["coins · RECORD · REQUIRED"]
+  n8f21f5e1e17b --> nfdff983168e4
+  ne7fd7442f5e7["tfuelwei · STRING · REQUIRED"]
+  nfdff983168e4 --> ne7fd7442f5e7
+  n01e9128fdb2e["thetawei · STRING · REQUIRED"]
+  nfdff983168e4 --> n01e9128fdb2e
+  nfcf7b162e8dc["type · STRING · REQUIRED"]
+  nfdff983168e4 --> nfcf7b162e8dc
+  na8bfa463135b["sequence · STRING · REQUIRED"]
+  n8f21f5e1e17b --> na8bfa463135b
+  n67dd39d956e6["signature · STRING · REQUIRED"]
+  n8f21f5e1e17b --> n67dd39d956e6
+  nb347d0685263["type · STRING · REQUIRED"]
+  n8f21f5e1e17b --> nb347d0685263
+  n3b1ed3c3940d["splits · RECORD · REPEATED"]
+  naeefe26e5b46 --> n3b1ed3c3940d
+  n084308d98760["Address · STRING · REQUIRED"]
+  n3b1ed3c3940d --> n084308d98760
+  n7d4a20b2739c["Percentage · NUMERIC · REQUIRED"]
+  n3b1ed3c3940d --> n7d4a20b2739c
+  ndb7d2b7d76d2["type · STRING · REQUIRED"]
+  n3b1ed3c3940d --> ndb7d2b7d76d2
+  n0e1d69f30b3c["target · RECORD · NULLABLE"]
+  naeefe26e5b46 --> n0e1d69f30b3c
+  nf268d3ed0fd2["address · STRING · REQUIRED"]
+  n0e1d69f30b3c --> nf268d3ed0fd2
+  nbc07e7b322b1["coins · RECORD · REQUIRED"]
+  n0e1d69f30b3c --> nbc07e7b322b1
+  nf9b8737482d1["tfuelwei · STRING · REQUIRED"]
+  nbc07e7b322b1 --> nf9b8737482d1
+  ne0d5caeff654["thetawei · STRING · REQUIRED"]
+  nbc07e7b322b1 --> ne0d5caeff654
+  nb1e345973728["type · STRING · REQUIRED"]
+  nbc07e7b322b1 --> nb1e345973728
+  nf2e9d65d0cdc["sequence · STRING · REQUIRED"]
+  n0e1d69f30b3c --> nf2e9d65d0cdc
+  n5e424054875d["signature · STRING · REQUIRED"]
+  n0e1d69f30b3c --> n5e424054875d
+  na4feabb0f58a["type · STRING · REQUIRED"]
+  n0e1d69f30b3c --> na4feabb0f58a
+  n6cc42eedd1e2["to · RECORD · NULLABLE"]
+  naeefe26e5b46 --> n6cc42eedd1e2
+  n70121473871e["address · STRING · REQUIRED"]
+  n6cc42eedd1e2 --> n70121473871e
+  n38e2656c231c["coins · RECORD · REQUIRED"]
+  n6cc42eedd1e2 --> n38e2656c231c
+  n06bc173999a4["tfuelwei · STRING · REQUIRED"]
+  n38e2656c231c --> n06bc173999a4
+  n9dad7f310f6b["thetawei · STRING · REQUIRED"]
+  n38e2656c231c --> n9dad7f310f6b
+  nf6ded319e9b6["type · STRING · REQUIRED"]
+  n38e2656c231c --> nf6ded319e9b6
+  n515781f0ae89["type · STRING · REQUIRED"]
+  n6cc42eedd1e2 --> n515781f0ae89
+  n5889304a1fcb["type · STRING · REQUIRED"]
+  naeefe26e5b46 --> n5889304a1fcb
+  nd43fd4551ffd["tx_type · NUMERIC · REQUIRED"]
+  n200e0224a26e --> nd43fd4551ffd
+  nda45ccaa0b4d["type · STRING · REQUIRED"]
+  n200e0224a26e --> nda45ccaa0b4d

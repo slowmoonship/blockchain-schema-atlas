@@ -1,0 +1,170 @@
+{
+  "creationTime": "1718874374782",
+  "etag": "mMr+XYlIbJa7ZH4jgqNbgQ==",
+  "id": "nodely-data-pub:algorand_mainnet_daily.transactions_by_addr",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1718874374782",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numRows": "0",
+  "numTotalLogicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "name": "addr_id",
+        "type": "INTEGER"
+      },
+      {
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "name": "transaction_group",
+        "type": "BYTES"
+      },
+      {
+        "name": "transaction_offset",
+        "type": "INTEGER"
+      },
+      {
+        "name": "transaction_type",
+        "type": "STRING"
+      },
+      {
+        "name": "from_addr_id",
+        "type": "INTEGER"
+      },
+      {
+        "name": "to_addr_id",
+        "type": "INTEGER"
+      },
+      {
+        "name": "value_float",
+        "type": "FLOAT"
+      },
+      {
+        "name": "value_int",
+        "type": "NUMERIC"
+      },
+      {
+        "name": "close_to_addr_id",
+        "type": "INTEGER"
+      },
+      {
+        "name": "close_value_float",
+        "type": "FLOAT"
+      },
+      {
+        "name": "close_value_int",
+        "type": "NUMERIC"
+      },
+      {
+        "name": "gas",
+        "type": "INTEGER"
+      },
+      {
+        "name": "note",
+        "type": "STRING"
+      },
+      {
+        "name": "rekey_to_addr_id",
+        "type": "INTEGER"
+      },
+      {
+        "name": "auth_by_addr_id",
+        "type": "INTEGER"
+      },
+      {
+        "name": "has_inners",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "is_inner",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "clawback_from_addr_id",
+        "type": "INTEGER"
+      },
+      {
+        "fields": [
+          {
+            "fields": [
+              {
+                "name": "element",
+                "type": "INTEGER"
+              }
+            ],
+            "mode": "REPEATED",
+            "name": "list",
+            "type": "RECORD"
+          }
+        ],
+        "name": "token_cfg",
+        "type": "RECORD"
+      },
+      {
+        "name": "token_id",
+        "type": "INTEGER"
+      },
+      {
+        "name": "token_total",
+        "type": "NUMERIC"
+      },
+      {
+        "name": "token_unit_name",
+        "type": "STRING"
+      },
+      {
+        "name": "contract_id",
+        "type": "INTEGER"
+      },
+      {
+        "name": "input",
+        "type": "STRING"
+      },
+      {
+        "name": "root_offset",
+        "type": "INTEGER"
+      },
+      {
+        "name": "parent_offset",
+        "type": "INTEGER"
+      },
+      {
+        "name": "depth",
+        "type": "INTEGER"
+      },
+      {
+        "name": "inners_all",
+        "type": "INTEGER"
+      },
+      {
+        "name": "inners_direct",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/nodely-data-pub/datasets/algorand_mainnet_daily/tables/transactions_by_addr",
+  "tableReference": {
+    "datasetId": "algorand_mainnet_daily",
+    "projectId": "nodely-data-pub",
+    "tableId": "transactions_by_addr"
+  },
+  "type": "VIEW",
+  "view": {
+    "query": "with addrs as (\nselect\n  * , [from_addr_id, to_addr_id, close_to_addr_id, clawback_from_addr_id] addresses\nfrom \n  `nodely-data-pub.algorand_mainnet_daily.transactions`\n) select addr_id, addrs.* except (addresses) \n  from addrs join unnest(addresses) addr_id",
+    "useLegacySql": false
+  }
+}

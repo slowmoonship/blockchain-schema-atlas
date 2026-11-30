@@ -1,0 +1,16 @@
+digraph model {
+  graph [rankdir=LR, bgcolor="#ffffff", pad=0.25, nodesep=0.33, ranksep=0.65, labelloc=t, labeljust=l, fontname="Noto Sans CJK SC", fontsize=16];
+  label="Tezos · 数据仓库模型\nP 协议   D 声明   I 推测   W 仓库   L 文档";
+  node [shape=box, style="rounded,filled", color="#335a76", fillcolor="#eef4f8", fontcolor="#17324a", fontname="Noto Sans CJK SC", fontsize=12, margin="0.18,0.10"];
+  edge [fontname="Noto Sans CJK SC", fontsize=10, arrowsize=0.66];
+  n86353e9c60d2 [label="blocks\n区块与共识"];
+  ndfc36630efdc [label="transaction_operations\n交易操作"];
+  n6c24683a054b [label="delegation_operations\n交易操作 · 质押与委托"];
+  nc832f3b9d093 [label="endorsement_operations\n交易操作 · 验证者"];
+  n99eb4e3f37fa [label="balance_updates\n状态变化 · 余额变化"];
+  n6f4c746f8c73 [label="origination_operations\n交易操作 · 合约与模块"];
+  n86353e9c60d2 -> ndfc36630efdc [label="P · 块包含操作", color="#245f64", fontcolor="#245f64", style=solid];
+  n86353e9c60d2 -> n6c24683a054b [label="P · 委托是操作类型", color="#245f64", fontcolor="#245f64", style=solid];
+  n86353e9c60d2 -> nc832f3b9d093 [label="P · 区块记录共识操作", color="#245f64", fontcolor="#245f64", style=solid];
+  n86353e9c60d2 -> n6f4c746f8c73 [label="P · 合约起源是操作类型", color="#245f64", fontcolor="#245f64", style=solid];
+}

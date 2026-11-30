@@ -1,0 +1,58 @@
+{
+  "creationTime": "1795662916022",
+  "etag": "ccvwTaCCa0Pu0SFmP6HEMw==",
+  "id": "web3-publicgoods:ens._state_registry_labels",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795662916023",
+  "location": "US",
+  "numActiveLogicalBytes": "1632087432",
+  "numActivePhysicalBytes": "4600752143",
+  "numBytes": "1632087432",
+  "numCurrentPhysicalBytes": "575110228",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "4915926",
+  "numTimeTravelPhysicalBytes": "4025641915",
+  "numTotalLogicalBytes": "1632087432",
+  "numTotalPhysicalBytes": "4600752143",
+  "schema": {
+    "fields": [
+      {
+        "name": "node",
+        "type": "STRING"
+      },
+      {
+        "name": "parent_node",
+        "type": "STRING"
+      },
+      {
+        "name": "labelHash",
+        "type": "STRING"
+      },
+      {
+        "name": "creator",
+        "type": "STRING"
+      },
+      {
+        "name": "creation_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "creation_block",
+        "type": "INTEGER"
+      },
+      {
+        "name": "creation_tx",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/web3-publicgoods/datasets/ens/tables/_state_registry_labels",
+  "tableReference": {
+    "datasetId": "ens",
+    "projectId": "web3-publicgoods",
+    "tableId": "_state_registry_labels"
+  },
+  "type": "TABLE"
+}

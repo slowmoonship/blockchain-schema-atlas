@@ -1,0 +1,123 @@
+{
+  "etag": "6peGJV+DdScBTg8ZYiwTfw==",
+  "kind": "bigquery#tableList",
+  "tables": [
+    {
+      "creationTime": "1712205732207",
+      "id": "public-data-finance:crypto_polygon.blocks",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_polygon",
+        "projectId": "public-data-finance",
+        "tableId": "blocks"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1689482915107",
+      "id": "public-data-finance:crypto_polygon.contracts",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_polygon",
+        "projectId": "public-data-finance",
+        "tableId": "contracts"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1688637306574",
+      "id": "public-data-finance:crypto_polygon.load_metadata",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_polygon",
+        "projectId": "public-data-finance",
+        "tableId": "load_metadata"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1704884458781",
+      "id": "public-data-finance:crypto_polygon.logs",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_polygon",
+        "projectId": "public-data-finance",
+        "tableId": "logs"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1689483090547",
+      "id": "public-data-finance:crypto_polygon.token_transfers",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_polygon",
+        "projectId": "public-data-finance",
+        "tableId": "token_transfers"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1689482995810",
+      "id": "public-data-finance:crypto_polygon.tokens",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_polygon",
+        "projectId": "public-data-finance",
+        "tableId": "tokens"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1689483043733",
+      "id": "public-data-finance:crypto_polygon.traces",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_polygon",
+        "projectId": "public-data-finance",
+        "tableId": "traces"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1701966699334",
+      "id": "public-data-finance:crypto_polygon.transactions",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_polygon",
+        "projectId": "public-data-finance",
+        "tableId": "transactions"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    }
+  ],
+  "totalItems": 8
+}

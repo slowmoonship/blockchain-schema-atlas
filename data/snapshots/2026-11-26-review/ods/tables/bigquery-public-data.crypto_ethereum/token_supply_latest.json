@@ -1,0 +1,60 @@
+{
+  "creationTime": "1788287535999",
+  "etag": "S1cdlo2aWvQThIlsoZzFNw==",
+  "id": "bigquery-public-data:crypto_ethereum.token_supply_latest",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1788287535999",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numRows": "0",
+  "numTotalLogicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "description": "The token contract address",
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "description": "The ERC-1155 token id this supply belongs to; NULL for a contract-wide supply",
+        "name": "token_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The supply read at block_number. Use safe_cast for casting to NUMERIC or FLOAT64",
+        "name": "total_supply",
+        "type": "STRING"
+      },
+      {
+        "description": "The same supply as BIGNUMERIC where it fits, for arithmetic without casting",
+        "name": "total_supply_bignumeric",
+        "type": "BIGNUMERIC"
+      },
+      {
+        "description": "The block the supply was read at",
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Timestamp of the block the supply was read at",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Hash of the block the supply was read at, the EIP-1898 reference the probe pinned",
+        "name": "block_hash",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_ethereum/tables/token_supply_latest",
+  "tableReference": {
+    "datasetId": "crypto_ethereum",
+    "projectId": "bigquery-public-data",
+    "tableId": "token_supply_latest"
+  },
+  "type": "VIEW"
+}

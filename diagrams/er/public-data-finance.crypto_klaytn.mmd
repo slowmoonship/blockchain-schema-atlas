@@ -1,0 +1,23 @@
+flowchart LR
+  n2dc30bb2464c["blocks · TABLE"]
+  n4bc008bcfe1d["contracts · TABLE"]
+  n5b91ba32e4c1["logs · TABLE"]
+  n4c175b905a61["receipts · TABLE"]
+  na4b80ed8d625["token_transfers · TABLE"]
+  n8ecf38cfdd3b["tokens · TABLE"]
+  nba012d37dc9a["traces · TABLE"]
+  n35e848e1609d["transactions · TABLE"]
+  n4c175b905a61 -.->|"INFERRED · block_hash → hash"| n2dc30bb2464c
+  n4c175b905a61 -.->|"INFERRED · transaction_hash → hash"| n35e848e1609d
+  nba012d37dc9a -.->|"INFERRED · block_hash → hash"| n2dc30bb2464c
+  na4b80ed8d625 -.->|"INFERRED · transaction_hash → hash"| n35e848e1609d
+  n5b91ba32e4c1 -.->|"INFERRED · transaction_hash → hash"| n35e848e1609d
+  na4b80ed8d625 -.->|"INFERRED · token_address → address"| n8ecf38cfdd3b
+  n8ecf38cfdd3b -.->|"INFERRED · transaction_hash → hash"| n35e848e1609d
+  n4bc008bcfe1d -.->|"INFERRED · block_hash → hash"| n2dc30bb2464c
+  na4b80ed8d625 -.->|"INFERRED · block_hash → hash"| n2dc30bb2464c
+  n4bc008bcfe1d -.->|"INFERRED · transaction_hash → hash"| n35e848e1609d
+  n8ecf38cfdd3b -.->|"INFERRED · block_hash → hash"| n2dc30bb2464c
+  nba012d37dc9a -.->|"INFERRED · transaction_hash → hash"| n35e848e1609d
+  n5b91ba32e4c1 -.->|"INFERRED · block_hash → hash"| n2dc30bb2464c
+  n35e848e1609d -.->|"INFERRED · block_hash → hash"| n2dc30bb2464c

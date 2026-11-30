@@ -1,0 +1,84 @@
+{
+  "clustering": {
+    "fields": [
+      "ledger_key_hash"
+    ]
+  },
+  "creationTime": "1787844812903",
+  "description": "This table captures historical snapshots of evicted keys data from the Stellar network. The valid_from and valid_to timestamps help in identifying when each ledger key was evicted.",
+  "etag": "dNHsBCarfVj43zciTpZdTQ==",
+  "id": "crypto-stellar:snapshots.evicted_keys_snapshot",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795655494130",
+  "location": "US",
+  "numActiveLogicalBytes": "79723111134",
+  "numActivePhysicalBytes": "184546432475",
+  "numBytes": "79730761930",
+  "numCurrentPhysicalBytes": "17130482672",
+  "numLongTermBytes": "7650796",
+  "numLongTermLogicalBytes": "7650796",
+  "numLongTermPhysicalBytes": "2068007",
+  "numPartitions": "16",
+  "numRows": "756341158",
+  "numTimeTravelPhysicalBytes": "167418017810",
+  "numTotalLogicalBytes": "79730761930",
+  "numTotalPhysicalBytes": "184548500482",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "valid_to"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "Hash of the ledgerKey which is a subset of the ledgerEntry. The subset of ledgerEntry fields depends on ledgerEntryType.",
+        "mode": "NULLABLE",
+        "name": "ledger_key_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Timestamp in UTC when this ledger closed and committed to the network. Ledgers are expected to close ~every 5 seconds",
+        "mode": "NULLABLE",
+        "name": "closed_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Status flag indicates whether an entry is evicted or not. false signifies key has been restored.",
+        "mode": "NULLABLE",
+        "name": "is_evicted",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "The sequence number of this ledger. It represents the order of the ledger within the Stellar blockchain. Each ledger has a unique sequence number that increments with every new ledger, ensuring that ledgers are processed in the correct order.\n\n- Cluster Field\n- Required Field",
+        "mode": "NULLABLE",
+        "name": "ledger_sequence",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The timestamp when this snapshot row was first inserted and became effective. This helps in tracking changes over time.",
+        "mode": "NULLABLE",
+        "name": "valid_from",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The timestamp when this row is no longer valid. If `null`, the setting is currently active.",
+        "mode": "NULLABLE",
+        "name": "valid_to",
+        "type": "TIMESTAMP"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/snapshots/tables/evicted_keys_snapshot",
+  "tableReference": {
+    "datasetId": "snapshots",
+    "projectId": "crypto-stellar",
+    "tableId": "evicted_keys_snapshot"
+  },
+  "timePartitioning": {
+    "field": "valid_to",
+    "type": "MONTH"
+  },
+  "type": "TABLE"
+}

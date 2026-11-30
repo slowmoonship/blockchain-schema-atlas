@@ -1,0 +1,67 @@
+{
+  "creationTime": "1602690556652",
+  "etag": "TdvYa7dnxVzf8LmPFeBe1A==",
+  "id": "public-data-finance:crypto_ethereum2_medalla.beacon_committees",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1607089874236",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "12888510288",
+  "numCurrentPhysicalBytes": "3427250180",
+  "numLongTermBytes": "12888510288",
+  "numLongTermLogicalBytes": "12888510288",
+  "numLongTermPhysicalBytes": "3427250180",
+  "numPartitions": "122",
+  "numRows": "11748800",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "12888510288",
+  "numTotalPhysicalBytes": "3427250180",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "epoch_timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "mode": "NULLABLE",
+        "name": "epoch",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "epoch_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "slot",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "index",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "REPEATED",
+        "name": "committee",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/public-data-finance/datasets/crypto_ethereum2_medalla/tables/beacon_committees",
+  "tableReference": {
+    "datasetId": "crypto_ethereum2_medalla",
+    "projectId": "public-data-finance",
+    "tableId": "beacon_committees"
+  },
+  "timePartitioning": {
+    "field": "epoch_timestamp",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

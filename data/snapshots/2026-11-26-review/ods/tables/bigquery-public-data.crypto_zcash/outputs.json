@@ -1,0 +1,90 @@
+{
+  "creationTime": "1547202372526",
+  "description": "Outputs from all transactions.\nData is exported using https://github.com/blockchain-etl/bitcoin-etl",
+  "etag": "oJtfo9VtR9CuadEUTl7E0A==",
+  "id": "bigquery-public-data:crypto_zcash.outputs",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1652718999964",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "0",
+  "numCurrentPhysicalBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "0",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "0",
+  "numTotalPhysicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "mode": "NULLABLE",
+        "name": "transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "index",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "script_asm",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "script_hex",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "required_signatures",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "type",
+        "type": "STRING"
+      },
+      {
+        "mode": "REPEATED",
+        "name": "addresses",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "value",
+        "type": "NUMERIC"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_zcash/tables/outputs",
+  "tableReference": {
+    "datasetId": "crypto_zcash",
+    "projectId": "bigquery-public-data",
+    "tableId": "outputs"
+  },
+  "type": "VIEW",
+  "view": {
+    "query": "SELECT\n    transactions.hash as transaction_hash,\n    transactions.block_hash,\n    transactions.block_number,\n    transactions.block_timestamp,\n    outputs.index,\n    outputs.script_asm,\n    outputs.script_hex,\n    outputs.required_signatures,\n    outputs.type,\n    outputs.addresses,\n    outputs.value\nFROM `bigquery-public-data.crypto_zcash.transactions` as transactions,\n    transactions.outputs as outputs",
+    "useLegacySql": false
+  }
+}

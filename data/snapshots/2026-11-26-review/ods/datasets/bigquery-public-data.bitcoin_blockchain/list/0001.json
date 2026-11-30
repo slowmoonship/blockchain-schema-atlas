@@ -1,0 +1,29 @@
+{
+  "etag": "glkKziUTTMAA07meHZhuIQ==",
+  "kind": "bigquery#tableList",
+  "tables": [
+    {
+      "creationTime": "1518487558852",
+      "id": "bigquery-public-data:bitcoin_blockchain.blocks",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "bitcoin_blockchain",
+        "projectId": "bigquery-public-data",
+        "tableId": "blocks"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1517334072059",
+      "id": "bigquery-public-data:bitcoin_blockchain.transactions",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "bitcoin_blockchain",
+        "projectId": "bigquery-public-data",
+        "tableId": "transactions"
+      },
+      "type": "TABLE"
+    }
+  ],
+  "totalItems": 2
+}

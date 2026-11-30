@@ -1,0 +1,167 @@
+{
+  "etag": "FCK056utbMIjwvTo63EwWw==",
+  "kind": "bigquery#tableList",
+  "tables": [
+    {
+      "clustering": {
+        "fields": [
+          "block_timestamp"
+        ]
+      },
+      "creationTime": "1670837008415",
+      "id": "public-data-finance:crypto_klaytn.blocks",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_klaytn",
+        "projectId": "public-data-finance",
+        "tableId": "blocks"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "block_timestamp"
+        ]
+      },
+      "creationTime": "1670837017500",
+      "id": "public-data-finance:crypto_klaytn.contracts",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_klaytn",
+        "projectId": "public-data-finance",
+        "tableId": "contracts"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "block_timestamp"
+        ]
+      },
+      "creationTime": "1670837010392",
+      "id": "public-data-finance:crypto_klaytn.logs",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_klaytn",
+        "projectId": "public-data-finance",
+        "tableId": "logs"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "block_timestamp"
+        ]
+      },
+      "creationTime": "1670837002289",
+      "id": "public-data-finance:crypto_klaytn.receipts",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_klaytn",
+        "projectId": "public-data-finance",
+        "tableId": "receipts"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "block_timestamp"
+        ]
+      },
+      "creationTime": "1670837005741",
+      "id": "public-data-finance:crypto_klaytn.token_transfers",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_klaytn",
+        "projectId": "public-data-finance",
+        "tableId": "token_transfers"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "block_timestamp"
+        ]
+      },
+      "creationTime": "1670837010775",
+      "id": "public-data-finance:crypto_klaytn.tokens",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_klaytn",
+        "projectId": "public-data-finance",
+        "tableId": "tokens"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "block_timestamp"
+        ]
+      },
+      "creationTime": "1670837004345",
+      "id": "public-data-finance:crypto_klaytn.traces",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_klaytn",
+        "projectId": "public-data-finance",
+        "tableId": "traces"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "block_timestamp"
+        ]
+      },
+      "creationTime": "1670837006076",
+      "id": "public-data-finance:crypto_klaytn.transactions",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_klaytn",
+        "projectId": "public-data-finance",
+        "tableId": "transactions"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    }
+  ],
+  "totalItems": 8
+}

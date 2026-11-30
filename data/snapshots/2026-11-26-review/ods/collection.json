@@ -1,0 +1,3205 @@
+{
+  "collected_at": "2026-11-26T11:47:30+00:00",
+  "datasets": {
+    "1035301635708.tektonic_x402": {
+      "collected_at": "2026-11-26T11:46:47+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "871317139806.crypto_aleo_mainnet": {
+      "collected_at": "2026-11-26T11:46:47+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "938420344946.arbitrum_one_eu": {
+      "collected_at": "2026-11-26T11:46:48+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "938420344946.arbitrum_one_us": {
+      "collected_at": "2026-11-26T11:46:47+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "938420344946.avalanche_contract_chain_eu": {
+      "collected_at": "2026-11-26T11:46:48+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "938420344946.avalanche_contract_chain_us": {
+      "collected_at": "2026-11-26T11:46:47+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "938420344946.cronos_mainnet_eu": {
+      "collected_at": "2026-11-26T11:46:48+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "938420344946.cronos_mainnet_us": {
+      "collected_at": "2026-11-26T11:46:47+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "938420344946.ethereum_goerli_eu": {
+      "collected_at": "2026-11-26T11:46:49+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "938420344946.ethereum_goerli_us": {
+      "collected_at": "2026-11-26T11:46:48+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "938420344946.ethereum_mainnet_eu": {
+      "collected_at": "2026-11-26T11:46:49+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "938420344946.ethereum_mainnet_us": {
+      "collected_at": "2026-11-26T11:46:48+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "938420344946.fantom_opera_eu": {
+      "collected_at": "2026-11-26T11:46:49+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "938420344946.fantom_opera_us": {
+      "collected_at": "2026-11-26T11:46:49+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "938420344946.optimism_mainnet_eu": {
+      "collected_at": "2026-11-26T11:46:49+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "938420344946.optimism_mainnet_us": {
+      "collected_at": "2026-11-26T11:46:49+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "938420344946.polygon_mainnet_eu": {
+      "collected_at": "2026-11-26T11:46:50+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "938420344946.polygon_mainnet_us": {
+      "collected_at": "2026-11-26T11:46:49+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "938420344946.tron_mainnet_eu": {
+      "collected_at": "2026-11-26T11:46:50+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "938420344946.tron_mainnet_us": {
+      "collected_at": "2026-11-26T11:46:50+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "base-data-pdp.base_mainnet": {
+      "collected_at": "2026-11-26T11:46:50+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "bigquery-public-data.0g_mainnet": {
+      "collected_at": "2026-11-26T11:46:50+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "bigquery-public-data.aleo_blockchain": {
+      "collected_at": "2026-11-26T11:46:50+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "bigquery-public-data.bitcoin_blockchain": {
+      "collected_at": "2026-11-26T11:46:50+00:00",
+      "collected_ids": [
+        "blocks",
+        "transactions"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "blocks",
+        "transactions"
+      ],
+      "table_collected_at": {
+        "blocks": "2026-11-26T11:47:00+00:00",
+        "transactions": "2026-11-26T11:47:00+00:00"
+      }
+    },
+    "bigquery-public-data.blockchain_analytics_ethereum_mainnet_us": {
+      "collected_at": "2026-11-26T11:46:50+00:00",
+      "collected_ids": [
+        "accounts",
+        "accounts_state",
+        "accounts_state_by_address",
+        "blocks",
+        "decoded_events",
+        "logs",
+        "receipts",
+        "token_transfers",
+        "traces",
+        "transactions",
+        "transactions_by_from_address",
+        "transactions_by_to_address"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "accounts",
+        "accounts_state",
+        "accounts_state_by_address",
+        "blocks",
+        "decoded_events",
+        "logs",
+        "receipts",
+        "token_transfers",
+        "traces",
+        "transactions",
+        "transactions_by_from_address",
+        "transactions_by_to_address"
+      ],
+      "table_collected_at": {
+        "accounts": "2026-11-26T11:47:00+00:00",
+        "accounts_state": "2026-11-26T11:47:00+00:00",
+        "accounts_state_by_address": "2026-11-26T11:47:00+00:00",
+        "blocks": "2026-11-26T11:47:00+00:00",
+        "decoded_events": "2026-11-26T11:47:00+00:00",
+        "logs": "2026-11-26T11:47:00+00:00",
+        "receipts": "2026-11-26T11:47:00+00:00",
+        "token_transfers": "2026-11-26T11:47:00+00:00",
+        "traces": "2026-11-26T11:47:00+00:00",
+        "transactions": "2026-11-26T11:47:00+00:00",
+        "transactions_by_from_address": "2026-11-26T11:47:00+00:00",
+        "transactions_by_to_address": "2026-11-26T11:47:00+00:00"
+      }
+    },
+    "bigquery-public-data.crypto_aptos_mainnet_us": {
+      "collected_at": "2026-11-26T11:46:51+00:00",
+      "collected_ids": [
+        "blocks",
+        "changes",
+        "events",
+        "modules",
+        "resources",
+        "signatures",
+        "table_items",
+        "transactions"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "blocks",
+        "changes",
+        "events",
+        "modules",
+        "resources",
+        "signatures",
+        "table_items",
+        "transactions"
+      ],
+      "table_collected_at": {
+        "blocks": "2026-11-26T11:47:01+00:00",
+        "changes": "2026-11-26T11:47:01+00:00",
+        "events": "2026-11-26T11:47:02+00:00",
+        "modules": "2026-11-26T11:47:02+00:00",
+        "resources": "2026-11-26T11:47:02+00:00",
+        "signatures": "2026-11-26T11:47:02+00:00",
+        "table_items": "2026-11-26T11:47:02+00:00",
+        "transactions": "2026-11-26T11:47:02+00:00"
+      }
+    },
+    "bigquery-public-data.crypto_aptos_testnet_us": {
+      "collected_at": "2026-11-26T11:46:50+00:00",
+      "collected_ids": [
+        "blocks",
+        "changes",
+        "events",
+        "modules",
+        "resources",
+        "signatures",
+        "table_items",
+        "transactions"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "blocks",
+        "changes",
+        "events",
+        "modules",
+        "resources",
+        "signatures",
+        "table_items",
+        "transactions"
+      ],
+      "table_collected_at": {
+        "blocks": "2026-11-26T11:47:02+00:00",
+        "changes": "2026-11-26T11:47:02+00:00",
+        "events": "2026-11-26T11:47:02+00:00",
+        "modules": "2026-11-26T11:47:02+00:00",
+        "resources": "2026-11-26T11:47:02+00:00",
+        "signatures": "2026-11-26T11:47:02+00:00",
+        "table_items": "2026-11-26T11:47:02+00:00",
+        "transactions": "2026-11-26T11:47:02+00:00"
+      }
+    },
+    "bigquery-public-data.crypto_avalanche": {
+      "collected_at": "2026-11-26T11:46:51+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "bigquery-public-data.crypto_band": {
+      "collected_at": "2026-11-26T11:46:51+00:00",
+      "collected_ids": [
+        "block_events",
+        "blocks",
+        "errors",
+        "logs",
+        "messages",
+        "oracle_requests",
+        "transactions"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "block_events",
+        "blocks",
+        "errors",
+        "logs",
+        "messages",
+        "oracle_requests",
+        "transactions"
+      ],
+      "table_collected_at": {
+        "block_events": "2026-11-26T11:47:02+00:00",
+        "blocks": "2026-11-26T11:47:02+00:00",
+        "errors": "2026-11-26T11:47:02+00:00",
+        "logs": "2026-11-26T11:47:03+00:00",
+        "messages": "2026-11-26T11:47:03+00:00",
+        "oracle_requests": "2026-11-26T11:47:03+00:00",
+        "transactions": "2026-11-26T11:47:03+00:00"
+      }
+    },
+    "bigquery-public-data.crypto_bitcoin": {
+      "collected_at": "2026-11-26T11:46:51+00:00",
+      "collected_ids": [
+        "blocks",
+        "inputs",
+        "outputs",
+        "transactions"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "blocks",
+        "inputs",
+        "outputs",
+        "transactions"
+      ],
+      "table_collected_at": {
+        "blocks": "2026-11-26T11:47:03+00:00",
+        "inputs": "2026-11-26T11:47:03+00:00",
+        "outputs": "2026-11-26T11:47:03+00:00",
+        "transactions": "2026-11-26T11:47:03+00:00"
+      }
+    },
+    "bigquery-public-data.crypto_bitcoin_cash": {
+      "collected_at": "2026-11-26T11:46:51+00:00",
+      "collected_ids": [
+        "blocks",
+        "inputs",
+        "outputs",
+        "transactions"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "blocks",
+        "inputs",
+        "outputs",
+        "transactions"
+      ],
+      "table_collected_at": {
+        "blocks": "2026-11-26T11:47:03+00:00",
+        "inputs": "2026-11-26T11:47:03+00:00",
+        "outputs": "2026-11-26T11:47:03+00:00",
+        "transactions": "2026-11-26T11:47:03+00:00"
+      }
+    },
+    "bigquery-public-data.crypto_dash": {
+      "collected_at": "2026-11-26T11:46:51+00:00",
+      "collected_ids": [
+        "blocks",
+        "inputs",
+        "outputs",
+        "transactions"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "blocks",
+        "inputs",
+        "outputs",
+        "transactions"
+      ],
+      "table_collected_at": {
+        "blocks": "2026-11-26T11:47:03+00:00",
+        "inputs": "2026-11-26T11:47:03+00:00",
+        "outputs": "2026-11-26T11:47:03+00:00",
+        "transactions": "2026-11-26T11:47:03+00:00"
+      }
+    },
+    "bigquery-public-data.crypto_dogecoin": {
+      "collected_at": "2026-11-26T11:46:51+00:00",
+      "collected_ids": [
+        "blocks",
+        "inputs",
+        "outputs",
+        "transactions"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "blocks",
+        "inputs",
+        "outputs",
+        "transactions"
+      ],
+      "table_collected_at": {
+        "blocks": "2026-11-26T11:47:03+00:00",
+        "inputs": "2026-11-26T11:47:03+00:00",
+        "outputs": "2026-11-26T11:47:04+00:00",
+        "transactions": "2026-11-26T11:47:04+00:00"
+      }
+    },
+    "bigquery-public-data.crypto_ethereum": {
+      "collected_at": "2026-11-26T11:46:51+00:00",
+      "collected_ids": [
+        "amended_tokens",
+        "balances",
+        "blocks",
+        "contracts",
+        "logs",
+        "token_supply_latest",
+        "token_transfers",
+        "tokens",
+        "tokens_latest",
+        "traces",
+        "transactions"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "amended_tokens",
+        "balances",
+        "blocks",
+        "contracts",
+        "logs",
+        "token_supply_latest",
+        "token_transfers",
+        "tokens",
+        "tokens_latest",
+        "traces",
+        "transactions"
+      ],
+      "table_collected_at": {
+        "amended_tokens": "2026-11-26T11:47:04+00:00",
+        "balances": "2026-11-26T11:47:04+00:00",
+        "blocks": "2026-11-26T11:47:04+00:00",
+        "contracts": "2026-11-26T11:47:04+00:00",
+        "logs": "2026-11-26T11:47:04+00:00",
+        "token_supply_latest": "2026-11-26T11:47:04+00:00",
+        "token_transfers": "2026-11-26T11:47:04+00:00",
+        "tokens": "2026-11-26T11:47:04+00:00",
+        "tokens_latest": "2026-11-26T11:47:04+00:00",
+        "traces": "2026-11-26T11:47:04+00:00",
+        "transactions": "2026-11-26T11:47:04+00:00"
+      }
+    },
+    "bigquery-public-data.crypto_ethereum_classic": {
+      "collected_at": "2026-11-26T11:46:51+00:00",
+      "collected_ids": [
+        "balances",
+        "blocks",
+        "contracts",
+        "logs",
+        "token_transfers",
+        "tokens",
+        "traces",
+        "transactions"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "balances",
+        "blocks",
+        "contracts",
+        "logs",
+        "token_transfers",
+        "tokens",
+        "traces",
+        "transactions"
+      ],
+      "table_collected_at": {
+        "balances": "2026-11-26T11:47:04+00:00",
+        "blocks": "2026-11-26T11:47:04+00:00",
+        "contracts": "2026-11-26T11:47:04+00:00",
+        "logs": "2026-11-26T11:47:04+00:00",
+        "token_transfers": "2026-11-26T11:47:04+00:00",
+        "tokens": "2026-11-26T11:47:04+00:00",
+        "traces": "2026-11-26T11:47:05+00:00",
+        "transactions": "2026-11-26T11:47:04+00:00"
+      }
+    },
+    "bigquery-public-data.crypto_iotex": {
+      "collected_at": "2026-11-26T11:46:51+00:00",
+      "collected_ids": [
+        "actions",
+        "blocks",
+        "errors",
+        "initial_balances",
+        "logs",
+        "transaction_logs"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "actions",
+        "blocks",
+        "errors",
+        "initial_balances",
+        "logs",
+        "transaction_logs"
+      ],
+      "table_collected_at": {
+        "actions": "2026-11-26T11:47:05+00:00",
+        "blocks": "2026-11-26T11:47:05+00:00",
+        "errors": "2026-11-26T11:47:05+00:00",
+        "initial_balances": "2026-11-26T11:47:05+00:00",
+        "logs": "2026-11-26T11:47:05+00:00",
+        "transaction_logs": "2026-11-26T11:47:05+00:00"
+      }
+    },
+    "bigquery-public-data.crypto_kusama": {
+      "collected_at": "2026-11-26T11:46:52+00:00",
+      "get_dataset": true,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "bigquery-public-data.crypto_litecoin": {
+      "collected_at": "2026-11-26T11:46:52+00:00",
+      "collected_ids": [
+        "blocks",
+        "inputs",
+        "outputs",
+        "transactions"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "blocks",
+        "inputs",
+        "outputs",
+        "transactions"
+      ],
+      "table_collected_at": {
+        "blocks": "2026-11-26T11:47:05+00:00",
+        "inputs": "2026-11-26T11:47:05+00:00",
+        "outputs": "2026-11-26T11:47:05+00:00",
+        "transactions": "2026-11-26T11:47:05+00:00"
+      }
+    },
+    "bigquery-public-data.crypto_multiversx_mainnet_eu": {
+      "collected_at": "2026-11-26T11:46:52+00:00",
+      "collected_ids": [
+        "accounts",
+        "accountsesdt",
+        "accountsesdthistory",
+        "accountshistory",
+        "blocks",
+        "delegators",
+        "epochinfo",
+        "events",
+        "executionresults",
+        "miniblocks",
+        "operations",
+        "receipts",
+        "rounds",
+        "scdeploys",
+        "tokens",
+        "validators",
+        "view_scresults",
+        "view_transactions"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "accounts",
+        "accountsesdt",
+        "accountsesdthistory",
+        "accountshistory",
+        "blocks",
+        "delegators",
+        "epochinfo",
+        "events",
+        "executionresults",
+        "miniblocks",
+        "operations",
+        "receipts",
+        "rounds",
+        "scdeploys",
+        "tokens",
+        "validators",
+        "view_scresults",
+        "view_transactions"
+      ],
+      "table_collected_at": {
+        "accounts": "2026-11-26T11:47:05+00:00",
+        "accountsesdt": "2026-11-26T11:47:05+00:00",
+        "accountsesdthistory": "2026-11-26T11:47:05+00:00",
+        "accountshistory": "2026-11-26T11:47:05+00:00",
+        "blocks": "2026-11-26T11:47:05+00:00",
+        "delegators": "2026-11-26T11:47:05+00:00",
+        "epochinfo": "2026-11-26T11:47:06+00:00",
+        "events": "2026-11-26T11:47:06+00:00",
+        "executionresults": "2026-11-26T11:47:06+00:00",
+        "miniblocks": "2026-11-26T11:47:06+00:00",
+        "operations": "2026-11-26T11:47:06+00:00",
+        "receipts": "2026-11-26T11:47:06+00:00",
+        "rounds": "2026-11-26T11:47:06+00:00",
+        "scdeploys": "2026-11-26T11:47:06+00:00",
+        "tokens": "2026-11-26T11:47:06+00:00",
+        "validators": "2026-11-26T11:47:06+00:00",
+        "view_scresults": "2026-11-26T11:47:06+00:00",
+        "view_transactions": "2026-11-26T11:47:06+00:00"
+      }
+    },
+    "bigquery-public-data.crypto_near_mainnet": {
+      "collected_at": "2026-11-26T11:46:52+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "bigquery-public-data.crypto_near_mainnet_us": {
+      "collected_at": "2026-11-26T11:46:52+00:00",
+      "collected_ids": [
+        "account_changes",
+        "accounts",
+        "blocks",
+        "chunks",
+        "circulating_supply",
+        "execution_outcomes",
+        "ft_balances_daily",
+        "ft_events",
+        "ft_events_contracts_by_account",
+        "nft_events",
+        "nft_events_contracts_by_account",
+        "receipt_actions",
+        "receipt_details",
+        "receipt_origin_transaction",
+        "transaction_actions",
+        "transactions"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "account_changes",
+        "accounts",
+        "blocks",
+        "chunks",
+        "circulating_supply",
+        "execution_outcomes",
+        "ft_balances_daily",
+        "ft_events",
+        "ft_events_contracts_by_account",
+        "nft_events",
+        "nft_events_contracts_by_account",
+        "receipt_actions",
+        "receipt_details",
+        "receipt_origin_transaction",
+        "transaction_actions",
+        "transactions"
+      ],
+      "table_collected_at": {
+        "account_changes": "2026-11-26T11:47:06+00:00",
+        "accounts": "2026-11-26T11:47:06+00:00",
+        "blocks": "2026-11-26T11:47:07+00:00",
+        "chunks": "2026-11-26T11:47:06+00:00",
+        "circulating_supply": "2026-11-26T11:47:07+00:00",
+        "execution_outcomes": "2026-11-26T11:47:07+00:00",
+        "ft_balances_daily": "2026-11-26T11:47:07+00:00",
+        "ft_events": "2026-11-26T11:47:07+00:00",
+        "ft_events_contracts_by_account": "2026-11-26T11:47:07+00:00",
+        "nft_events": "2026-11-26T11:47:07+00:00",
+        "nft_events_contracts_by_account": "2026-11-26T11:47:07+00:00",
+        "receipt_actions": "2026-11-26T11:47:07+00:00",
+        "receipt_details": "2026-11-26T11:47:07+00:00",
+        "receipt_origin_transaction": "2026-11-26T11:47:07+00:00",
+        "transaction_actions": "2026-11-26T11:47:07+00:00",
+        "transactions": "2026-11-26T11:47:07+00:00"
+      }
+    },
+    "bigquery-public-data.crypto_polkadot": {
+      "collected_at": "2026-11-26T11:46:52+00:00",
+      "get_dataset": true,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "bigquery-public-data.crypto_polygon": {
+      "collected_at": "2026-11-26T11:46:52+00:00",
+      "collected_ids": [
+        "blocks",
+        "contracts",
+        "load_metadata",
+        "logs",
+        "token_transfers",
+        "tokens",
+        "traces",
+        "transactions"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "blocks",
+        "contracts",
+        "load_metadata",
+        "logs",
+        "token_transfers",
+        "tokens",
+        "traces",
+        "transactions"
+      ],
+      "table_collected_at": {
+        "blocks": "2026-11-26T11:47:07+00:00",
+        "contracts": "2026-11-26T11:47:07+00:00",
+        "load_metadata": "2026-11-26T11:47:07+00:00",
+        "logs": "2026-11-26T11:47:07+00:00",
+        "token_transfers": "2026-11-26T11:47:07+00:00",
+        "tokens": "2026-11-26T11:47:07+00:00",
+        "traces": "2026-11-26T11:47:08+00:00",
+        "transactions": "2026-11-26T11:47:08+00:00"
+      }
+    },
+    "bigquery-public-data.crypto_polygon_mumbai": {
+      "collected_at": "2026-11-26T11:46:53+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "bigquery-public-data.crypto_solana_mainnet_us": {
+      "collected_at": "2026-11-26T11:46:53+00:00",
+      "collected_ids": [
+        "Accounts",
+        "Block Rewards",
+        "Blocks",
+        "Instructions",
+        "Token Transfers",
+        "Tokens",
+        "Transactions",
+        "tmp_weekly_usage"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "Accounts",
+        "Block Rewards",
+        "Blocks",
+        "Instructions",
+        "Token Transfers",
+        "Tokens",
+        "Transactions",
+        "tmp_weekly_usage"
+      ],
+      "table_collected_at": {
+        "Accounts": "2026-11-26T11:47:08+00:00",
+        "Block Rewards": "2026-11-26T11:47:08+00:00",
+        "Blocks": "2026-11-26T11:47:08+00:00",
+        "Instructions": "2026-11-26T11:47:08+00:00",
+        "Token Transfers": "2026-11-26T11:47:08+00:00",
+        "Tokens": "2026-11-26T11:47:08+00:00",
+        "Transactions": "2026-11-26T11:47:08+00:00",
+        "tmp_weekly_usage": "2026-11-26T11:47:08+00:00"
+      }
+    },
+    "bigquery-public-data.crypto_sui_mainnet_us": {
+      "collected_at": "2026-11-26T11:46:52+00:00",
+      "collected_ids": [
+        "CHECKPOINT",
+        "EVENT",
+        "MOVE_CALL",
+        "MOVE_CALL_OLD",
+        "MOVE_PACKAGE",
+        "OBJECT",
+        "TRANSACTION",
+        "TRANSACTION_OBJECT",
+        "ausd_token_objects",
+        "fdusd_token_objects",
+        "pool_objects",
+        "sui_token_objects",
+        "sui_token_objects_prev",
+        "suilend_main_pool_objects",
+        "transaction_values_view",
+        "treasury_cap_objects",
+        "usdc_token_objects",
+        "usdt_token_objects",
+        "usdy_token_objects"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "CHECKPOINT",
+        "EVENT",
+        "MOVE_CALL",
+        "MOVE_CALL_OLD",
+        "MOVE_PACKAGE",
+        "OBJECT",
+        "TRANSACTION",
+        "TRANSACTION_OBJECT",
+        "ausd_token_objects",
+        "fdusd_token_objects",
+        "pool_objects",
+        "sui_token_objects",
+        "sui_token_objects_prev",
+        "suilend_main_pool_objects",
+        "transaction_values_view",
+        "treasury_cap_objects",
+        "usdc_token_objects",
+        "usdt_token_objects",
+        "usdy_token_objects"
+      ],
+      "table_collected_at": {
+        "CHECKPOINT": "2026-11-26T11:47:09+00:00",
+        "EVENT": "2026-11-26T11:47:09+00:00",
+        "MOVE_CALL": "2026-11-26T11:47:09+00:00",
+        "MOVE_CALL_OLD": "2026-11-26T11:47:09+00:00",
+        "MOVE_PACKAGE": "2026-11-26T11:47:09+00:00",
+        "OBJECT": "2026-11-26T11:47:09+00:00",
+        "TRANSACTION": "2026-11-26T11:47:09+00:00",
+        "TRANSACTION_OBJECT": "2026-11-26T11:47:09+00:00",
+        "ausd_token_objects": "2026-11-26T11:47:09+00:00",
+        "fdusd_token_objects": "2026-11-26T11:47:09+00:00",
+        "pool_objects": "2026-11-26T11:47:09+00:00",
+        "sui_token_objects": "2026-11-26T11:47:09+00:00",
+        "sui_token_objects_prev": "2026-11-26T11:47:09+00:00",
+        "suilend_main_pool_objects": "2026-11-26T11:47:09+00:00",
+        "transaction_values_view": "2026-11-26T11:47:09+00:00",
+        "treasury_cap_objects": "2026-11-26T11:47:09+00:00",
+        "usdc_token_objects": "2026-11-26T11:47:09+00:00",
+        "usdt_token_objects": "2026-11-26T11:47:09+00:00",
+        "usdy_token_objects": "2026-11-26T11:47:10+00:00"
+      }
+    },
+    "bigquery-public-data.crypto_tezos": {
+      "collected_at": "2026-11-26T11:46:53+00:00",
+      "collected_ids": [
+        "activate_account_operations",
+        "balance_updates",
+        "ballot_operations",
+        "blocks",
+        "delegation_operations",
+        "double_baking_evidence_operations",
+        "double_endorsement_evidence_operations",
+        "double_preendorsement_evidence_operations",
+        "endorsement_operations",
+        "endorsement_with_slot_operations",
+        "migrations",
+        "origination_operations",
+        "preendorsement_operations",
+        "proposals_operations",
+        "register_global_constant_operations",
+        "reveal_operations",
+        "seed_nonce_revelation_operations",
+        "set_deposits_limit_operations",
+        "transaction_operations"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "activate_account_operations",
+        "balance_updates",
+        "ballot_operations",
+        "blocks",
+        "delegation_operations",
+        "double_baking_evidence_operations",
+        "double_endorsement_evidence_operations",
+        "double_preendorsement_evidence_operations",
+        "endorsement_operations",
+        "endorsement_with_slot_operations",
+        "migrations",
+        "origination_operations",
+        "preendorsement_operations",
+        "proposals_operations",
+        "register_global_constant_operations",
+        "reveal_operations",
+        "seed_nonce_revelation_operations",
+        "set_deposits_limit_operations",
+        "transaction_operations"
+      ],
+      "table_collected_at": {
+        "activate_account_operations": "2026-11-26T11:47:09+00:00",
+        "balance_updates": "2026-11-26T11:47:09+00:00",
+        "ballot_operations": "2026-11-26T11:47:10+00:00",
+        "blocks": "2026-11-26T11:47:10+00:00",
+        "delegation_operations": "2026-11-26T11:47:10+00:00",
+        "double_baking_evidence_operations": "2026-11-26T11:47:10+00:00",
+        "double_endorsement_evidence_operations": "2026-11-26T11:47:10+00:00",
+        "double_preendorsement_evidence_operations": "2026-11-26T11:47:10+00:00",
+        "endorsement_operations": "2026-11-26T11:47:10+00:00",
+        "endorsement_with_slot_operations": "2026-11-26T11:47:10+00:00",
+        "migrations": "2026-11-26T11:47:10+00:00",
+        "origination_operations": "2026-11-26T11:47:10+00:00",
+        "preendorsement_operations": "2026-11-26T11:47:10+00:00",
+        "proposals_operations": "2026-11-26T11:47:10+00:00",
+        "register_global_constant_operations": "2026-11-26T11:47:10+00:00",
+        "reveal_operations": "2026-11-26T11:47:10+00:00",
+        "seed_nonce_revelation_operations": "2026-11-26T11:47:10+00:00",
+        "set_deposits_limit_operations": "2026-11-26T11:47:11+00:00",
+        "transaction_operations": "2026-11-26T11:47:10+00:00"
+      }
+    },
+    "bigquery-public-data.crypto_theta": {
+      "collected_at": "2026-11-26T11:46:53+00:00",
+      "collected_ids": [
+        "blocks_and_transactions",
+        "blocks_and_transactions_error_records"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "blocks_and_transactions",
+        "blocks_and_transactions_error_records"
+      ],
+      "table_collected_at": {
+        "blocks_and_transactions": "2026-11-26T11:47:11+00:00",
+        "blocks_and_transactions_error_records": "2026-11-26T11:47:11+00:00"
+      }
+    },
+    "bigquery-public-data.crypto_zcash": {
+      "collected_at": "2026-11-26T11:46:53+00:00",
+      "collected_ids": [
+        "blocks",
+        "inputs",
+        "outputs",
+        "transactions"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "blocks",
+        "inputs",
+        "outputs",
+        "transactions"
+      ],
+      "table_collected_at": {
+        "blocks": "2026-11-26T11:47:11+00:00",
+        "inputs": "2026-11-26T11:47:11+00:00",
+        "outputs": "2026-11-26T11:47:11+00:00",
+        "transactions": "2026-11-26T11:47:11+00:00"
+      }
+    },
+    "bigquery-public-data.crypto_zilliqa": {
+      "collected_at": "2026-11-26T11:46:53+00:00",
+      "collected_ids": [
+        "ds_blocks",
+        "event_logs",
+        "exceptions",
+        "transactions",
+        "transitions",
+        "tx_blocks"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "ds_blocks",
+        "event_logs",
+        "exceptions",
+        "transactions",
+        "transitions",
+        "tx_blocks"
+      ],
+      "table_collected_at": {
+        "ds_blocks": "2026-11-26T11:47:11+00:00",
+        "event_logs": "2026-11-26T11:47:11+00:00",
+        "exceptions": "2026-11-26T11:47:11+00:00",
+        "transactions": "2026-11-26T11:47:11+00:00",
+        "transitions": "2026-11-26T11:47:11+00:00",
+        "tx_blocks": "2026-11-26T11:47:11+00:00"
+      }
+    },
+    "bigquery-public-data.ethereum_blockchain": {
+      "collected_at": "2026-11-26T11:46:53+00:00",
+      "collected_ids": [
+        "blocks",
+        "contracts",
+        "live_blocks",
+        "live_contracts",
+        "live_logs",
+        "live_token_tokens",
+        "live_token_traces",
+        "live_token_transfers",
+        "live_transactions",
+        "logs",
+        "token_transfers",
+        "tokens",
+        "traces",
+        "transactions"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "blocks",
+        "contracts",
+        "live_blocks",
+        "live_contracts",
+        "live_logs",
+        "live_token_tokens",
+        "live_token_traces",
+        "live_token_transfers",
+        "live_transactions",
+        "logs",
+        "token_transfers",
+        "tokens",
+        "traces",
+        "transactions"
+      ],
+      "table_collected_at": {
+        "blocks": "2026-11-26T11:47:11+00:00",
+        "contracts": "2026-11-26T11:47:11+00:00",
+        "live_blocks": "2026-11-26T11:47:11+00:00",
+        "live_contracts": "2026-11-26T11:47:11+00:00",
+        "live_logs": "2026-11-26T11:47:11+00:00",
+        "live_token_tokens": "2026-11-26T11:47:11+00:00",
+        "live_token_traces": "2026-11-26T11:47:11+00:00",
+        "live_token_transfers": "2026-11-26T11:47:11+00:00",
+        "live_transactions": "2026-11-26T11:47:11+00:00",
+        "logs": "2026-11-26T11:47:12+00:00",
+        "token_transfers": "2026-11-26T11:47:12+00:00",
+        "tokens": "2026-11-26T11:47:12+00:00",
+        "traces": "2026-11-26T11:47:12+00:00",
+        "transactions": "2026-11-26T11:47:12+00:00"
+      }
+    },
+    "bigquery-public-data.goog_blockchain_arbitrum_one_us": {
+      "collected_at": "2026-11-26T11:46:53+00:00",
+      "collected_ids": [
+        "blocks",
+        "decoded_events",
+        "logs",
+        "receipts",
+        "transactions"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "blocks",
+        "decoded_events",
+        "logs",
+        "receipts",
+        "transactions"
+      ],
+      "table_collected_at": {
+        "blocks": "2026-11-26T11:47:12+00:00",
+        "decoded_events": "2026-11-26T11:47:12+00:00",
+        "logs": "2026-11-26T11:47:12+00:00",
+        "receipts": "2026-11-26T11:47:12+00:00",
+        "transactions": "2026-11-26T11:47:12+00:00"
+      }
+    },
+    "bigquery-public-data.goog_blockchain_avalanche_contract_chain_us": {
+      "collected_at": "2026-11-26T11:46:53+00:00",
+      "collected_ids": [
+        "blocks",
+        "decoded_events",
+        "logs",
+        "receipts",
+        "transactions"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "blocks",
+        "decoded_events",
+        "logs",
+        "receipts",
+        "transactions"
+      ],
+      "table_collected_at": {
+        "blocks": "2026-11-26T11:47:12+00:00",
+        "decoded_events": "2026-11-26T11:47:12+00:00",
+        "logs": "2026-11-26T11:47:12+00:00",
+        "receipts": "2026-11-26T11:47:12+00:00",
+        "transactions": "2026-11-26T11:47:12+00:00"
+      }
+    },
+    "bigquery-public-data.goog_blockchain_cronos_mainnet_us": {
+      "collected_at": "2026-11-26T11:46:53+00:00",
+      "collected_ids": [
+        "blocks",
+        "decoded_events",
+        "logs",
+        "receipts",
+        "transactions"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "blocks",
+        "decoded_events",
+        "logs",
+        "receipts",
+        "transactions"
+      ],
+      "table_collected_at": {
+        "blocks": "2026-11-26T11:47:12+00:00",
+        "decoded_events": "2026-11-26T11:47:12+00:00",
+        "logs": "2026-11-26T11:47:13+00:00",
+        "receipts": "2026-11-26T11:47:12+00:00",
+        "transactions": "2026-11-26T11:47:13+00:00"
+      }
+    },
+    "bigquery-public-data.goog_blockchain_ethereum_goerli_us": {
+      "collected_at": "2026-11-26T11:46:54+00:00",
+      "collected_ids": [
+        "blocks",
+        "decoded_events",
+        "logs",
+        "receipts",
+        "transactions"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "blocks",
+        "decoded_events",
+        "logs",
+        "receipts",
+        "transactions"
+      ],
+      "table_collected_at": {
+        "blocks": "2026-11-26T11:47:13+00:00",
+        "decoded_events": "2026-11-26T11:47:13+00:00",
+        "logs": "2026-11-26T11:47:13+00:00",
+        "receipts": "2026-11-26T11:47:13+00:00",
+        "transactions": "2026-11-26T11:47:13+00:00"
+      }
+    },
+    "bigquery-public-data.goog_blockchain_ethereum_mainnet_us": {
+      "collected_at": "2026-11-26T11:46:54+00:00",
+      "collected_ids": [
+        "accounts",
+        "accounts_state",
+        "accounts_state_by_address",
+        "blocks",
+        "decoded_events",
+        "logs",
+        "receipts",
+        "token_transfers",
+        "traces",
+        "transactions",
+        "transactions_by_from_address",
+        "transactions_by_to_address"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "accounts",
+        "accounts_state",
+        "accounts_state_by_address",
+        "blocks",
+        "decoded_events",
+        "logs",
+        "receipts",
+        "token_transfers",
+        "traces",
+        "transactions",
+        "transactions_by_from_address",
+        "transactions_by_to_address"
+      ],
+      "table_collected_at": {
+        "accounts": "2026-11-26T11:47:13+00:00",
+        "accounts_state": "2026-11-26T11:47:13+00:00",
+        "accounts_state_by_address": "2026-11-26T11:47:13+00:00",
+        "blocks": "2026-11-26T11:47:13+00:00",
+        "decoded_events": "2026-11-26T11:47:13+00:00",
+        "logs": "2026-11-26T11:47:13+00:00",
+        "receipts": "2026-11-26T11:47:13+00:00",
+        "token_transfers": "2026-11-26T11:47:13+00:00",
+        "traces": "2026-11-26T11:47:13+00:00",
+        "transactions": "2026-11-26T11:47:13+00:00",
+        "transactions_by_from_address": "2026-11-26T11:47:13+00:00",
+        "transactions_by_to_address": "2026-11-26T11:47:14+00:00"
+      }
+    },
+    "bigquery-public-data.goog_blockchain_fantom_opera_us": {
+      "collected_at": "2026-11-26T11:46:54+00:00",
+      "collected_ids": [
+        "blocks",
+        "decoded_events",
+        "logs",
+        "receipts",
+        "transactions"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "blocks",
+        "decoded_events",
+        "logs",
+        "receipts",
+        "transactions"
+      ],
+      "table_collected_at": {
+        "blocks": "2026-11-26T11:47:14+00:00",
+        "decoded_events": "2026-11-26T11:47:14+00:00",
+        "logs": "2026-11-26T11:47:14+00:00",
+        "receipts": "2026-11-26T11:47:14+00:00",
+        "transactions": "2026-11-26T11:47:14+00:00"
+      }
+    },
+    "bigquery-public-data.goog_blockchain_optimism_mainnet_us": {
+      "collected_at": "2026-11-26T11:46:54+00:00",
+      "collected_ids": [
+        "blocks",
+        "decoded_events",
+        "logs",
+        "receipts",
+        "transactions"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "blocks",
+        "decoded_events",
+        "logs",
+        "receipts",
+        "transactions"
+      ],
+      "table_collected_at": {
+        "blocks": "2026-11-26T11:47:14+00:00",
+        "decoded_events": "2026-11-26T11:47:14+00:00",
+        "logs": "2026-11-26T11:47:14+00:00",
+        "receipts": "2026-11-26T11:47:14+00:00",
+        "transactions": "2026-11-26T11:47:14+00:00"
+      }
+    },
+    "bigquery-public-data.goog_blockchain_polygon_mainnet_us": {
+      "collected_at": "2026-11-26T11:46:54+00:00",
+      "collected_ids": [
+        "blocks",
+        "decoded_events",
+        "logs",
+        "receipts",
+        "transactions"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "blocks",
+        "decoded_events",
+        "logs",
+        "receipts",
+        "transactions"
+      ],
+      "table_collected_at": {
+        "blocks": "2026-11-26T11:47:14+00:00",
+        "decoded_events": "2026-11-26T11:47:14+00:00",
+        "logs": "2026-11-26T11:47:14+00:00",
+        "receipts": "2026-11-26T11:47:14+00:00",
+        "transactions": "2026-11-26T11:47:14+00:00"
+      }
+    },
+    "bigquery-public-data.goog_blockchain_tron_mainnet_us": {
+      "collected_at": "2026-11-26T11:46:54+00:00",
+      "collected_ids": [
+        "blocks",
+        "decoded_events",
+        "logs",
+        "receipts",
+        "transactions",
+        "tron_internal_transactions"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "blocks",
+        "decoded_events",
+        "logs",
+        "receipts",
+        "transactions",
+        "tron_internal_transactions"
+      ],
+      "table_collected_at": {
+        "blocks": "2026-11-26T11:47:14+00:00",
+        "decoded_events": "2026-11-26T11:47:14+00:00",
+        "logs": "2026-11-26T11:47:15+00:00",
+        "receipts": "2026-11-26T11:47:15+00:00",
+        "transactions": "2026-11-26T11:47:15+00:00",
+        "tron_internal_transactions": "2026-11-26T11:47:15+00:00"
+      }
+    },
+    "bigquery-public-data.mantra_mainnet": {
+      "collected_at": "2026-11-26T11:46:55+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "classix-etc-data.crypto_ethereum_classic": {
+      "collected_at": "2026-11-26T11:46:54+00:00",
+      "collected_ids": [
+        "balances",
+        "blocks",
+        "contracts",
+        "logs",
+        "token_transfers",
+        "tokens",
+        "traces",
+        "transactions"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "balances",
+        "blocks",
+        "contracts",
+        "logs",
+        "token_transfers",
+        "tokens",
+        "traces",
+        "transactions"
+      ],
+      "table_collected_at": {
+        "balances": "2026-11-26T11:47:15+00:00",
+        "blocks": "2026-11-26T11:47:15+00:00",
+        "contracts": "2026-11-26T11:47:15+00:00",
+        "logs": "2026-11-26T11:47:15+00:00",
+        "token_transfers": "2026-11-26T11:47:15+00:00",
+        "tokens": "2026-11-26T11:47:15+00:00",
+        "traces": "2026-11-26T11:47:15+00:00",
+        "transactions": "2026-11-26T11:47:15+00:00"
+      }
+    },
+    "crypto-stellar.crypto_stellar": {
+      "collected_at": "2026-11-26T11:46:55+00:00",
+      "collected_ids": [
+        "account_signers",
+        "account_signers_v2",
+        "accounts",
+        "accounts_v2",
+        "claimable_balances",
+        "claimable_balances_v2",
+        "config_settings",
+        "config_settings_v2",
+        "contract_code",
+        "contract_code_v2",
+        "contract_data",
+        "contract_data_v2",
+        "enriched_history_operations",
+        "history_assets",
+        "history_assets_staging",
+        "history_assets_staging_v2",
+        "history_contract_events",
+        "history_contract_events_v2",
+        "history_effects",
+        "history_effects_v2",
+        "history_ledgers",
+        "history_ledgers_v2",
+        "history_operations",
+        "history_operations_v2",
+        "history_trades",
+        "history_trades_v2",
+        "history_transactions",
+        "history_transactions_v2",
+        "liquidity_pools",
+        "liquidity_pools_v2",
+        "offers",
+        "offers_v2",
+        "restored_key",
+        "restored_key_v2",
+        "token_transfers_raw",
+        "token_transfers_raw_v2",
+        "trust_lines",
+        "trust_lines_v2",
+        "ttl",
+        "ttl_v2"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "account_signers",
+        "account_signers_v2",
+        "accounts",
+        "accounts_v2",
+        "claimable_balances",
+        "claimable_balances_v2",
+        "config_settings",
+        "config_settings_v2",
+        "contract_code",
+        "contract_code_v2",
+        "contract_data",
+        "contract_data_v2",
+        "enriched_history_operations",
+        "history_assets",
+        "history_assets_staging",
+        "history_assets_staging_v2",
+        "history_contract_events",
+        "history_contract_events_v2",
+        "history_effects",
+        "history_effects_v2",
+        "history_ledgers",
+        "history_ledgers_v2",
+        "history_operations",
+        "history_operations_v2",
+        "history_trades",
+        "history_trades_v2",
+        "history_transactions",
+        "history_transactions_v2",
+        "liquidity_pools",
+        "liquidity_pools_v2",
+        "offers",
+        "offers_v2",
+        "restored_key",
+        "restored_key_v2",
+        "token_transfers_raw",
+        "token_transfers_raw_v2",
+        "trust_lines",
+        "trust_lines_v2",
+        "ttl",
+        "ttl_v2"
+      ],
+      "table_collected_at": {
+        "account_signers": "2026-11-26T11:47:15+00:00",
+        "account_signers_v2": "2026-11-26T11:47:15+00:00",
+        "accounts": "2026-11-26T11:47:15+00:00",
+        "accounts_v2": "2026-11-26T11:47:15+00:00",
+        "claimable_balances": "2026-11-26T11:47:15+00:00",
+        "claimable_balances_v2": "2026-11-26T11:47:15+00:00",
+        "config_settings": "2026-11-26T11:47:15+00:00",
+        "config_settings_v2": "2026-11-26T11:47:16+00:00",
+        "contract_code": "2026-11-26T11:47:16+00:00",
+        "contract_code_v2": "2026-11-26T11:47:16+00:00",
+        "contract_data": "2026-11-26T11:47:16+00:00",
+        "contract_data_v2": "2026-11-26T11:47:16+00:00",
+        "enriched_history_operations": "2026-11-26T11:47:16+00:00",
+        "history_assets": "2026-11-26T11:47:16+00:00",
+        "history_assets_staging": "2026-11-26T11:47:16+00:00",
+        "history_assets_staging_v2": "2026-11-26T11:47:16+00:00",
+        "history_contract_events": "2026-11-26T11:47:16+00:00",
+        "history_contract_events_v2": "2026-11-26T11:47:16+00:00",
+        "history_effects": "2026-11-26T11:47:16+00:00",
+        "history_effects_v2": "2026-11-26T11:47:16+00:00",
+        "history_ledgers": "2026-11-26T11:47:16+00:00",
+        "history_ledgers_v2": "2026-11-26T11:47:16+00:00",
+        "history_operations": "2026-11-26T11:47:16+00:00",
+        "history_operations_v2": "2026-11-26T11:47:17+00:00",
+        "history_trades": "2026-11-26T11:47:17+00:00",
+        "history_trades_v2": "2026-11-26T11:47:17+00:00",
+        "history_transactions": "2026-11-26T11:47:17+00:00",
+        "history_transactions_v2": "2026-11-26T11:47:17+00:00",
+        "liquidity_pools": "2026-11-26T11:47:17+00:00",
+        "liquidity_pools_v2": "2026-11-26T11:47:17+00:00",
+        "offers": "2026-11-26T11:47:17+00:00",
+        "offers_v2": "2026-11-26T11:47:17+00:00",
+        "restored_key": "2026-11-26T11:47:17+00:00",
+        "restored_key_v2": "2026-11-26T11:47:17+00:00",
+        "token_transfers_raw": "2026-11-26T11:47:17+00:00",
+        "token_transfers_raw_v2": "2026-11-26T11:47:17+00:00",
+        "trust_lines": "2026-11-26T11:47:17+00:00",
+        "trust_lines_v2": "2026-11-26T11:47:17+00:00",
+        "ttl": "2026-11-26T11:47:17+00:00",
+        "ttl_v2": "2026-11-26T11:47:17+00:00"
+      }
+    },
+    "crypto-stellar.crypto_stellar_dbt": {
+      "collected_at": "2026-11-26T11:46:55+00:00",
+      "collected_ids": [
+        "account_balances__daily_agg",
+        "account_signers_current",
+        "accounts_current",
+        "asset_balances__daily_agg",
+        "claimable_balances_current",
+        "config_settings_current",
+        "config_settings_snapshot",
+        "contract_code_current",
+        "contract_data_current",
+        "daily_fee_stats_agg",
+        "enriched_history_operations",
+        "enriched_history_operations_soroban",
+        "evicted_keys",
+        "fee_stats_agg",
+        "history_assets",
+        "hourly_fee_agg_account",
+        "hourly_soroban_fee_agg_contract",
+        "ledger_fee_stats_agg",
+        "liquidity_pools_current",
+        "offers_current",
+        "soroban_core_metrics",
+        "trade_agg",
+        "trust_lines_current",
+        "ttl_current",
+        "tvl_agg"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "account_balances__daily_agg",
+        "account_signers_current",
+        "accounts_current",
+        "asset_balances__daily_agg",
+        "claimable_balances_current",
+        "config_settings_current",
+        "config_settings_snapshot",
+        "contract_code_current",
+        "contract_data_current",
+        "daily_fee_stats_agg",
+        "enriched_history_operations",
+        "enriched_history_operations_soroban",
+        "evicted_keys",
+        "fee_stats_agg",
+        "history_assets",
+        "hourly_fee_agg_account",
+        "hourly_soroban_fee_agg_contract",
+        "ledger_fee_stats_agg",
+        "liquidity_pools_current",
+        "offers_current",
+        "soroban_core_metrics",
+        "trade_agg",
+        "trust_lines_current",
+        "ttl_current",
+        "tvl_agg"
+      ],
+      "table_collected_at": {
+        "account_balances__daily_agg": "2026-11-26T11:47:18+00:00",
+        "account_signers_current": "2026-11-26T11:47:17+00:00",
+        "accounts_current": "2026-11-26T11:47:18+00:00",
+        "asset_balances__daily_agg": "2026-11-26T11:47:18+00:00",
+        "claimable_balances_current": "2026-11-26T11:47:18+00:00",
+        "config_settings_current": "2026-11-26T11:47:18+00:00",
+        "config_settings_snapshot": "2026-11-26T11:47:18+00:00",
+        "contract_code_current": "2026-11-26T11:47:18+00:00",
+        "contract_data_current": "2026-11-26T11:47:18+00:00",
+        "daily_fee_stats_agg": "2026-11-26T11:47:18+00:00",
+        "enriched_history_operations": "2026-11-26T11:47:18+00:00",
+        "enriched_history_operations_soroban": "2026-11-26T11:47:18+00:00",
+        "evicted_keys": "2026-11-26T11:47:18+00:00",
+        "fee_stats_agg": "2026-11-26T11:47:18+00:00",
+        "history_assets": "2026-11-26T11:47:18+00:00",
+        "hourly_fee_agg_account": "2026-11-26T11:47:18+00:00",
+        "hourly_soroban_fee_agg_contract": "2026-11-26T11:47:18+00:00",
+        "ledger_fee_stats_agg": "2026-11-26T11:47:18+00:00",
+        "liquidity_pools_current": "2026-11-26T11:47:19+00:00",
+        "offers_current": "2026-11-26T11:47:19+00:00",
+        "soroban_core_metrics": "2026-11-26T11:47:19+00:00",
+        "trade_agg": "2026-11-26T11:47:19+00:00",
+        "trust_lines_current": "2026-11-26T11:47:19+00:00",
+        "ttl_current": "2026-11-26T11:47:19+00:00",
+        "tvl_agg": "2026-11-26T11:47:19+00:00"
+      }
+    },
+    "crypto-stellar.crypto_stellar_views": {
+      "collected_at": "2026-11-26T11:46:54+00:00",
+      "collected_ids": [
+        "account_signers",
+        "accounts",
+        "claimable_balances",
+        "config_settings",
+        "contract_code",
+        "contract_data",
+        "enriched_history_operations",
+        "history_assets",
+        "history_assets_staging",
+        "history_contract_events",
+        "history_effects",
+        "history_ledgers",
+        "history_operations",
+        "history_trades",
+        "history_transactions",
+        "liquidity_pools",
+        "offers",
+        "restored_key",
+        "token_transfers_raw",
+        "trust_lines",
+        "ttl"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "account_signers",
+        "accounts",
+        "claimable_balances",
+        "config_settings",
+        "contract_code",
+        "contract_data",
+        "enriched_history_operations",
+        "history_assets",
+        "history_assets_staging",
+        "history_contract_events",
+        "history_effects",
+        "history_ledgers",
+        "history_operations",
+        "history_trades",
+        "history_transactions",
+        "liquidity_pools",
+        "offers",
+        "restored_key",
+        "token_transfers_raw",
+        "trust_lines",
+        "ttl"
+      ],
+      "table_collected_at": {
+        "account_signers": "2026-11-26T11:47:19+00:00",
+        "accounts": "2026-11-26T11:47:19+00:00",
+        "claimable_balances": "2026-11-26T11:47:19+00:00",
+        "config_settings": "2026-11-26T11:47:19+00:00",
+        "contract_code": "2026-11-26T11:47:19+00:00",
+        "contract_data": "2026-11-26T11:47:19+00:00",
+        "enriched_history_operations": "2026-11-26T11:47:19+00:00",
+        "history_assets": "2026-11-26T11:47:19+00:00",
+        "history_assets_staging": "2026-11-26T11:47:19+00:00",
+        "history_contract_events": "2026-11-26T11:47:19+00:00",
+        "history_effects": "2026-11-26T11:47:19+00:00",
+        "history_ledgers": "2026-11-26T11:47:19+00:00",
+        "history_operations": "2026-11-26T11:47:19+00:00",
+        "history_trades": "2026-11-26T11:47:19+00:00",
+        "history_transactions": "2026-11-26T11:47:20+00:00",
+        "liquidity_pools": "2026-11-26T11:47:20+00:00",
+        "offers": "2026-11-26T11:47:20+00:00",
+        "restored_key": "2026-11-26T11:47:20+00:00",
+        "token_transfers_raw": "2026-11-26T11:47:20+00:00",
+        "trust_lines": "2026-11-26T11:47:20+00:00",
+        "ttl": "2026-11-26T11:47:20+00:00"
+      }
+    },
+    "crypto-stellar.snapshots": {
+      "collected_at": "2026-11-26T11:46:54+00:00",
+      "collected_ids": [
+        "accounts_snapshot",
+        "contract_data_snapshot",
+        "evicted_keys_snapshot",
+        "liquidity_pools_snapshot",
+        "reflector_prices_data_cex_snapshot",
+        "reflector_prices_data_fex_snapshot",
+        "reflector_prices_data_sdex_snapshot",
+        "trustlines_snapshot",
+        "trustlines_snapshot_prefix_20260729"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "accounts_snapshot",
+        "contract_data_snapshot",
+        "evicted_keys_snapshot",
+        "liquidity_pools_snapshot",
+        "reflector_prices_data_cex_snapshot",
+        "reflector_prices_data_fex_snapshot",
+        "reflector_prices_data_sdex_snapshot",
+        "trustlines_snapshot",
+        "trustlines_snapshot_prefix_20260729"
+      ],
+      "table_collected_at": {
+        "accounts_snapshot": "2026-11-26T11:47:20+00:00",
+        "contract_data_snapshot": "2026-11-26T11:47:20+00:00",
+        "evicted_keys_snapshot": "2026-11-26T11:47:20+00:00",
+        "liquidity_pools_snapshot": "2026-11-26T11:47:20+00:00",
+        "reflector_prices_data_cex_snapshot": "2026-11-26T11:47:20+00:00",
+        "reflector_prices_data_fex_snapshot": "2026-11-26T11:47:20+00:00",
+        "reflector_prices_data_sdex_snapshot": "2026-11-26T11:47:20+00:00",
+        "trustlines_snapshot": "2026-11-26T11:47:20+00:00",
+        "trustlines_snapshot_prefix_20260729": "2026-11-26T11:47:20+00:00"
+      }
+    },
+    "goog-blockchain.arbitrum_one_eu": {
+      "collected_at": "2026-11-26T11:46:55+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "goog-blockchain.arbitrum_one_us": {
+      "collected_at": "2026-11-26T11:46:55+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "goog-blockchain.avalanche_contract_chain_eu": {
+      "collected_at": "2026-11-26T11:46:56+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "goog-blockchain.avalanche_contract_chain_us": {
+      "collected_at": "2026-11-26T11:46:55+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "goog-blockchain.cronos_mainnet_eu": {
+      "collected_at": "2026-11-26T11:46:56+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "goog-blockchain.cronos_mainnet_us": {
+      "collected_at": "2026-11-26T11:46:56+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "goog-blockchain.ethereum_goerli_eu": {
+      "collected_at": "2026-11-26T11:46:56+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "goog-blockchain.ethereum_goerli_us": {
+      "collected_at": "2026-11-26T11:46:56+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "goog-blockchain.ethereum_mainnet_eu": {
+      "collected_at": "2026-11-26T11:46:56+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "goog-blockchain.ethereum_mainnet_us": {
+      "collected_at": "2026-11-26T11:46:56+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "goog-blockchain.fantom_opera_eu": {
+      "collected_at": "2026-11-26T11:46:57+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "goog-blockchain.fantom_opera_us": {
+      "collected_at": "2026-11-26T11:46:57+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "goog-blockchain.optimism_mainnet_eu": {
+      "collected_at": "2026-11-26T11:46:57+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "goog-blockchain.optimism_mainnet_us": {
+      "collected_at": "2026-11-26T11:46:57+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "goog-blockchain.polygon_mainnet_eu": {
+      "collected_at": "2026-11-26T11:46:58+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "goog-blockchain.polygon_mainnet_us": {
+      "collected_at": "2026-11-26T11:46:57+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "goog-blockchain.tron_mainnet_eu": {
+      "collected_at": "2026-11-26T11:46:58+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "goog-blockchain.tron_mainnet_us": {
+      "collected_at": "2026-11-26T11:46:57+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "hedera-etl.mainnet": {
+      "collected_at": "2026-11-26T11:46:57+00:00",
+      "collected_ids": [
+        "dedupe_state",
+        "errors",
+        "transaction_types",
+        "transactions"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "dedupe_state",
+        "errors",
+        "transaction_types",
+        "transactions"
+      ],
+      "table_collected_at": {
+        "dedupe_state": "2026-11-26T11:47:20+00:00",
+        "errors": "2026-11-26T11:47:20+00:00",
+        "transaction_types": "2026-11-26T11:47:20+00:00",
+        "transactions": "2026-11-26T11:47:21+00:00"
+      }
+    },
+    "lakehouse-public-data.crypto_ethereum": {
+      "collected_at": "2026-11-26T11:46:57+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "nansen-public-data.crypto_celo": {
+      "collected_at": "2026-11-26T11:46:58+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "nansen-public-data.crypto_fantom": {
+      "collected_at": "2026-11-26T11:46:58+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "nodely-data-pub.algorand_mainnet_daily": {
+      "collected_at": "2026-11-26T11:46:58+00:00",
+      "collected_ids": [
+        "accounts",
+        "accounts_by_addr",
+        "blocks",
+        "contracts",
+        "token_holdings",
+        "tokens",
+        "transactions",
+        "transactions_by_addr",
+        "v_flows_simple",
+        "v_sample_queries_inside"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "accounts",
+        "accounts_by_addr",
+        "blocks",
+        "contracts",
+        "token_holdings",
+        "tokens",
+        "transactions",
+        "transactions_by_addr",
+        "v_flows_simple",
+        "v_sample_queries_inside"
+      ],
+      "table_collected_at": {
+        "accounts": "2026-11-26T11:47:21+00:00",
+        "accounts_by_addr": "2026-11-26T11:47:21+00:00",
+        "blocks": "2026-11-26T11:47:21+00:00",
+        "contracts": "2026-11-26T11:47:21+00:00",
+        "token_holdings": "2026-11-26T11:47:21+00:00",
+        "tokens": "2026-11-26T11:47:21+00:00",
+        "transactions": "2026-11-26T11:47:21+00:00",
+        "transactions_by_addr": "2026-11-26T11:47:21+00:00",
+        "v_flows_simple": "2026-11-26T11:47:21+00:00",
+        "v_sample_queries_inside": "2026-11-26T11:47:21+00:00"
+      }
+    },
+    "public-data-finance.crypto_band": {
+      "collected_at": "2026-11-26T11:46:58+00:00",
+      "collected_ids": [
+        "block_events",
+        "blocks",
+        "errors",
+        "logs",
+        "messages",
+        "oracle_requests",
+        "transactions"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "block_events",
+        "blocks",
+        "errors",
+        "logs",
+        "messages",
+        "oracle_requests",
+        "transactions"
+      ],
+      "table_collected_at": {
+        "block_events": "2026-11-26T11:47:21+00:00",
+        "blocks": "2026-11-26T11:47:21+00:00",
+        "errors": "2026-11-26T11:47:21+00:00",
+        "logs": "2026-11-26T11:47:21+00:00",
+        "messages": "2026-11-26T11:47:21+00:00",
+        "oracle_requests": "2026-11-26T11:47:21+00:00",
+        "transactions": "2026-11-26T11:47:22+00:00"
+      }
+    },
+    "public-data-finance.crypto_ethereum2": {
+      "collected_at": "2026-11-26T11:46:58+00:00",
+      "collected_ids": [
+        "beacon_blocks",
+        "beacon_committees",
+        "beacon_validators_hourly",
+        "beacon_validators_latest",
+        "load_metadata"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "beacon_blocks",
+        "beacon_committees",
+        "beacon_validators_hourly",
+        "beacon_validators_latest",
+        "load_metadata"
+      ],
+      "table_collected_at": {
+        "beacon_blocks": "2026-11-26T11:47:21+00:00",
+        "beacon_committees": "2026-11-26T11:47:21+00:00",
+        "beacon_validators_hourly": "2026-11-26T11:47:22+00:00",
+        "beacon_validators_latest": "2026-11-26T11:47:22+00:00",
+        "load_metadata": "2026-11-26T11:47:22+00:00"
+      }
+    },
+    "public-data-finance.crypto_ethereum2_medalla": {
+      "collected_at": "2026-11-26T11:46:58+00:00",
+      "collected_ids": [
+        "beacon_blocks",
+        "beacon_committees",
+        "beacon_validators"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "beacon_blocks",
+        "beacon_committees",
+        "beacon_validators"
+      ],
+      "table_collected_at": {
+        "beacon_blocks": "2026-11-26T11:47:22+00:00",
+        "beacon_committees": "2026-11-26T11:47:22+00:00",
+        "beacon_validators": "2026-11-26T11:47:22+00:00"
+      }
+    },
+    "public-data-finance.crypto_ethereum_kovan": {
+      "collected_at": "2026-11-26T11:46:58+00:00",
+      "collected_ids": [
+        "balances",
+        "blocks",
+        "contracts",
+        "logs",
+        "token_transfers",
+        "tokens",
+        "traces",
+        "transactions"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "balances",
+        "blocks",
+        "contracts",
+        "logs",
+        "token_transfers",
+        "tokens",
+        "traces",
+        "transactions"
+      ],
+      "table_collected_at": {
+        "balances": "2026-11-26T11:47:22+00:00",
+        "blocks": "2026-11-26T11:47:22+00:00",
+        "contracts": "2026-11-26T11:47:22+00:00",
+        "logs": "2026-11-26T11:47:22+00:00",
+        "token_transfers": "2026-11-26T11:47:23+00:00",
+        "tokens": "2026-11-26T11:47:22+00:00",
+        "traces": "2026-11-26T11:47:22+00:00",
+        "transactions": "2026-11-26T11:47:22+00:00"
+      }
+    },
+    "public-data-finance.crypto_iotex": {
+      "collected_at": "2026-11-26T11:46:58+00:00",
+      "collected_ids": [
+        "actions",
+        "blocks",
+        "errors",
+        "initial_balances",
+        "logs",
+        "transaction_logs"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "actions",
+        "blocks",
+        "errors",
+        "initial_balances",
+        "logs",
+        "transaction_logs"
+      ],
+      "table_collected_at": {
+        "actions": "2026-11-26T11:47:22+00:00",
+        "blocks": "2026-11-26T11:47:22+00:00",
+        "errors": "2026-11-26T11:47:22+00:00",
+        "initial_balances": "2026-11-26T11:47:23+00:00",
+        "logs": "2026-11-26T11:47:23+00:00",
+        "transaction_logs": "2026-11-26T11:47:23+00:00"
+      }
+    },
+    "public-data-finance.crypto_klaytn": {
+      "collected_at": "2026-11-26T11:46:58+00:00",
+      "collected_ids": [
+        "blocks",
+        "contracts",
+        "logs",
+        "receipts",
+        "token_transfers",
+        "tokens",
+        "traces",
+        "transactions"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "blocks",
+        "contracts",
+        "logs",
+        "receipts",
+        "token_transfers",
+        "tokens",
+        "traces",
+        "transactions"
+      ],
+      "table_collected_at": {
+        "blocks": "2026-11-26T11:47:23+00:00",
+        "contracts": "2026-11-26T11:47:23+00:00",
+        "logs": "2026-11-26T11:47:23+00:00",
+        "receipts": "2026-11-26T11:47:23+00:00",
+        "token_transfers": "2026-11-26T11:47:23+00:00",
+        "tokens": "2026-11-26T11:47:23+00:00",
+        "traces": "2026-11-26T11:47:23+00:00",
+        "transactions": "2026-11-26T11:47:23+00:00"
+      }
+    },
+    "public-data-finance.crypto_polygon": {
+      "collected_at": "2026-11-26T11:46:59+00:00",
+      "collected_ids": [
+        "blocks",
+        "contracts",
+        "load_metadata",
+        "logs",
+        "token_transfers",
+        "tokens",
+        "traces",
+        "transactions"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "blocks",
+        "contracts",
+        "load_metadata",
+        "logs",
+        "token_transfers",
+        "tokens",
+        "traces",
+        "transactions"
+      ],
+      "table_collected_at": {
+        "blocks": "2026-11-26T11:47:23+00:00",
+        "contracts": "2026-11-26T11:47:23+00:00",
+        "load_metadata": "2026-11-26T11:47:23+00:00",
+        "logs": "2026-11-26T11:47:23+00:00",
+        "token_transfers": "2026-11-26T11:47:23+00:00",
+        "tokens": "2026-11-26T11:47:23+00:00",
+        "traces": "2026-11-26T11:47:24+00:00",
+        "transactions": "2026-11-26T11:47:24+00:00"
+      }
+    },
+    "public-data-finance.crypto_tezos": {
+      "collected_at": "2026-11-26T11:46:59+00:00",
+      "collected_ids": [
+        "activate_account_operations",
+        "balance_updates",
+        "ballot_operations",
+        "blocks",
+        "delegation_operations",
+        "double_baking_evidence_operations",
+        "double_endorsement_evidence_operations",
+        "double_preendorsement_evidence_operations",
+        "endorsement_operations",
+        "endorsement_with_slot_operations",
+        "increase_paid_storage_operations",
+        "migrations",
+        "operations",
+        "origination_operations",
+        "preendorsement_operations",
+        "proposals_operations",
+        "register_global_constant_operations",
+        "reveal_operations",
+        "seed_nonce_revelation_operations",
+        "set_deposits_limit_operations",
+        "transaction_operations"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "activate_account_operations",
+        "balance_updates",
+        "ballot_operations",
+        "blocks",
+        "delegation_operations",
+        "double_baking_evidence_operations",
+        "double_endorsement_evidence_operations",
+        "double_preendorsement_evidence_operations",
+        "endorsement_operations",
+        "endorsement_with_slot_operations",
+        "increase_paid_storage_operations",
+        "migrations",
+        "operations",
+        "origination_operations",
+        "preendorsement_operations",
+        "proposals_operations",
+        "register_global_constant_operations",
+        "reveal_operations",
+        "seed_nonce_revelation_operations",
+        "set_deposits_limit_operations",
+        "transaction_operations"
+      ],
+      "table_collected_at": {
+        "activate_account_operations": "2026-11-26T11:47:24+00:00",
+        "balance_updates": "2026-11-26T11:47:24+00:00",
+        "ballot_operations": "2026-11-26T11:47:24+00:00",
+        "blocks": "2026-11-26T11:47:24+00:00",
+        "delegation_operations": "2026-11-26T11:47:24+00:00",
+        "double_baking_evidence_operations": "2026-11-26T11:47:24+00:00",
+        "double_endorsement_evidence_operations": "2026-11-26T11:47:24+00:00",
+        "double_preendorsement_evidence_operations": "2026-11-26T11:47:24+00:00",
+        "endorsement_operations": "2026-11-26T11:47:24+00:00",
+        "endorsement_with_slot_operations": "2026-11-26T11:47:24+00:00",
+        "increase_paid_storage_operations": "2026-11-26T11:47:24+00:00",
+        "migrations": "2026-11-26T11:47:24+00:00",
+        "operations": "2026-11-26T11:47:24+00:00",
+        "origination_operations": "2026-11-26T11:47:24+00:00",
+        "preendorsement_operations": "2026-11-26T11:47:24+00:00",
+        "proposals_operations": "2026-11-26T11:47:24+00:00",
+        "register_global_constant_operations": "2026-11-26T11:47:24+00:00",
+        "reveal_operations": "2026-11-26T11:47:24+00:00",
+        "seed_nonce_revelation_operations": "2026-11-26T11:47:25+00:00",
+        "set_deposits_limit_operations": "2026-11-26T11:47:25+00:00",
+        "transaction_operations": "2026-11-26T11:47:25+00:00"
+      }
+    },
+    "public-data-finance.crypto_theta": {
+      "collected_at": "2026-11-26T11:46:59+00:00",
+      "collected_ids": [
+        "blocks_and_transactions",
+        "blocks_and_transactions_error_records"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "blocks_and_transactions",
+        "blocks_and_transactions_error_records"
+      ],
+      "table_collected_at": {
+        "blocks_and_transactions": "2026-11-26T11:47:25+00:00",
+        "blocks_and_transactions_error_records": "2026-11-26T11:47:25+00:00"
+      }
+    },
+    "public-data-finance.crypto_zilliqa": {
+      "collected_at": "2026-11-26T11:46:59+00:00",
+      "collected_ids": [
+        "ds_blocks",
+        "event_logs",
+        "exceptions",
+        "transactions",
+        "transitions",
+        "tx_blocks"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "ds_blocks",
+        "event_logs",
+        "exceptions",
+        "transactions",
+        "transitions",
+        "tx_blocks"
+      ],
+      "table_collected_at": {
+        "ds_blocks": "2026-11-26T11:47:25+00:00",
+        "event_logs": "2026-11-26T11:47:25+00:00",
+        "exceptions": "2026-11-26T11:47:25+00:00",
+        "transactions": "2026-11-26T11:47:25+00:00",
+        "transitions": "2026-11-26T11:47:25+00:00",
+        "tx_blocks": "2026-11-26T11:47:25+00:00"
+      }
+    },
+    "solana-data-sandbox.crypto_solana_mainnet_us": {
+      "collected_at": "2026-11-26T11:46:59+00:00",
+      "collected_ids": [
+        "Accounts",
+        "Block Rewards",
+        "Blocks",
+        "Instructions",
+        "Token Transfers",
+        "Tokens",
+        "Transactions",
+        "tmp_weekly_usage"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "Accounts",
+        "Block Rewards",
+        "Blocks",
+        "Instructions",
+        "Token Transfers",
+        "Tokens",
+        "Transactions",
+        "tmp_weekly_usage"
+      ],
+      "table_collected_at": {
+        "Accounts": "2026-11-26T11:47:25+00:00",
+        "Block Rewards": "2026-11-26T11:47:25+00:00",
+        "Blocks": "2026-11-26T11:47:25+00:00",
+        "Instructions": "2026-11-26T11:47:26+00:00",
+        "Token Transfers": "2026-11-26T11:47:26+00:00",
+        "Tokens": "2026-11-26T11:47:26+00:00",
+        "Transactions": "2026-11-26T11:47:26+00:00",
+        "tmp_weekly_usage": "2026-11-26T11:47:26+00:00"
+      }
+    },
+    "web3-publicgoods.ens": {
+      "collected_at": "2026-11-26T11:46:59+00:00",
+      "collected_ids": [
+        "_agg_registry_activity",
+        "_agg_registry_hierarchy",
+        "_agg_resolver_activity",
+        "_agg_resolver_addresses",
+        "_agg_resolver_text_records",
+        "_agg_resolver_texts",
+        "_debug_reverse_records_unvalidated",
+        "_decoded_base_registrar_NameMigrated",
+        "_decoded_base_registrar_NameRegistered",
+        "_decoded_base_registrar_NameRenewed",
+        "_decoded_controller_NameRegistered",
+        "_decoded_controller_NameRegistered_v1",
+        "_decoded_controller_NameRegistered_v4",
+        "_decoded_controller_NameRegistered_v5",
+        "_decoded_controller_NameRenewed",
+        "_decoded_name_wrapper_ApprovalForAll",
+        "_decoded_name_wrapper_ExpiryExtended",
+        "_decoded_name_wrapper_FusesSet",
+        "_decoded_name_wrapper_NameUnwrapped",
+        "_decoded_name_wrapper_NameWrapped",
+        "_decoded_name_wrapper_TransferBatch",
+        "_decoded_name_wrapper_TransferSingle",
+        "_decoded_registry_NewOwner",
+        "_decoded_registry_NewResolver",
+        "_decoded_registry_Transfer",
+        "_decoded_resolver_ABIChanged",
+        "_decoded_resolver_AddrChanged",
+        "_decoded_resolver_AddressChanged",
+        "_decoded_resolver_AuthorisationChanged",
+        "_decoded_resolver_ContenthashChanged",
+        "_decoded_resolver_InterfaceChanged",
+        "_decoded_resolver_NameChanged",
+        "_decoded_resolver_PubkeyChanged",
+        "_decoded_resolver_TextChanged_v3",
+        "_decoded_resolver_TextChanged_v4",
+        "_decoded_resolver_VersionChanged",
+        "_historical_reverse_traces",
+        "_raw_base_registrar_events",
+        "_raw_controller_events",
+        "_raw_name_wrapper_events",
+        "_raw_registrar_events",
+        "_raw_registry_events",
+        "_raw_resolver_events",
+        "_resolvers_stats",
+        "_state_effective_owners",
+        "_state_name_wrapper_owners",
+        "_state_registry_labels",
+        "_state_registry_owners",
+        "_state_registry_resolvers",
+        "_state_resolver_abi",
+        "_state_resolver_authorizations",
+        "_state_resolver_contenthashes",
+        "_state_resolver_eth_addresses",
+        "_state_resolver_interfaces",
+        "_state_resolver_pubkeys",
+        "_state_resolver_reverse_names",
+        "_test_v1_full",
+        "_test_v1_registered",
+        "_test_v4_registered",
+        "_test_v5_registered",
+        "_tmp_registration_sample",
+        "historical_vickrey_registrations",
+        "labels",
+        "registration_periods",
+        "registration_periods_with_history",
+        "registry",
+        "resolutions",
+        "resolvers",
+        "resolvers_clustered",
+        "resolvers_extended",
+        "reverse_records",
+        "view_daily_summary"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "_agg_registry_activity",
+        "_agg_registry_hierarchy",
+        "_agg_resolver_activity",
+        "_agg_resolver_addresses",
+        "_agg_resolver_text_records",
+        "_agg_resolver_texts",
+        "_debug_reverse_records_unvalidated",
+        "_decoded_base_registrar_NameMigrated",
+        "_decoded_base_registrar_NameRegistered",
+        "_decoded_base_registrar_NameRenewed",
+        "_decoded_controller_NameRegistered",
+        "_decoded_controller_NameRegistered_v1",
+        "_decoded_controller_NameRegistered_v4",
+        "_decoded_controller_NameRegistered_v5",
+        "_decoded_controller_NameRenewed",
+        "_decoded_name_wrapper_ApprovalForAll",
+        "_decoded_name_wrapper_ExpiryExtended",
+        "_decoded_name_wrapper_FusesSet",
+        "_decoded_name_wrapper_NameUnwrapped",
+        "_decoded_name_wrapper_NameWrapped",
+        "_decoded_name_wrapper_TransferBatch",
+        "_decoded_name_wrapper_TransferSingle",
+        "_decoded_registry_NewOwner",
+        "_decoded_registry_NewResolver",
+        "_decoded_registry_Transfer",
+        "_decoded_resolver_ABIChanged",
+        "_decoded_resolver_AddrChanged",
+        "_decoded_resolver_AddressChanged",
+        "_decoded_resolver_AuthorisationChanged",
+        "_decoded_resolver_ContenthashChanged",
+        "_decoded_resolver_InterfaceChanged",
+        "_decoded_resolver_NameChanged",
+        "_decoded_resolver_PubkeyChanged",
+        "_decoded_resolver_TextChanged_v3",
+        "_decoded_resolver_TextChanged_v4",
+        "_decoded_resolver_VersionChanged",
+        "_historical_reverse_traces",
+        "_raw_base_registrar_events",
+        "_raw_controller_events",
+        "_raw_name_wrapper_events",
+        "_raw_registrar_events",
+        "_raw_registry_events",
+        "_raw_resolver_events",
+        "_resolvers_stats",
+        "_state_effective_owners",
+        "_state_name_wrapper_owners",
+        "_state_registry_labels",
+        "_state_registry_owners",
+        "_state_registry_resolvers",
+        "_state_resolver_abi",
+        "_state_resolver_authorizations",
+        "_state_resolver_contenthashes",
+        "_state_resolver_eth_addresses",
+        "_state_resolver_interfaces",
+        "_state_resolver_pubkeys",
+        "_state_resolver_reverse_names",
+        "_test_v1_full",
+        "_test_v1_registered",
+        "_test_v4_registered",
+        "_test_v5_registered",
+        "_tmp_registration_sample",
+        "historical_vickrey_registrations",
+        "labels",
+        "registration_periods",
+        "registration_periods_with_history",
+        "registry",
+        "resolutions",
+        "resolvers",
+        "resolvers_clustered",
+        "resolvers_extended",
+        "reverse_records",
+        "view_daily_summary"
+      ],
+      "table_collected_at": {
+        "_agg_registry_activity": "2026-11-26T11:47:26+00:00",
+        "_agg_registry_hierarchy": "2026-11-26T11:47:26+00:00",
+        "_agg_resolver_activity": "2026-11-26T11:47:26+00:00",
+        "_agg_resolver_addresses": "2026-11-26T11:47:26+00:00",
+        "_agg_resolver_text_records": "2026-11-26T11:47:26+00:00",
+        "_agg_resolver_texts": "2026-11-26T11:47:26+00:00",
+        "_debug_reverse_records_unvalidated": "2026-11-26T11:47:26+00:00",
+        "_decoded_base_registrar_NameMigrated": "2026-11-26T11:47:26+00:00",
+        "_decoded_base_registrar_NameRegistered": "2026-11-26T11:47:26+00:00",
+        "_decoded_base_registrar_NameRenewed": "2026-11-26T11:47:26+00:00",
+        "_decoded_controller_NameRegistered": "2026-11-26T11:47:26+00:00",
+        "_decoded_controller_NameRegistered_v1": "2026-11-26T11:47:26+00:00",
+        "_decoded_controller_NameRegistered_v4": "2026-11-26T11:47:26+00:00",
+        "_decoded_controller_NameRegistered_v5": "2026-11-26T11:47:26+00:00",
+        "_decoded_controller_NameRenewed": "2026-11-26T11:47:26+00:00",
+        "_decoded_name_wrapper_ApprovalForAll": "2026-11-26T11:47:27+00:00",
+        "_decoded_name_wrapper_ExpiryExtended": "2026-11-26T11:47:27+00:00",
+        "_decoded_name_wrapper_FusesSet": "2026-11-26T11:47:27+00:00",
+        "_decoded_name_wrapper_NameUnwrapped": "2026-11-26T11:47:27+00:00",
+        "_decoded_name_wrapper_NameWrapped": "2026-11-26T11:47:27+00:00",
+        "_decoded_name_wrapper_TransferBatch": "2026-11-26T11:47:27+00:00",
+        "_decoded_name_wrapper_TransferSingle": "2026-11-26T11:47:27+00:00",
+        "_decoded_registry_NewOwner": "2026-11-26T11:47:27+00:00",
+        "_decoded_registry_NewResolver": "2026-11-26T11:47:27+00:00",
+        "_decoded_registry_Transfer": "2026-11-26T11:47:27+00:00",
+        "_decoded_resolver_ABIChanged": "2026-11-26T11:47:27+00:00",
+        "_decoded_resolver_AddrChanged": "2026-11-26T11:47:27+00:00",
+        "_decoded_resolver_AddressChanged": "2026-11-26T11:47:27+00:00",
+        "_decoded_resolver_AuthorisationChanged": "2026-11-26T11:47:27+00:00",
+        "_decoded_resolver_ContenthashChanged": "2026-11-26T11:47:27+00:00",
+        "_decoded_resolver_InterfaceChanged": "2026-11-26T11:47:27+00:00",
+        "_decoded_resolver_NameChanged": "2026-11-26T11:47:27+00:00",
+        "_decoded_resolver_PubkeyChanged": "2026-11-26T11:47:27+00:00",
+        "_decoded_resolver_TextChanged_v3": "2026-11-26T11:47:27+00:00",
+        "_decoded_resolver_TextChanged_v4": "2026-11-26T11:47:28+00:00",
+        "_decoded_resolver_VersionChanged": "2026-11-26T11:47:28+00:00",
+        "_historical_reverse_traces": "2026-11-26T11:47:28+00:00",
+        "_raw_base_registrar_events": "2026-11-26T11:47:28+00:00",
+        "_raw_controller_events": "2026-11-26T11:47:28+00:00",
+        "_raw_name_wrapper_events": "2026-11-26T11:47:28+00:00",
+        "_raw_registrar_events": "2026-11-26T11:47:28+00:00",
+        "_raw_registry_events": "2026-11-26T11:47:28+00:00",
+        "_raw_resolver_events": "2026-11-26T11:47:28+00:00",
+        "_resolvers_stats": "2026-11-26T11:47:28+00:00",
+        "_state_effective_owners": "2026-11-26T11:47:28+00:00",
+        "_state_name_wrapper_owners": "2026-11-26T11:47:28+00:00",
+        "_state_registry_labels": "2026-11-26T11:47:28+00:00",
+        "_state_registry_owners": "2026-11-26T11:47:28+00:00",
+        "_state_registry_resolvers": "2026-11-26T11:47:28+00:00",
+        "_state_resolver_abi": "2026-11-26T11:47:28+00:00",
+        "_state_resolver_authorizations": "2026-11-26T11:47:28+00:00",
+        "_state_resolver_contenthashes": "2026-11-26T11:47:28+00:00",
+        "_state_resolver_eth_addresses": "2026-11-26T11:47:28+00:00",
+        "_state_resolver_interfaces": "2026-11-26T11:47:28+00:00",
+        "_state_resolver_pubkeys": "2026-11-26T11:47:29+00:00",
+        "_state_resolver_reverse_names": "2026-11-26T11:47:29+00:00",
+        "_test_v1_full": "2026-11-26T11:47:29+00:00",
+        "_test_v1_registered": "2026-11-26T11:47:29+00:00",
+        "_test_v4_registered": "2026-11-26T11:47:29+00:00",
+        "_test_v5_registered": "2026-11-26T11:47:29+00:00",
+        "_tmp_registration_sample": "2026-11-26T11:47:29+00:00",
+        "historical_vickrey_registrations": "2026-11-26T11:47:29+00:00",
+        "labels": "2026-11-26T11:47:29+00:00",
+        "registration_periods": "2026-11-26T11:47:29+00:00",
+        "registration_periods_with_history": "2026-11-26T11:47:29+00:00",
+        "registry": "2026-11-26T11:47:29+00:00",
+        "resolutions": "2026-11-26T11:47:29+00:00",
+        "resolvers": "2026-11-26T11:47:29+00:00",
+        "resolvers_clustered": "2026-11-26T11:47:29+00:00",
+        "resolvers_extended": "2026-11-26T11:47:29+00:00",
+        "reverse_records": "2026-11-26T11:47:29+00:00",
+        "view_daily_summary": "2026-11-26T11:47:29+00:00"
+      }
+    },
+    "web3-publicgoods.mempool_dumpster": {
+      "collected_at": "2026-11-26T11:46:59+00:00",
+      "collected_ids": [
+        "transactions"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "transactions"
+      ],
+      "table_collected_at": {
+        "transactions": "2026-11-26T11:47:29+00:00"
+      }
+    },
+    "web3-publicgoods.tektonic_x402": {
+      "collected_at": "2026-11-26T11:47:00+00:00",
+      "get_dataset": false,
+      "list_complete": false,
+      "listed_ids": []
+    },
+    "xrpledgerdata.fullhistory": {
+      "collected_at": "2026-11-26T11:46:59+00:00",
+      "collected_ids": [
+        "ledgers",
+        "transactions"
+      ],
+      "get_dataset": true,
+      "list_complete": true,
+      "listed_ids": [
+        "ledgers",
+        "transactions"
+      ],
+      "table_collected_at": {
+        "ledgers": "2026-11-26T11:47:30+00:00",
+        "transactions": "2026-11-26T11:47:30+00:00"
+      }
+    }
+  },
+  "errors": [
+    {
+      "collected_at": "2026-11-26T11:46:22+00:00",
+      "http_status": 403,
+      "operation": "fetch_source",
+      "reason": "HTTPError",
+      "target": "aleo_listing"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:22+00:00",
+      "http_status": 429,
+      "operation": "fetch_source",
+      "reason": "HTTPError",
+      "target": "solana_rpc"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:47+00:00",
+      "http_status": 403,
+      "operation": "get_dataset",
+      "reason": "accessDenied",
+      "target": "1035301635708.tektonic_x402"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:47+00:00",
+      "http_status": 403,
+      "operation": "get_dataset",
+      "reason": "accessDenied",
+      "target": "871317139806.crypto_aleo_mainnet"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:47+00:00",
+      "http_status": 403,
+      "operation": "get_dataset",
+      "reason": "accessDenied",
+      "target": "938420344946.arbitrum_one_eu"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:47+00:00",
+      "http_status": 403,
+      "operation": "get_dataset",
+      "reason": "accessDenied",
+      "target": "938420344946.arbitrum_one_us"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:47+00:00",
+      "http_status": 403,
+      "operation": "get_dataset",
+      "reason": "accessDenied",
+      "target": "938420344946.avalanche_contract_chain_eu"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:47+00:00",
+      "http_status": 403,
+      "operation": "get_dataset",
+      "reason": "accessDenied",
+      "target": "938420344946.avalanche_contract_chain_us"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:47+00:00",
+      "http_status": 403,
+      "operation": "get_dataset",
+      "reason": "accessDenied",
+      "target": "938420344946.cronos_mainnet_eu"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:47+00:00",
+      "http_status": 403,
+      "operation": "get_dataset",
+      "reason": "accessDenied",
+      "target": "938420344946.cronos_mainnet_us"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:48+00:00",
+      "http_status": 403,
+      "operation": "get_dataset",
+      "reason": "accessDenied",
+      "target": "938420344946.ethereum_goerli_eu"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:48+00:00",
+      "http_status": 403,
+      "operation": "get_dataset",
+      "reason": "accessDenied",
+      "target": "938420344946.ethereum_goerli_us"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:48+00:00",
+      "http_status": 403,
+      "operation": "get_dataset",
+      "reason": "accessDenied",
+      "target": "938420344946.ethereum_mainnet_eu"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:48+00:00",
+      "http_status": 403,
+      "operation": "get_dataset",
+      "reason": "accessDenied",
+      "target": "938420344946.ethereum_mainnet_us"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:48+00:00",
+      "http_status": 403,
+      "operation": "get_dataset",
+      "reason": "accessDenied",
+      "target": "938420344946.fantom_opera_eu"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:48+00:00",
+      "http_status": 403,
+      "operation": "get_dataset",
+      "reason": "accessDenied",
+      "target": "938420344946.fantom_opera_us"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:48+00:00",
+      "http_status": 403,
+      "operation": "get_dataset",
+      "reason": "accessDenied",
+      "target": "938420344946.optimism_mainnet_eu"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:48+00:00",
+      "http_status": 403,
+      "operation": "get_dataset",
+      "reason": "accessDenied",
+      "target": "938420344946.optimism_mainnet_us"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:49+00:00",
+      "http_status": 403,
+      "operation": "get_dataset",
+      "reason": "accessDenied",
+      "target": "938420344946.polygon_mainnet_eu"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:49+00:00",
+      "http_status": 403,
+      "operation": "get_dataset",
+      "reason": "accessDenied",
+      "target": "938420344946.polygon_mainnet_us"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:49+00:00",
+      "http_status": 403,
+      "operation": "get_dataset",
+      "reason": "accessDenied",
+      "target": "938420344946.tron_mainnet_eu"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:49+00:00",
+      "http_status": 403,
+      "operation": "get_dataset",
+      "reason": "accessDenied",
+      "target": "938420344946.tron_mainnet_us"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:49+00:00",
+      "http_status": 403,
+      "operation": "get_dataset",
+      "reason": "accessDenied",
+      "target": "base-data-pdp.base_mainnet"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:49+00:00",
+      "http_status": 404,
+      "operation": "get_dataset",
+      "reason": "notFound",
+      "target": "bigquery-public-data.0g_mainnet"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:49+00:00",
+      "http_status": 404,
+      "operation": "get_dataset",
+      "reason": "notFound",
+      "target": "bigquery-public-data.aleo_blockchain"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:50+00:00",
+      "http_status": 404,
+      "operation": "get_dataset",
+      "reason": "notFound",
+      "target": "bigquery-public-data.crypto_avalanche"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:52+00:00",
+      "http_status": 404,
+      "operation": "get_dataset",
+      "reason": "notFound",
+      "target": "bigquery-public-data.crypto_near_mainnet"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:52+00:00",
+      "http_status": 404,
+      "operation": "get_dataset",
+      "reason": "notFound",
+      "target": "bigquery-public-data.crypto_polygon_mumbai"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:54+00:00",
+      "http_status": 404,
+      "operation": "get_dataset",
+      "reason": "notFound",
+      "target": "bigquery-public-data.mantra_mainnet"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:55+00:00",
+      "http_status": 403,
+      "operation": "get_dataset",
+      "reason": "accessDenied",
+      "target": "goog-blockchain.arbitrum_one_eu"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:54+00:00",
+      "http_status": 403,
+      "operation": "get_dataset",
+      "reason": "accessDenied",
+      "target": "goog-blockchain.arbitrum_one_us"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:55+00:00",
+      "http_status": 403,
+      "operation": "get_dataset",
+      "reason": "accessDenied",
+      "target": "goog-blockchain.avalanche_contract_chain_eu"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:55+00:00",
+      "http_status": 403,
+      "operation": "get_dataset",
+      "reason": "accessDenied",
+      "target": "goog-blockchain.avalanche_contract_chain_us"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:55+00:00",
+      "http_status": 403,
+      "operation": "get_dataset",
+      "reason": "accessDenied",
+      "target": "goog-blockchain.cronos_mainnet_eu"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:55+00:00",
+      "http_status": 403,
+      "operation": "get_dataset",
+      "reason": "accessDenied",
+      "target": "goog-blockchain.cronos_mainnet_us"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:55+00:00",
+      "http_status": 403,
+      "operation": "get_dataset",
+      "reason": "accessDenied",
+      "target": "goog-blockchain.ethereum_goerli_eu"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:55+00:00",
+      "http_status": 403,
+      "operation": "get_dataset",
+      "reason": "accessDenied",
+      "target": "goog-blockchain.ethereum_goerli_us"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:56+00:00",
+      "http_status": 403,
+      "operation": "get_dataset",
+      "reason": "accessDenied",
+      "target": "goog-blockchain.ethereum_mainnet_eu"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:56+00:00",
+      "http_status": 403,
+      "operation": "get_dataset",
+      "reason": "accessDenied",
+      "target": "goog-blockchain.ethereum_mainnet_us"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:56+00:00",
+      "http_status": 403,
+      "operation": "get_dataset",
+      "reason": "accessDenied",
+      "target": "goog-blockchain.fantom_opera_eu"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:56+00:00",
+      "http_status": 403,
+      "operation": "get_dataset",
+      "reason": "accessDenied",
+      "target": "goog-blockchain.fantom_opera_us"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:56+00:00",
+      "http_status": 403,
+      "operation": "get_dataset",
+      "reason": "accessDenied",
+      "target": "goog-blockchain.optimism_mainnet_eu"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:56+00:00",
+      "http_status": 403,
+      "operation": "get_dataset",
+      "reason": "accessDenied",
+      "target": "goog-blockchain.optimism_mainnet_us"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:57+00:00",
+      "http_status": 403,
+      "operation": "get_dataset",
+      "reason": "accessDenied",
+      "target": "goog-blockchain.polygon_mainnet_eu"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:56+00:00",
+      "http_status": 403,
+      "operation": "get_dataset",
+      "reason": "accessDenied",
+      "target": "goog-blockchain.polygon_mainnet_us"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:57+00:00",
+      "http_status": 403,
+      "operation": "get_dataset",
+      "reason": "accessDenied",
+      "target": "goog-blockchain.tron_mainnet_eu"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:57+00:00",
+      "http_status": 403,
+      "operation": "get_dataset",
+      "reason": "accessDenied",
+      "target": "goog-blockchain.tron_mainnet_us"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:57+00:00",
+      "http_status": 404,
+      "operation": "get_dataset",
+      "reason": "notFound",
+      "target": "lakehouse-public-data.crypto_ethereum"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:57+00:00",
+      "http_status": 403,
+      "operation": "get_dataset",
+      "reason": "accessDenied",
+      "target": "nansen-public-data.crypto_celo"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:57+00:00",
+      "http_status": 403,
+      "operation": "get_dataset",
+      "reason": "accessDenied",
+      "target": "nansen-public-data.crypto_fantom"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:59+00:00",
+      "http_status": 403,
+      "operation": "get_dataset",
+      "reason": "accessDenied",
+      "target": "web3-publicgoods.tektonic_x402"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:28+00:00",
+      "http_status": 404,
+      "operation": "list_datasets",
+      "reason": "notFound",
+      "target": "lakehouse-public-data"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:47+00:00",
+      "http_status": 403,
+      "operation": "list_tables",
+      "reason": "accessDenied",
+      "target": "1035301635708.tektonic_x402"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:47+00:00",
+      "http_status": 403,
+      "operation": "list_tables",
+      "reason": "accessDenied",
+      "target": "871317139806.crypto_aleo_mainnet"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:48+00:00",
+      "http_status": 403,
+      "operation": "list_tables",
+      "reason": "accessDenied",
+      "target": "938420344946.arbitrum_one_eu"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:47+00:00",
+      "http_status": 403,
+      "operation": "list_tables",
+      "reason": "accessDenied",
+      "target": "938420344946.arbitrum_one_us"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:48+00:00",
+      "http_status": 403,
+      "operation": "list_tables",
+      "reason": "accessDenied",
+      "target": "938420344946.avalanche_contract_chain_eu"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:47+00:00",
+      "http_status": 403,
+      "operation": "list_tables",
+      "reason": "accessDenied",
+      "target": "938420344946.avalanche_contract_chain_us"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:48+00:00",
+      "http_status": 403,
+      "operation": "list_tables",
+      "reason": "accessDenied",
+      "target": "938420344946.cronos_mainnet_eu"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:47+00:00",
+      "http_status": 403,
+      "operation": "list_tables",
+      "reason": "accessDenied",
+      "target": "938420344946.cronos_mainnet_us"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:49+00:00",
+      "http_status": 403,
+      "operation": "list_tables",
+      "reason": "accessDenied",
+      "target": "938420344946.ethereum_goerli_eu"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:48+00:00",
+      "http_status": 403,
+      "operation": "list_tables",
+      "reason": "accessDenied",
+      "target": "938420344946.ethereum_goerli_us"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:49+00:00",
+      "http_status": 403,
+      "operation": "list_tables",
+      "reason": "accessDenied",
+      "target": "938420344946.ethereum_mainnet_eu"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:48+00:00",
+      "http_status": 403,
+      "operation": "list_tables",
+      "reason": "accessDenied",
+      "target": "938420344946.ethereum_mainnet_us"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:49+00:00",
+      "http_status": 403,
+      "operation": "list_tables",
+      "reason": "accessDenied",
+      "target": "938420344946.fantom_opera_eu"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:49+00:00",
+      "http_status": 403,
+      "operation": "list_tables",
+      "reason": "accessDenied",
+      "target": "938420344946.fantom_opera_us"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:49+00:00",
+      "http_status": 403,
+      "operation": "list_tables",
+      "reason": "accessDenied",
+      "target": "938420344946.optimism_mainnet_eu"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:49+00:00",
+      "http_status": 403,
+      "operation": "list_tables",
+      "reason": "accessDenied",
+      "target": "938420344946.optimism_mainnet_us"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:50+00:00",
+      "http_status": 403,
+      "operation": "list_tables",
+      "reason": "accessDenied",
+      "target": "938420344946.polygon_mainnet_eu"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:49+00:00",
+      "http_status": 403,
+      "operation": "list_tables",
+      "reason": "accessDenied",
+      "target": "938420344946.polygon_mainnet_us"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:50+00:00",
+      "http_status": 403,
+      "operation": "list_tables",
+      "reason": "accessDenied",
+      "target": "938420344946.tron_mainnet_eu"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:50+00:00",
+      "http_status": 403,
+      "operation": "list_tables",
+      "reason": "accessDenied",
+      "target": "938420344946.tron_mainnet_us"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:50+00:00",
+      "http_status": 403,
+      "operation": "list_tables",
+      "reason": "accessDenied",
+      "target": "base-data-pdp.base_mainnet"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:50+00:00",
+      "http_status": 404,
+      "operation": "list_tables",
+      "reason": "notFound",
+      "target": "bigquery-public-data.0g_mainnet"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:50+00:00",
+      "http_status": 404,
+      "operation": "list_tables",
+      "reason": "notFound",
+      "target": "bigquery-public-data.aleo_blockchain"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:51+00:00",
+      "http_status": 404,
+      "operation": "list_tables",
+      "reason": "notFound",
+      "target": "bigquery-public-data.crypto_avalanche"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:52+00:00",
+      "http_status": 400,
+      "operation": "list_tables",
+      "reason": "linked_dataset_unlinked",
+      "target": "bigquery-public-data.crypto_kusama"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:52+00:00",
+      "http_status": 404,
+      "operation": "list_tables",
+      "reason": "notFound",
+      "target": "bigquery-public-data.crypto_near_mainnet"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:52+00:00",
+      "http_status": 400,
+      "operation": "list_tables",
+      "reason": "linked_dataset_unlinked",
+      "target": "bigquery-public-data.crypto_polkadot"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:53+00:00",
+      "http_status": 404,
+      "operation": "list_tables",
+      "reason": "notFound",
+      "target": "bigquery-public-data.crypto_polygon_mumbai"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:55+00:00",
+      "http_status": 404,
+      "operation": "list_tables",
+      "reason": "notFound",
+      "target": "bigquery-public-data.mantra_mainnet"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:55+00:00",
+      "http_status": 403,
+      "operation": "list_tables",
+      "reason": "accessDenied",
+      "target": "goog-blockchain.arbitrum_one_eu"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:55+00:00",
+      "http_status": 403,
+      "operation": "list_tables",
+      "reason": "accessDenied",
+      "target": "goog-blockchain.arbitrum_one_us"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:56+00:00",
+      "http_status": 403,
+      "operation": "list_tables",
+      "reason": "accessDenied",
+      "target": "goog-blockchain.avalanche_contract_chain_eu"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:55+00:00",
+      "http_status": 403,
+      "operation": "list_tables",
+      "reason": "accessDenied",
+      "target": "goog-blockchain.avalanche_contract_chain_us"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:56+00:00",
+      "http_status": 403,
+      "operation": "list_tables",
+      "reason": "accessDenied",
+      "target": "goog-blockchain.cronos_mainnet_eu"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:56+00:00",
+      "http_status": 403,
+      "operation": "list_tables",
+      "reason": "accessDenied",
+      "target": "goog-blockchain.cronos_mainnet_us"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:56+00:00",
+      "http_status": 403,
+      "operation": "list_tables",
+      "reason": "accessDenied",
+      "target": "goog-blockchain.ethereum_goerli_eu"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:56+00:00",
+      "http_status": 403,
+      "operation": "list_tables",
+      "reason": "accessDenied",
+      "target": "goog-blockchain.ethereum_goerli_us"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:56+00:00",
+      "http_status": 403,
+      "operation": "list_tables",
+      "reason": "accessDenied",
+      "target": "goog-blockchain.ethereum_mainnet_eu"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:56+00:00",
+      "http_status": 403,
+      "operation": "list_tables",
+      "reason": "accessDenied",
+      "target": "goog-blockchain.ethereum_mainnet_us"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:57+00:00",
+      "http_status": 403,
+      "operation": "list_tables",
+      "reason": "accessDenied",
+      "target": "goog-blockchain.fantom_opera_eu"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:57+00:00",
+      "http_status": 403,
+      "operation": "list_tables",
+      "reason": "accessDenied",
+      "target": "goog-blockchain.fantom_opera_us"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:57+00:00",
+      "http_status": 403,
+      "operation": "list_tables",
+      "reason": "accessDenied",
+      "target": "goog-blockchain.optimism_mainnet_eu"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:57+00:00",
+      "http_status": 403,
+      "operation": "list_tables",
+      "reason": "accessDenied",
+      "target": "goog-blockchain.optimism_mainnet_us"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:58+00:00",
+      "http_status": 403,
+      "operation": "list_tables",
+      "reason": "accessDenied",
+      "target": "goog-blockchain.polygon_mainnet_eu"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:57+00:00",
+      "http_status": 403,
+      "operation": "list_tables",
+      "reason": "accessDenied",
+      "target": "goog-blockchain.polygon_mainnet_us"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:58+00:00",
+      "http_status": 403,
+      "operation": "list_tables",
+      "reason": "accessDenied",
+      "target": "goog-blockchain.tron_mainnet_eu"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:57+00:00",
+      "http_status": 403,
+      "operation": "list_tables",
+      "reason": "accessDenied",
+      "target": "goog-blockchain.tron_mainnet_us"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:57+00:00",
+      "http_status": 404,
+      "operation": "list_tables",
+      "reason": "notFound",
+      "target": "lakehouse-public-data.crypto_ethereum"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:58+00:00",
+      "http_status": 403,
+      "operation": "list_tables",
+      "reason": "accessDenied",
+      "target": "nansen-public-data.crypto_celo"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:58+00:00",
+      "http_status": 403,
+      "operation": "list_tables",
+      "reason": "accessDenied",
+      "target": "nansen-public-data.crypto_fantom"
+    },
+    {
+      "collected_at": "2026-11-26T11:47:00+00:00",
+      "http_status": 403,
+      "operation": "list_tables",
+      "reason": "accessDenied",
+      "target": "web3-publicgoods.tektonic_x402"
+    }
+  ],
+  "metadata_api_calls": {
+    "get_dataset": 104,
+    "get_sharing_listing": 20,
+    "get_table": 523,
+    "list_datasets": 14,
+    "list_tables": 104
+  },
+  "sql": {
+    "billed_totals_complete": true,
+    "billing_currency_amount": null,
+    "checks": [],
+    "dry_runs": 0,
+    "enabled": false,
+    "max_query_bytes": 104857600,
+    "max_total_bytes": 1073741824,
+    "submitted": 0,
+    "total_bytes_billed": 0,
+    "total_bytes_processed": 0
+  }
+}

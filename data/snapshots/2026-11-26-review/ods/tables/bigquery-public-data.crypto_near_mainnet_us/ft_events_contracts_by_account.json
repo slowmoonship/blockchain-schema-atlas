@@ -1,0 +1,39 @@
+{
+  "creationTime": "1739967538671",
+  "description": "NEAR Fungible Tokens event logs contracts by account",
+  "etag": "D3whMLwjt4YEdjfrHKVrhQ==",
+  "id": "bigquery-public-data:crypto_near_mainnet_us.ft_events_contracts_by_account",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795691493298",
+  "location": "us-east1",
+  "numActiveLogicalBytes": "12258731941",
+  "numActivePhysicalBytes": "522566896502",
+  "numBytes": "12258731941",
+  "numCurrentPhysicalBytes": "3173584917",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "248790053",
+  "numTimeTravelPhysicalBytes": "519393311585",
+  "numTotalLogicalBytes": "12258731941",
+  "numTotalPhysicalBytes": "522566896502",
+  "schema": {
+    "fields": [
+      {
+        "name": "affected_account_id",
+        "type": "STRING"
+      },
+      {
+        "name": "contract_account_id",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_near_mainnet_us/tables/ft_events_contracts_by_account",
+  "tableReference": {
+    "datasetId": "crypto_near_mainnet_us",
+    "projectId": "bigquery-public-data",
+    "tableId": "ft_events_contracts_by_account"
+  },
+  "type": "MATERIALIZED_VIEW"
+}

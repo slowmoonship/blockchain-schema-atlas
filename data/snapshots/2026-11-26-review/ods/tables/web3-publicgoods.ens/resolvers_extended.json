@@ -1,0 +1,91 @@
+{
+  "creationTime": "1795664118136",
+  "etag": "J1rziGF2Xw4tvtjYFMX+MQ==",
+  "id": "web3-publicgoods:ens.resolvers_extended",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795664118136",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numRows": "0",
+  "numTotalLogicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "name": "node",
+        "type": "STRING"
+      },
+      {
+        "name": "addr",
+        "type": "STRING"
+      },
+      {
+        "name": "texts",
+        "type": "STRING"
+      },
+      {
+        "name": "text_count",
+        "type": "INTEGER"
+      },
+      {
+        "name": "addresses",
+        "type": "STRING"
+      },
+      {
+        "name": "address_count",
+        "type": "INTEGER"
+      },
+      {
+        "name": "contenthash",
+        "type": "STRING"
+      },
+      {
+        "name": "raw_contenthash",
+        "type": "STRING"
+      },
+      {
+        "fields": [
+          {
+            "name": "decoded",
+            "type": "STRING"
+          },
+          {
+            "name": "content_type",
+            "type": "STRING"
+          }
+        ],
+        "name": "decoded_contenthash",
+        "type": "RECORD"
+      },
+      {
+        "name": "content_type",
+        "type": "STRING"
+      },
+      {
+        "name": "reverseName",
+        "type": "STRING"
+      },
+      {
+        "name": "is_reverse_record",
+        "type": "BOOLEAN"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/web3-publicgoods/datasets/ens/tables/resolvers_extended",
+  "tableReference": {
+    "datasetId": "ens",
+    "projectId": "web3-publicgoods",
+    "tableId": "resolvers_extended"
+  },
+  "type": "VIEW",
+  "view": {
+    "query": "SELECT\n  address,\n  node,\n  addr,\n  texts,\n  -- Parse text keys for counting\n  CASE \n    WHEN texts = '' THEN 0\n    ELSE ARRAY_LENGTH(SPLIT(texts, ','))\n  END AS text_count,\n  addresses,\n  -- Extract number of multi-chain addresses\n  ARRAY_LENGTH(\n    REGEXP_EXTRACT_ALL(addresses, r'\"(\\d+)\":')\n  ) AS address_count,\n  contenthash,\n  raw_contenthash,\n  decoded_contenthash,\n  content_type,\n  reverseName,\n  -- Check if this is a reverse record (nodes under addr.reverse namespace)\n  CASE\n    WHEN STARTS_WITH(node, '0x91d1777781884d03a6757a803996e38de2a42967fb37eeaca72729271025a9e2') \n    THEN TRUE\n    ELSE FALSE\n  END AS is_reverse_record\nFROM `web3-publicgoods.ens.resolvers`",
+    "useLegacySql": false
+  }
+}

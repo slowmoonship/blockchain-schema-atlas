@@ -1,0 +1,114 @@
+{
+  "creationTime": "1764825465298",
+  "etag": "EbOvrREo1SROZTgFZHWVwQ==",
+  "id": "bigquery-public-data:crypto_sui_mainnet_us.treasury_cap_objects",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795692942768",
+  "location": "US",
+  "numActiveLogicalBytes": "2088564220",
+  "numActivePhysicalBytes": "328460078",
+  "numBytes": "2088564220",
+  "numCurrentPhysicalBytes": "328460078",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "3189850",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "2088564220",
+  "numTotalPhysicalBytes": "328460078",
+  "schema": {
+    "fields": [
+      {
+        "name": "object_id",
+        "type": "STRING"
+      },
+      {
+        "name": "version",
+        "type": "INTEGER"
+      },
+      {
+        "name": "digest",
+        "type": "STRING"
+      },
+      {
+        "name": "type_",
+        "type": "STRING"
+      },
+      {
+        "name": "checkpoint",
+        "type": "INTEGER"
+      },
+      {
+        "name": "epoch",
+        "type": "INTEGER"
+      },
+      {
+        "name": "timestamp_ms",
+        "type": "INTEGER"
+      },
+      {
+        "name": "owner_type",
+        "type": "STRING"
+      },
+      {
+        "name": "owner_address",
+        "type": "STRING"
+      },
+      {
+        "name": "object_status",
+        "type": "STRING"
+      },
+      {
+        "name": "initial_shared_version",
+        "type": "INTEGER"
+      },
+      {
+        "name": "previous_transaction",
+        "type": "STRING"
+      },
+      {
+        "name": "has_public_transfer",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "is_consensus",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "storage_rebate",
+        "type": "NUMERIC"
+      },
+      {
+        "name": "bcs",
+        "type": "STRING"
+      },
+      {
+        "name": "coin_type",
+        "type": "STRING"
+      },
+      {
+        "name": "coin_balance",
+        "type": "NUMERIC"
+      },
+      {
+        "name": "struct_tag",
+        "type": "STRING"
+      },
+      {
+        "name": "object_json",
+        "type": "STRING"
+      },
+      {
+        "name": "bcs_length",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_sui_mainnet_us/tables/treasury_cap_objects",
+  "tableReference": {
+    "datasetId": "crypto_sui_mainnet_us",
+    "projectId": "bigquery-public-data",
+    "tableId": "treasury_cap_objects"
+  },
+  "type": "MATERIALIZED_VIEW"
+}

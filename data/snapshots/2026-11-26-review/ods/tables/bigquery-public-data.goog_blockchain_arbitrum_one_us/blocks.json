@@ -1,0 +1,153 @@
+{
+  "creationTime": "1786720110775",
+  "etag": "B45NblqEecjQ4xnEWgDbTQ==",
+  "id": "bigquery-public-data:goog_blockchain_arbitrum_one_us.blocks",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1786720158640",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numRows": "0",
+  "numTotalLogicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "description": "Hash of the block.",
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Number of the block.",
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Unix timestamp when the block was added to the blockchain.",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Hash of the parent block.",
+        "name": "parent_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Size of this block in bytes.",
+        "name": "size",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Extra data of this block. Lowercase hex-encoded string prefixed with 0x.",
+        "name": "extra_data",
+        "type": "STRING"
+      },
+      {
+        "description": "Maximum gas allowed in this block.",
+        "name": "gas_limit",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Total gas used by all transactions in this block.",
+        "name": "gas_used",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Reserve price that transactions must pay for inclusion in this block.",
+        "name": "base_fee_per_gas",
+        "type": "INTEGER"
+      },
+      {
+        "description": "32-byte hash which proves, when combined with the nonce, that a sufficient amount of computation has been carried out on this block.",
+        "name": "mix_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Used together with the mix hash to show the proof of work.",
+        "name": "nonce",
+        "type": "BIGNUMERIC"
+      },
+      {
+        "description": "Difficulty for this block.",
+        "fields": [
+          {
+            "description": "Decimal value stored as a string.",
+            "name": "string_value",
+            "type": "STRING"
+          },
+          {
+            "description": "Decimal value stored as a bignumeric.",
+            "name": "bignumeric_value",
+            "type": "BIGNUMERIC"
+          }
+        ],
+        "name": "difficulty",
+        "type": "RECORD"
+      },
+      {
+        "description": "Accumulated difficulty of the chain until this block.",
+        "fields": [
+          {
+            "description": "Decimal value stored as a string.",
+            "name": "string_value",
+            "type": "STRING"
+          },
+          {
+            "description": "Decimal value stored as a bignumeric.",
+            "name": "bignumeric_value",
+            "type": "BIGNUMERIC"
+          }
+        ],
+        "name": "total_difficulty",
+        "type": "RECORD"
+      },
+      {
+        "description": "Address of the beneficiary to whom the mining rewards were given.",
+        "name": "miner",
+        "type": "STRING"
+      },
+      {
+        "description": "SHA3 of the uncles data in the block.",
+        "name": "uncles_sha3",
+        "type": "STRING"
+      },
+      {
+        "description": "Array of uncle hashes.",
+        "mode": "REPEATED",
+        "name": "uncles",
+        "type": "STRING"
+      },
+      {
+        "description": "Root of the transaction trie of the block. Lowercase hex-encoded string prefixed with 0x.",
+        "name": "transactions_root",
+        "type": "STRING"
+      },
+      {
+        "description": "Root of the receipts trie of the block.",
+        "name": "receipts_root",
+        "type": "STRING"
+      },
+      {
+        "description": "Root of the final state trie of the block.",
+        "name": "state_root",
+        "type": "STRING"
+      },
+      {
+        "description": "Bloom filter for the logs of the block.",
+        "name": "logs_bloom",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/goog_blockchain_arbitrum_one_us/tables/blocks",
+  "tableReference": {
+    "datasetId": "goog_blockchain_arbitrum_one_us",
+    "projectId": "bigquery-public-data",
+    "tableId": "blocks"
+  },
+  "type": "VIEW",
+  "view": {
+    "privacyPolicy": {}
+  }
+}

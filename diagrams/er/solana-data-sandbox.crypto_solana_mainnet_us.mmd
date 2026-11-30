@@ -1,0 +1,21 @@
+flowchart LR
+  n79c52b03c4ec["Accounts · TABLE"]
+  n193450760184["Block Rewards · TABLE"]
+  n6ee18153edad["Blocks · TABLE"]
+  n004b8449eac0["Instructions · TABLE"]
+  nd709fbfaa39f["Token Transfers · TABLE"]
+  n6c4fed02a230["Tokens · TABLE"]
+  n0f2d8467b564["Transactions · TABLE"]
+  n074f079b3886["tmp_weekly_usage · TABLE"]
+  n0f2d8467b564 -.->|"INFERRED · block_hash → block_hash"| n6ee18153edad
+  nd709fbfaa39f -.->|"INFERRED · mint → mint"| n6c4fed02a230
+  nd709fbfaa39f -.->|"INFERRED · tx_signature → signature"| n0f2d8467b564
+  n193450760184 -.->|"INFERRED · block_hash → block_hash"| n6ee18153edad
+  n004b8449eac0 -.->|"INFERRED · tx_signature → signature"| n0f2d8467b564
+  n004b8449eac0 -.->|"INFERRED · block_hash → block_hash"| n6ee18153edad
+  n79c52b03c4ec -.->|"INFERRED · tx_signature → signature"| n0f2d8467b564
+  n79c52b03c4ec -.->|"INFERRED · mint → mint"| n6c4fed02a230
+  nd709fbfaa39f -.->|"INFERRED · block_hash → block_hash"| n6ee18153edad
+  n6c4fed02a230 -.->|"INFERRED · tx_signature → signature"| n0f2d8467b564
+  n79c52b03c4ec -.->|"INFERRED · block_hash → block_hash"| n6ee18153edad
+  n6c4fed02a230 -.->|"INFERRED · block_hash → block_hash"| n6ee18153edad

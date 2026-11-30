@@ -1,0 +1,83 @@
+{
+  "clustering": {
+    "fields": [
+      "timestamp"
+    ]
+  },
+  "creationTime": "1698649702294",
+  "description": "Rounds info.",
+  "etag": "2U/679icWZXWH7uMTc/TLQ==",
+  "id": "bigquery-public-data:crypto_multiversx_mainnet_eu.rounds",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1790936698477",
+  "location": "EU",
+  "numActiveLogicalBytes": "249569154690",
+  "numActivePhysicalBytes": "21290293551",
+  "numBytes": "249569154690",
+  "numCurrentPhysicalBytes": "21290293551",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "141117322",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "249569154690",
+  "numTotalPhysicalBytes": "21290293551",
+  "schema": {
+    "fields": [
+      {
+        "description": "A unique identifier (opaque). Round number is kept in the `round` field.",
+        "mode": "NULLABLE",
+        "name": "_id",
+        "type": "STRING"
+      },
+      {
+        "description": "Whether a block was proposed and executed in this round.",
+        "mode": "NULLABLE",
+        "name": "blockWasProposed",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "The epoch the round belongs to.",
+        "mode": "NULLABLE",
+        "name": "epoch",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "The number of the round.",
+        "mode": "NULLABLE",
+        "name": "round",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "The shard ID of the round entry. Each round will ideally produce 4 entries in this index.",
+        "mode": "NULLABLE",
+        "name": "shardId",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "An array that contains the indices of the validators that should sign the block from this round.",
+        "mode": "REPEATED",
+        "name": "signersIndexes",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "The timestamp of the round.",
+        "mode": "NULLABLE",
+        "name": "timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The timestamp of the round, in milliseconds.",
+        "name": "timestampMs",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_multiversx_mainnet_eu/tables/rounds",
+  "tableReference": {
+    "datasetId": "crypto_multiversx_mainnet_eu",
+    "projectId": "bigquery-public-data",
+    "tableId": "rounds"
+  },
+  "type": "TABLE"
+}

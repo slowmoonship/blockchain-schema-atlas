@@ -1,0 +1,1022 @@
+{
+  "calls": {
+    "get_sharing_listing": 20,
+    "list_datasets": 14
+  },
+  "candidates": {
+    "1035301635708.tektonic_x402": [
+      "tektonic:curated",
+      "tektonic:sharing_api"
+    ],
+    "871317139806.crypto_aleo_mainnet": [
+      "aleo_listing:curated",
+      "aleo_listing:sharing_api"
+    ],
+    "938420344946.arbitrum_one_eu": [
+      "locations:sharing_api"
+    ],
+    "938420344946.arbitrum_one_us": [
+      "locations:sharing_api"
+    ],
+    "938420344946.avalanche_contract_chain_eu": [
+      "locations:sharing_api"
+    ],
+    "938420344946.avalanche_contract_chain_us": [
+      "locations:sharing_api"
+    ],
+    "938420344946.cronos_mainnet_eu": [
+      "locations:sharing_api"
+    ],
+    "938420344946.cronos_mainnet_us": [
+      "locations:sharing_api"
+    ],
+    "938420344946.ethereum_goerli_eu": [
+      "locations:sharing_api"
+    ],
+    "938420344946.ethereum_goerli_us": [
+      "locations:sharing_api"
+    ],
+    "938420344946.ethereum_mainnet_eu": [
+      "locations:sharing_api"
+    ],
+    "938420344946.ethereum_mainnet_us": [
+      "locations:sharing_api"
+    ],
+    "938420344946.fantom_opera_eu": [
+      "locations:sharing_api"
+    ],
+    "938420344946.fantom_opera_us": [
+      "locations:sharing_api"
+    ],
+    "938420344946.optimism_mainnet_eu": [
+      "locations:sharing_api"
+    ],
+    "938420344946.optimism_mainnet_us": [
+      "locations:sharing_api"
+    ],
+    "938420344946.polygon_mainnet_eu": [
+      "locations:sharing_api"
+    ],
+    "938420344946.polygon_mainnet_us": [
+      "locations:sharing_api"
+    ],
+    "938420344946.tron_mainnet_eu": [
+      "locations:sharing_api"
+    ],
+    "938420344946.tron_mainnet_us": [
+      "locations:sharing_api"
+    ],
+    "base-data-pdp.base_mainnet": [
+      "supported",
+      "supported:curated"
+    ],
+    "bigquery-public-data.0g_mainnet": [
+      "supported",
+      "supported:curated"
+    ],
+    "bigquery-public-data.aleo_blockchain": [
+      "supported",
+      "supported:curated"
+    ],
+    "bigquery-public-data.bitcoin_blockchain": [
+      "api:bigquery-public-data",
+      "bitcoin",
+      "bitcoin:curated"
+    ],
+    "bigquery-public-data.blockchain_analytics_ethereum_mainnet_us": [
+      "api:bigquery-public-data",
+      "ethereum_model"
+    ],
+    "bigquery-public-data.crypto_aptos_mainnet_us": [
+      "api:bigquery-public-data",
+      "aptos",
+      "base_pubsub",
+      "supported"
+    ],
+    "bigquery-public-data.crypto_aptos_testnet_us": [
+      "api:bigquery-public-data",
+      "base_pubsub"
+    ],
+    "bigquery-public-data.crypto_avalanche": [
+      "mumbai_candidate"
+    ],
+    "bigquery-public-data.crypto_band": [
+      "api:bigquery-public-data"
+    ],
+    "bigquery-public-data.crypto_bitcoin": [
+      "api:bigquery-public-data",
+      "community",
+      "legacy"
+    ],
+    "bigquery-public-data.crypto_bitcoin_cash": [
+      "api:bigquery-public-data",
+      "community",
+      "legacy"
+    ],
+    "bigquery-public-data.crypto_dash": [
+      "api:bigquery-public-data",
+      "community",
+      "legacy"
+    ],
+    "bigquery-public-data.crypto_dogecoin": [
+      "api:bigquery-public-data",
+      "community",
+      "legacy"
+    ],
+    "bigquery-public-data.crypto_ethereum": [
+      "api:bigquery-public-data",
+      "community",
+      "ethereum_model",
+      "expansion",
+      "legacy",
+      "mumbai_candidate"
+    ],
+    "bigquery-public-data.crypto_ethereum_classic": [
+      "api:bigquery-public-data",
+      "classix",
+      "community",
+      "legacy",
+      "mumbai_candidate"
+    ],
+    "bigquery-public-data.crypto_iotex": [
+      "api:bigquery-public-data"
+    ],
+    "bigquery-public-data.crypto_kusama": [
+      "api:bigquery-public-data"
+    ],
+    "bigquery-public-data.crypto_litecoin": [
+      "api:bigquery-public-data",
+      "community",
+      "legacy"
+    ],
+    "bigquery-public-data.crypto_multiversx_mainnet_eu": [
+      "api:bigquery-public-data",
+      "community",
+      "multiversx"
+    ],
+    "bigquery-public-data.crypto_near_mainnet": [
+      "base_pubsub"
+    ],
+    "bigquery-public-data.crypto_near_mainnet_us": [
+      "api:bigquery-public-data"
+    ],
+    "bigquery-public-data.crypto_polkadot": [
+      "api:bigquery-public-data"
+    ],
+    "bigquery-public-data.crypto_polygon": [
+      "api:bigquery-public-data",
+      "mumbai_candidate"
+    ],
+    "bigquery-public-data.crypto_polygon_mumbai": [
+      "mumbai_candidate:curated"
+    ],
+    "bigquery-public-data.crypto_solana_mainnet_us": [
+      "api:bigquery-public-data",
+      "base_pubsub",
+      "supported",
+      "tektonic"
+    ],
+    "bigquery-public-data.crypto_sui_mainnet_us": [
+      "api:bigquery-public-data",
+      "base_pubsub"
+    ],
+    "bigquery-public-data.crypto_tezos": [
+      "api:bigquery-public-data"
+    ],
+    "bigquery-public-data.crypto_theta": [
+      "api:bigquery-public-data"
+    ],
+    "bigquery-public-data.crypto_zcash": [
+      "api:bigquery-public-data",
+      "community",
+      "legacy"
+    ],
+    "bigquery-public-data.crypto_zilliqa": [
+      "api:bigquery-public-data"
+    ],
+    "bigquery-public-data.ethereum_blockchain": [
+      "api:bigquery-public-data",
+      "legacy:curated"
+    ],
+    "bigquery-public-data.goog_blockchain_arbitrum_one_us": [
+      "api:bigquery-public-data",
+      "locations",
+      "schema"
+    ],
+    "bigquery-public-data.goog_blockchain_avalanche_contract_chain_us": [
+      "api:bigquery-public-data",
+      "locations",
+      "schema"
+    ],
+    "bigquery-public-data.goog_blockchain_cronos_mainnet_us": [
+      "api:bigquery-public-data",
+      "locations",
+      "schema"
+    ],
+    "bigquery-public-data.goog_blockchain_ethereum_goerli_us": [
+      "api:bigquery-public-data",
+      "schema",
+      "schema:curated"
+    ],
+    "bigquery-public-data.goog_blockchain_ethereum_mainnet_us": [
+      "api:bigquery-public-data",
+      "expansion",
+      "locations",
+      "mumbai_candidate",
+      "schema"
+    ],
+    "bigquery-public-data.goog_blockchain_fantom_opera_us": [
+      "api:bigquery-public-data",
+      "locations:curated"
+    ],
+    "bigquery-public-data.goog_blockchain_optimism_mainnet_us": [
+      "api:bigquery-public-data",
+      "locations",
+      "schema"
+    ],
+    "bigquery-public-data.goog_blockchain_polygon_mainnet_us": [
+      "api:bigquery-public-data",
+      "locations",
+      "schema"
+    ],
+    "bigquery-public-data.goog_blockchain_tron_mainnet_us": [
+      "api:bigquery-public-data",
+      "locations",
+      "schema"
+    ],
+    "bigquery-public-data.mantra_mainnet": [
+      "supported",
+      "supported:curated"
+    ],
+    "classix-etc-data.crypto_ethereum_classic": [
+      "api:classix-etc-data",
+      "classix",
+      "classix:curated"
+    ],
+    "crypto-stellar.crypto_stellar": [
+      "api:crypto-stellar",
+      "stellar",
+      "stellar:curated",
+      "stellar_metadata"
+    ],
+    "crypto-stellar.crypto_stellar_dbt": [
+      "api:crypto-stellar"
+    ],
+    "crypto-stellar.crypto_stellar_views": [
+      "api:crypto-stellar"
+    ],
+    "crypto-stellar.snapshots": [
+      "api:crypto-stellar"
+    ],
+    "goog-blockchain.arbitrum_one_eu": [
+      "locations:historical_identifier_probe"
+    ],
+    "goog-blockchain.arbitrum_one_us": [
+      "locations:historical_identifier_probe",
+      "schema"
+    ],
+    "goog-blockchain.avalanche_contract_chain_eu": [
+      "locations:historical_identifier_probe"
+    ],
+    "goog-blockchain.avalanche_contract_chain_us": [
+      "locations:historical_identifier_probe",
+      "schema"
+    ],
+    "goog-blockchain.cronos_mainnet_eu": [
+      "locations:historical_identifier_probe"
+    ],
+    "goog-blockchain.cronos_mainnet_us": [
+      "locations:historical_identifier_probe",
+      "schema"
+    ],
+    "goog-blockchain.ethereum_goerli_eu": [
+      "locations:historical_identifier_probe"
+    ],
+    "goog-blockchain.ethereum_goerli_us": [
+      "locations:historical_identifier_probe",
+      "schema"
+    ],
+    "goog-blockchain.ethereum_mainnet_eu": [
+      "locations:historical_identifier_probe"
+    ],
+    "goog-blockchain.ethereum_mainnet_us": [
+      "locations:historical_identifier_probe",
+      "schema"
+    ],
+    "goog-blockchain.fantom_opera_eu": [
+      "locations:historical_identifier_probe"
+    ],
+    "goog-blockchain.fantom_opera_us": [
+      "locations:historical_identifier_probe"
+    ],
+    "goog-blockchain.optimism_mainnet_eu": [
+      "locations:historical_identifier_probe"
+    ],
+    "goog-blockchain.optimism_mainnet_us": [
+      "locations:historical_identifier_probe",
+      "schema"
+    ],
+    "goog-blockchain.polygon_mainnet_eu": [
+      "locations:historical_identifier_probe"
+    ],
+    "goog-blockchain.polygon_mainnet_us": [
+      "locations:historical_identifier_probe",
+      "schema"
+    ],
+    "goog-blockchain.tron_mainnet_eu": [
+      "locations:historical_identifier_probe"
+    ],
+    "goog-blockchain.tron_mainnet_us": [
+      "locations:historical_identifier_probe",
+      "schema"
+    ],
+    "hedera-etl.mainnet": [
+      "api:hedera-etl",
+      "community"
+    ],
+    "lakehouse-public-data.crypto_ethereum": [
+      "api:bigquery-public-data",
+      "lakehouse:curated"
+    ],
+    "nansen-public-data.crypto_celo": [
+      "community"
+    ],
+    "nansen-public-data.crypto_fantom": [
+      "community"
+    ],
+    "nodely-data-pub.algorand_mainnet_daily": [
+      "api:nodely-data-pub",
+      "nodely",
+      "nodely:curated"
+    ],
+    "public-data-finance.crypto_band": [
+      "api:public-data-finance",
+      "community"
+    ],
+    "public-data-finance.crypto_ethereum2": [
+      "api:public-data-finance",
+      "community"
+    ],
+    "public-data-finance.crypto_ethereum2_medalla": [
+      "api:public-data-finance"
+    ],
+    "public-data-finance.crypto_ethereum_kovan": [
+      "api:public-data-finance"
+    ],
+    "public-data-finance.crypto_iotex": [
+      "api:public-data-finance",
+      "community"
+    ],
+    "public-data-finance.crypto_klaytn": [
+      "api:public-data-finance"
+    ],
+    "public-data-finance.crypto_polygon": [
+      "api:public-data-finance",
+      "community"
+    ],
+    "public-data-finance.crypto_tezos": [
+      "api:public-data-finance",
+      "community"
+    ],
+    "public-data-finance.crypto_theta": [
+      "api:public-data-finance",
+      "community"
+    ],
+    "public-data-finance.crypto_zilliqa": [
+      "api:public-data-finance",
+      "community"
+    ],
+    "solana-data-sandbox.crypto_solana_mainnet_us": [
+      "api:solana-data-sandbox",
+      "community"
+    ],
+    "web3-publicgoods.ens": [
+      "ens",
+      "ens:curated"
+    ],
+    "web3-publicgoods.mempool_dumpster": [
+      "flashbots:curated"
+    ],
+    "web3-publicgoods.tektonic_x402": [
+      "tektonic",
+      "tektonic:curated"
+    ],
+    "xrpledgerdata.fullhistory": [
+      "api:xrpledgerdata",
+      "community"
+    ]
+  },
+  "collected_at": "2026-11-26T11:46:45+00:00",
+  "errors": [
+    {
+      "collected_at": "2026-11-26T11:46:22+00:00",
+      "http_status": 403,
+      "operation": "fetch_source",
+      "reason": "HTTPError",
+      "target": "aleo_listing"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:22+00:00",
+      "http_status": 429,
+      "operation": "fetch_source",
+      "reason": "HTTPError",
+      "target": "solana_rpc"
+    },
+    {
+      "collected_at": "2026-11-26T11:46:28+00:00",
+      "http_status": 404,
+      "operation": "list_datasets",
+      "reason": "notFound",
+      "target": "lakehouse-public-data"
+    }
+  ],
+  "network_announcements": [
+    {
+      "blockchain": "polygon",
+      "network": "mumbai",
+      "network_type": "Testnet",
+      "note": "官方历史公告列出网络。社区代码列举 crypto_polygon_mumbai 候选标识，具体可访问性见注册表。",
+      "source": "expansion"
+    }
+  ],
+  "project_listing": {
+    "base-data-pdp": {
+      "candidates": [],
+      "complete": true,
+      "visible_count": 0
+    },
+    "bigquery-public-data": {
+      "candidates": [
+        "bigquery-public-data.bitcoin_blockchain",
+        "bigquery-public-data.blockchain_analytics_ethereum_mainnet_us",
+        "bigquery-public-data.crypto_aptos_mainnet_us",
+        "bigquery-public-data.crypto_aptos_testnet_us",
+        "bigquery-public-data.crypto_band",
+        "bigquery-public-data.crypto_bitcoin",
+        "bigquery-public-data.crypto_bitcoin_cash",
+        "bigquery-public-data.crypto_dash",
+        "bigquery-public-data.crypto_dogecoin",
+        "bigquery-public-data.crypto_ethereum",
+        "bigquery-public-data.crypto_ethereum_classic",
+        "bigquery-public-data.crypto_iotex",
+        "bigquery-public-data.crypto_kusama",
+        "bigquery-public-data.crypto_litecoin",
+        "bigquery-public-data.crypto_multiversx_mainnet_eu",
+        "bigquery-public-data.crypto_near_mainnet_us",
+        "bigquery-public-data.crypto_polkadot",
+        "bigquery-public-data.crypto_polygon",
+        "bigquery-public-data.crypto_solana_mainnet_us",
+        "bigquery-public-data.crypto_sui_mainnet_us",
+        "bigquery-public-data.crypto_tezos",
+        "bigquery-public-data.crypto_theta",
+        "bigquery-public-data.crypto_zcash",
+        "bigquery-public-data.crypto_zilliqa",
+        "bigquery-public-data.ethereum_blockchain",
+        "bigquery-public-data.goog_blockchain_arbitrum_one_us",
+        "bigquery-public-data.goog_blockchain_avalanche_contract_chain_us",
+        "bigquery-public-data.goog_blockchain_cronos_mainnet_us",
+        "bigquery-public-data.goog_blockchain_ethereum_goerli_us",
+        "bigquery-public-data.goog_blockchain_ethereum_mainnet_us",
+        "bigquery-public-data.goog_blockchain_fantom_opera_us",
+        "bigquery-public-data.goog_blockchain_optimism_mainnet_us",
+        "bigquery-public-data.goog_blockchain_polygon_mainnet_us",
+        "bigquery-public-data.goog_blockchain_tron_mainnet_us",
+        "lakehouse-public-data.crypto_ethereum"
+      ],
+      "complete": true,
+      "visible_count": 382
+    },
+    "classix-etc-data": {
+      "candidates": [
+        "classix-etc-data.crypto_ethereum_classic"
+      ],
+      "complete": true,
+      "visible_count": 1
+    },
+    "crypto-stellar": {
+      "candidates": [
+        "crypto-stellar.crypto_stellar",
+        "crypto-stellar.crypto_stellar_dbt",
+        "crypto-stellar.crypto_stellar_views",
+        "crypto-stellar.snapshots"
+      ],
+      "complete": true,
+      "visible_count": 4
+    },
+    "goog-blockchain": {
+      "candidates": [],
+      "complete": true,
+      "visible_count": 0
+    },
+    "hedera-etl": {
+      "candidates": [
+        "hedera-etl.mainnet"
+      ],
+      "complete": true,
+      "visible_count": 1
+    },
+    "lakehouse-public-data": {
+      "candidates": [],
+      "complete": false,
+      "visible_count": 0
+    },
+    "nansen-public-data": {
+      "candidates": [],
+      "complete": true,
+      "visible_count": 0
+    },
+    "nodely-data-pub": {
+      "candidates": [
+        "nodely-data-pub.algorand_mainnet_daily"
+      ],
+      "complete": true,
+      "visible_count": 1
+    },
+    "public-data-finance": {
+      "candidates": [
+        "public-data-finance.crypto_band",
+        "public-data-finance.crypto_ethereum2",
+        "public-data-finance.crypto_ethereum2_medalla",
+        "public-data-finance.crypto_ethereum_kovan",
+        "public-data-finance.crypto_iotex",
+        "public-data-finance.crypto_klaytn",
+        "public-data-finance.crypto_polygon",
+        "public-data-finance.crypto_tezos",
+        "public-data-finance.crypto_theta",
+        "public-data-finance.crypto_zilliqa"
+      ],
+      "complete": true,
+      "visible_count": 10
+    },
+    "solana-data-sandbox": {
+      "candidates": [
+        "solana-data-sandbox.crypto_solana_mainnet_us"
+      ],
+      "complete": true,
+      "visible_count": 1
+    },
+    "web3-publicgoods": {
+      "candidates": [
+        "web3-publicgoods.ens"
+      ],
+      "complete": true,
+      "visible_count": 2
+    },
+    "xrpledgerdata": {
+      "candidates": [
+        "xrpledgerdata.fullhistory"
+      ],
+      "complete": true,
+      "visible_count": 1
+    }
+  },
+  "sharing_listings": {
+    "aleo_listing": {
+      "bigquery_dataset": "projects/871317139806/datasets/crypto_aleo_mainnet",
+      "collected_at": "2026-11-26T11:46:30+00:00",
+      "name": "projects/871317139806/locations/us/dataExchanges/aleo_blockchain_google_cloud_web3_195272c82c2/listings/aleo_blockchain_19527903ae2"
+    },
+    "locations:public_preview_blockchain_analytics_arbitrum_one_18c1d985346": {
+      "bigquery_dataset": "projects/938420344946/datasets/arbitrum_one_us",
+      "collected_at": "2026-11-26T11:46:31+00:00",
+      "name": "projects/938420344946/locations/us/dataExchanges/preview_google_cloud_blockchain_analytics_189b1d89e86/listings/public_preview_blockchain_analytics_arbitrum_one_18c1d985346"
+    },
+    "locations:public_preview_blockchain_analytics_arbitrum_one_18f3add89f8": {
+      "bigquery_dataset": "projects/938420344946/datasets/arbitrum_one_eu",
+      "collected_at": "2026-11-26T11:46:33+00:00",
+      "name": "projects/938420344946/locations/eu/dataExchanges/google_cloud_blockchain_analytics_eu_18cf4d2bc1a/listings/public_preview_blockchain_analytics_arbitrum_one_18f3add89f8"
+    },
+    "locations:public_preview_blockchain_analytics_avalanche_contract_chain_18a660b19c8": {
+      "bigquery_dataset": "projects/938420344946/datasets/avalanche_contract_chain_us",
+      "collected_at": "2026-11-26T11:46:33+00:00",
+      "name": "projects/938420344946/locations/us/dataExchanges/preview_google_cloud_blockchain_analytics_189b1d89e86/listings/public_preview_blockchain_analytics_avalanche_contract_chain_18a660b19c8"
+    },
+    "locations:public_preview_blockchain_analytics_avalanche_contract_chain_18f3ad91430": {
+      "bigquery_dataset": "projects/938420344946/datasets/avalanche_contract_chain_eu",
+      "collected_at": "2026-11-26T11:46:33+00:00",
+      "name": "projects/938420344946/locations/eu/dataExchanges/google_cloud_blockchain_analytics_eu_18cf4d2bc1a/listings/public_preview_blockchain_analytics_avalanche_contract_chain_18f3ad91430"
+    },
+    "locations:public_preview_blockchain_analytics_cronos_mainnet_18f3ad748ef": {
+      "bigquery_dataset": "projects/938420344946/datasets/cronos_mainnet_eu",
+      "collected_at": "2026-11-26T11:46:34+00:00",
+      "name": "projects/938420344946/locations/eu/dataExchanges/google_cloud_blockchain_analytics_eu_18cf4d2bc1a/listings/public_preview_blockchain_analytics_cronos_mainnet_18f3ad748ef"
+    },
+    "locations:public_preview_blockchain_analytics_cronos_mainnet_chain_18add08d212": {
+      "bigquery_dataset": "projects/938420344946/datasets/cronos_mainnet_us",
+      "collected_at": "2026-11-26T11:46:34+00:00",
+      "name": "projects/938420344946/locations/us/dataExchanges/preview_google_cloud_blockchain_analytics_189b1d89e86/listings/public_preview_blockchain_analytics_cronos_mainnet_chain_18add08d212"
+    },
+    "locations:public_preview_blockchain_analytics_ethereum_goerli_testnet_18c125c72cb": {
+      "bigquery_dataset": "projects/938420344946/datasets/ethereum_goerli_us",
+      "collected_at": "2026-11-26T11:46:35+00:00",
+      "name": "projects/938420344946/locations/us/dataExchanges/preview_google_cloud_blockchain_analytics_189b1d89e86/listings/public_preview_blockchain_analytics_ethereum_goerli_testnet_18c125c72cb"
+    },
+    "locations:public_preview_blockchain_analytics_ethereum_goerli_testnet_18f3ad50ad5": {
+      "bigquery_dataset": "projects/938420344946/datasets/ethereum_goerli_eu",
+      "collected_at": "2026-11-26T11:46:35+00:00",
+      "name": "projects/938420344946/locations/eu/dataExchanges/google_cloud_blockchain_analytics_eu_18cf4d2bc1a/listings/public_preview_blockchain_analytics_ethereum_goerli_testnet_18f3ad50ad5"
+    },
+    "locations:public_preview_blockchain_analytics_ethereum_mainnet_18cf4e5bd3b": {
+      "bigquery_dataset": "projects/938420344946/datasets/ethereum_mainnet_eu",
+      "collected_at": "2026-11-26T11:46:36+00:00",
+      "name": "projects/938420344946/locations/eu/dataExchanges/google_cloud_blockchain_analytics_eu_18cf4d2bc1a/listings/public_preview_blockchain_analytics_ethereum_mainnet_18cf4e5bd3b"
+    },
+    "locations:public_preview_blockchain_analytics_ethereum_mainnet_us_189c135b141": {
+      "bigquery_dataset": "projects/938420344946/datasets/ethereum_mainnet_us",
+      "collected_at": "2026-11-26T11:46:37+00:00",
+      "name": "projects/938420344946/locations/us/dataExchanges/preview_google_cloud_blockchain_analytics_189b1d89e86/listings/public_preview_blockchain_analytics_ethereum_mainnet_us_189c135b141"
+    },
+    "locations:public_preview_blockchain_analytics_fantom_opera_18f3ad28baa": {
+      "bigquery_dataset": "projects/938420344946/datasets/fantom_opera_eu",
+      "collected_at": "2026-11-26T11:46:38+00:00",
+      "name": "projects/938420344946/locations/eu/dataExchanges/google_cloud_blockchain_analytics_eu_18cf4d2bc1a/listings/public_preview_blockchain_analytics_fantom_opera_18f3ad28baa"
+    },
+    "locations:public_preview_blockchain_analytics_fantom_opera_us_189e08de2bb": {
+      "bigquery_dataset": "projects/938420344946/datasets/fantom_opera_us",
+      "collected_at": "2026-11-26T11:46:38+00:00",
+      "name": "projects/938420344946/locations/us/dataExchanges/preview_google_cloud_blockchain_analytics_189b1d89e86/listings/public_preview_blockchain_analytics_fantom_opera_us_189e08de2bb"
+    },
+    "locations:public_preview_blockchain_analytics_optimism_mainnet_18a660ef3ca": {
+      "bigquery_dataset": "projects/938420344946/datasets/optimism_mainnet_us",
+      "collected_at": "2026-11-26T11:46:39+00:00",
+      "name": "projects/938420344946/locations/us/dataExchanges/preview_google_cloud_blockchain_analytics_189b1d89e86/listings/public_preview_blockchain_analytics_optimism_mainnet_18a660ef3ca"
+    },
+    "locations:public_preview_blockchain_analytics_optimism_mainnet_18f3aafa93b": {
+      "bigquery_dataset": "projects/938420344946/datasets/optimism_mainnet_eu",
+      "collected_at": "2026-11-26T11:46:39+00:00",
+      "name": "projects/938420344946/locations/eu/dataExchanges/google_cloud_blockchain_analytics_eu_18cf4d2bc1a/listings/public_preview_blockchain_analytics_optimism_mainnet_18f3aafa93b"
+    },
+    "locations:public_preview_blockchain_analytics_polygon_mainnet_18e1f6d3408": {
+      "bigquery_dataset": "projects/938420344946/datasets/polygon_mainnet_us",
+      "collected_at": "2026-11-26T11:46:40+00:00",
+      "name": "projects/938420344946/locations/us/dataExchanges/preview_google_cloud_blockchain_analytics_189b1d89e86/listings/public_preview_blockchain_analytics_polygon_mainnet_18e1f6d3408"
+    },
+    "locations:public_preview_blockchain_analytics_polygon_mainnet_18f3ab42b98": {
+      "bigquery_dataset": "projects/938420344946/datasets/polygon_mainnet_eu",
+      "collected_at": "2026-11-26T11:46:43+00:00",
+      "name": "projects/938420344946/locations/eu/dataExchanges/google_cloud_blockchain_analytics_eu_18cf4d2bc1a/listings/public_preview_blockchain_analytics_polygon_mainnet_18f3ab42b98"
+    },
+    "locations:public_preview_blockchain_analytics_tron_mainnet_18a66110122": {
+      "bigquery_dataset": "projects/938420344946/datasets/tron_mainnet_us",
+      "collected_at": "2026-11-26T11:46:43+00:00",
+      "name": "projects/938420344946/locations/us/dataExchanges/preview_google_cloud_blockchain_analytics_189b1d89e86/listings/public_preview_blockchain_analytics_tron_mainnet_18a66110122"
+    },
+    "locations:public_preview_blockchain_analytics_tron_mainnet_18db34eccc6": {
+      "bigquery_dataset": "projects/938420344946/datasets/tron_mainnet_eu",
+      "collected_at": "2026-11-26T11:46:44+00:00",
+      "name": "projects/938420344946/locations/eu/dataExchanges/google_cloud_blockchain_analytics_eu_18cf4d2bc1a/listings/public_preview_blockchain_analytics_tron_mainnet_18db34eccc6"
+    },
+    "tektonic": {
+      "bigquery_dataset": "projects/1035301635708/datasets/tektonic_x402",
+      "collected_at": "2026-11-26T11:46:45+00:00",
+      "name": "projects/1035301635708/locations/us-central1/dataExchanges/x402_community_datasets_by_tektonic_solana_19d5084f5d6/listings/tektonic_x402_public_dataset_solana_19d50c1768b"
+    }
+  },
+  "sources": {
+    "aleo_listing": {
+      "collected_at": "2026-11-26T11:46:22+00:00",
+      "dataset_ids": [],
+      "http_status": 403,
+      "resolved_url": "https://medium.com/google-cloud/aleo-blockchain-datasets-are-now-available-on-google-bigquery-5269b4d57da0",
+      "url": "https://medium.com/google-cloud/aleo-blockchain-datasets-are-now-available-on-google-bigquery-5269b4d57da0"
+    },
+    "aptos": {
+      "collected_at": "2026-11-26T11:46:21+00:00",
+      "dataset_ids": [
+        "bigquery-public-data.crypto_aptos_mainnet_us"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://aptos.guide/build/apis/data-providers",
+      "url": "https://aptos.guide/build/apis/data-providers"
+    },
+    "base_pubsub": {
+      "collected_at": "2026-11-26T11:46:23+00:00",
+      "dataset_ids": [
+        "bigquery-public-data.crypto_aptos_mainnet_us",
+        "bigquery-public-data.crypto_aptos_testnet_us",
+        "bigquery-public-data.crypto_near_mainnet",
+        "bigquery-public-data.crypto_solana_mainnet_us",
+        "bigquery-public-data.crypto_sui_mainnet_us"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://cloud.google.com/application/web3/discover/realtime-blockchain-events-with-pubsub",
+      "url": "https://cloud.google.com/application/web3/discover/realtime-blockchain-events-with-pubsub"
+    },
+    "bitcoin": {
+      "collected_at": "2026-11-26T11:46:20+00:00",
+      "dataset_ids": [
+        "bigquery-public-data.bitcoin_blockchain"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://cloud.google.com/blog/topics/public-datasets/bitcoin-in-bigquery-blockchain-analytics-on-public-data",
+      "url": "https://cloud.google.com/blog/topics/public-datasets/bitcoin-in-bigquery-blockchain-analytics-on-public-data"
+    },
+    "bitquery_bsc": {
+      "collected_at": "2026-11-26T11:46:22+00:00",
+      "dataset_ids": [],
+      "http_status": 200,
+      "resolved_url": "https://docs.bitquery.io/docs/cloud/bsc/",
+      "url": "https://docs.bitquery.io/docs/cloud/bsc/"
+    },
+    "classix": {
+      "collected_at": "2026-11-26T11:46:22+00:00",
+      "dataset_ids": [
+        "bigquery-public-data.crypto_ethereum_classic",
+        "classix-etc-data.crypto_ethereum_classic"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://classix.dev/etc-in-bigquery",
+      "url": "https://classix.dev/etc-in-bigquery"
+    },
+    "community": {
+      "collected_at": "2026-11-26T11:46:20+00:00",
+      "dataset_ids": [
+        "bigquery-public-data.crypto_bitcoin",
+        "bigquery-public-data.crypto_bitcoin_cash",
+        "bigquery-public-data.crypto_dash",
+        "bigquery-public-data.crypto_dogecoin",
+        "bigquery-public-data.crypto_ethereum",
+        "bigquery-public-data.crypto_ethereum_classic",
+        "bigquery-public-data.crypto_litecoin",
+        "bigquery-public-data.crypto_multiversx_mainnet_eu",
+        "bigquery-public-data.crypto_zcash",
+        "hedera-etl.mainnet",
+        "nansen-public-data.crypto_celo",
+        "nansen-public-data.crypto_fantom",
+        "public-data-finance.crypto_band",
+        "public-data-finance.crypto_ethereum2",
+        "public-data-finance.crypto_iotex",
+        "public-data-finance.crypto_polygon",
+        "public-data-finance.crypto_tezos",
+        "public-data-finance.crypto_theta",
+        "public-data-finance.crypto_zilliqa",
+        "solana-data-sandbox.crypto_solana_mainnet_us",
+        "xrpledgerdata.fullhistory"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://raw.githubusercontent.com/blockchain-etl/public-datasets/master/README.md",
+      "url": "https://raw.githubusercontent.com/blockchain-etl/public-datasets/master/README.md"
+    },
+    "digital_assets": {
+      "collected_at": "2026-11-26T11:46:21+00:00",
+      "dataset_ids": [],
+      "http_status": 200,
+      "resolved_url": "https://cloud.google.com/blog/topics/financial-services/google-cloud-launches-dedicated-digital-assets-team",
+      "url": "https://cloud.google.com/blog/topics/financial-services/google-cloud-launches-dedicated-digital-assets-team"
+    },
+    "ens": {
+      "collected_at": "2026-11-26T11:46:22+00:00",
+      "dataset_ids": [
+        "web3-publicgoods.ens"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://ens.domains/blog/post/google-bigquery-community-dataset",
+      "url": "https://ens.domains/blog/post/google-bigquery-community-dataset"
+    },
+    "ethereum_model": {
+      "collected_at": "2026-11-26T11:46:22+00:00",
+      "dataset_ids": [
+        "bigquery-public-data.blockchain_analytics_ethereum_mainnet_us",
+        "bigquery-public-data.crypto_ethereum"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://docs.cloud.google.com/blockchain-analytics/docs/dataset-ethereum",
+      "url": "https://docs.cloud.google.com/blockchain-analytics/docs/dataset-ethereum"
+    },
+    "examples": {
+      "collected_at": "2026-11-26T11:46:21+00:00",
+      "dataset_ids": [],
+      "http_status": 200,
+      "resolved_url": "https://docs.cloud.google.com/blockchain-analytics/docs/example-ethereum",
+      "url": "https://docs.cloud.google.com/blockchain-analytics/docs/example-ethereum"
+    },
+    "expansion": {
+      "collected_at": "2026-11-26T11:46:20+00:00",
+      "dataset_ids": [
+        "bigquery-public-data.crypto_ethereum",
+        "bigquery-public-data.goog_blockchain_ethereum_mainnet_us"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://cloud.google.com/blog/products/data-analytics/data-for-11-more-blockchains-in-bigquery-public-datasets",
+      "url": "https://cloud.google.com/blog/products/data-analytics/data-for-11-more-blockchains-in-bigquery-public-datasets"
+    },
+    "flashbots": {
+      "collected_at": "2026-11-26T11:46:23+00:00",
+      "dataset_ids": [],
+      "http_status": 200,
+      "resolved_url": "https://raw.githubusercontent.com/flashbots/mempool-dumpster/main/README.md",
+      "url": "https://raw.githubusercontent.com/flashbots/mempool-dumpster/main/README.md"
+    },
+    "hyperliquid_archive": {
+      "collected_at": "2026-11-26T11:46:23+00:00",
+      "dataset_ids": [],
+      "http_status": 200,
+      "resolved_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/historical-data",
+      "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/historical-data"
+    },
+    "lakehouse": {
+      "collected_at": "2026-11-26T11:46:21+00:00",
+      "dataset_ids": [],
+      "http_status": 200,
+      "resolved_url": "https://docs.cloud.google.com/lakehouse/docs/public-datasets",
+      "url": "https://docs.cloud.google.com/lakehouse/docs/public-datasets"
+    },
+    "legacy": {
+      "collected_at": "2026-11-26T11:46:20+00:00",
+      "dataset_ids": [
+        "bigquery-public-data.crypto_bitcoin",
+        "bigquery-public-data.crypto_bitcoin_cash",
+        "bigquery-public-data.crypto_dash",
+        "bigquery-public-data.crypto_dogecoin",
+        "bigquery-public-data.crypto_ethereum",
+        "bigquery-public-data.crypto_ethereum_classic",
+        "bigquery-public-data.crypto_litecoin",
+        "bigquery-public-data.crypto_zcash"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://cloud.google.com/blog/products/data-analytics/introducing-six-new-cryptocurrencies-in-bigquery-public-datasets-and-how-to-analyze-them",
+      "url": "https://cloud.google.com/blog/products/data-analytics/introducing-six-new-cryptocurrencies-in-bigquery-public-datasets-and-how-to-analyze-them"
+    },
+    "locations": {
+      "collected_at": "2026-11-26T11:46:20+00:00",
+      "dataset_ids": [
+        "bigquery-public-data.goog_blockchain_arbitrum_one_us",
+        "bigquery-public-data.goog_blockchain_avalanche_contract_chain_us",
+        "bigquery-public-data.goog_blockchain_cronos_mainnet_us",
+        "bigquery-public-data.goog_blockchain_ethereum_mainnet_us",
+        "bigquery-public-data.goog_blockchain_optimism_mainnet_us",
+        "bigquery-public-data.goog_blockchain_polygon_mainnet_us",
+        "bigquery-public-data.goog_blockchain_tron_mainnet_us"
+      ],
+      "http_status": 200,
+      "legacy_listings": [
+        "https://console.cloud.google.com/bigquery/analytics-hub/exchanges/projects/938420344946/locations/eu/dataExchanges/google_cloud_blockchain_analytics_eu_18cf4d2bc1a/listings/public_preview_blockchain_analytics_arbitrum_one_18f3add89f8",
+        "https://console.cloud.google.com/bigquery/analytics-hub/exchanges/projects/938420344946/locations/eu/dataExchanges/google_cloud_blockchain_analytics_eu_18cf4d2bc1a/listings/public_preview_blockchain_analytics_avalanche_contract_chain_18f3ad91430",
+        "https://console.cloud.google.com/bigquery/analytics-hub/exchanges/projects/938420344946/locations/eu/dataExchanges/google_cloud_blockchain_analytics_eu_18cf4d2bc1a/listings/public_preview_blockchain_analytics_cronos_mainnet_18f3ad748ef",
+        "https://console.cloud.google.com/bigquery/analytics-hub/exchanges/projects/938420344946/locations/eu/dataExchanges/google_cloud_blockchain_analytics_eu_18cf4d2bc1a/listings/public_preview_blockchain_analytics_ethereum_goerli_testnet_18f3ad50ad5",
+        "https://console.cloud.google.com/bigquery/analytics-hub/exchanges/projects/938420344946/locations/eu/dataExchanges/google_cloud_blockchain_analytics_eu_18cf4d2bc1a/listings/public_preview_blockchain_analytics_ethereum_mainnet_18cf4e5bd3b",
+        "https://console.cloud.google.com/bigquery/analytics-hub/exchanges/projects/938420344946/locations/eu/dataExchanges/google_cloud_blockchain_analytics_eu_18cf4d2bc1a/listings/public_preview_blockchain_analytics_fantom_opera_18f3ad28baa",
+        "https://console.cloud.google.com/bigquery/analytics-hub/exchanges/projects/938420344946/locations/eu/dataExchanges/google_cloud_blockchain_analytics_eu_18cf4d2bc1a/listings/public_preview_blockchain_analytics_optimism_mainnet_18f3aafa93b",
+        "https://console.cloud.google.com/bigquery/analytics-hub/exchanges/projects/938420344946/locations/eu/dataExchanges/google_cloud_blockchain_analytics_eu_18cf4d2bc1a/listings/public_preview_blockchain_analytics_polygon_mainnet_18f3ab42b98",
+        "https://console.cloud.google.com/bigquery/analytics-hub/exchanges/projects/938420344946/locations/eu/dataExchanges/google_cloud_blockchain_analytics_eu_18cf4d2bc1a/listings/public_preview_blockchain_analytics_tron_mainnet_18db34eccc6",
+        "https://console.cloud.google.com/bigquery/analytics-hub/exchanges/projects/938420344946/locations/us/dataExchanges/preview_google_cloud_blockchain_analytics_189b1d89e86/listings/public_preview_blockchain_analytics_arbitrum_one_18c1d985346",
+        "https://console.cloud.google.com/bigquery/analytics-hub/exchanges/projects/938420344946/locations/us/dataExchanges/preview_google_cloud_blockchain_analytics_189b1d89e86/listings/public_preview_blockchain_analytics_avalanche_contract_chain_18a660b19c8",
+        "https://console.cloud.google.com/bigquery/analytics-hub/exchanges/projects/938420344946/locations/us/dataExchanges/preview_google_cloud_blockchain_analytics_189b1d89e86/listings/public_preview_blockchain_analytics_cronos_mainnet_chain_18add08d212",
+        "https://console.cloud.google.com/bigquery/analytics-hub/exchanges/projects/938420344946/locations/us/dataExchanges/preview_google_cloud_blockchain_analytics_189b1d89e86/listings/public_preview_blockchain_analytics_ethereum_goerli_testnet_18c125c72cb",
+        "https://console.cloud.google.com/bigquery/analytics-hub/exchanges/projects/938420344946/locations/us/dataExchanges/preview_google_cloud_blockchain_analytics_189b1d89e86/listings/public_preview_blockchain_analytics_ethereum_mainnet_us_189c135b141",
+        "https://console.cloud.google.com/bigquery/analytics-hub/exchanges/projects/938420344946/locations/us/dataExchanges/preview_google_cloud_blockchain_analytics_189b1d89e86/listings/public_preview_blockchain_analytics_fantom_opera_us_189e08de2bb",
+        "https://console.cloud.google.com/bigquery/analytics-hub/exchanges/projects/938420344946/locations/us/dataExchanges/preview_google_cloud_blockchain_analytics_189b1d89e86/listings/public_preview_blockchain_analytics_optimism_mainnet_18a660ef3ca",
+        "https://console.cloud.google.com/bigquery/analytics-hub/exchanges/projects/938420344946/locations/us/dataExchanges/preview_google_cloud_blockchain_analytics_189b1d89e86/listings/public_preview_blockchain_analytics_polygon_mainnet_18e1f6d3408",
+        "https://console.cloud.google.com/bigquery/analytics-hub/exchanges/projects/938420344946/locations/us/dataExchanges/preview_google_cloud_blockchain_analytics_189b1d89e86/listings/public_preview_blockchain_analytics_tron_mainnet_18a66110122"
+      ],
+      "resolved_url": "https://docs.cloud.google.com/blockchain-analytics/docs/locations",
+      "url": "https://docs.cloud.google.com/blockchain-analytics/docs/locations"
+    },
+    "marketplace": {
+      "collected_at": "2026-11-26T11:46:20+00:00",
+      "dataset_ids": [],
+      "http_status": 200,
+      "resolved_url": "https://console.cloud.google.com/marketplace/browse?filter=solution-type:dataset",
+      "url": "https://console.cloud.google.com/marketplace/browse?filter=solution-type:dataset"
+    },
+    "multiversx": {
+      "collected_at": "2026-11-26T11:46:22+00:00",
+      "dataset_ids": [
+        "bigquery-public-data.crypto_multiversx_mainnet_eu"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://docs.multiversx.com/sdk-and-tools/google-bigquery/",
+      "url": "https://docs.multiversx.com/sdk-and-tools/google-bigquery/"
+    },
+    "mumbai_candidate": {
+      "collected_at": "2026-11-26T11:46:21+00:00",
+      "dataset_ids": [
+        "bigquery-public-data.crypto_avalanche",
+        "bigquery-public-data.crypto_ethereum",
+        "bigquery-public-data.crypto_ethereum_classic",
+        "bigquery-public-data.crypto_polygon",
+        "bigquery-public-data.goog_blockchain_ethereum_mainnet_us"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://pkg.go.dev/github.com/vocdoni/census3-bigquery/bigquery",
+      "url": "https://pkg.go.dev/github.com/vocdoni/census3-bigquery/bigquery"
+    },
+    "nodely": {
+      "collected_at": "2026-11-26T11:46:21+00:00",
+      "dataset_ids": [
+        "nodely-data-pub.algorand_mainnet_daily"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://nodely.io/docs/public/bigquery/",
+      "url": "https://nodely.io/docs/public/bigquery/"
+    },
+    "public_data": {
+      "collected_at": "2026-11-26T11:46:20+00:00",
+      "dataset_ids": [],
+      "http_status": 200,
+      "resolved_url": "https://docs.cloud.google.com/bigquery/public-data",
+      "url": "https://docs.cloud.google.com/bigquery/public-data"
+    },
+    "release_notes": {
+      "collected_at": "2026-11-26T11:46:22+00:00",
+      "dataset_ids": [],
+      "http_status": 200,
+      "resolved_url": "https://docs.cloud.google.com/blockchain-analytics/docs/release-notes",
+      "url": "https://docs.cloud.google.com/blockchain-analytics/docs/release-notes"
+    },
+    "schema": {
+      "collected_at": "2026-11-26T11:46:20+00:00",
+      "dataset_ids": [
+        "bigquery-public-data.goog_blockchain_arbitrum_one_us",
+        "bigquery-public-data.goog_blockchain_avalanche_contract_chain_us",
+        "bigquery-public-data.goog_blockchain_cronos_mainnet_us",
+        "bigquery-public-data.goog_blockchain_ethereum_goerli_us",
+        "bigquery-public-data.goog_blockchain_ethereum_mainnet_us",
+        "bigquery-public-data.goog_blockchain_optimism_mainnet_us",
+        "bigquery-public-data.goog_blockchain_polygon_mainnet_us",
+        "bigquery-public-data.goog_blockchain_tron_mainnet_us",
+        "goog-blockchain.arbitrum_one_us",
+        "goog-blockchain.avalanche_contract_chain_us",
+        "goog-blockchain.cronos_mainnet_us",
+        "goog-blockchain.ethereum_goerli_us",
+        "goog-blockchain.ethereum_mainnet_us",
+        "goog-blockchain.optimism_mainnet_us",
+        "goog-blockchain.polygon_mainnet_us",
+        "goog-blockchain.tron_mainnet_us"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://docs.cloud.google.com/blockchain-analytics/docs/schema",
+      "url": "https://docs.cloud.google.com/blockchain-analytics/docs/schema"
+    },
+    "solana_rpc": {
+      "collected_at": "2026-11-26T11:46:22+00:00",
+      "dataset_ids": [],
+      "http_status": 429,
+      "resolved_url": "https://solana.com/docs/rpc/http/gettransaction",
+      "url": "https://solana.com/docs/rpc/http/gettransaction"
+    },
+    "stellar": {
+      "collected_at": "2026-11-26T11:46:21+00:00",
+      "dataset_ids": [
+        "crypto-stellar.crypto_stellar"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://stellar.org/blog/developers/beyond-the-blockchain-unlocking-the-power-of-analytics-with-hubble",
+      "url": "https://stellar.org/blog/developers/beyond-the-blockchain-unlocking-the-power-of-analytics-with-hubble"
+    },
+    "stellar_history": {
+      "collected_at": "2026-11-26T11:46:22+00:00",
+      "dataset_ids": [],
+      "http_status": 200,
+      "resolved_url": "https://developers.stellar.org/docs/data/analytics/hubble/developer-guide/scheduling-and-orchestration/getting-started",
+      "url": "https://developers.stellar.org/docs/data/analytics/hubble/developer-guide/scheduling-and-orchestration/getting-started"
+    },
+    "stellar_metadata": {
+      "collected_at": "2026-11-26T11:46:21+00:00",
+      "dataset_ids": [
+        "crypto-stellar.crypto_stellar"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://developers.stellar.org/docs/data/analytics/hubble/analyst-guide/viewing-metadata",
+      "url": "https://developers.stellar.org/docs/data/analytics/hubble/analyst-guide/viewing-metadata"
+    },
+    "subsquid": {
+      "collected_at": "2026-11-26T11:46:21+00:00",
+      "dataset_ids": [],
+      "http_status": 200,
+      "resolved_url": "https://cloud.google.com/blog/products/data-analytics/how-to-unlock-web3-data-with-bigquery-and-subsquid",
+      "url": "https://cloud.google.com/blog/products/data-analytics/how-to-unlock-web3-data-with-bigquery-and-subsquid"
+    },
+    "supported": {
+      "collected_at": "2026-11-26T11:46:20+00:00",
+      "dataset_ids": [
+        "base-data-pdp.base_mainnet",
+        "bigquery-public-data.0g_mainnet",
+        "bigquery-public-data.aleo_blockchain",
+        "bigquery-public-data.crypto_aptos_mainnet_us",
+        "bigquery-public-data.crypto_solana_mainnet_us",
+        "bigquery-public-data.mantra_mainnet"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://docs.cloud.google.com/blockchain-analytics/docs/supported-datasets",
+      "url": "https://docs.cloud.google.com/blockchain-analytics/docs/supported-datasets"
+    },
+    "tektonic": {
+      "collected_at": "2026-11-26T11:46:22+00:00",
+      "dataset_ids": [
+        "bigquery-public-data.crypto_solana_mainnet_us",
+        "web3-publicgoods.tektonic_x402"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://tektonic.company/blog/x402-analytics-solana-base",
+      "url": "https://tektonic.company/blog/x402-analytics-solana-base"
+    },
+    "tezos_octez": {
+      "collected_at": "2026-11-26T11:46:22+00:00",
+      "dataset_ids": [],
+      "http_status": 200,
+      "resolved_url": "https://octez.tezos.com/docs/active/blocks_ops.html",
+      "url": "https://octez.tezos.com/docs/active/blocks_ops.html"
+    }
+  }
+}

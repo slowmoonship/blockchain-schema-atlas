@@ -1,0 +1,704 @@
+blockchain,concept,status,native_tables,derived_from,dataset_ids,evidence
+0g,Accounts,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+0g,Balances,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+0g,Blocks,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+0g,Contracts,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+0g,Events,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+0g,Inputs,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+0g,Instructions,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+0g,Logs,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+0g,Objects,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+0g,Outputs,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+0g,Receipts,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+0g,Rewards,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+0g,Staking,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+0g,State changes,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+0g,Tokens,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+0g,Traces,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+0g,Transactions,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+0g,Transfers,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+0g,Validators,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+aleo,Accounts,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+aleo,Balances,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+aleo,Blocks,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+aleo,Contracts,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+aleo,Events,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+aleo,Inputs,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+aleo,Instructions,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+aleo,Logs,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+aleo,Objects,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+aleo,Outputs,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+aleo,Receipts,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+aleo,Rewards,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+aleo,Staking,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+aleo,State changes,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+aleo,Tokens,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+aleo,Traces,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+aleo,Transactions,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+aleo,Transfers,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+aleo,Validators,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+algorand,Accounts,NATIVE,"[""nodely-data-pub.algorand_mainnet_daily.accounts""]",[],"[""nodely-data-pub.algorand_mainnet_daily""]",实际表或视图标识与概念映射；表类型见 DWD
+algorand,Balances,NOT_DISCOVERED,[],[],"[""nodely-data-pub.algorand_mainnet_daily""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+algorand,Blocks,NATIVE,"[""nodely-data-pub.algorand_mainnet_daily.blocks""]",[],"[""nodely-data-pub.algorand_mainnet_daily""]",实际表或视图标识与概念映射；表类型见 DWD
+algorand,Contracts,NATIVE,"[""nodely-data-pub.algorand_mainnet_daily.contracts""]",[],"[""nodely-data-pub.algorand_mainnet_daily""]",实际表或视图标识与概念映射；表类型见 DWD
+algorand,Events,NOT_DISCOVERED,[],[],"[""nodely-data-pub.algorand_mainnet_daily""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+algorand,Inputs,NOT_DISCOVERED,[],[],"[""nodely-data-pub.algorand_mainnet_daily""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+algorand,Instructions,NOT_DISCOVERED,[],[],"[""nodely-data-pub.algorand_mainnet_daily""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+algorand,Logs,NOT_DISCOVERED,[],[],"[""nodely-data-pub.algorand_mainnet_daily""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+algorand,Objects,NOT_DISCOVERED,[],[],"[""nodely-data-pub.algorand_mainnet_daily""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+algorand,Outputs,NOT_DISCOVERED,[],[],"[""nodely-data-pub.algorand_mainnet_daily""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+algorand,Receipts,NOT_DISCOVERED,[],[],"[""nodely-data-pub.algorand_mainnet_daily""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+algorand,Rewards,NOT_DISCOVERED,[],[],"[""nodely-data-pub.algorand_mainnet_daily""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+algorand,Staking,NOT_DISCOVERED,[],[],"[""nodely-data-pub.algorand_mainnet_daily""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+algorand,State changes,NOT_DISCOVERED,[],[],"[""nodely-data-pub.algorand_mainnet_daily""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+algorand,Tokens,NATIVE,"[""nodely-data-pub.algorand_mainnet_daily.tokens""]",[],"[""nodely-data-pub.algorand_mainnet_daily""]",实际表或视图标识与概念映射；表类型见 DWD
+algorand,Traces,NOT_DISCOVERED,[],[],"[""nodely-data-pub.algorand_mainnet_daily""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+algorand,Transactions,NATIVE,"[""nodely-data-pub.algorand_mainnet_daily.transactions""]",[],"[""nodely-data-pub.algorand_mainnet_daily""]",实际表或视图标识与概念映射；表类型见 DWD
+algorand,Transfers,NOT_DISCOVERED,[],[],"[""nodely-data-pub.algorand_mainnet_daily""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+algorand,Validators,NOT_DISCOVERED,[],[],"[""nodely-data-pub.algorand_mainnet_daily""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+aptos,Accounts,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_aptos_mainnet_us"",""bigquery-public-data.crypto_aptos_testnet_us""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+aptos,Balances,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_aptos_mainnet_us"",""bigquery-public-data.crypto_aptos_testnet_us""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+aptos,Blocks,NATIVE,"[""bigquery-public-data.crypto_aptos_mainnet_us.blocks"",""bigquery-public-data.crypto_aptos_testnet_us.blocks""]",[],"[""bigquery-public-data.crypto_aptos_mainnet_us"",""bigquery-public-data.crypto_aptos_testnet_us""]",实际表或视图标识与概念映射；表类型见 DWD
+aptos,Contracts,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_aptos_mainnet_us"",""bigquery-public-data.crypto_aptos_testnet_us""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+aptos,Events,NATIVE,"[""bigquery-public-data.crypto_aptos_mainnet_us.events"",""bigquery-public-data.crypto_aptos_testnet_us.events""]",[],"[""bigquery-public-data.crypto_aptos_mainnet_us"",""bigquery-public-data.crypto_aptos_testnet_us""]",实际表或视图标识与概念映射；表类型见 DWD
+aptos,Inputs,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_aptos_mainnet_us"",""bigquery-public-data.crypto_aptos_testnet_us""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+aptos,Instructions,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_aptos_mainnet_us"",""bigquery-public-data.crypto_aptos_testnet_us""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+aptos,Logs,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_aptos_mainnet_us"",""bigquery-public-data.crypto_aptos_testnet_us""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+aptos,Objects,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_aptos_mainnet_us"",""bigquery-public-data.crypto_aptos_testnet_us""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+aptos,Outputs,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_aptos_mainnet_us"",""bigquery-public-data.crypto_aptos_testnet_us""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+aptos,Receipts,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_aptos_mainnet_us"",""bigquery-public-data.crypto_aptos_testnet_us""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+aptos,Rewards,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_aptos_mainnet_us"",""bigquery-public-data.crypto_aptos_testnet_us""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+aptos,Staking,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_aptos_mainnet_us"",""bigquery-public-data.crypto_aptos_testnet_us""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+aptos,State changes,NATIVE,"[""bigquery-public-data.crypto_aptos_mainnet_us.changes"",""bigquery-public-data.crypto_aptos_testnet_us.changes""]",[],"[""bigquery-public-data.crypto_aptos_mainnet_us"",""bigquery-public-data.crypto_aptos_testnet_us""]",实际表或视图标识与概念映射；表类型见 DWD
+aptos,Tokens,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_aptos_mainnet_us"",""bigquery-public-data.crypto_aptos_testnet_us""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+aptos,Traces,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_aptos_mainnet_us"",""bigquery-public-data.crypto_aptos_testnet_us""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+aptos,Transactions,NATIVE,"[""bigquery-public-data.crypto_aptos_mainnet_us.transactions"",""bigquery-public-data.crypto_aptos_testnet_us.transactions""]",[],"[""bigquery-public-data.crypto_aptos_mainnet_us"",""bigquery-public-data.crypto_aptos_testnet_us""]",实际表或视图标识与概念映射；表类型见 DWD
+aptos,Transfers,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_aptos_mainnet_us"",""bigquery-public-data.crypto_aptos_testnet_us""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+aptos,Validators,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_aptos_mainnet_us"",""bigquery-public-data.crypto_aptos_testnet_us""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+arbitrum,Accounts,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_arbitrum_one_us""]",部分入口或 Schema 无法核验；可读部分未发现
+arbitrum,Balances,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_arbitrum_one_us""]",部分入口或 Schema 无法核验；可读部分未发现
+arbitrum,Blocks,NATIVE,"[""bigquery-public-data.goog_blockchain_arbitrum_one_us.blocks""]",[],"[""bigquery-public-data.goog_blockchain_arbitrum_one_us""]",实际表或视图标识与概念映射；表类型见 DWD
+arbitrum,Contracts,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_arbitrum_one_us""]",部分入口或 Schema 无法核验；可读部分未发现
+arbitrum,Events,NATIVE,"[""bigquery-public-data.goog_blockchain_arbitrum_one_us.decoded_events""]",[],"[""bigquery-public-data.goog_blockchain_arbitrum_one_us""]",实际表或视图标识与概念映射；表类型见 DWD
+arbitrum,Inputs,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_arbitrum_one_us""]",部分入口或 Schema 无法核验；可读部分未发现
+arbitrum,Instructions,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_arbitrum_one_us""]",部分入口或 Schema 无法核验；可读部分未发现
+arbitrum,Logs,NATIVE,"[""bigquery-public-data.goog_blockchain_arbitrum_one_us.logs""]",[],"[""bigquery-public-data.goog_blockchain_arbitrum_one_us""]",实际表或视图标识与概念映射；表类型见 DWD
+arbitrum,Objects,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_arbitrum_one_us""]",部分入口或 Schema 无法核验；可读部分未发现
+arbitrum,Outputs,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_arbitrum_one_us""]",部分入口或 Schema 无法核验；可读部分未发现
+arbitrum,Receipts,NATIVE,"[""bigquery-public-data.goog_blockchain_arbitrum_one_us.receipts""]",[],"[""bigquery-public-data.goog_blockchain_arbitrum_one_us""]",实际表或视图标识与概念映射；表类型见 DWD
+arbitrum,Rewards,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_arbitrum_one_us""]",部分入口或 Schema 无法核验；可读部分未发现
+arbitrum,Staking,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_arbitrum_one_us""]",部分入口或 Schema 无法核验；可读部分未发现
+arbitrum,State changes,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_arbitrum_one_us""]",部分入口或 Schema 无法核验；可读部分未发现
+arbitrum,Tokens,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_arbitrum_one_us""]",部分入口或 Schema 无法核验；可读部分未发现
+arbitrum,Traces,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_arbitrum_one_us""]",部分入口或 Schema 无法核验；可读部分未发现
+arbitrum,Transactions,NATIVE,"[""bigquery-public-data.goog_blockchain_arbitrum_one_us.transactions""]",[],"[""bigquery-public-data.goog_blockchain_arbitrum_one_us""]",实际表或视图标识与概念映射；表类型见 DWD
+arbitrum,Transfers,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_arbitrum_one_us""]",部分入口或 Schema 无法核验；可读部分未发现
+arbitrum,Validators,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_arbitrum_one_us""]",部分入口或 Schema 无法核验；可读部分未发现
+avalanche,Accounts,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_avalanche_contract_chain_us""]",部分入口或 Schema 无法核验；可读部分未发现
+avalanche,Balances,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_avalanche_contract_chain_us""]",部分入口或 Schema 无法核验；可读部分未发现
+avalanche,Blocks,NATIVE,"[""bigquery-public-data.goog_blockchain_avalanche_contract_chain_us.blocks""]",[],"[""bigquery-public-data.goog_blockchain_avalanche_contract_chain_us""]",实际表或视图标识与概念映射；表类型见 DWD
+avalanche,Contracts,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_avalanche_contract_chain_us""]",部分入口或 Schema 无法核验；可读部分未发现
+avalanche,Events,NATIVE,"[""bigquery-public-data.goog_blockchain_avalanche_contract_chain_us.decoded_events""]",[],"[""bigquery-public-data.goog_blockchain_avalanche_contract_chain_us""]",实际表或视图标识与概念映射；表类型见 DWD
+avalanche,Inputs,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_avalanche_contract_chain_us""]",部分入口或 Schema 无法核验；可读部分未发现
+avalanche,Instructions,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_avalanche_contract_chain_us""]",部分入口或 Schema 无法核验；可读部分未发现
+avalanche,Logs,NATIVE,"[""bigquery-public-data.goog_blockchain_avalanche_contract_chain_us.logs""]",[],"[""bigquery-public-data.goog_blockchain_avalanche_contract_chain_us""]",实际表或视图标识与概念映射；表类型见 DWD
+avalanche,Objects,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_avalanche_contract_chain_us""]",部分入口或 Schema 无法核验；可读部分未发现
+avalanche,Outputs,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_avalanche_contract_chain_us""]",部分入口或 Schema 无法核验；可读部分未发现
+avalanche,Receipts,NATIVE,"[""bigquery-public-data.goog_blockchain_avalanche_contract_chain_us.receipts""]",[],"[""bigquery-public-data.goog_blockchain_avalanche_contract_chain_us""]",实际表或视图标识与概念映射；表类型见 DWD
+avalanche,Rewards,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_avalanche_contract_chain_us""]",部分入口或 Schema 无法核验；可读部分未发现
+avalanche,Staking,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_avalanche_contract_chain_us""]",部分入口或 Schema 无法核验；可读部分未发现
+avalanche,State changes,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_avalanche_contract_chain_us""]",部分入口或 Schema 无法核验；可读部分未发现
+avalanche,Tokens,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_avalanche_contract_chain_us""]",部分入口或 Schema 无法核验；可读部分未发现
+avalanche,Traces,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_avalanche_contract_chain_us""]",部分入口或 Schema 无法核验；可读部分未发现
+avalanche,Transactions,NATIVE,"[""bigquery-public-data.goog_blockchain_avalanche_contract_chain_us.transactions""]",[],"[""bigquery-public-data.goog_blockchain_avalanche_contract_chain_us""]",实际表或视图标识与概念映射；表类型见 DWD
+avalanche,Transfers,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_avalanche_contract_chain_us""]",部分入口或 Schema 无法核验；可读部分未发现
+avalanche,Validators,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_avalanche_contract_chain_us""]",部分入口或 Schema 无法核验；可读部分未发现
+band,Accounts,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_band"",""public-data-finance.crypto_band""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+band,Balances,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_band"",""public-data-finance.crypto_band""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+band,Blocks,NATIVE,"[""bigquery-public-data.crypto_band.blocks"",""public-data-finance.crypto_band.blocks""]",[],"[""bigquery-public-data.crypto_band"",""public-data-finance.crypto_band""]",实际表或视图标识与概念映射；表类型见 DWD
+band,Contracts,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_band"",""public-data-finance.crypto_band""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+band,Events,NATIVE,"[""bigquery-public-data.crypto_band.block_events"",""public-data-finance.crypto_band.block_events""]",[],"[""bigquery-public-data.crypto_band"",""public-data-finance.crypto_band""]",实际表或视图标识与概念映射；表类型见 DWD
+band,Inputs,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_band"",""public-data-finance.crypto_band""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+band,Instructions,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_band"",""public-data-finance.crypto_band""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+band,Logs,NATIVE,"[""bigquery-public-data.crypto_band.logs"",""public-data-finance.crypto_band.logs""]",[],"[""bigquery-public-data.crypto_band"",""public-data-finance.crypto_band""]",实际表或视图标识与概念映射；表类型见 DWD
+band,Objects,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_band"",""public-data-finance.crypto_band""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+band,Outputs,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_band"",""public-data-finance.crypto_band""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+band,Receipts,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_band"",""public-data-finance.crypto_band""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+band,Rewards,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_band"",""public-data-finance.crypto_band""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+band,Staking,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_band"",""public-data-finance.crypto_band""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+band,State changes,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_band"",""public-data-finance.crypto_band""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+band,Tokens,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_band"",""public-data-finance.crypto_band""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+band,Traces,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_band"",""public-data-finance.crypto_band""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+band,Transactions,NATIVE,"[""bigquery-public-data.crypto_band.transactions"",""public-data-finance.crypto_band.transactions""]",[],"[""bigquery-public-data.crypto_band"",""public-data-finance.crypto_band""]",实际表或视图标识与概念映射；表类型见 DWD
+band,Transfers,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_band"",""public-data-finance.crypto_band""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+band,Validators,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_band"",""public-data-finance.crypto_band""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+base,Accounts,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+base,Balances,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+base,Blocks,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+base,Contracts,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+base,Events,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+base,Inputs,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+base,Instructions,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+base,Logs,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+base,Objects,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+base,Outputs,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+base,Receipts,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+base,Rewards,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+base,Staking,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+base,State changes,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+base,Tokens,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+base,Traces,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+base,Transactions,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+base,Transfers,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+base,Validators,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+bitcoin,Accounts,NOT_DISCOVERED,[],[],"[""bigquery-public-data.bitcoin_blockchain"",""bigquery-public-data.crypto_bitcoin""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+bitcoin,Balances,NOT_DISCOVERED,[],[],"[""bigquery-public-data.bitcoin_blockchain"",""bigquery-public-data.crypto_bitcoin""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+bitcoin,Blocks,NATIVE,"[""bigquery-public-data.bitcoin_blockchain.blocks"",""bigquery-public-data.crypto_bitcoin.blocks""]",[],"[""bigquery-public-data.bitcoin_blockchain"",""bigquery-public-data.crypto_bitcoin""]",实际表或视图标识与概念映射；表类型见 DWD
+bitcoin,Contracts,NOT_DISCOVERED,[],[],"[""bigquery-public-data.bitcoin_blockchain"",""bigquery-public-data.crypto_bitcoin""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+bitcoin,Events,NOT_DISCOVERED,[],[],"[""bigquery-public-data.bitcoin_blockchain"",""bigquery-public-data.crypto_bitcoin""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+bitcoin,Inputs,NATIVE,"[""bigquery-public-data.crypto_bitcoin.inputs""]","[""bigquery-public-data.bitcoin_blockchain.blocks.transactions.inputs"",""bigquery-public-data.bitcoin_blockchain.transactions.inputs"",""bigquery-public-data.crypto_bitcoin.transactions.inputs""]","[""bigquery-public-data.bitcoin_blockchain"",""bigquery-public-data.crypto_bitcoin""]",实际表或视图标识与概念映射；表类型见 DWD
+bitcoin,Instructions,NOT_APPLICABLE,[],[],"[""bigquery-public-data.bitcoin_blockchain"",""bigquery-public-data.crypto_bitcoin""]",本研究采用的 EVM 回执、Solana 指令、对象账本概念不适用于已核验的 UTXO schema
+bitcoin,Logs,NOT_DISCOVERED,[],[],"[""bigquery-public-data.bitcoin_blockchain"",""bigquery-public-data.crypto_bitcoin""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+bitcoin,Objects,NOT_APPLICABLE,[],[],"[""bigquery-public-data.bitcoin_blockchain"",""bigquery-public-data.crypto_bitcoin""]",本研究采用的 EVM 回执、Solana 指令、对象账本概念不适用于已核验的 UTXO schema
+bitcoin,Outputs,NATIVE,"[""bigquery-public-data.crypto_bitcoin.outputs""]","[""bigquery-public-data.bitcoin_blockchain.blocks.transactions.outputs"",""bigquery-public-data.bitcoin_blockchain.transactions.outputs"",""bigquery-public-data.crypto_bitcoin.transactions.outputs""]","[""bigquery-public-data.bitcoin_blockchain"",""bigquery-public-data.crypto_bitcoin""]",实际表或视图标识与概念映射；表类型见 DWD
+bitcoin,Receipts,NOT_APPLICABLE,[],[],"[""bigquery-public-data.bitcoin_blockchain"",""bigquery-public-data.crypto_bitcoin""]",本研究采用的 EVM 回执、Solana 指令、对象账本概念不适用于已核验的 UTXO schema
+bitcoin,Rewards,NOT_DISCOVERED,[],[],"[""bigquery-public-data.bitcoin_blockchain"",""bigquery-public-data.crypto_bitcoin""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+bitcoin,Staking,NOT_DISCOVERED,[],[],"[""bigquery-public-data.bitcoin_blockchain"",""bigquery-public-data.crypto_bitcoin""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+bitcoin,State changes,NOT_DISCOVERED,[],[],"[""bigquery-public-data.bitcoin_blockchain"",""bigquery-public-data.crypto_bitcoin""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+bitcoin,Tokens,NOT_DISCOVERED,[],[],"[""bigquery-public-data.bitcoin_blockchain"",""bigquery-public-data.crypto_bitcoin""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+bitcoin,Traces,NOT_DISCOVERED,[],[],"[""bigquery-public-data.bitcoin_blockchain"",""bigquery-public-data.crypto_bitcoin""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+bitcoin,Transactions,NATIVE,"[""bigquery-public-data.bitcoin_blockchain.transactions"",""bigquery-public-data.crypto_bitcoin.transactions""]",[],"[""bigquery-public-data.bitcoin_blockchain"",""bigquery-public-data.crypto_bitcoin""]",实际表或视图标识与概念映射；表类型见 DWD
+bitcoin,Transfers,NOT_DISCOVERED,[],[],"[""bigquery-public-data.bitcoin_blockchain"",""bigquery-public-data.crypto_bitcoin""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+bitcoin,Validators,NOT_DISCOVERED,[],[],"[""bigquery-public-data.bitcoin_blockchain"",""bigquery-public-data.crypto_bitcoin""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+bitcoin_cash,Accounts,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_bitcoin_cash""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+bitcoin_cash,Balances,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_bitcoin_cash""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+bitcoin_cash,Blocks,NATIVE,"[""bigquery-public-data.crypto_bitcoin_cash.blocks""]",[],"[""bigquery-public-data.crypto_bitcoin_cash""]",实际表或视图标识与概念映射；表类型见 DWD
+bitcoin_cash,Contracts,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_bitcoin_cash""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+bitcoin_cash,Events,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_bitcoin_cash""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+bitcoin_cash,Inputs,NATIVE,"[""bigquery-public-data.crypto_bitcoin_cash.inputs""]","[""bigquery-public-data.crypto_bitcoin_cash.transactions.inputs""]","[""bigquery-public-data.crypto_bitcoin_cash""]",实际表或视图标识与概念映射；表类型见 DWD
+bitcoin_cash,Instructions,NOT_APPLICABLE,[],[],"[""bigquery-public-data.crypto_bitcoin_cash""]",本研究采用的 EVM 回执、Solana 指令、对象账本概念不适用于已核验的 UTXO schema
+bitcoin_cash,Logs,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_bitcoin_cash""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+bitcoin_cash,Objects,NOT_APPLICABLE,[],[],"[""bigquery-public-data.crypto_bitcoin_cash""]",本研究采用的 EVM 回执、Solana 指令、对象账本概念不适用于已核验的 UTXO schema
+bitcoin_cash,Outputs,NATIVE,"[""bigquery-public-data.crypto_bitcoin_cash.outputs""]","[""bigquery-public-data.crypto_bitcoin_cash.transactions.outputs""]","[""bigquery-public-data.crypto_bitcoin_cash""]",实际表或视图标识与概念映射；表类型见 DWD
+bitcoin_cash,Receipts,NOT_APPLICABLE,[],[],"[""bigquery-public-data.crypto_bitcoin_cash""]",本研究采用的 EVM 回执、Solana 指令、对象账本概念不适用于已核验的 UTXO schema
+bitcoin_cash,Rewards,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_bitcoin_cash""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+bitcoin_cash,Staking,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_bitcoin_cash""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+bitcoin_cash,State changes,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_bitcoin_cash""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+bitcoin_cash,Tokens,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_bitcoin_cash""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+bitcoin_cash,Traces,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_bitcoin_cash""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+bitcoin_cash,Transactions,NATIVE,"[""bigquery-public-data.crypto_bitcoin_cash.transactions""]",[],"[""bigquery-public-data.crypto_bitcoin_cash""]",实际表或视图标识与概念映射；表类型见 DWD
+bitcoin_cash,Transfers,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_bitcoin_cash""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+bitcoin_cash,Validators,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_bitcoin_cash""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+celo,Accounts,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+celo,Balances,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+celo,Blocks,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+celo,Contracts,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+celo,Events,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+celo,Inputs,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+celo,Instructions,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+celo,Logs,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+celo,Objects,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+celo,Outputs,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+celo,Receipts,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+celo,Rewards,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+celo,Staking,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+celo,State changes,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+celo,Tokens,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+celo,Traces,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+celo,Transactions,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+celo,Transfers,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+celo,Validators,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+cronos,Accounts,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_cronos_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+cronos,Balances,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_cronos_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+cronos,Blocks,NATIVE,"[""bigquery-public-data.goog_blockchain_cronos_mainnet_us.blocks""]",[],"[""bigquery-public-data.goog_blockchain_cronos_mainnet_us""]",实际表或视图标识与概念映射；表类型见 DWD
+cronos,Contracts,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_cronos_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+cronos,Events,NATIVE,"[""bigquery-public-data.goog_blockchain_cronos_mainnet_us.decoded_events""]",[],"[""bigquery-public-data.goog_blockchain_cronos_mainnet_us""]",实际表或视图标识与概念映射；表类型见 DWD
+cronos,Inputs,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_cronos_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+cronos,Instructions,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_cronos_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+cronos,Logs,NATIVE,"[""bigquery-public-data.goog_blockchain_cronos_mainnet_us.logs""]",[],"[""bigquery-public-data.goog_blockchain_cronos_mainnet_us""]",实际表或视图标识与概念映射；表类型见 DWD
+cronos,Objects,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_cronos_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+cronos,Outputs,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_cronos_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+cronos,Receipts,NATIVE,"[""bigquery-public-data.goog_blockchain_cronos_mainnet_us.receipts""]",[],"[""bigquery-public-data.goog_blockchain_cronos_mainnet_us""]",实际表或视图标识与概念映射；表类型见 DWD
+cronos,Rewards,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_cronos_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+cronos,Staking,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_cronos_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+cronos,State changes,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_cronos_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+cronos,Tokens,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_cronos_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+cronos,Traces,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_cronos_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+cronos,Transactions,NATIVE,"[""bigquery-public-data.goog_blockchain_cronos_mainnet_us.transactions""]",[],"[""bigquery-public-data.goog_blockchain_cronos_mainnet_us""]",实际表或视图标识与概念映射；表类型见 DWD
+cronos,Transfers,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_cronos_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+cronos,Validators,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_cronos_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+dash,Accounts,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_dash""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+dash,Balances,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_dash""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+dash,Blocks,NATIVE,"[""bigquery-public-data.crypto_dash.blocks""]",[],"[""bigquery-public-data.crypto_dash""]",实际表或视图标识与概念映射；表类型见 DWD
+dash,Contracts,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_dash""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+dash,Events,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_dash""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+dash,Inputs,NATIVE,"[""bigquery-public-data.crypto_dash.inputs""]","[""bigquery-public-data.crypto_dash.transactions.inputs""]","[""bigquery-public-data.crypto_dash""]",实际表或视图标识与概念映射；表类型见 DWD
+dash,Instructions,NOT_APPLICABLE,[],[],"[""bigquery-public-data.crypto_dash""]",本研究采用的 EVM 回执、Solana 指令、对象账本概念不适用于已核验的 UTXO schema
+dash,Logs,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_dash""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+dash,Objects,NOT_APPLICABLE,[],[],"[""bigquery-public-data.crypto_dash""]",本研究采用的 EVM 回执、Solana 指令、对象账本概念不适用于已核验的 UTXO schema
+dash,Outputs,NATIVE,"[""bigquery-public-data.crypto_dash.outputs""]","[""bigquery-public-data.crypto_dash.transactions.outputs""]","[""bigquery-public-data.crypto_dash""]",实际表或视图标识与概念映射；表类型见 DWD
+dash,Receipts,NOT_APPLICABLE,[],[],"[""bigquery-public-data.crypto_dash""]",本研究采用的 EVM 回执、Solana 指令、对象账本概念不适用于已核验的 UTXO schema
+dash,Rewards,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_dash""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+dash,Staking,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_dash""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+dash,State changes,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_dash""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+dash,Tokens,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_dash""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+dash,Traces,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_dash""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+dash,Transactions,NATIVE,"[""bigquery-public-data.crypto_dash.transactions""]",[],"[""bigquery-public-data.crypto_dash""]",实际表或视图标识与概念映射；表类型见 DWD
+dash,Transfers,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_dash""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+dash,Validators,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_dash""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+dogecoin,Accounts,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_dogecoin""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+dogecoin,Balances,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_dogecoin""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+dogecoin,Blocks,NATIVE,"[""bigquery-public-data.crypto_dogecoin.blocks""]",[],"[""bigquery-public-data.crypto_dogecoin""]",实际表或视图标识与概念映射；表类型见 DWD
+dogecoin,Contracts,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_dogecoin""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+dogecoin,Events,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_dogecoin""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+dogecoin,Inputs,NATIVE,"[""bigquery-public-data.crypto_dogecoin.inputs""]","[""bigquery-public-data.crypto_dogecoin.transactions.inputs""]","[""bigquery-public-data.crypto_dogecoin""]",实际表或视图标识与概念映射；表类型见 DWD
+dogecoin,Instructions,NOT_APPLICABLE,[],[],"[""bigquery-public-data.crypto_dogecoin""]",本研究采用的 EVM 回执、Solana 指令、对象账本概念不适用于已核验的 UTXO schema
+dogecoin,Logs,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_dogecoin""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+dogecoin,Objects,NOT_APPLICABLE,[],[],"[""bigquery-public-data.crypto_dogecoin""]",本研究采用的 EVM 回执、Solana 指令、对象账本概念不适用于已核验的 UTXO schema
+dogecoin,Outputs,NATIVE,"[""bigquery-public-data.crypto_dogecoin.outputs""]","[""bigquery-public-data.crypto_dogecoin.transactions.outputs""]","[""bigquery-public-data.crypto_dogecoin""]",实际表或视图标识与概念映射；表类型见 DWD
+dogecoin,Receipts,NOT_APPLICABLE,[],[],"[""bigquery-public-data.crypto_dogecoin""]",本研究采用的 EVM 回执、Solana 指令、对象账本概念不适用于已核验的 UTXO schema
+dogecoin,Rewards,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_dogecoin""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+dogecoin,Staking,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_dogecoin""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+dogecoin,State changes,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_dogecoin""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+dogecoin,Tokens,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_dogecoin""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+dogecoin,Traces,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_dogecoin""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+dogecoin,Transactions,NATIVE,"[""bigquery-public-data.crypto_dogecoin.transactions""]",[],"[""bigquery-public-data.crypto_dogecoin""]",实际表或视图标识与概念映射；表类型见 DWD
+dogecoin,Transfers,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_dogecoin""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+dogecoin,Validators,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_dogecoin""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+ethereum,Accounts,NATIVE,"[""bigquery-public-data.blockchain_analytics_ethereum_mainnet_us.accounts"",""bigquery-public-data.blockchain_analytics_ethereum_mainnet_us.accounts_state"",""bigquery-public-data.blockchain_analytics_ethereum_mainnet_us.accounts_state_by_address"",""bigquery-public-data.goog_blockchain_ethereum_mainnet_us.accounts"",""bigquery-public-data.goog_blockchain_ethereum_mainnet_us.accounts_state"",""bigquery-public-data.goog_blockchain_ethereum_mainnet_us.accounts_state_by_address""]",[],"[""bigquery-public-data.blockchain_analytics_ethereum_mainnet_us"",""bigquery-public-data.crypto_ethereum"",""bigquery-public-data.ethereum_blockchain"",""bigquery-public-data.goog_blockchain_ethereum_goerli_us"",""bigquery-public-data.goog_blockchain_ethereum_mainnet_us"",""public-data-finance.crypto_ethereum2"",""public-data-finance.crypto_ethereum2_medalla"",""public-data-finance.crypto_ethereum_kovan"",""web3-publicgoods.ens"",""web3-publicgoods.mempool_dumpster""]",实际表或视图标识与概念映射；表类型见 DWD
+ethereum,Balances,NATIVE,"[""bigquery-public-data.crypto_ethereum.balances"",""public-data-finance.crypto_ethereum_kovan.balances""]","[""bigquery-public-data.blockchain_analytics_ethereum_mainnet_us.accounts_state.balance"",""bigquery-public-data.goog_blockchain_ethereum_mainnet_us.accounts_state.balance""]","[""bigquery-public-data.blockchain_analytics_ethereum_mainnet_us"",""bigquery-public-data.crypto_ethereum"",""bigquery-public-data.ethereum_blockchain"",""bigquery-public-data.goog_blockchain_ethereum_goerli_us"",""bigquery-public-data.goog_blockchain_ethereum_mainnet_us"",""public-data-finance.crypto_ethereum2"",""public-data-finance.crypto_ethereum2_medalla"",""public-data-finance.crypto_ethereum_kovan"",""web3-publicgoods.ens"",""web3-publicgoods.mempool_dumpster""]",实际表或视图标识与概念映射；表类型见 DWD
+ethereum,Blocks,NATIVE,"[""bigquery-public-data.blockchain_analytics_ethereum_mainnet_us.blocks"",""bigquery-public-data.crypto_ethereum.blocks"",""bigquery-public-data.ethereum_blockchain.blocks"",""bigquery-public-data.goog_blockchain_ethereum_goerli_us.blocks"",""bigquery-public-data.goog_blockchain_ethereum_mainnet_us.blocks"",""public-data-finance.crypto_ethereum2.beacon_blocks"",""public-data-finance.crypto_ethereum2_medalla.beacon_blocks"",""public-data-finance.crypto_ethereum_kovan.blocks""]",[],"[""bigquery-public-data.blockchain_analytics_ethereum_mainnet_us"",""bigquery-public-data.crypto_ethereum"",""bigquery-public-data.ethereum_blockchain"",""bigquery-public-data.goog_blockchain_ethereum_goerli_us"",""bigquery-public-data.goog_blockchain_ethereum_mainnet_us"",""public-data-finance.crypto_ethereum2"",""public-data-finance.crypto_ethereum2_medalla"",""public-data-finance.crypto_ethereum_kovan"",""web3-publicgoods.ens"",""web3-publicgoods.mempool_dumpster""]",实际表或视图标识与概念映射；表类型见 DWD
+ethereum,Contracts,NATIVE,"[""bigquery-public-data.crypto_ethereum.contracts"",""bigquery-public-data.ethereum_blockchain.contracts"",""public-data-finance.crypto_ethereum_kovan.contracts""]",[],"[""bigquery-public-data.blockchain_analytics_ethereum_mainnet_us"",""bigquery-public-data.crypto_ethereum"",""bigquery-public-data.ethereum_blockchain"",""bigquery-public-data.goog_blockchain_ethereum_goerli_us"",""bigquery-public-data.goog_blockchain_ethereum_mainnet_us"",""public-data-finance.crypto_ethereum2"",""public-data-finance.crypto_ethereum2_medalla"",""public-data-finance.crypto_ethereum_kovan"",""web3-publicgoods.ens"",""web3-publicgoods.mempool_dumpster""]",实际表或视图标识与概念映射；表类型见 DWD
+ethereum,Events,NATIVE,"[""bigquery-public-data.blockchain_analytics_ethereum_mainnet_us.decoded_events"",""bigquery-public-data.goog_blockchain_ethereum_goerli_us.decoded_events"",""bigquery-public-data.goog_blockchain_ethereum_mainnet_us.decoded_events""]",[],"[""bigquery-public-data.blockchain_analytics_ethereum_mainnet_us"",""bigquery-public-data.crypto_ethereum"",""bigquery-public-data.ethereum_blockchain"",""bigquery-public-data.goog_blockchain_ethereum_goerli_us"",""bigquery-public-data.goog_blockchain_ethereum_mainnet_us"",""public-data-finance.crypto_ethereum2"",""public-data-finance.crypto_ethereum2_medalla"",""public-data-finance.crypto_ethereum_kovan"",""web3-publicgoods.ens"",""web3-publicgoods.mempool_dumpster""]",实际表或视图标识与概念映射；表类型见 DWD
+ethereum,Inputs,UNVERIFIABLE,[],[],"[""bigquery-public-data.blockchain_analytics_ethereum_mainnet_us"",""bigquery-public-data.crypto_ethereum"",""bigquery-public-data.ethereum_blockchain"",""bigquery-public-data.goog_blockchain_ethereum_goerli_us"",""bigquery-public-data.goog_blockchain_ethereum_mainnet_us"",""public-data-finance.crypto_ethereum2"",""public-data-finance.crypto_ethereum2_medalla"",""public-data-finance.crypto_ethereum_kovan"",""web3-publicgoods.ens"",""web3-publicgoods.mempool_dumpster""]",部分入口或 Schema 无法核验；可读部分未发现
+ethereum,Instructions,UNVERIFIABLE,[],[],"[""bigquery-public-data.blockchain_analytics_ethereum_mainnet_us"",""bigquery-public-data.crypto_ethereum"",""bigquery-public-data.ethereum_blockchain"",""bigquery-public-data.goog_blockchain_ethereum_goerli_us"",""bigquery-public-data.goog_blockchain_ethereum_mainnet_us"",""public-data-finance.crypto_ethereum2"",""public-data-finance.crypto_ethereum2_medalla"",""public-data-finance.crypto_ethereum_kovan"",""web3-publicgoods.ens"",""web3-publicgoods.mempool_dumpster""]",部分入口或 Schema 无法核验；可读部分未发现
+ethereum,Logs,NATIVE,"[""bigquery-public-data.blockchain_analytics_ethereum_mainnet_us.logs"",""bigquery-public-data.crypto_ethereum.logs"",""bigquery-public-data.ethereum_blockchain.logs"",""bigquery-public-data.goog_blockchain_ethereum_goerli_us.logs"",""bigquery-public-data.goog_blockchain_ethereum_mainnet_us.logs"",""public-data-finance.crypto_ethereum_kovan.logs""]",[],"[""bigquery-public-data.blockchain_analytics_ethereum_mainnet_us"",""bigquery-public-data.crypto_ethereum"",""bigquery-public-data.ethereum_blockchain"",""bigquery-public-data.goog_blockchain_ethereum_goerli_us"",""bigquery-public-data.goog_blockchain_ethereum_mainnet_us"",""public-data-finance.crypto_ethereum2"",""public-data-finance.crypto_ethereum2_medalla"",""public-data-finance.crypto_ethereum_kovan"",""web3-publicgoods.ens"",""web3-publicgoods.mempool_dumpster""]",实际表或视图标识与概念映射；表类型见 DWD
+ethereum,Objects,UNVERIFIABLE,[],[],"[""bigquery-public-data.blockchain_analytics_ethereum_mainnet_us"",""bigquery-public-data.crypto_ethereum"",""bigquery-public-data.ethereum_blockchain"",""bigquery-public-data.goog_blockchain_ethereum_goerli_us"",""bigquery-public-data.goog_blockchain_ethereum_mainnet_us"",""public-data-finance.crypto_ethereum2"",""public-data-finance.crypto_ethereum2_medalla"",""public-data-finance.crypto_ethereum_kovan"",""web3-publicgoods.ens"",""web3-publicgoods.mempool_dumpster""]",部分入口或 Schema 无法核验；可读部分未发现
+ethereum,Outputs,UNVERIFIABLE,[],[],"[""bigquery-public-data.blockchain_analytics_ethereum_mainnet_us"",""bigquery-public-data.crypto_ethereum"",""bigquery-public-data.ethereum_blockchain"",""bigquery-public-data.goog_blockchain_ethereum_goerli_us"",""bigquery-public-data.goog_blockchain_ethereum_mainnet_us"",""public-data-finance.crypto_ethereum2"",""public-data-finance.crypto_ethereum2_medalla"",""public-data-finance.crypto_ethereum_kovan"",""web3-publicgoods.ens"",""web3-publicgoods.mempool_dumpster""]",部分入口或 Schema 无法核验；可读部分未发现
+ethereum,Receipts,NATIVE,"[""bigquery-public-data.blockchain_analytics_ethereum_mainnet_us.receipts"",""bigquery-public-data.goog_blockchain_ethereum_goerli_us.receipts"",""bigquery-public-data.goog_blockchain_ethereum_mainnet_us.receipts""]",[],"[""bigquery-public-data.blockchain_analytics_ethereum_mainnet_us"",""bigquery-public-data.crypto_ethereum"",""bigquery-public-data.ethereum_blockchain"",""bigquery-public-data.goog_blockchain_ethereum_goerli_us"",""bigquery-public-data.goog_blockchain_ethereum_mainnet_us"",""public-data-finance.crypto_ethereum2"",""public-data-finance.crypto_ethereum2_medalla"",""public-data-finance.crypto_ethereum_kovan"",""web3-publicgoods.ens"",""web3-publicgoods.mempool_dumpster""]",实际表或视图标识与概念映射；表类型见 DWD
+ethereum,Rewards,UNVERIFIABLE,[],[],"[""bigquery-public-data.blockchain_analytics_ethereum_mainnet_us"",""bigquery-public-data.crypto_ethereum"",""bigquery-public-data.ethereum_blockchain"",""bigquery-public-data.goog_blockchain_ethereum_goerli_us"",""bigquery-public-data.goog_blockchain_ethereum_mainnet_us"",""public-data-finance.crypto_ethereum2"",""public-data-finance.crypto_ethereum2_medalla"",""public-data-finance.crypto_ethereum_kovan"",""web3-publicgoods.ens"",""web3-publicgoods.mempool_dumpster""]",部分入口或 Schema 无法核验；可读部分未发现
+ethereum,Staking,UNVERIFIABLE,[],[],"[""bigquery-public-data.blockchain_analytics_ethereum_mainnet_us"",""bigquery-public-data.crypto_ethereum"",""bigquery-public-data.ethereum_blockchain"",""bigquery-public-data.goog_blockchain_ethereum_goerli_us"",""bigquery-public-data.goog_blockchain_ethereum_mainnet_us"",""public-data-finance.crypto_ethereum2"",""public-data-finance.crypto_ethereum2_medalla"",""public-data-finance.crypto_ethereum_kovan"",""web3-publicgoods.ens"",""web3-publicgoods.mempool_dumpster""]",部分入口或 Schema 无法核验；可读部分未发现
+ethereum,State changes,UNVERIFIABLE,[],[],"[""bigquery-public-data.blockchain_analytics_ethereum_mainnet_us"",""bigquery-public-data.crypto_ethereum"",""bigquery-public-data.ethereum_blockchain"",""bigquery-public-data.goog_blockchain_ethereum_goerli_us"",""bigquery-public-data.goog_blockchain_ethereum_mainnet_us"",""public-data-finance.crypto_ethereum2"",""public-data-finance.crypto_ethereum2_medalla"",""public-data-finance.crypto_ethereum_kovan"",""web3-publicgoods.ens"",""web3-publicgoods.mempool_dumpster""]",部分入口或 Schema 无法核验；可读部分未发现
+ethereum,Tokens,NATIVE,"[""bigquery-public-data.crypto_ethereum.amended_tokens"",""bigquery-public-data.crypto_ethereum.token_supply_latest"",""bigquery-public-data.crypto_ethereum.tokens"",""bigquery-public-data.crypto_ethereum.tokens_latest"",""bigquery-public-data.ethereum_blockchain.tokens"",""public-data-finance.crypto_ethereum_kovan.tokens""]",[],"[""bigquery-public-data.blockchain_analytics_ethereum_mainnet_us"",""bigquery-public-data.crypto_ethereum"",""bigquery-public-data.ethereum_blockchain"",""bigquery-public-data.goog_blockchain_ethereum_goerli_us"",""bigquery-public-data.goog_blockchain_ethereum_mainnet_us"",""public-data-finance.crypto_ethereum2"",""public-data-finance.crypto_ethereum2_medalla"",""public-data-finance.crypto_ethereum_kovan"",""web3-publicgoods.ens"",""web3-publicgoods.mempool_dumpster""]",实际表或视图标识与概念映射；表类型见 DWD
+ethereum,Traces,NATIVE,"[""bigquery-public-data.blockchain_analytics_ethereum_mainnet_us.traces"",""bigquery-public-data.crypto_ethereum.traces"",""bigquery-public-data.ethereum_blockchain.traces"",""bigquery-public-data.goog_blockchain_ethereum_mainnet_us.traces"",""public-data-finance.crypto_ethereum_kovan.traces""]",[],"[""bigquery-public-data.blockchain_analytics_ethereum_mainnet_us"",""bigquery-public-data.crypto_ethereum"",""bigquery-public-data.ethereum_blockchain"",""bigquery-public-data.goog_blockchain_ethereum_goerli_us"",""bigquery-public-data.goog_blockchain_ethereum_mainnet_us"",""public-data-finance.crypto_ethereum2"",""public-data-finance.crypto_ethereum2_medalla"",""public-data-finance.crypto_ethereum_kovan"",""web3-publicgoods.ens"",""web3-publicgoods.mempool_dumpster""]",实际表或视图标识与概念映射；表类型见 DWD
+ethereum,Transactions,NATIVE,"[""bigquery-public-data.blockchain_analytics_ethereum_mainnet_us.transactions"",""bigquery-public-data.crypto_ethereum.transactions"",""bigquery-public-data.ethereum_blockchain.transactions"",""bigquery-public-data.goog_blockchain_ethereum_goerli_us.transactions"",""bigquery-public-data.goog_blockchain_ethereum_mainnet_us.transactions"",""public-data-finance.crypto_ethereum_kovan.transactions""]",[],"[""bigquery-public-data.blockchain_analytics_ethereum_mainnet_us"",""bigquery-public-data.crypto_ethereum"",""bigquery-public-data.ethereum_blockchain"",""bigquery-public-data.goog_blockchain_ethereum_goerli_us"",""bigquery-public-data.goog_blockchain_ethereum_mainnet_us"",""public-data-finance.crypto_ethereum2"",""public-data-finance.crypto_ethereum2_medalla"",""public-data-finance.crypto_ethereum_kovan"",""web3-publicgoods.ens"",""web3-publicgoods.mempool_dumpster""]",实际表或视图标识与概念映射；表类型见 DWD
+ethereum,Transfers,NATIVE,"[""bigquery-public-data.blockchain_analytics_ethereum_mainnet_us.token_transfers"",""bigquery-public-data.crypto_ethereum.token_transfers"",""bigquery-public-data.ethereum_blockchain.token_transfers"",""bigquery-public-data.goog_blockchain_ethereum_mainnet_us.token_transfers"",""public-data-finance.crypto_ethereum_kovan.token_transfers""]",[],"[""bigquery-public-data.blockchain_analytics_ethereum_mainnet_us"",""bigquery-public-data.crypto_ethereum"",""bigquery-public-data.ethereum_blockchain"",""bigquery-public-data.goog_blockchain_ethereum_goerli_us"",""bigquery-public-data.goog_blockchain_ethereum_mainnet_us"",""public-data-finance.crypto_ethereum2"",""public-data-finance.crypto_ethereum2_medalla"",""public-data-finance.crypto_ethereum_kovan"",""web3-publicgoods.ens"",""web3-publicgoods.mempool_dumpster""]",实际表或视图标识与概念映射；表类型见 DWD
+ethereum,Validators,NATIVE,"[""public-data-finance.crypto_ethereum2.beacon_validators_latest"",""public-data-finance.crypto_ethereum2_medalla.beacon_validators""]",[],"[""bigquery-public-data.blockchain_analytics_ethereum_mainnet_us"",""bigquery-public-data.crypto_ethereum"",""bigquery-public-data.ethereum_blockchain"",""bigquery-public-data.goog_blockchain_ethereum_goerli_us"",""bigquery-public-data.goog_blockchain_ethereum_mainnet_us"",""public-data-finance.crypto_ethereum2"",""public-data-finance.crypto_ethereum2_medalla"",""public-data-finance.crypto_ethereum_kovan"",""web3-publicgoods.ens"",""web3-publicgoods.mempool_dumpster""]",实际表或视图标识与概念映射；表类型见 DWD
+ethereum_classic,Accounts,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_ethereum_classic"",""classix-etc-data.crypto_ethereum_classic""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+ethereum_classic,Balances,NATIVE,"[""bigquery-public-data.crypto_ethereum_classic.balances"",""classix-etc-data.crypto_ethereum_classic.balances""]",[],"[""bigquery-public-data.crypto_ethereum_classic"",""classix-etc-data.crypto_ethereum_classic""]",实际表或视图标识与概念映射；表类型见 DWD
+ethereum_classic,Blocks,NATIVE,"[""bigquery-public-data.crypto_ethereum_classic.blocks"",""classix-etc-data.crypto_ethereum_classic.blocks""]",[],"[""bigquery-public-data.crypto_ethereum_classic"",""classix-etc-data.crypto_ethereum_classic""]",实际表或视图标识与概念映射；表类型见 DWD
+ethereum_classic,Contracts,NATIVE,"[""bigquery-public-data.crypto_ethereum_classic.contracts"",""classix-etc-data.crypto_ethereum_classic.contracts""]",[],"[""bigquery-public-data.crypto_ethereum_classic"",""classix-etc-data.crypto_ethereum_classic""]",实际表或视图标识与概念映射；表类型见 DWD
+ethereum_classic,Events,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_ethereum_classic"",""classix-etc-data.crypto_ethereum_classic""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+ethereum_classic,Inputs,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_ethereum_classic"",""classix-etc-data.crypto_ethereum_classic""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+ethereum_classic,Instructions,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_ethereum_classic"",""classix-etc-data.crypto_ethereum_classic""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+ethereum_classic,Logs,NATIVE,"[""bigquery-public-data.crypto_ethereum_classic.logs"",""classix-etc-data.crypto_ethereum_classic.logs""]",[],"[""bigquery-public-data.crypto_ethereum_classic"",""classix-etc-data.crypto_ethereum_classic""]",实际表或视图标识与概念映射；表类型见 DWD
+ethereum_classic,Objects,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_ethereum_classic"",""classix-etc-data.crypto_ethereum_classic""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+ethereum_classic,Outputs,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_ethereum_classic"",""classix-etc-data.crypto_ethereum_classic""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+ethereum_classic,Receipts,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_ethereum_classic"",""classix-etc-data.crypto_ethereum_classic""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+ethereum_classic,Rewards,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_ethereum_classic"",""classix-etc-data.crypto_ethereum_classic""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+ethereum_classic,Staking,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_ethereum_classic"",""classix-etc-data.crypto_ethereum_classic""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+ethereum_classic,State changes,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_ethereum_classic"",""classix-etc-data.crypto_ethereum_classic""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+ethereum_classic,Tokens,NATIVE,"[""bigquery-public-data.crypto_ethereum_classic.tokens"",""classix-etc-data.crypto_ethereum_classic.tokens""]",[],"[""bigquery-public-data.crypto_ethereum_classic"",""classix-etc-data.crypto_ethereum_classic""]",实际表或视图标识与概念映射；表类型见 DWD
+ethereum_classic,Traces,NATIVE,"[""bigquery-public-data.crypto_ethereum_classic.traces"",""classix-etc-data.crypto_ethereum_classic.traces""]",[],"[""bigquery-public-data.crypto_ethereum_classic"",""classix-etc-data.crypto_ethereum_classic""]",实际表或视图标识与概念映射；表类型见 DWD
+ethereum_classic,Transactions,NATIVE,"[""bigquery-public-data.crypto_ethereum_classic.transactions"",""classix-etc-data.crypto_ethereum_classic.transactions""]",[],"[""bigquery-public-data.crypto_ethereum_classic"",""classix-etc-data.crypto_ethereum_classic""]",实际表或视图标识与概念映射；表类型见 DWD
+ethereum_classic,Transfers,NATIVE,"[""bigquery-public-data.crypto_ethereum_classic.token_transfers"",""classix-etc-data.crypto_ethereum_classic.token_transfers""]",[],"[""bigquery-public-data.crypto_ethereum_classic"",""classix-etc-data.crypto_ethereum_classic""]",实际表或视图标识与概念映射；表类型见 DWD
+ethereum_classic,Validators,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_ethereum_classic"",""classix-etc-data.crypto_ethereum_classic""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+fantom,Accounts,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_fantom_opera_us""]",部分入口或 Schema 无法核验；可读部分未发现
+fantom,Balances,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_fantom_opera_us""]",部分入口或 Schema 无法核验；可读部分未发现
+fantom,Blocks,NATIVE,"[""bigquery-public-data.goog_blockchain_fantom_opera_us.blocks""]",[],"[""bigquery-public-data.goog_blockchain_fantom_opera_us""]",实际表或视图标识与概念映射；表类型见 DWD
+fantom,Contracts,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_fantom_opera_us""]",部分入口或 Schema 无法核验；可读部分未发现
+fantom,Events,NATIVE,"[""bigquery-public-data.goog_blockchain_fantom_opera_us.decoded_events""]",[],"[""bigquery-public-data.goog_blockchain_fantom_opera_us""]",实际表或视图标识与概念映射；表类型见 DWD
+fantom,Inputs,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_fantom_opera_us""]",部分入口或 Schema 无法核验；可读部分未发现
+fantom,Instructions,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_fantom_opera_us""]",部分入口或 Schema 无法核验；可读部分未发现
+fantom,Logs,NATIVE,"[""bigquery-public-data.goog_blockchain_fantom_opera_us.logs""]",[],"[""bigquery-public-data.goog_blockchain_fantom_opera_us""]",实际表或视图标识与概念映射；表类型见 DWD
+fantom,Objects,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_fantom_opera_us""]",部分入口或 Schema 无法核验；可读部分未发现
+fantom,Outputs,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_fantom_opera_us""]",部分入口或 Schema 无法核验；可读部分未发现
+fantom,Receipts,NATIVE,"[""bigquery-public-data.goog_blockchain_fantom_opera_us.receipts""]",[],"[""bigquery-public-data.goog_blockchain_fantom_opera_us""]",实际表或视图标识与概念映射；表类型见 DWD
+fantom,Rewards,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_fantom_opera_us""]",部分入口或 Schema 无法核验；可读部分未发现
+fantom,Staking,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_fantom_opera_us""]",部分入口或 Schema 无法核验；可读部分未发现
+fantom,State changes,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_fantom_opera_us""]",部分入口或 Schema 无法核验；可读部分未发现
+fantom,Tokens,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_fantom_opera_us""]",部分入口或 Schema 无法核验；可读部分未发现
+fantom,Traces,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_fantom_opera_us""]",部分入口或 Schema 无法核验；可读部分未发现
+fantom,Transactions,NATIVE,"[""bigquery-public-data.goog_blockchain_fantom_opera_us.transactions""]",[],"[""bigquery-public-data.goog_blockchain_fantom_opera_us""]",实际表或视图标识与概念映射；表类型见 DWD
+fantom,Transfers,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_fantom_opera_us""]",部分入口或 Schema 无法核验；可读部分未发现
+fantom,Validators,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_fantom_opera_us""]",部分入口或 Schema 无法核验；可读部分未发现
+hedera,Accounts,NOT_DISCOVERED,[],[],"[""hedera-etl.mainnet""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+hedera,Balances,NOT_DISCOVERED,[],[],"[""hedera-etl.mainnet""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+hedera,Blocks,NOT_DISCOVERED,[],[],"[""hedera-etl.mainnet""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+hedera,Contracts,NOT_DISCOVERED,[],[],"[""hedera-etl.mainnet""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+hedera,Events,NOT_DISCOVERED,[],[],"[""hedera-etl.mainnet""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+hedera,Inputs,NOT_DISCOVERED,[],[],"[""hedera-etl.mainnet""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+hedera,Instructions,NOT_DISCOVERED,[],[],"[""hedera-etl.mainnet""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+hedera,Logs,NOT_DISCOVERED,[],[],"[""hedera-etl.mainnet""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+hedera,Objects,NOT_DISCOVERED,[],[],"[""hedera-etl.mainnet""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+hedera,Outputs,NOT_DISCOVERED,[],[],"[""hedera-etl.mainnet""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+hedera,Receipts,NOT_DISCOVERED,[],[],"[""hedera-etl.mainnet""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+hedera,Rewards,NOT_DISCOVERED,[],[],"[""hedera-etl.mainnet""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+hedera,Staking,NOT_DISCOVERED,[],[],"[""hedera-etl.mainnet""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+hedera,State changes,NOT_DISCOVERED,[],[],"[""hedera-etl.mainnet""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+hedera,Tokens,NOT_DISCOVERED,[],[],"[""hedera-etl.mainnet""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+hedera,Traces,NOT_DISCOVERED,[],[],"[""hedera-etl.mainnet""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+hedera,Transactions,NATIVE,"[""hedera-etl.mainnet.transactions""]",[],"[""hedera-etl.mainnet""]",实际表或视图标识与概念映射；表类型见 DWD
+hedera,Transfers,NOT_DISCOVERED,[],[],"[""hedera-etl.mainnet""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+hedera,Validators,NOT_DISCOVERED,[],[],"[""hedera-etl.mainnet""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+iotex,Accounts,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_iotex"",""public-data-finance.crypto_iotex""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+iotex,Balances,NATIVE,"[""bigquery-public-data.crypto_iotex.initial_balances"",""public-data-finance.crypto_iotex.initial_balances""]",[],"[""bigquery-public-data.crypto_iotex"",""public-data-finance.crypto_iotex""]",实际表或视图标识与概念映射；表类型见 DWD
+iotex,Blocks,NATIVE,"[""bigquery-public-data.crypto_iotex.blocks"",""public-data-finance.crypto_iotex.blocks""]",[],"[""bigquery-public-data.crypto_iotex"",""public-data-finance.crypto_iotex""]",实际表或视图标识与概念映射；表类型见 DWD
+iotex,Contracts,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_iotex"",""public-data-finance.crypto_iotex""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+iotex,Events,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_iotex"",""public-data-finance.crypto_iotex""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+iotex,Inputs,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_iotex"",""public-data-finance.crypto_iotex""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+iotex,Instructions,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_iotex"",""public-data-finance.crypto_iotex""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+iotex,Logs,NATIVE,"[""bigquery-public-data.crypto_iotex.logs"",""bigquery-public-data.crypto_iotex.transaction_logs"",""public-data-finance.crypto_iotex.logs"",""public-data-finance.crypto_iotex.transaction_logs""]",[],"[""bigquery-public-data.crypto_iotex"",""public-data-finance.crypto_iotex""]",实际表或视图标识与概念映射；表类型见 DWD
+iotex,Objects,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_iotex"",""public-data-finance.crypto_iotex""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+iotex,Outputs,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_iotex"",""public-data-finance.crypto_iotex""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+iotex,Receipts,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_iotex"",""public-data-finance.crypto_iotex""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+iotex,Rewards,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_iotex"",""public-data-finance.crypto_iotex""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+iotex,Staking,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_iotex"",""public-data-finance.crypto_iotex""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+iotex,State changes,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_iotex"",""public-data-finance.crypto_iotex""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+iotex,Tokens,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_iotex"",""public-data-finance.crypto_iotex""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+iotex,Traces,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_iotex"",""public-data-finance.crypto_iotex""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+iotex,Transactions,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_iotex"",""public-data-finance.crypto_iotex""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+iotex,Transfers,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_iotex"",""public-data-finance.crypto_iotex""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+iotex,Validators,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_iotex"",""public-data-finance.crypto_iotex""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+klaytn,Accounts,NOT_DISCOVERED,[],[],"[""public-data-finance.crypto_klaytn""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+klaytn,Balances,NOT_DISCOVERED,[],[],"[""public-data-finance.crypto_klaytn""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+klaytn,Blocks,NATIVE,"[""public-data-finance.crypto_klaytn.blocks""]",[],"[""public-data-finance.crypto_klaytn""]",实际表或视图标识与概念映射；表类型见 DWD
+klaytn,Contracts,NATIVE,"[""public-data-finance.crypto_klaytn.contracts""]",[],"[""public-data-finance.crypto_klaytn""]",实际表或视图标识与概念映射；表类型见 DWD
+klaytn,Events,NOT_DISCOVERED,[],[],"[""public-data-finance.crypto_klaytn""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+klaytn,Inputs,NOT_DISCOVERED,[],[],"[""public-data-finance.crypto_klaytn""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+klaytn,Instructions,NOT_DISCOVERED,[],[],"[""public-data-finance.crypto_klaytn""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+klaytn,Logs,NATIVE,"[""public-data-finance.crypto_klaytn.logs""]",[],"[""public-data-finance.crypto_klaytn""]",实际表或视图标识与概念映射；表类型见 DWD
+klaytn,Objects,NOT_DISCOVERED,[],[],"[""public-data-finance.crypto_klaytn""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+klaytn,Outputs,NOT_DISCOVERED,[],[],"[""public-data-finance.crypto_klaytn""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+klaytn,Receipts,NATIVE,"[""public-data-finance.crypto_klaytn.receipts""]",[],"[""public-data-finance.crypto_klaytn""]",实际表或视图标识与概念映射；表类型见 DWD
+klaytn,Rewards,NOT_DISCOVERED,[],[],"[""public-data-finance.crypto_klaytn""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+klaytn,Staking,NOT_DISCOVERED,[],[],"[""public-data-finance.crypto_klaytn""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+klaytn,State changes,NOT_DISCOVERED,[],[],"[""public-data-finance.crypto_klaytn""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+klaytn,Tokens,NATIVE,"[""public-data-finance.crypto_klaytn.tokens""]",[],"[""public-data-finance.crypto_klaytn""]",实际表或视图标识与概念映射；表类型见 DWD
+klaytn,Traces,NATIVE,"[""public-data-finance.crypto_klaytn.traces""]",[],"[""public-data-finance.crypto_klaytn""]",实际表或视图标识与概念映射；表类型见 DWD
+klaytn,Transactions,NATIVE,"[""public-data-finance.crypto_klaytn.transactions""]",[],"[""public-data-finance.crypto_klaytn""]",实际表或视图标识与概念映射；表类型见 DWD
+klaytn,Transfers,NATIVE,"[""public-data-finance.crypto_klaytn.token_transfers""]",[],"[""public-data-finance.crypto_klaytn""]",实际表或视图标识与概念映射；表类型见 DWD
+klaytn,Validators,NOT_DISCOVERED,[],[],"[""public-data-finance.crypto_klaytn""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+kusama,Accounts,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+kusama,Balances,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+kusama,Blocks,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+kusama,Contracts,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+kusama,Events,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+kusama,Inputs,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+kusama,Instructions,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+kusama,Logs,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+kusama,Objects,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+kusama,Outputs,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+kusama,Receipts,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+kusama,Rewards,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+kusama,Staking,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+kusama,State changes,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+kusama,Tokens,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+kusama,Traces,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+kusama,Transactions,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+kusama,Transfers,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+kusama,Validators,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+litecoin,Accounts,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_litecoin""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+litecoin,Balances,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_litecoin""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+litecoin,Blocks,NATIVE,"[""bigquery-public-data.crypto_litecoin.blocks""]",[],"[""bigquery-public-data.crypto_litecoin""]",实际表或视图标识与概念映射；表类型见 DWD
+litecoin,Contracts,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_litecoin""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+litecoin,Events,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_litecoin""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+litecoin,Inputs,NATIVE,"[""bigquery-public-data.crypto_litecoin.inputs""]","[""bigquery-public-data.crypto_litecoin.transactions.inputs""]","[""bigquery-public-data.crypto_litecoin""]",实际表或视图标识与概念映射；表类型见 DWD
+litecoin,Instructions,NOT_APPLICABLE,[],[],"[""bigquery-public-data.crypto_litecoin""]",本研究采用的 EVM 回执、Solana 指令、对象账本概念不适用于已核验的 UTXO schema
+litecoin,Logs,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_litecoin""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+litecoin,Objects,NOT_APPLICABLE,[],[],"[""bigquery-public-data.crypto_litecoin""]",本研究采用的 EVM 回执、Solana 指令、对象账本概念不适用于已核验的 UTXO schema
+litecoin,Outputs,NATIVE,"[""bigquery-public-data.crypto_litecoin.outputs""]","[""bigquery-public-data.crypto_litecoin.transactions.outputs""]","[""bigquery-public-data.crypto_litecoin""]",实际表或视图标识与概念映射；表类型见 DWD
+litecoin,Receipts,NOT_APPLICABLE,[],[],"[""bigquery-public-data.crypto_litecoin""]",本研究采用的 EVM 回执、Solana 指令、对象账本概念不适用于已核验的 UTXO schema
+litecoin,Rewards,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_litecoin""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+litecoin,Staking,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_litecoin""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+litecoin,State changes,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_litecoin""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+litecoin,Tokens,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_litecoin""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+litecoin,Traces,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_litecoin""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+litecoin,Transactions,NATIVE,"[""bigquery-public-data.crypto_litecoin.transactions""]",[],"[""bigquery-public-data.crypto_litecoin""]",实际表或视图标识与概念映射；表类型见 DWD
+litecoin,Transfers,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_litecoin""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+litecoin,Validators,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_litecoin""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+mantra,Accounts,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+mantra,Balances,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+mantra,Blocks,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+mantra,Contracts,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+mantra,Events,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+mantra,Inputs,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+mantra,Instructions,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+mantra,Logs,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+mantra,Objects,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+mantra,Outputs,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+mantra,Receipts,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+mantra,Rewards,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+mantra,Staking,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+mantra,State changes,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+mantra,Tokens,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+mantra,Traces,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+mantra,Transactions,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+mantra,Transfers,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+mantra,Validators,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+multiversx,Accounts,NATIVE,"[""bigquery-public-data.crypto_multiversx_mainnet_eu.accounts"",""bigquery-public-data.crypto_multiversx_mainnet_eu.accountshistory""]",[],"[""bigquery-public-data.crypto_multiversx_mainnet_eu""]",实际表或视图标识与概念映射；表类型见 DWD
+multiversx,Balances,NATIVE,"[""bigquery-public-data.crypto_multiversx_mainnet_eu.accountsesdt"",""bigquery-public-data.crypto_multiversx_mainnet_eu.accountsesdthistory""]","[""bigquery-public-data.crypto_multiversx_mainnet_eu.accounts.balance""]","[""bigquery-public-data.crypto_multiversx_mainnet_eu""]",实际表或视图标识与概念映射；表类型见 DWD
+multiversx,Blocks,NATIVE,"[""bigquery-public-data.crypto_multiversx_mainnet_eu.blocks""]",[],"[""bigquery-public-data.crypto_multiversx_mainnet_eu""]",实际表或视图标识与概念映射；表类型见 DWD
+multiversx,Contracts,NATIVE,"[""bigquery-public-data.crypto_multiversx_mainnet_eu.scdeploys""]",[],"[""bigquery-public-data.crypto_multiversx_mainnet_eu""]",实际表或视图标识与概念映射；表类型见 DWD
+multiversx,Events,NATIVE,"[""bigquery-public-data.crypto_multiversx_mainnet_eu.events""]",[],"[""bigquery-public-data.crypto_multiversx_mainnet_eu""]",实际表或视图标识与概念映射；表类型见 DWD
+multiversx,Inputs,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_multiversx_mainnet_eu""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+multiversx,Instructions,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_multiversx_mainnet_eu""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+multiversx,Logs,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_multiversx_mainnet_eu""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+multiversx,Objects,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_multiversx_mainnet_eu""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+multiversx,Outputs,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_multiversx_mainnet_eu""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+multiversx,Receipts,NATIVE,"[""bigquery-public-data.crypto_multiversx_mainnet_eu.receipts""]",[],"[""bigquery-public-data.crypto_multiversx_mainnet_eu""]",实际表或视图标识与概念映射；表类型见 DWD
+multiversx,Rewards,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_multiversx_mainnet_eu""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+multiversx,Staking,NATIVE,"[""bigquery-public-data.crypto_multiversx_mainnet_eu.delegators""]",[],"[""bigquery-public-data.crypto_multiversx_mainnet_eu""]",实际表或视图标识与概念映射；表类型见 DWD
+multiversx,State changes,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_multiversx_mainnet_eu""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+multiversx,Tokens,NATIVE,"[""bigquery-public-data.crypto_multiversx_mainnet_eu.tokens""]",[],"[""bigquery-public-data.crypto_multiversx_mainnet_eu""]",实际表或视图标识与概念映射；表类型见 DWD
+multiversx,Traces,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_multiversx_mainnet_eu""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+multiversx,Transactions,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_multiversx_mainnet_eu""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+multiversx,Transfers,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_multiversx_mainnet_eu""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+multiversx,Validators,NATIVE,"[""bigquery-public-data.crypto_multiversx_mainnet_eu.validators""]",[],"[""bigquery-public-data.crypto_multiversx_mainnet_eu""]",实际表或视图标识与概念映射；表类型见 DWD
+near,Accounts,NATIVE,"[""bigquery-public-data.crypto_near_mainnet_us.accounts""]",[],"[""bigquery-public-data.crypto_near_mainnet_us""]",实际表或视图标识与概念映射；表类型见 DWD
+near,Balances,UNVERIFIABLE,[],[],"[""bigquery-public-data.crypto_near_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+near,Blocks,NATIVE,"[""bigquery-public-data.crypto_near_mainnet_us.blocks""]",[],"[""bigquery-public-data.crypto_near_mainnet_us""]",实际表或视图标识与概念映射；表类型见 DWD
+near,Contracts,UNVERIFIABLE,[],[],"[""bigquery-public-data.crypto_near_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+near,Events,UNVERIFIABLE,[],[],"[""bigquery-public-data.crypto_near_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+near,Inputs,UNVERIFIABLE,[],[],"[""bigquery-public-data.crypto_near_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+near,Instructions,UNVERIFIABLE,[],[],"[""bigquery-public-data.crypto_near_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+near,Logs,UNVERIFIABLE,[],[],"[""bigquery-public-data.crypto_near_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+near,Objects,UNVERIFIABLE,[],[],"[""bigquery-public-data.crypto_near_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+near,Outputs,UNVERIFIABLE,[],[],"[""bigquery-public-data.crypto_near_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+near,Receipts,UNVERIFIABLE,[],[],"[""bigquery-public-data.crypto_near_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+near,Rewards,UNVERIFIABLE,[],[],"[""bigquery-public-data.crypto_near_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+near,Staking,UNVERIFIABLE,[],[],"[""bigquery-public-data.crypto_near_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+near,State changes,NATIVE,"[""bigquery-public-data.crypto_near_mainnet_us.account_changes""]",[],"[""bigquery-public-data.crypto_near_mainnet_us""]",实际表或视图标识与概念映射；表类型见 DWD
+near,Tokens,UNVERIFIABLE,[],[],"[""bigquery-public-data.crypto_near_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+near,Traces,UNVERIFIABLE,[],[],"[""bigquery-public-data.crypto_near_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+near,Transactions,NATIVE,"[""bigquery-public-data.crypto_near_mainnet_us.transactions""]",[],"[""bigquery-public-data.crypto_near_mainnet_us""]",实际表或视图标识与概念映射；表类型见 DWD
+near,Transfers,UNVERIFIABLE,[],[],"[""bigquery-public-data.crypto_near_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+near,Validators,UNVERIFIABLE,[],[],"[""bigquery-public-data.crypto_near_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+optimism,Accounts,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_optimism_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+optimism,Balances,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_optimism_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+optimism,Blocks,NATIVE,"[""bigquery-public-data.goog_blockchain_optimism_mainnet_us.blocks""]",[],"[""bigquery-public-data.goog_blockchain_optimism_mainnet_us""]",实际表或视图标识与概念映射；表类型见 DWD
+optimism,Contracts,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_optimism_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+optimism,Events,NATIVE,"[""bigquery-public-data.goog_blockchain_optimism_mainnet_us.decoded_events""]",[],"[""bigquery-public-data.goog_blockchain_optimism_mainnet_us""]",实际表或视图标识与概念映射；表类型见 DWD
+optimism,Inputs,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_optimism_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+optimism,Instructions,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_optimism_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+optimism,Logs,NATIVE,"[""bigquery-public-data.goog_blockchain_optimism_mainnet_us.logs""]",[],"[""bigquery-public-data.goog_blockchain_optimism_mainnet_us""]",实际表或视图标识与概念映射；表类型见 DWD
+optimism,Objects,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_optimism_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+optimism,Outputs,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_optimism_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+optimism,Receipts,NATIVE,"[""bigquery-public-data.goog_blockchain_optimism_mainnet_us.receipts""]",[],"[""bigquery-public-data.goog_blockchain_optimism_mainnet_us""]",实际表或视图标识与概念映射；表类型见 DWD
+optimism,Rewards,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_optimism_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+optimism,Staking,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_optimism_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+optimism,State changes,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_optimism_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+optimism,Tokens,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_optimism_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+optimism,Traces,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_optimism_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+optimism,Transactions,NATIVE,"[""bigquery-public-data.goog_blockchain_optimism_mainnet_us.transactions""]",[],"[""bigquery-public-data.goog_blockchain_optimism_mainnet_us""]",实际表或视图标识与概念映射；表类型见 DWD
+optimism,Transfers,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_optimism_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+optimism,Validators,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_optimism_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+polkadot,Accounts,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+polkadot,Balances,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+polkadot,Blocks,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+polkadot,Contracts,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+polkadot,Events,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+polkadot,Inputs,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+polkadot,Instructions,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+polkadot,Logs,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+polkadot,Objects,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+polkadot,Outputs,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+polkadot,Receipts,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+polkadot,Rewards,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+polkadot,Staking,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+polkadot,State changes,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+polkadot,Tokens,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+polkadot,Traces,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+polkadot,Transactions,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+polkadot,Transfers,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+polkadot,Validators,UNVERIFIABLE,[],[],[],没有完整采集的数据集
+polygon,Accounts,UNVERIFIABLE,[],[],"[""bigquery-public-data.crypto_polygon"",""bigquery-public-data.goog_blockchain_polygon_mainnet_us"",""public-data-finance.crypto_polygon""]",部分入口或 Schema 无法核验；可读部分未发现
+polygon,Balances,UNVERIFIABLE,[],[],"[""bigquery-public-data.crypto_polygon"",""bigquery-public-data.goog_blockchain_polygon_mainnet_us"",""public-data-finance.crypto_polygon""]",部分入口或 Schema 无法核验；可读部分未发现
+polygon,Blocks,NATIVE,"[""bigquery-public-data.crypto_polygon.blocks"",""bigquery-public-data.goog_blockchain_polygon_mainnet_us.blocks"",""public-data-finance.crypto_polygon.blocks""]",[],"[""bigquery-public-data.crypto_polygon"",""bigquery-public-data.goog_blockchain_polygon_mainnet_us"",""public-data-finance.crypto_polygon""]",实际表或视图标识与概念映射；表类型见 DWD
+polygon,Contracts,NATIVE,"[""bigquery-public-data.crypto_polygon.contracts"",""public-data-finance.crypto_polygon.contracts""]",[],"[""bigquery-public-data.crypto_polygon"",""bigquery-public-data.goog_blockchain_polygon_mainnet_us"",""public-data-finance.crypto_polygon""]",实际表或视图标识与概念映射；表类型见 DWD
+polygon,Events,NATIVE,"[""bigquery-public-data.goog_blockchain_polygon_mainnet_us.decoded_events""]",[],"[""bigquery-public-data.crypto_polygon"",""bigquery-public-data.goog_blockchain_polygon_mainnet_us"",""public-data-finance.crypto_polygon""]",实际表或视图标识与概念映射；表类型见 DWD
+polygon,Inputs,UNVERIFIABLE,[],[],"[""bigquery-public-data.crypto_polygon"",""bigquery-public-data.goog_blockchain_polygon_mainnet_us"",""public-data-finance.crypto_polygon""]",部分入口或 Schema 无法核验；可读部分未发现
+polygon,Instructions,UNVERIFIABLE,[],[],"[""bigquery-public-data.crypto_polygon"",""bigquery-public-data.goog_blockchain_polygon_mainnet_us"",""public-data-finance.crypto_polygon""]",部分入口或 Schema 无法核验；可读部分未发现
+polygon,Logs,NATIVE,"[""bigquery-public-data.crypto_polygon.logs"",""bigquery-public-data.goog_blockchain_polygon_mainnet_us.logs"",""public-data-finance.crypto_polygon.logs""]",[],"[""bigquery-public-data.crypto_polygon"",""bigquery-public-data.goog_blockchain_polygon_mainnet_us"",""public-data-finance.crypto_polygon""]",实际表或视图标识与概念映射；表类型见 DWD
+polygon,Objects,UNVERIFIABLE,[],[],"[""bigquery-public-data.crypto_polygon"",""bigquery-public-data.goog_blockchain_polygon_mainnet_us"",""public-data-finance.crypto_polygon""]",部分入口或 Schema 无法核验；可读部分未发现
+polygon,Outputs,UNVERIFIABLE,[],[],"[""bigquery-public-data.crypto_polygon"",""bigquery-public-data.goog_blockchain_polygon_mainnet_us"",""public-data-finance.crypto_polygon""]",部分入口或 Schema 无法核验；可读部分未发现
+polygon,Receipts,NATIVE,"[""bigquery-public-data.goog_blockchain_polygon_mainnet_us.receipts""]",[],"[""bigquery-public-data.crypto_polygon"",""bigquery-public-data.goog_blockchain_polygon_mainnet_us"",""public-data-finance.crypto_polygon""]",实际表或视图标识与概念映射；表类型见 DWD
+polygon,Rewards,UNVERIFIABLE,[],[],"[""bigquery-public-data.crypto_polygon"",""bigquery-public-data.goog_blockchain_polygon_mainnet_us"",""public-data-finance.crypto_polygon""]",部分入口或 Schema 无法核验；可读部分未发现
+polygon,Staking,UNVERIFIABLE,[],[],"[""bigquery-public-data.crypto_polygon"",""bigquery-public-data.goog_blockchain_polygon_mainnet_us"",""public-data-finance.crypto_polygon""]",部分入口或 Schema 无法核验；可读部分未发现
+polygon,State changes,UNVERIFIABLE,[],[],"[""bigquery-public-data.crypto_polygon"",""bigquery-public-data.goog_blockchain_polygon_mainnet_us"",""public-data-finance.crypto_polygon""]",部分入口或 Schema 无法核验；可读部分未发现
+polygon,Tokens,NATIVE,"[""bigquery-public-data.crypto_polygon.tokens"",""public-data-finance.crypto_polygon.tokens""]",[],"[""bigquery-public-data.crypto_polygon"",""bigquery-public-data.goog_blockchain_polygon_mainnet_us"",""public-data-finance.crypto_polygon""]",实际表或视图标识与概念映射；表类型见 DWD
+polygon,Traces,NATIVE,"[""bigquery-public-data.crypto_polygon.traces"",""public-data-finance.crypto_polygon.traces""]",[],"[""bigquery-public-data.crypto_polygon"",""bigquery-public-data.goog_blockchain_polygon_mainnet_us"",""public-data-finance.crypto_polygon""]",实际表或视图标识与概念映射；表类型见 DWD
+polygon,Transactions,NATIVE,"[""bigquery-public-data.crypto_polygon.transactions"",""bigquery-public-data.goog_blockchain_polygon_mainnet_us.transactions"",""public-data-finance.crypto_polygon.transactions""]",[],"[""bigquery-public-data.crypto_polygon"",""bigquery-public-data.goog_blockchain_polygon_mainnet_us"",""public-data-finance.crypto_polygon""]",实际表或视图标识与概念映射；表类型见 DWD
+polygon,Transfers,NATIVE,"[""bigquery-public-data.crypto_polygon.token_transfers"",""public-data-finance.crypto_polygon.token_transfers""]",[],"[""bigquery-public-data.crypto_polygon"",""bigquery-public-data.goog_blockchain_polygon_mainnet_us"",""public-data-finance.crypto_polygon""]",实际表或视图标识与概念映射；表类型见 DWD
+polygon,Validators,UNVERIFIABLE,[],[],"[""bigquery-public-data.crypto_polygon"",""bigquery-public-data.goog_blockchain_polygon_mainnet_us"",""public-data-finance.crypto_polygon""]",部分入口或 Schema 无法核验；可读部分未发现
+solana,Accounts,NATIVE,"[""bigquery-public-data.crypto_solana_mainnet_us.Accounts"",""solana-data-sandbox.crypto_solana_mainnet_us.Accounts""]","[""bigquery-public-data.crypto_solana_mainnet_us.Transactions.accounts"",""solana-data-sandbox.crypto_solana_mainnet_us.Transactions.accounts""]","[""bigquery-public-data.crypto_solana_mainnet_us"",""solana-data-sandbox.crypto_solana_mainnet_us""]",实际表或视图标识与概念映射；表类型见 DWD
+solana,Balances,DERIVABLE,[],"[""bigquery-public-data.crypto_solana_mainnet_us.Transactions.balance_changes"",""bigquery-public-data.crypto_solana_mainnet_us.Transactions.post_token_balances"",""bigquery-public-data.crypto_solana_mainnet_us.Transactions.pre_token_balances"",""solana-data-sandbox.crypto_solana_mainnet_us.Transactions.balance_changes"",""solana-data-sandbox.crypto_solana_mainnet_us.Transactions.post_token_balances"",""solana-data-sandbox.crypto_solana_mainnet_us.Transactions.pre_token_balances""]","[""bigquery-public-data.crypto_solana_mainnet_us"",""solana-data-sandbox.crypto_solana_mainnet_us""]",实测输入字段支持展开或投影；未运行派生查询
+solana,Blocks,NATIVE,"[""bigquery-public-data.crypto_solana_mainnet_us.Blocks"",""solana-data-sandbox.crypto_solana_mainnet_us.Blocks""]",[],"[""bigquery-public-data.crypto_solana_mainnet_us"",""solana-data-sandbox.crypto_solana_mainnet_us""]",实际表或视图标识与概念映射；表类型见 DWD
+solana,Contracts,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_solana_mainnet_us"",""solana-data-sandbox.crypto_solana_mainnet_us""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+solana,Events,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_solana_mainnet_us"",""solana-data-sandbox.crypto_solana_mainnet_us""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+solana,Inputs,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_solana_mainnet_us"",""solana-data-sandbox.crypto_solana_mainnet_us""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+solana,Instructions,NATIVE,"[""bigquery-public-data.crypto_solana_mainnet_us.Instructions"",""solana-data-sandbox.crypto_solana_mainnet_us.Instructions""]",[],"[""bigquery-public-data.crypto_solana_mainnet_us"",""solana-data-sandbox.crypto_solana_mainnet_us""]",实际表或视图标识与概念映射；表类型见 DWD
+solana,Logs,DERIVABLE,[],"[""bigquery-public-data.crypto_solana_mainnet_us.Transactions.log_messages"",""solana-data-sandbox.crypto_solana_mainnet_us.Transactions.log_messages""]","[""bigquery-public-data.crypto_solana_mainnet_us"",""solana-data-sandbox.crypto_solana_mainnet_us""]",实测输入字段支持展开或投影；未运行派生查询
+solana,Objects,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_solana_mainnet_us"",""solana-data-sandbox.crypto_solana_mainnet_us""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+solana,Outputs,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_solana_mainnet_us"",""solana-data-sandbox.crypto_solana_mainnet_us""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+solana,Receipts,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_solana_mainnet_us"",""solana-data-sandbox.crypto_solana_mainnet_us""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+solana,Rewards,NATIVE,"[""bigquery-public-data.crypto_solana_mainnet_us.Block Rewards"",""solana-data-sandbox.crypto_solana_mainnet_us.Block Rewards""]","[""bigquery-public-data.crypto_solana_mainnet_us.Blocks.leader_reward"",""solana-data-sandbox.crypto_solana_mainnet_us.Blocks.leader_reward""]","[""bigquery-public-data.crypto_solana_mainnet_us"",""solana-data-sandbox.crypto_solana_mainnet_us""]",实际表或视图标识与概念映射；表类型见 DWD
+solana,Staking,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_solana_mainnet_us"",""solana-data-sandbox.crypto_solana_mainnet_us""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+solana,State changes,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_solana_mainnet_us"",""solana-data-sandbox.crypto_solana_mainnet_us""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+solana,Tokens,NATIVE,"[""bigquery-public-data.crypto_solana_mainnet_us.Tokens"",""solana-data-sandbox.crypto_solana_mainnet_us.Tokens""]",[],"[""bigquery-public-data.crypto_solana_mainnet_us"",""solana-data-sandbox.crypto_solana_mainnet_us""]",实际表或视图标识与概念映射；表类型见 DWD
+solana,Traces,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_solana_mainnet_us"",""solana-data-sandbox.crypto_solana_mainnet_us""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+solana,Transactions,NATIVE,"[""bigquery-public-data.crypto_solana_mainnet_us.Transactions"",""solana-data-sandbox.crypto_solana_mainnet_us.Transactions""]",[],"[""bigquery-public-data.crypto_solana_mainnet_us"",""solana-data-sandbox.crypto_solana_mainnet_us""]",实际表或视图标识与概念映射；表类型见 DWD
+solana,Transfers,NATIVE,"[""bigquery-public-data.crypto_solana_mainnet_us.Token Transfers"",""solana-data-sandbox.crypto_solana_mainnet_us.Token Transfers""]",[],"[""bigquery-public-data.crypto_solana_mainnet_us"",""solana-data-sandbox.crypto_solana_mainnet_us""]",实际表或视图标识与概念映射；表类型见 DWD
+solana,Validators,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_solana_mainnet_us"",""solana-data-sandbox.crypto_solana_mainnet_us""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+stellar,Accounts,NATIVE,"[""crypto-stellar.crypto_stellar.accounts"",""crypto-stellar.crypto_stellar_views.accounts""]",[],"[""crypto-stellar.crypto_stellar"",""crypto-stellar.crypto_stellar_dbt"",""crypto-stellar.crypto_stellar_views"",""crypto-stellar.snapshots""]",实际表或视图标识与概念映射；表类型见 DWD
+stellar,Balances,DERIVABLE,[],"[""crypto-stellar.crypto_stellar.accounts.balance"",""crypto-stellar.crypto_stellar_views.accounts.balance""]","[""crypto-stellar.crypto_stellar"",""crypto-stellar.crypto_stellar_dbt"",""crypto-stellar.crypto_stellar_views"",""crypto-stellar.snapshots""]",实测输入字段支持展开或投影；未运行派生查询
+stellar,Blocks,NATIVE,"[""crypto-stellar.crypto_stellar.history_ledgers"",""crypto-stellar.crypto_stellar_views.history_ledgers""]",[],"[""crypto-stellar.crypto_stellar"",""crypto-stellar.crypto_stellar_dbt"",""crypto-stellar.crypto_stellar_views"",""crypto-stellar.snapshots""]",实际表或视图标识与概念映射；表类型见 DWD
+stellar,Contracts,NATIVE,"[""crypto-stellar.crypto_stellar.contract_code"",""crypto-stellar.crypto_stellar_views.contract_code""]",[],"[""crypto-stellar.crypto_stellar"",""crypto-stellar.crypto_stellar_dbt"",""crypto-stellar.crypto_stellar_views"",""crypto-stellar.snapshots""]",实际表或视图标识与概念映射；表类型见 DWD
+stellar,Events,NOT_DISCOVERED,[],[],"[""crypto-stellar.crypto_stellar"",""crypto-stellar.crypto_stellar_dbt"",""crypto-stellar.crypto_stellar_views"",""crypto-stellar.snapshots""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+stellar,Inputs,NOT_DISCOVERED,[],[],"[""crypto-stellar.crypto_stellar"",""crypto-stellar.crypto_stellar_dbt"",""crypto-stellar.crypto_stellar_views"",""crypto-stellar.snapshots""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+stellar,Instructions,NOT_DISCOVERED,[],[],"[""crypto-stellar.crypto_stellar"",""crypto-stellar.crypto_stellar_dbt"",""crypto-stellar.crypto_stellar_views"",""crypto-stellar.snapshots""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+stellar,Logs,NOT_DISCOVERED,[],[],"[""crypto-stellar.crypto_stellar"",""crypto-stellar.crypto_stellar_dbt"",""crypto-stellar.crypto_stellar_views"",""crypto-stellar.snapshots""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+stellar,Objects,NOT_DISCOVERED,[],[],"[""crypto-stellar.crypto_stellar"",""crypto-stellar.crypto_stellar_dbt"",""crypto-stellar.crypto_stellar_views"",""crypto-stellar.snapshots""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+stellar,Outputs,NOT_DISCOVERED,[],[],"[""crypto-stellar.crypto_stellar"",""crypto-stellar.crypto_stellar_dbt"",""crypto-stellar.crypto_stellar_views"",""crypto-stellar.snapshots""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+stellar,Receipts,NOT_DISCOVERED,[],[],"[""crypto-stellar.crypto_stellar"",""crypto-stellar.crypto_stellar_dbt"",""crypto-stellar.crypto_stellar_views"",""crypto-stellar.snapshots""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+stellar,Rewards,NOT_DISCOVERED,[],[],"[""crypto-stellar.crypto_stellar"",""crypto-stellar.crypto_stellar_dbt"",""crypto-stellar.crypto_stellar_views"",""crypto-stellar.snapshots""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+stellar,Staking,NOT_DISCOVERED,[],[],"[""crypto-stellar.crypto_stellar"",""crypto-stellar.crypto_stellar_dbt"",""crypto-stellar.crypto_stellar_views"",""crypto-stellar.snapshots""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+stellar,State changes,NOT_DISCOVERED,[],[],"[""crypto-stellar.crypto_stellar"",""crypto-stellar.crypto_stellar_dbt"",""crypto-stellar.crypto_stellar_views"",""crypto-stellar.snapshots""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+stellar,Tokens,NOT_DISCOVERED,[],[],"[""crypto-stellar.crypto_stellar"",""crypto-stellar.crypto_stellar_dbt"",""crypto-stellar.crypto_stellar_views"",""crypto-stellar.snapshots""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+stellar,Traces,NOT_DISCOVERED,[],[],"[""crypto-stellar.crypto_stellar"",""crypto-stellar.crypto_stellar_dbt"",""crypto-stellar.crypto_stellar_views"",""crypto-stellar.snapshots""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+stellar,Transactions,NATIVE,"[""crypto-stellar.crypto_stellar.history_transactions"",""crypto-stellar.crypto_stellar_views.history_transactions""]",[],"[""crypto-stellar.crypto_stellar"",""crypto-stellar.crypto_stellar_dbt"",""crypto-stellar.crypto_stellar_views"",""crypto-stellar.snapshots""]",实际表或视图标识与概念映射；表类型见 DWD
+stellar,Transfers,NOT_DISCOVERED,[],[],"[""crypto-stellar.crypto_stellar"",""crypto-stellar.crypto_stellar_dbt"",""crypto-stellar.crypto_stellar_views"",""crypto-stellar.snapshots""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+stellar,Validators,NOT_DISCOVERED,[],[],"[""crypto-stellar.crypto_stellar"",""crypto-stellar.crypto_stellar_dbt"",""crypto-stellar.crypto_stellar_views"",""crypto-stellar.snapshots""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+sui,Accounts,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_sui_mainnet_us""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+sui,Balances,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_sui_mainnet_us""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+sui,Blocks,NATIVE,"[""bigquery-public-data.crypto_sui_mainnet_us.CHECKPOINT""]",[],"[""bigquery-public-data.crypto_sui_mainnet_us""]",实际表或视图标识与概念映射；表类型见 DWD
+sui,Contracts,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_sui_mainnet_us""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+sui,Events,NATIVE,"[""bigquery-public-data.crypto_sui_mainnet_us.EVENT""]",[],"[""bigquery-public-data.crypto_sui_mainnet_us""]",实际表或视图标识与概念映射；表类型见 DWD
+sui,Inputs,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_sui_mainnet_us""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+sui,Instructions,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_sui_mainnet_us""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+sui,Logs,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_sui_mainnet_us""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+sui,Objects,NATIVE,"[""bigquery-public-data.crypto_sui_mainnet_us.OBJECT"",""bigquery-public-data.crypto_sui_mainnet_us.TRANSACTION_OBJECT""]",[],"[""bigquery-public-data.crypto_sui_mainnet_us""]",实际表或视图标识与概念映射；表类型见 DWD
+sui,Outputs,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_sui_mainnet_us""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+sui,Receipts,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_sui_mainnet_us""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+sui,Rewards,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_sui_mainnet_us""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+sui,Staking,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_sui_mainnet_us""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+sui,State changes,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_sui_mainnet_us""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+sui,Tokens,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_sui_mainnet_us""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+sui,Traces,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_sui_mainnet_us""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+sui,Transactions,NATIVE,"[""bigquery-public-data.crypto_sui_mainnet_us.TRANSACTION""]",[],"[""bigquery-public-data.crypto_sui_mainnet_us""]",实际表或视图标识与概念映射；表类型见 DWD
+sui,Transfers,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_sui_mainnet_us""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+sui,Validators,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_sui_mainnet_us""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+tezos,Accounts,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_tezos"",""public-data-finance.crypto_tezos""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+tezos,Balances,NATIVE,"[""bigquery-public-data.crypto_tezos.balance_updates"",""public-data-finance.crypto_tezos.balance_updates""]",[],"[""bigquery-public-data.crypto_tezos"",""public-data-finance.crypto_tezos""]",实际表或视图标识与概念映射；表类型见 DWD
+tezos,Blocks,NATIVE,"[""bigquery-public-data.crypto_tezos.blocks"",""public-data-finance.crypto_tezos.blocks""]",[],"[""bigquery-public-data.crypto_tezos"",""public-data-finance.crypto_tezos""]",实际表或视图标识与概念映射；表类型见 DWD
+tezos,Contracts,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_tezos"",""public-data-finance.crypto_tezos""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+tezos,Events,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_tezos"",""public-data-finance.crypto_tezos""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+tezos,Inputs,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_tezos"",""public-data-finance.crypto_tezos""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+tezos,Instructions,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_tezos"",""public-data-finance.crypto_tezos""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+tezos,Logs,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_tezos"",""public-data-finance.crypto_tezos""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+tezos,Objects,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_tezos"",""public-data-finance.crypto_tezos""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+tezos,Outputs,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_tezos"",""public-data-finance.crypto_tezos""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+tezos,Receipts,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_tezos"",""public-data-finance.crypto_tezos""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+tezos,Rewards,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_tezos"",""public-data-finance.crypto_tezos""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+tezos,Staking,NATIVE,"[""bigquery-public-data.crypto_tezos.delegation_operations"",""public-data-finance.crypto_tezos.delegation_operations""]",[],"[""bigquery-public-data.crypto_tezos"",""public-data-finance.crypto_tezos""]",实际表或视图标识与概念映射；表类型见 DWD
+tezos,State changes,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_tezos"",""public-data-finance.crypto_tezos""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+tezos,Tokens,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_tezos"",""public-data-finance.crypto_tezos""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+tezos,Traces,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_tezos"",""public-data-finance.crypto_tezos""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+tezos,Transactions,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_tezos"",""public-data-finance.crypto_tezos""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+tezos,Transfers,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_tezos"",""public-data-finance.crypto_tezos""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+tezos,Validators,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_tezos"",""public-data-finance.crypto_tezos""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+theta,Accounts,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_theta"",""public-data-finance.crypto_theta""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+theta,Balances,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_theta"",""public-data-finance.crypto_theta""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+theta,Blocks,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_theta"",""public-data-finance.crypto_theta""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+theta,Contracts,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_theta"",""public-data-finance.crypto_theta""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+theta,Events,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_theta"",""public-data-finance.crypto_theta""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+theta,Inputs,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_theta"",""public-data-finance.crypto_theta""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+theta,Instructions,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_theta"",""public-data-finance.crypto_theta""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+theta,Logs,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_theta"",""public-data-finance.crypto_theta""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+theta,Objects,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_theta"",""public-data-finance.crypto_theta""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+theta,Outputs,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_theta"",""public-data-finance.crypto_theta""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+theta,Receipts,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_theta"",""public-data-finance.crypto_theta""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+theta,Rewards,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_theta"",""public-data-finance.crypto_theta""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+theta,Staking,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_theta"",""public-data-finance.crypto_theta""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+theta,State changes,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_theta"",""public-data-finance.crypto_theta""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+theta,Tokens,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_theta"",""public-data-finance.crypto_theta""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+theta,Traces,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_theta"",""public-data-finance.crypto_theta""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+theta,Transactions,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_theta"",""public-data-finance.crypto_theta""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+theta,Transfers,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_theta"",""public-data-finance.crypto_theta""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+theta,Validators,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_theta"",""public-data-finance.crypto_theta""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+tron,Accounts,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_tron_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+tron,Balances,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_tron_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+tron,Blocks,NATIVE,"[""bigquery-public-data.goog_blockchain_tron_mainnet_us.blocks""]",[],"[""bigquery-public-data.goog_blockchain_tron_mainnet_us""]",实际表或视图标识与概念映射；表类型见 DWD
+tron,Contracts,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_tron_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+tron,Events,NATIVE,"[""bigquery-public-data.goog_blockchain_tron_mainnet_us.decoded_events""]",[],"[""bigquery-public-data.goog_blockchain_tron_mainnet_us""]",实际表或视图标识与概念映射；表类型见 DWD
+tron,Inputs,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_tron_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+tron,Instructions,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_tron_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+tron,Logs,NATIVE,"[""bigquery-public-data.goog_blockchain_tron_mainnet_us.logs""]",[],"[""bigquery-public-data.goog_blockchain_tron_mainnet_us""]",实际表或视图标识与概念映射；表类型见 DWD
+tron,Objects,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_tron_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+tron,Outputs,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_tron_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+tron,Receipts,NATIVE,"[""bigquery-public-data.goog_blockchain_tron_mainnet_us.receipts""]",[],"[""bigquery-public-data.goog_blockchain_tron_mainnet_us""]",实际表或视图标识与概念映射；表类型见 DWD
+tron,Rewards,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_tron_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+tron,Staking,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_tron_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+tron,State changes,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_tron_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+tron,Tokens,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_tron_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+tron,Traces,NATIVE,"[""bigquery-public-data.goog_blockchain_tron_mainnet_us.tron_internal_transactions""]",[],"[""bigquery-public-data.goog_blockchain_tron_mainnet_us""]",实际表或视图标识与概念映射；表类型见 DWD
+tron,Transactions,NATIVE,"[""bigquery-public-data.goog_blockchain_tron_mainnet_us.transactions""]",[],"[""bigquery-public-data.goog_blockchain_tron_mainnet_us""]",实际表或视图标识与概念映射；表类型见 DWD
+tron,Transfers,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_tron_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+tron,Validators,UNVERIFIABLE,[],[],"[""bigquery-public-data.goog_blockchain_tron_mainnet_us""]",部分入口或 Schema 无法核验；可读部分未发现
+xrp,Accounts,NOT_DISCOVERED,[],[],"[""xrpledgerdata.fullhistory""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+xrp,Balances,NOT_DISCOVERED,[],[],"[""xrpledgerdata.fullhistory""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+xrp,Blocks,NATIVE,"[""xrpledgerdata.fullhistory.ledgers""]",[],"[""xrpledgerdata.fullhistory""]",实际表或视图标识与概念映射；表类型见 DWD
+xrp,Contracts,NOT_DISCOVERED,[],[],"[""xrpledgerdata.fullhistory""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+xrp,Events,NOT_DISCOVERED,[],[],"[""xrpledgerdata.fullhistory""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+xrp,Inputs,NOT_DISCOVERED,[],[],"[""xrpledgerdata.fullhistory""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+xrp,Instructions,NOT_DISCOVERED,[],[],"[""xrpledgerdata.fullhistory""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+xrp,Logs,NOT_DISCOVERED,[],[],"[""xrpledgerdata.fullhistory""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+xrp,Objects,NOT_DISCOVERED,[],[],"[""xrpledgerdata.fullhistory""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+xrp,Outputs,NOT_DISCOVERED,[],[],"[""xrpledgerdata.fullhistory""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+xrp,Receipts,NOT_DISCOVERED,[],[],"[""xrpledgerdata.fullhistory""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+xrp,Rewards,NOT_DISCOVERED,[],[],"[""xrpledgerdata.fullhistory""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+xrp,Staking,NOT_DISCOVERED,[],[],"[""xrpledgerdata.fullhistory""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+xrp,State changes,NOT_DISCOVERED,[],[],"[""xrpledgerdata.fullhistory""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+xrp,Tokens,NOT_DISCOVERED,[],[],"[""xrpledgerdata.fullhistory""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+xrp,Traces,NOT_DISCOVERED,[],[],"[""xrpledgerdata.fullhistory""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+xrp,Transactions,NATIVE,"[""xrpledgerdata.fullhistory.transactions""]",[],"[""xrpledgerdata.fullhistory""]",实际表或视图标识与概念映射；表类型见 DWD
+xrp,Transfers,NOT_DISCOVERED,[],[],"[""xrpledgerdata.fullhistory""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+xrp,Validators,NOT_DISCOVERED,[],[],"[""xrpledgerdata.fullhistory""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+zcash,Accounts,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_zcash""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+zcash,Balances,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_zcash""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+zcash,Blocks,NATIVE,"[""bigquery-public-data.crypto_zcash.blocks""]",[],"[""bigquery-public-data.crypto_zcash""]",实际表或视图标识与概念映射；表类型见 DWD
+zcash,Contracts,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_zcash""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+zcash,Events,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_zcash""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+zcash,Inputs,NATIVE,"[""bigquery-public-data.crypto_zcash.inputs""]","[""bigquery-public-data.crypto_zcash.transactions.inputs""]","[""bigquery-public-data.crypto_zcash""]",实际表或视图标识与概念映射；表类型见 DWD
+zcash,Instructions,NOT_APPLICABLE,[],[],"[""bigquery-public-data.crypto_zcash""]",本研究采用的 EVM 回执、Solana 指令、对象账本概念不适用于已核验的 UTXO schema
+zcash,Logs,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_zcash""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+zcash,Objects,NOT_APPLICABLE,[],[],"[""bigquery-public-data.crypto_zcash""]",本研究采用的 EVM 回执、Solana 指令、对象账本概念不适用于已核验的 UTXO schema
+zcash,Outputs,NATIVE,"[""bigquery-public-data.crypto_zcash.outputs""]","[""bigquery-public-data.crypto_zcash.transactions.outputs""]","[""bigquery-public-data.crypto_zcash""]",实际表或视图标识与概念映射；表类型见 DWD
+zcash,Receipts,NOT_APPLICABLE,[],[],"[""bigquery-public-data.crypto_zcash""]",本研究采用的 EVM 回执、Solana 指令、对象账本概念不适用于已核验的 UTXO schema
+zcash,Rewards,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_zcash""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+zcash,Staking,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_zcash""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+zcash,State changes,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_zcash""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+zcash,Tokens,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_zcash""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+zcash,Traces,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_zcash""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+zcash,Transactions,NATIVE,"[""bigquery-public-data.crypto_zcash.transactions""]",[],"[""bigquery-public-data.crypto_zcash""]",实际表或视图标识与概念映射；表类型见 DWD
+zcash,Transfers,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_zcash""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+zcash,Validators,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_zcash""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+zilliqa,Accounts,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_zilliqa"",""public-data-finance.crypto_zilliqa""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+zilliqa,Balances,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_zilliqa"",""public-data-finance.crypto_zilliqa""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+zilliqa,Blocks,NATIVE,"[""bigquery-public-data.crypto_zilliqa.ds_blocks"",""bigquery-public-data.crypto_zilliqa.tx_blocks"",""public-data-finance.crypto_zilliqa.ds_blocks"",""public-data-finance.crypto_zilliqa.tx_blocks""]",[],"[""bigquery-public-data.crypto_zilliqa"",""public-data-finance.crypto_zilliqa""]",实际表或视图标识与概念映射；表类型见 DWD
+zilliqa,Contracts,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_zilliqa"",""public-data-finance.crypto_zilliqa""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+zilliqa,Events,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_zilliqa"",""public-data-finance.crypto_zilliqa""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+zilliqa,Inputs,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_zilliqa"",""public-data-finance.crypto_zilliqa""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+zilliqa,Instructions,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_zilliqa"",""public-data-finance.crypto_zilliqa""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+zilliqa,Logs,NATIVE,"[""bigquery-public-data.crypto_zilliqa.event_logs"",""public-data-finance.crypto_zilliqa.event_logs""]",[],"[""bigquery-public-data.crypto_zilliqa"",""public-data-finance.crypto_zilliqa""]",实际表或视图标识与概念映射；表类型见 DWD
+zilliqa,Objects,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_zilliqa"",""public-data-finance.crypto_zilliqa""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+zilliqa,Outputs,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_zilliqa"",""public-data-finance.crypto_zilliqa""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+zilliqa,Receipts,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_zilliqa"",""public-data-finance.crypto_zilliqa""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+zilliqa,Rewards,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_zilliqa"",""public-data-finance.crypto_zilliqa""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+zilliqa,Staking,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_zilliqa"",""public-data-finance.crypto_zilliqa""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+zilliqa,State changes,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_zilliqa"",""public-data-finance.crypto_zilliqa""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+zilliqa,Tokens,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_zilliqa"",""public-data-finance.crypto_zilliqa""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+zilliqa,Traces,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_zilliqa"",""public-data-finance.crypto_zilliqa""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+zilliqa,Transactions,NATIVE,"[""bigquery-public-data.crypto_zilliqa.transactions"",""public-data-finance.crypto_zilliqa.transactions""]",[],"[""bigquery-public-data.crypto_zilliqa"",""public-data-finance.crypto_zilliqa""]",实际表或视图标识与概念映射；表类型见 DWD
+zilliqa,Transfers,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_zilliqa"",""public-data-finance.crypto_zilliqa""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断
+zilliqa,Validators,NOT_DISCOVERED,[],[],"[""bigquery-public-data.crypto_zilliqa"",""public-data-finance.crypto_zilliqa""]",在已采集 Schema 中未匹配同名或已知别名；未覆盖范围不作判断

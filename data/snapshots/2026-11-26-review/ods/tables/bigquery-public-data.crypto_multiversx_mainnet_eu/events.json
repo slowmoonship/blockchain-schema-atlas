@@ -1,0 +1,118 @@
+{
+  "creationTime": "1751035380741",
+  "description": "Transaction events.",
+  "etag": "hcb92BpZFazxfq4pf4AWrg==",
+  "id": "bigquery-public-data:crypto_multiversx_mainnet_eu.events",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1790936699539",
+  "location": "EU",
+  "numActiveLogicalBytes": "599318411959",
+  "numActivePhysicalBytes": "69000969860",
+  "numBytes": "599318411959",
+  "numCurrentPhysicalBytes": "69000969860",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "1105822337",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "599318411959",
+  "numTotalPhysicalBytes": "69000969860",
+  "schema": {
+    "fields": [
+      {
+        "description": "The unique identifier of the object that generated the log (transaction, smart contract result).",
+        "mode": "NULLABLE",
+        "name": "_id",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "shardID",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "The hash of the transaction.",
+        "mode": "NULLABLE",
+        "name": "txHash",
+        "type": "STRING"
+      },
+      {
+        "description": "The hash of the initial transaction.",
+        "mode": "NULLABLE",
+        "name": "originalTxHash",
+        "type": "STRING"
+      },
+      {
+        "description": "The timestamp of the block in which the log was generated.",
+        "mode": "NULLABLE",
+        "name": "timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The address in bech32 encoding. It can be the address of the smart contract that generated the log or the address of the transaction's receiver.",
+        "mode": "NULLABLE",
+        "name": "logAddress",
+        "type": "STRING"
+      },
+      {
+        "description": "The address in bech32 encoding. It can be the address of the smart contract that generated the event or the address of the transaction's receiver.",
+        "mode": "NULLABLE",
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "description": "The identifier of the event.",
+        "mode": "NULLABLE",
+        "name": "identifier",
+        "type": "STRING"
+      },
+      {
+        "description": "The data field can contain information added by the smart contract that generated the event.",
+        "mode": "NULLABLE",
+        "name": "data",
+        "type": "STRING"
+      },
+      {
+        "description": "Additional data captured by the event.",
+        "mode": "REPEATED",
+        "name": "additionalData",
+        "type": "STRING"
+      },
+      {
+        "description": "A list with extra information. They don't have a specific order because the smart contract is free to log anything that could be helpful.",
+        "mode": "REPEATED",
+        "name": "topics",
+        "type": "STRING"
+      },
+      {
+        "description": "Ordering index.",
+        "mode": "NULLABLE",
+        "name": "order",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "Ordering index.",
+        "mode": "NULLABLE",
+        "name": "txOrder",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "Unique identifier used for ES queries.",
+        "name": "uuid",
+        "type": "STRING"
+      },
+      {
+        "description": "The timestamp of the block in which the log was generated, in milliseconds.",
+        "name": "timestampMs",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_multiversx_mainnet_eu/tables/events",
+  "tableReference": {
+    "datasetId": "crypto_multiversx_mainnet_eu",
+    "projectId": "bigquery-public-data",
+    "tableId": "events"
+  },
+  "type": "TABLE"
+}

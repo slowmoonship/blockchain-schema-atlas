@@ -1,0 +1,4397 @@
+[
+  {
+    "blockchain": "algorand",
+    "dataset_count": 1,
+    "display_name": "Algorand",
+    "edges": [
+      {
+        "class": "W",
+        "from": "blocks",
+        "from_fields": null,
+        "source": "V0.1 DWD 字段",
+        "summary": "同一对象中的字段结构",
+        "to": "blocks#voter_addr_ids",
+        "to_fields": null
+      },
+      {
+        "class": "W",
+        "from": "transactions",
+        "from_fields": null,
+        "source": "V0.1 DWD 字段",
+        "summary": "同一对象中的字段结构",
+        "to": "transactions#token_cfg",
+        "to_fields": null
+      },
+      {
+        "class": "D",
+        "from": "transactions",
+        "from_fields": [
+          "clawback_from_addr_id"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "声明键 clawback_from_addr_id",
+        "to": "accounts",
+        "to_fields": [
+          "addr_id"
+        ]
+      },
+      {
+        "class": "D",
+        "from": "contracts",
+        "from_fields": [
+          "creator_addr_id"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "声明键 creator_addr_id",
+        "to": "accounts",
+        "to_fields": [
+          "addr_id"
+        ]
+      },
+      {
+        "class": "D",
+        "from": "token_holdings",
+        "from_fields": [
+          "addr_id"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "声明键 addr_id",
+        "to": "accounts",
+        "to_fields": [
+          "addr_id"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "contracts",
+        "from_fields": [
+          "block_number"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 block_number",
+        "to": "blocks",
+        "to_fields": [
+          "block_number"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "transactions",
+        "from_fields": [
+          "block_number"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 block_number",
+        "to": "blocks",
+        "to_fields": [
+          "block_number"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "token_holdings",
+        "from_fields": [
+          "block_number"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 block_number",
+        "to": "blocks",
+        "to_fields": [
+          "block_number"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "accounts",
+        "from_fields": [
+          "block_number"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 block_number",
+        "to": "blocks",
+        "to_fields": [
+          "block_number"
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "details": [
+          "区块与共识"
+        ],
+        "field": null,
+        "id": "blocks",
+        "table": "nodely-data-pub.algorand_mainnet_daily.blocks"
+      },
+      {
+        "details": [
+          "交易"
+        ],
+        "field": null,
+        "id": "transactions",
+        "table": "nodely-data-pub.algorand_mainnet_daily.transactions"
+      },
+      {
+        "details": [
+          "账户状态"
+        ],
+        "field": null,
+        "id": "accounts",
+        "table": "nodely-data-pub.algorand_mainnet_daily.accounts"
+      },
+      {
+        "details": [
+          "合约与模块"
+        ],
+        "field": null,
+        "id": "contracts",
+        "table": "nodely-data-pub.algorand_mainnet_daily.contracts"
+      },
+      {
+        "details": [
+          "余额状态"
+        ],
+        "field": null,
+        "id": "token_holdings",
+        "table": "nodely-data-pub.algorand_mainnet_daily.token_holdings"
+      },
+      {
+        "details": [
+          "RECORD REQUIRED"
+        ],
+        "field": "voter_addr_ids",
+        "id": "blocks#voter_addr_ids",
+        "table": "nodely-data-pub.algorand_mainnet_daily.blocks"
+      },
+      {
+        "details": [
+          "RECORD REQUIRED"
+        ],
+        "field": "token_cfg",
+        "id": "transactions#token_cfg",
+        "table": "nodely-data-pub.algorand_mainnet_daily.transactions"
+      }
+    ],
+    "protocol_basis": "V0_1_TAXONOMY_NOT_REVALIDATED",
+    "protocol_labels": [
+      "ACCOUNT_BASED"
+    ],
+    "protocol_sources": [],
+    "representative": "nodely-data-pub.algorand_mainnet_daily",
+    "snapshot": "2026-11-26-review",
+    "source_scope": null,
+    "summary": "以可读发布对象组织交易或操作、从属数据与状态。图中分区为观察角度，候选键不保证可连接或唯一。",
+    "warehouse_labels": [
+      "BLOCK_CONSENSUS",
+      "TRANSACTION",
+      "ACCOUNT_STATE",
+      "CONTRACT",
+      "BALANCE_STATE"
+    ]
+  },
+  {
+    "blockchain": "aptos",
+    "dataset_count": 2,
+    "display_name": "Aptos",
+    "edges": [
+      {
+        "class": "I",
+        "from": "blocks",
+        "from_fields": [
+          "block_height"
+        ],
+        "source": "V0.1 DWD 字段",
+        "summary": "候选区块高度",
+        "to": "transactions",
+        "to_fields": [
+          "block_height"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "transactions",
+        "from_fields": [
+          "tx_version"
+        ],
+        "source": "V0.1 DWD 字段",
+        "summary": "候选交易版本",
+        "to": "changes",
+        "to_fields": [
+          "tx_version"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "changes",
+        "from_fields": [
+          "tx_version",
+          "change_index"
+        ],
+        "source": "V0.1 DWD 字段",
+        "summary": "候选版本及项序号",
+        "to": "resources",
+        "to_fields": [
+          "tx_version",
+          "change_index"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "transactions",
+        "from_fields": [
+          "tx_version"
+        ],
+        "source": "V0.1 DWD 字段",
+        "summary": "候选交易版本",
+        "to": "events",
+        "to_fields": [
+          "tx_version"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "transactions",
+        "from_fields": [
+          "tx_version"
+        ],
+        "source": "V0.1 DWD 字段",
+        "summary": "候选交易版本",
+        "to": "modules",
+        "to_fields": [
+          "tx_version"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "transactions",
+        "from_fields": [
+          "tx_version"
+        ],
+        "source": "V0.1 DWD 字段",
+        "summary": "候选交易版本",
+        "to": "table_items",
+        "to_fields": [
+          "tx_version"
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "details": [
+          "区块与共识"
+        ],
+        "field": null,
+        "id": "blocks",
+        "table": "bigquery-public-data.crypto_aptos_mainnet_us.blocks"
+      },
+      {
+        "details": [
+          "交易"
+        ],
+        "field": null,
+        "id": "transactions",
+        "table": "bigquery-public-data.crypto_aptos_mainnet_us.transactions"
+      },
+      {
+        "details": [
+          "状态变化"
+        ],
+        "field": null,
+        "id": "changes",
+        "table": "bigquery-public-data.crypto_aptos_mainnet_us.changes"
+      },
+      {
+        "details": [
+          "资源与表项"
+        ],
+        "field": null,
+        "id": "resources",
+        "table": "bigquery-public-data.crypto_aptos_mainnet_us.resources"
+      },
+      {
+        "details": [
+          "合约与模块"
+        ],
+        "field": null,
+        "id": "modules",
+        "table": "bigquery-public-data.crypto_aptos_mainnet_us.modules"
+      },
+      {
+        "details": [
+          "资源与表项"
+        ],
+        "field": null,
+        "id": "table_items",
+        "table": "bigquery-public-data.crypto_aptos_mainnet_us.table_items"
+      },
+      {
+        "details": [
+          "事件与日志"
+        ],
+        "field": null,
+        "id": "events",
+        "table": "bigquery-public-data.crypto_aptos_mainnet_us.events"
+      }
+    ],
+    "protocol_basis": "DOCUMENTED",
+    "protocol_labels": [
+      "MOVE_BASED",
+      "RESOURCE_BASED",
+      "ACCOUNT_BASED"
+    ],
+    "protocol_sources": [
+      "https://aptos.dev/network/blockchain/resources"
+    ],
+    "representative": "bigquery-public-data.crypto_aptos_mainnet_us",
+    "snapshot": "2026-11-26-review",
+    "source_scope": null,
+    "summary": "资源与模块存在于地址下。公开表用 tx_version 和 change_index 披露交易及变更粒度。资源表与事件、模块、表项分别发布。",
+    "warehouse_labels": [
+      "BLOCK_CONSENSUS",
+      "TRANSACTION",
+      "EVENT_LOG",
+      "RESOURCE_STATE",
+      "STATE_CHANGE",
+      "CONTRACT"
+    ]
+  },
+  {
+    "blockchain": "arbitrum",
+    "dataset_count": 1,
+    "display_name": "Arbitrum",
+    "edges": [
+      {
+        "class": "W",
+        "from": "blocks",
+        "from_fields": null,
+        "source": "V0.1 DWD 字段",
+        "summary": "同一对象中的字段结构",
+        "to": "blocks#difficulty",
+        "to_fields": null
+      },
+      {
+        "class": "W",
+        "from": "blocks",
+        "from_fields": null,
+        "source": "V0.1 DWD 字段",
+        "summary": "同一对象中的字段结构",
+        "to": "blocks#total_difficulty",
+        "to_fields": null
+      },
+      {
+        "class": "W",
+        "from": "transactions",
+        "from_fields": null,
+        "source": "V0.1 DWD 字段",
+        "summary": "同一对象中的字段结构",
+        "to": "transactions#access_list",
+        "to_fields": null
+      },
+      {
+        "class": "W",
+        "from": "transactions",
+        "from_fields": null,
+        "source": "V0.1 DWD 字段",
+        "summary": "同一对象中的字段结构",
+        "to": "transactions#gas_price",
+        "to_fields": null
+      },
+      {
+        "class": "I",
+        "from": "logs",
+        "from_fields": [
+          "transaction_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 transaction_hash",
+        "to": "transactions",
+        "to_fields": [
+          "transaction_hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "receipts",
+        "from_fields": [
+          "block_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 block_hash",
+        "to": "blocks",
+        "to_fields": [
+          "block_hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "receipts",
+        "from_fields": [
+          "transaction_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 transaction_hash",
+        "to": "transactions",
+        "to_fields": [
+          "transaction_hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "logs",
+        "from_fields": [
+          "block_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 block_hash",
+        "to": "blocks",
+        "to_fields": [
+          "block_hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "transactions",
+        "from_fields": [
+          "block_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 block_hash",
+        "to": "blocks",
+        "to_fields": [
+          "block_hash"
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "details": [
+          "区块与共识"
+        ],
+        "field": null,
+        "id": "blocks",
+        "table": "bigquery-public-data.goog_blockchain_arbitrum_one_us.blocks"
+      },
+      {
+        "details": [
+          "交易"
+        ],
+        "field": null,
+        "id": "transactions",
+        "table": "bigquery-public-data.goog_blockchain_arbitrum_one_us.transactions"
+      },
+      {
+        "details": [
+          "执行结果"
+        ],
+        "field": null,
+        "id": "receipts",
+        "table": "bigquery-public-data.goog_blockchain_arbitrum_one_us.receipts"
+      },
+      {
+        "details": [
+          "事件与日志"
+        ],
+        "field": null,
+        "id": "logs",
+        "table": "bigquery-public-data.goog_blockchain_arbitrum_one_us.logs"
+      },
+      {
+        "details": [
+          "RECORD NULLABLE"
+        ],
+        "field": "difficulty",
+        "id": "blocks#difficulty",
+        "table": "bigquery-public-data.goog_blockchain_arbitrum_one_us.blocks"
+      },
+      {
+        "details": [
+          "RECORD NULLABLE"
+        ],
+        "field": "total_difficulty",
+        "id": "blocks#total_difficulty",
+        "table": "bigquery-public-data.goog_blockchain_arbitrum_one_us.blocks"
+      },
+      {
+        "details": [
+          "RECORD REPEATED"
+        ],
+        "field": "access_list",
+        "id": "transactions#access_list",
+        "table": "bigquery-public-data.goog_blockchain_arbitrum_one_us.transactions"
+      },
+      {
+        "details": [
+          "RECORD NULLABLE"
+        ],
+        "field": "gas_price",
+        "id": "transactions#gas_price",
+        "table": "bigquery-public-data.goog_blockchain_arbitrum_one_us.transactions"
+      }
+    ],
+    "protocol_basis": "V0_1_TAXONOMY_NOT_REVALIDATED",
+    "protocol_labels": [
+      "EVM",
+      "ACCOUNT_BASED"
+    ],
+    "protocol_sources": [],
+    "representative": "bigquery-public-data.goog_blockchain_arbitrum_one_us",
+    "snapshot": "2026-11-26-review",
+    "source_scope": null,
+    "summary": "以可读发布对象组织交易或操作、从属数据与状态。图中分区为观察角度，候选键不保证可连接或唯一。",
+    "warehouse_labels": [
+      "BLOCK_CONSENSUS",
+      "TRANSACTION",
+      "EXECUTION_RESULT",
+      "EVENT_LOG"
+    ]
+  },
+  {
+    "blockchain": "avalanche",
+    "dataset_count": 1,
+    "display_name": "Avalanche",
+    "edges": [
+      {
+        "class": "P",
+        "from": "blocks",
+        "from_fields": null,
+        "source": "https://build.avax.network/docs/primary-network/virtual-machines",
+        "summary": "C-Chain 区块包含交易",
+        "to": "transactions",
+        "to_fields": null
+      },
+      {
+        "class": "P",
+        "from": "transactions",
+        "from_fields": null,
+        "source": "https://ethereum.org/developers/docs/apis/json-rpc/",
+        "summary": "执行产生回执",
+        "to": "receipts",
+        "to_fields": null
+      },
+      {
+        "class": "P",
+        "from": "receipts",
+        "from_fields": null,
+        "source": "https://ethereum.org/developers/docs/apis/json-rpc/",
+        "summary": "回执可包含日志",
+        "to": "logs",
+        "to_fields": null
+      },
+      {
+        "class": "W",
+        "from": "logs",
+        "from_fields": null,
+        "source": "https://docs.cloud.google.com/blockchain-analytics/docs/schema",
+        "summary": "并列发布解码事件",
+        "to": "decoded_events",
+        "to_fields": null
+      }
+    ],
+    "nodes": [
+      {
+        "details": [
+          "区块与共识"
+        ],
+        "field": null,
+        "id": "blocks",
+        "table": "bigquery-public-data.goog_blockchain_avalanche_contract_chain_us.blocks"
+      },
+      {
+        "details": [
+          "交易"
+        ],
+        "field": null,
+        "id": "transactions",
+        "table": "bigquery-public-data.goog_blockchain_avalanche_contract_chain_us.transactions"
+      },
+      {
+        "details": [
+          "执行结果"
+        ],
+        "field": null,
+        "id": "receipts",
+        "table": "bigquery-public-data.goog_blockchain_avalanche_contract_chain_us.receipts"
+      },
+      {
+        "details": [
+          "事件与日志"
+        ],
+        "field": null,
+        "id": "logs",
+        "table": "bigquery-public-data.goog_blockchain_avalanche_contract_chain_us.logs"
+      },
+      {
+        "details": [
+          "事件与日志"
+        ],
+        "field": null,
+        "id": "decoded_events",
+        "table": "bigquery-public-data.goog_blockchain_avalanche_contract_chain_us.decoded_events"
+      }
+    ],
+    "protocol_basis": "DOCUMENTED",
+    "protocol_labels": [
+      "EVM",
+      "ACCOUNT_BASED"
+    ],
+    "protocol_sources": [
+      "https://build.avax.network/docs/primary-network/virtual-machines",
+      "https://docs.cloud.google.com/blockchain-analytics/docs/schema"
+    ],
+    "representative": "bigquery-public-data.goog_blockchain_avalanche_contract_chain_us",
+    "snapshot": "2026-11-26-review",
+    "source_scope": "C-Chain",
+    "summary": "仅限 C-Chain 的 EVM 兼容切片。P-Chain 与 X-Chain 的实体不在此图范围。",
+    "warehouse_labels": [
+      "BLOCK_CONSENSUS",
+      "TRANSACTION",
+      "EXECUTION_RESULT",
+      "EVENT_LOG"
+    ]
+  },
+  {
+    "blockchain": "band",
+    "dataset_count": 2,
+    "display_name": "Band Protocol",
+    "edges": [
+      {
+        "class": "W",
+        "from": "blocks",
+        "from_fields": null,
+        "source": "V0.1 DWD 字段",
+        "summary": "同一对象中的字段结构",
+        "to": "blocks#signatures",
+        "to_fields": null
+      },
+      {
+        "class": "W",
+        "from": "transactions",
+        "from_fields": null,
+        "source": "V0.1 DWD 字段",
+        "summary": "同一对象中的字段结构",
+        "to": "transactions#fee",
+        "to_fields": null
+      },
+      {
+        "class": "W",
+        "from": "messages",
+        "from_fields": null,
+        "source": "V0.1 DWD 字段",
+        "summary": "同一对象中的字段结构",
+        "to": "messages#cosmos_sdk_MsgBeginRedelegate",
+        "to_fields": null
+      },
+      {
+        "class": "W",
+        "from": "messages",
+        "from_fields": null,
+        "source": "V0.1 DWD 字段",
+        "summary": "同一对象中的字段结构",
+        "to": "messages#cosmos_sdk_MsgCreateValidator",
+        "to_fields": null
+      },
+      {
+        "class": "W",
+        "from": "logs",
+        "from_fields": null,
+        "source": "V0.1 DWD 字段",
+        "summary": "同一对象中的字段结构",
+        "to": "logs#events",
+        "to_fields": null
+      }
+    ],
+    "nodes": [
+      {
+        "details": [
+          "区块与共识"
+        ],
+        "field": null,
+        "id": "blocks",
+        "table": "bigquery-public-data.crypto_band.blocks"
+      },
+      {
+        "details": [
+          "交易"
+        ],
+        "field": null,
+        "id": "transactions",
+        "table": "bigquery-public-data.crypto_band.transactions"
+      },
+      {
+        "details": [
+          "交易操作"
+        ],
+        "field": null,
+        "id": "messages",
+        "table": "bigquery-public-data.crypto_band.messages"
+      },
+      {
+        "details": [
+          "事件与日志"
+        ],
+        "field": null,
+        "id": "logs",
+        "table": "bigquery-public-data.crypto_band.logs"
+      },
+      {
+        "details": [
+          "RECORD REPEATED"
+        ],
+        "field": "signatures",
+        "id": "blocks#signatures",
+        "table": "bigquery-public-data.crypto_band.blocks"
+      },
+      {
+        "details": [
+          "RECORD NULLABLE"
+        ],
+        "field": "fee",
+        "id": "transactions#fee",
+        "table": "bigquery-public-data.crypto_band.transactions"
+      },
+      {
+        "details": [
+          "RECORD NULLABLE"
+        ],
+        "field": "cosmos_sdk_MsgBeginRedelegate",
+        "id": "messages#cosmos_sdk_MsgBeginRedelegate",
+        "table": "bigquery-public-data.crypto_band.messages"
+      },
+      {
+        "details": [
+          "RECORD NULLABLE"
+        ],
+        "field": "cosmos_sdk_MsgCreateValidator",
+        "id": "messages#cosmos_sdk_MsgCreateValidator",
+        "table": "bigquery-public-data.crypto_band.messages"
+      },
+      {
+        "details": [
+          "RECORD REPEATED"
+        ],
+        "field": "events",
+        "id": "logs#events",
+        "table": "bigquery-public-data.crypto_band.logs"
+      }
+    ],
+    "protocol_basis": "V0_1_TAXONOMY_NOT_REVALIDATED",
+    "protocol_labels": [
+      "ACCOUNT_BASED"
+    ],
+    "protocol_sources": [],
+    "representative": "bigquery-public-data.crypto_band",
+    "snapshot": "2026-11-26-review",
+    "source_scope": null,
+    "summary": "以可读发布对象组织交易或操作、从属数据与状态。图中分区为观察角度，候选键不保证可连接或唯一。",
+    "warehouse_labels": [
+      "BLOCK_CONSENSUS",
+      "TRANSACTION",
+      "OPERATION",
+      "EVENT_LOG"
+    ]
+  },
+  {
+    "blockchain": "bitcoin",
+    "dataset_count": 2,
+    "display_name": "Bitcoin",
+    "edges": [
+      {
+        "class": "P",
+        "from": "blocks",
+        "from_fields": null,
+        "source": "https://developer.bitcoin.org/reference/transactions.html",
+        "summary": "区块包含交易",
+        "to": "transactions",
+        "to_fields": null
+      },
+      {
+        "class": "W",
+        "from": "transactions",
+        "from_fields": null,
+        "source": "V0.1 DWD 表与字段",
+        "summary": "保留重复输入项",
+        "to": "transactions#inputs",
+        "to_fields": null
+      },
+      {
+        "class": "W",
+        "from": "transactions",
+        "from_fields": null,
+        "source": "V0.1 DWD 表与字段",
+        "summary": "保留重复输出项",
+        "to": "transactions#outputs",
+        "to_fields": null
+      },
+      {
+        "class": "W",
+        "from": "transactions#inputs",
+        "from_fields": null,
+        "source": "V0.1 DWD 表与字段",
+        "summary": "同时暴露输入粒度",
+        "to": "inputs",
+        "to_fields": null
+      },
+      {
+        "class": "W",
+        "from": "transactions#outputs",
+        "from_fields": null,
+        "source": "V0.1 DWD 表与字段",
+        "summary": "同时暴露输出粒度",
+        "to": "outputs",
+        "to_fields": null
+      },
+      {
+        "class": "P",
+        "from": "inputs",
+        "from_fields": null,
+        "source": "https://developer.bitcoin.org/reference/transactions.html",
+        "summary": "输入引用先前输出",
+        "to": "outputs",
+        "to_fields": null
+      }
+    ],
+    "nodes": [
+      {
+        "details": [
+          "区块与共识"
+        ],
+        "field": null,
+        "id": "blocks",
+        "table": "bigquery-public-data.crypto_bitcoin.blocks"
+      },
+      {
+        "details": [
+          "交易",
+          "嵌套输入输出"
+        ],
+        "field": null,
+        "id": "transactions",
+        "table": "bigquery-public-data.crypto_bitcoin.transactions"
+      },
+      {
+        "details": [
+          "RECORD REPEATED"
+        ],
+        "field": "inputs",
+        "id": "transactions#inputs",
+        "table": "bigquery-public-data.crypto_bitcoin.transactions"
+      },
+      {
+        "details": [
+          "RECORD REPEATED"
+        ],
+        "field": "outputs",
+        "id": "transactions#outputs",
+        "table": "bigquery-public-data.crypto_bitcoin.transactions"
+      },
+      {
+        "details": [
+          "UTXO 输入"
+        ],
+        "field": null,
+        "id": "inputs",
+        "table": "bigquery-public-data.crypto_bitcoin.inputs"
+      },
+      {
+        "details": [
+          "UTXO 输出"
+        ],
+        "field": null,
+        "id": "outputs",
+        "table": "bigquery-public-data.crypto_bitcoin.outputs"
+      }
+    ],
+    "protocol_basis": "DOCUMENTED",
+    "protocol_labels": [
+      "UTXO"
+    ],
+    "protocol_sources": [
+      "https://developer.bitcoin.org/reference/transactions.html",
+      "https://github.com/blockchain-etl/bitcoin-etl"
+    ],
+    "representative": "bigquery-public-data.crypto_bitcoin",
+    "snapshot": "2026-11-26-review",
+    "source_scope": null,
+    "summary": "输入引用先前输出。在公开数据入口中，交易保留嵌套项，输入和输出也作为独立视图可读。",
+    "warehouse_labels": [
+      "BLOCK_CONSENSUS",
+      "TRANSACTION",
+      "UTXO_INPUT",
+      "UTXO_OUTPUT"
+    ]
+  },
+  {
+    "blockchain": "bitcoin_cash",
+    "dataset_count": 1,
+    "display_name": "Bitcoin Cash",
+    "edges": [
+      {
+        "class": "W",
+        "from": "transactions",
+        "from_fields": null,
+        "source": "V0.1 DWD 字段",
+        "summary": "同一对象中的字段结构",
+        "to": "transactions#inputs",
+        "to_fields": null
+      },
+      {
+        "class": "W",
+        "from": "transactions",
+        "from_fields": null,
+        "source": "V0.1 DWD 字段",
+        "summary": "同一对象中的字段结构",
+        "to": "transactions#outputs",
+        "to_fields": null
+      },
+      {
+        "class": "I",
+        "from": "inputs",
+        "from_fields": [
+          "block_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 block_hash",
+        "to": "blocks",
+        "to_fields": [
+          "hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "outputs",
+        "from_fields": [
+          "block_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 block_hash",
+        "to": "blocks",
+        "to_fields": [
+          "hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "outputs",
+        "from_fields": [
+          "transaction_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 transaction_hash",
+        "to": "transactions",
+        "to_fields": [
+          "hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "inputs",
+        "from_fields": [
+          "spent_transaction_hash",
+          "spent_output_index"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 spent_transaction_hash + spent_output_index",
+        "to": "outputs",
+        "to_fields": [
+          "transaction_hash",
+          "index"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "inputs",
+        "from_fields": [
+          "transaction_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 transaction_hash",
+        "to": "transactions",
+        "to_fields": [
+          "hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "transactions",
+        "from_fields": [
+          "block_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 block_hash",
+        "to": "blocks",
+        "to_fields": [
+          "hash"
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "details": [
+          "区块与共识"
+        ],
+        "field": null,
+        "id": "blocks",
+        "table": "bigquery-public-data.crypto_bitcoin_cash.blocks"
+      },
+      {
+        "details": [
+          "交易",
+          "嵌套输入输出"
+        ],
+        "field": null,
+        "id": "transactions",
+        "table": "bigquery-public-data.crypto_bitcoin_cash.transactions"
+      },
+      {
+        "details": [
+          "UTXO 输入"
+        ],
+        "field": null,
+        "id": "inputs",
+        "table": "bigquery-public-data.crypto_bitcoin_cash.inputs"
+      },
+      {
+        "details": [
+          "UTXO 输出"
+        ],
+        "field": null,
+        "id": "outputs",
+        "table": "bigquery-public-data.crypto_bitcoin_cash.outputs"
+      },
+      {
+        "details": [
+          "RECORD REPEATED"
+        ],
+        "field": "inputs",
+        "id": "transactions#inputs",
+        "table": "bigquery-public-data.crypto_bitcoin_cash.transactions"
+      },
+      {
+        "details": [
+          "RECORD REPEATED"
+        ],
+        "field": "outputs",
+        "id": "transactions#outputs",
+        "table": "bigquery-public-data.crypto_bitcoin_cash.transactions"
+      }
+    ],
+    "protocol_basis": "V0_1_TAXONOMY_NOT_REVALIDATED",
+    "protocol_labels": [
+      "BITCOIN_LIKE",
+      "UTXO"
+    ],
+    "protocol_sources": [],
+    "representative": "bigquery-public-data.crypto_bitcoin_cash",
+    "snapshot": "2026-11-26-review",
+    "source_scope": null,
+    "summary": "以可读发布对象组织交易或操作、从属数据与状态。图中分区为观察角度，候选键不保证可连接或唯一。",
+    "warehouse_labels": [
+      "BLOCK_CONSENSUS",
+      "TRANSACTION",
+      "UTXO_INPUT",
+      "UTXO_OUTPUT"
+    ]
+  },
+  {
+    "blockchain": "cronos",
+    "dataset_count": 1,
+    "display_name": "Cronos",
+    "edges": [
+      {
+        "class": "W",
+        "from": "blocks",
+        "from_fields": null,
+        "source": "V0.1 DWD 字段",
+        "summary": "同一对象中的字段结构",
+        "to": "blocks#difficulty",
+        "to_fields": null
+      },
+      {
+        "class": "W",
+        "from": "blocks",
+        "from_fields": null,
+        "source": "V0.1 DWD 字段",
+        "summary": "同一对象中的字段结构",
+        "to": "blocks#total_difficulty",
+        "to_fields": null
+      },
+      {
+        "class": "W",
+        "from": "transactions",
+        "from_fields": null,
+        "source": "V0.1 DWD 字段",
+        "summary": "同一对象中的字段结构",
+        "to": "transactions#access_list",
+        "to_fields": null
+      },
+      {
+        "class": "W",
+        "from": "transactions",
+        "from_fields": null,
+        "source": "V0.1 DWD 字段",
+        "summary": "同一对象中的字段结构",
+        "to": "transactions#gas_price",
+        "to_fields": null
+      },
+      {
+        "class": "I",
+        "from": "transactions",
+        "from_fields": [
+          "block_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 block_hash",
+        "to": "blocks",
+        "to_fields": [
+          "block_hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "receipts",
+        "from_fields": [
+          "transaction_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 transaction_hash",
+        "to": "transactions",
+        "to_fields": [
+          "transaction_hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "logs",
+        "from_fields": [
+          "transaction_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 transaction_hash",
+        "to": "transactions",
+        "to_fields": [
+          "transaction_hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "logs",
+        "from_fields": [
+          "block_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 block_hash",
+        "to": "blocks",
+        "to_fields": [
+          "block_hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "receipts",
+        "from_fields": [
+          "block_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 block_hash",
+        "to": "blocks",
+        "to_fields": [
+          "block_hash"
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "details": [
+          "区块与共识"
+        ],
+        "field": null,
+        "id": "blocks",
+        "table": "bigquery-public-data.goog_blockchain_cronos_mainnet_us.blocks"
+      },
+      {
+        "details": [
+          "交易"
+        ],
+        "field": null,
+        "id": "transactions",
+        "table": "bigquery-public-data.goog_blockchain_cronos_mainnet_us.transactions"
+      },
+      {
+        "details": [
+          "执行结果"
+        ],
+        "field": null,
+        "id": "receipts",
+        "table": "bigquery-public-data.goog_blockchain_cronos_mainnet_us.receipts"
+      },
+      {
+        "details": [
+          "事件与日志"
+        ],
+        "field": null,
+        "id": "logs",
+        "table": "bigquery-public-data.goog_blockchain_cronos_mainnet_us.logs"
+      },
+      {
+        "details": [
+          "RECORD NULLABLE"
+        ],
+        "field": "difficulty",
+        "id": "blocks#difficulty",
+        "table": "bigquery-public-data.goog_blockchain_cronos_mainnet_us.blocks"
+      },
+      {
+        "details": [
+          "RECORD NULLABLE"
+        ],
+        "field": "total_difficulty",
+        "id": "blocks#total_difficulty",
+        "table": "bigquery-public-data.goog_blockchain_cronos_mainnet_us.blocks"
+      },
+      {
+        "details": [
+          "RECORD REPEATED"
+        ],
+        "field": "access_list",
+        "id": "transactions#access_list",
+        "table": "bigquery-public-data.goog_blockchain_cronos_mainnet_us.transactions"
+      },
+      {
+        "details": [
+          "RECORD NULLABLE"
+        ],
+        "field": "gas_price",
+        "id": "transactions#gas_price",
+        "table": "bigquery-public-data.goog_blockchain_cronos_mainnet_us.transactions"
+      }
+    ],
+    "protocol_basis": "V0_1_TAXONOMY_NOT_REVALIDATED",
+    "protocol_labels": [
+      "EVM",
+      "ACCOUNT_BASED"
+    ],
+    "protocol_sources": [],
+    "representative": "bigquery-public-data.goog_blockchain_cronos_mainnet_us",
+    "snapshot": "2026-11-26-review",
+    "source_scope": null,
+    "summary": "以可读发布对象组织交易或操作、从属数据与状态。图中分区为观察角度，候选键不保证可连接或唯一。",
+    "warehouse_labels": [
+      "BLOCK_CONSENSUS",
+      "TRANSACTION",
+      "EXECUTION_RESULT",
+      "EVENT_LOG"
+    ]
+  },
+  {
+    "blockchain": "dash",
+    "dataset_count": 1,
+    "display_name": "Dash",
+    "edges": [
+      {
+        "class": "W",
+        "from": "transactions",
+        "from_fields": null,
+        "source": "V0.1 DWD 字段",
+        "summary": "同一对象中的字段结构",
+        "to": "transactions#inputs",
+        "to_fields": null
+      },
+      {
+        "class": "W",
+        "from": "transactions",
+        "from_fields": null,
+        "source": "V0.1 DWD 字段",
+        "summary": "同一对象中的字段结构",
+        "to": "transactions#outputs",
+        "to_fields": null
+      },
+      {
+        "class": "I",
+        "from": "outputs",
+        "from_fields": [
+          "block_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 block_hash",
+        "to": "blocks",
+        "to_fields": [
+          "hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "transactions",
+        "from_fields": [
+          "block_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 block_hash",
+        "to": "blocks",
+        "to_fields": [
+          "hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "outputs",
+        "from_fields": [
+          "transaction_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 transaction_hash",
+        "to": "transactions",
+        "to_fields": [
+          "hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "inputs",
+        "from_fields": [
+          "transaction_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 transaction_hash",
+        "to": "transactions",
+        "to_fields": [
+          "hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "inputs",
+        "from_fields": [
+          "spent_transaction_hash",
+          "spent_output_index"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 spent_transaction_hash + spent_output_index",
+        "to": "outputs",
+        "to_fields": [
+          "transaction_hash",
+          "index"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "inputs",
+        "from_fields": [
+          "block_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 block_hash",
+        "to": "blocks",
+        "to_fields": [
+          "hash"
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "details": [
+          "区块与共识"
+        ],
+        "field": null,
+        "id": "blocks",
+        "table": "bigquery-public-data.crypto_dash.blocks"
+      },
+      {
+        "details": [
+          "交易",
+          "嵌套输入输出"
+        ],
+        "field": null,
+        "id": "transactions",
+        "table": "bigquery-public-data.crypto_dash.transactions"
+      },
+      {
+        "details": [
+          "UTXO 输入"
+        ],
+        "field": null,
+        "id": "inputs",
+        "table": "bigquery-public-data.crypto_dash.inputs"
+      },
+      {
+        "details": [
+          "UTXO 输出"
+        ],
+        "field": null,
+        "id": "outputs",
+        "table": "bigquery-public-data.crypto_dash.outputs"
+      },
+      {
+        "details": [
+          "RECORD REPEATED"
+        ],
+        "field": "inputs",
+        "id": "transactions#inputs",
+        "table": "bigquery-public-data.crypto_dash.transactions"
+      },
+      {
+        "details": [
+          "RECORD REPEATED"
+        ],
+        "field": "outputs",
+        "id": "transactions#outputs",
+        "table": "bigquery-public-data.crypto_dash.transactions"
+      }
+    ],
+    "protocol_basis": "V0_1_TAXONOMY_NOT_REVALIDATED",
+    "protocol_labels": [
+      "BITCOIN_LIKE",
+      "UTXO"
+    ],
+    "protocol_sources": [],
+    "representative": "bigquery-public-data.crypto_dash",
+    "snapshot": "2026-11-26-review",
+    "source_scope": null,
+    "summary": "以可读发布对象组织交易或操作、从属数据与状态。图中分区为观察角度，候选键不保证可连接或唯一。",
+    "warehouse_labels": [
+      "BLOCK_CONSENSUS",
+      "TRANSACTION",
+      "UTXO_INPUT",
+      "UTXO_OUTPUT"
+    ]
+  },
+  {
+    "blockchain": "dogecoin",
+    "dataset_count": 1,
+    "display_name": "Dogecoin",
+    "edges": [
+      {
+        "class": "W",
+        "from": "transactions",
+        "from_fields": null,
+        "source": "V0.1 DWD 字段",
+        "summary": "同一对象中的字段结构",
+        "to": "transactions#inputs",
+        "to_fields": null
+      },
+      {
+        "class": "W",
+        "from": "transactions",
+        "from_fields": null,
+        "source": "V0.1 DWD 字段",
+        "summary": "同一对象中的字段结构",
+        "to": "transactions#outputs",
+        "to_fields": null
+      },
+      {
+        "class": "I",
+        "from": "inputs",
+        "from_fields": [
+          "block_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 block_hash",
+        "to": "blocks",
+        "to_fields": [
+          "hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "outputs",
+        "from_fields": [
+          "transaction_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 transaction_hash",
+        "to": "transactions",
+        "to_fields": [
+          "hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "inputs",
+        "from_fields": [
+          "transaction_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 transaction_hash",
+        "to": "transactions",
+        "to_fields": [
+          "hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "transactions",
+        "from_fields": [
+          "block_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 block_hash",
+        "to": "blocks",
+        "to_fields": [
+          "hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "inputs",
+        "from_fields": [
+          "spent_transaction_hash",
+          "spent_output_index"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 spent_transaction_hash + spent_output_index",
+        "to": "outputs",
+        "to_fields": [
+          "transaction_hash",
+          "index"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "outputs",
+        "from_fields": [
+          "block_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 block_hash",
+        "to": "blocks",
+        "to_fields": [
+          "hash"
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "details": [
+          "区块与共识"
+        ],
+        "field": null,
+        "id": "blocks",
+        "table": "bigquery-public-data.crypto_dogecoin.blocks"
+      },
+      {
+        "details": [
+          "交易",
+          "嵌套输入输出"
+        ],
+        "field": null,
+        "id": "transactions",
+        "table": "bigquery-public-data.crypto_dogecoin.transactions"
+      },
+      {
+        "details": [
+          "UTXO 输入"
+        ],
+        "field": null,
+        "id": "inputs",
+        "table": "bigquery-public-data.crypto_dogecoin.inputs"
+      },
+      {
+        "details": [
+          "UTXO 输出"
+        ],
+        "field": null,
+        "id": "outputs",
+        "table": "bigquery-public-data.crypto_dogecoin.outputs"
+      },
+      {
+        "details": [
+          "RECORD REPEATED"
+        ],
+        "field": "inputs",
+        "id": "transactions#inputs",
+        "table": "bigquery-public-data.crypto_dogecoin.transactions"
+      },
+      {
+        "details": [
+          "RECORD REPEATED"
+        ],
+        "field": "outputs",
+        "id": "transactions#outputs",
+        "table": "bigquery-public-data.crypto_dogecoin.transactions"
+      }
+    ],
+    "protocol_basis": "V0_1_TAXONOMY_NOT_REVALIDATED",
+    "protocol_labels": [
+      "BITCOIN_LIKE",
+      "UTXO"
+    ],
+    "protocol_sources": [],
+    "representative": "bigquery-public-data.crypto_dogecoin",
+    "snapshot": "2026-11-26-review",
+    "source_scope": null,
+    "summary": "以可读发布对象组织交易或操作、从属数据与状态。图中分区为观察角度，候选键不保证可连接或唯一。",
+    "warehouse_labels": [
+      "BLOCK_CONSENSUS",
+      "TRANSACTION",
+      "UTXO_INPUT",
+      "UTXO_OUTPUT"
+    ]
+  },
+  {
+    "blockchain": "ethereum",
+    "dataset_count": 10,
+    "display_name": "Ethereum",
+    "edges": [
+      {
+        "class": "P",
+        "from": "blocks",
+        "from_fields": null,
+        "source": "https://ethereum.org/developers/docs/apis/json-rpc/",
+        "summary": "区块包含交易",
+        "to": "transactions",
+        "to_fields": null
+      },
+      {
+        "class": "P",
+        "from": "transactions",
+        "from_fields": null,
+        "source": "https://ethereum.org/developers/docs/apis/json-rpc/",
+        "summary": "交易产生回执",
+        "to": "receipts",
+        "to_fields": null
+      },
+      {
+        "class": "P",
+        "from": "receipts",
+        "from_fields": null,
+        "source": "https://ethereum.org/developers/docs/apis/json-rpc/",
+        "summary": "回执记录日志",
+        "to": "logs",
+        "to_fields": null
+      },
+      {
+        "class": "W",
+        "from": "logs",
+        "from_fields": null,
+        "source": "https://docs.cloud.google.com/blockchain-analytics/docs/schema",
+        "summary": "解码事件另行发布",
+        "to": "decoded_events",
+        "to_fields": null
+      },
+      {
+        "class": "W",
+        "from": "transactions",
+        "from_fields": null,
+        "source": "https://docs.cloud.google.com/blockchain-analytics/docs/schema",
+        "summary": "另行发布调用轨迹",
+        "to": "traces",
+        "to_fields": null
+      },
+      {
+        "class": "W",
+        "from": "transactions",
+        "from_fields": null,
+        "source": "https://docs.cloud.google.com/blockchain-analytics/docs/schema",
+        "summary": "另有地址查询入口",
+        "to": "transactions_by_to_address",
+        "to_fields": null
+      },
+      {
+        "class": "I",
+        "from": "accounts_state",
+        "from_fields": [
+          "block_hash"
+        ],
+        "source": "V0.1 DWD 字段",
+        "summary": "候选区块哈希",
+        "to": "blocks",
+        "to_fields": [
+          "block_hash"
+        ]
+      },
+      {
+        "class": "L",
+        "from": "transactions",
+        "from_fields": [
+          "block_number"
+        ],
+        "source": "https://docs.cloud.google.com/blockchain-analytics/docs/example-ethereum",
+        "summary": "文档关系 block_number",
+        "to": "blocks",
+        "to_fields": [
+          "block_number"
+        ]
+      },
+      {
+        "class": "L",
+        "from": "receipts",
+        "from_fields": [
+          "block_number",
+          "transaction_hash"
+        ],
+        "source": "https://docs.cloud.google.com/blockchain-analytics/docs/example-ethereum",
+        "summary": "文档关系 block_number + transaction_hash",
+        "to": "transactions",
+        "to_fields": [
+          "block_number",
+          "transaction_hash"
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "details": [
+          "区块与共识"
+        ],
+        "field": null,
+        "id": "blocks",
+        "table": "bigquery-public-data.goog_blockchain_ethereum_mainnet_us.blocks"
+      },
+      {
+        "details": [
+          "交易"
+        ],
+        "field": null,
+        "id": "transactions",
+        "table": "bigquery-public-data.goog_blockchain_ethereum_mainnet_us.transactions"
+      },
+      {
+        "details": [
+          "执行结果"
+        ],
+        "field": null,
+        "id": "receipts",
+        "table": "bigquery-public-data.goog_blockchain_ethereum_mainnet_us.receipts"
+      },
+      {
+        "details": [
+          "事件与日志"
+        ],
+        "field": null,
+        "id": "logs",
+        "table": "bigquery-public-data.goog_blockchain_ethereum_mainnet_us.logs"
+      },
+      {
+        "details": [
+          "事件与日志"
+        ],
+        "field": null,
+        "id": "decoded_events",
+        "table": "bigquery-public-data.goog_blockchain_ethereum_mainnet_us.decoded_events"
+      },
+      {
+        "details": [
+          "内部调用与指令"
+        ],
+        "field": null,
+        "id": "traces",
+        "table": "bigquery-public-data.goog_blockchain_ethereum_mainnet_us.traces"
+      },
+      {
+        "details": [
+          "账户状态"
+        ],
+        "field": null,
+        "id": "accounts_state",
+        "table": "bigquery-public-data.goog_blockchain_ethereum_mainnet_us.accounts_state"
+      },
+      {
+        "details": [
+          "查询优化入口"
+        ],
+        "field": null,
+        "id": "transactions_by_to_address",
+        "table": "bigquery-public-data.goog_blockchain_ethereum_mainnet_us.transactions_by_to_address"
+      }
+    ],
+    "protocol_basis": "DOCUMENTED",
+    "protocol_labels": [
+      "EVM",
+      "ACCOUNT_BASED"
+    ],
+    "protocol_sources": [
+      "https://ethereum.org/developers/docs/apis/json-rpc/",
+      "https://docs.cloud.google.com/blockchain-analytics/docs/schema"
+    ],
+    "representative": "bigquery-public-data.goog_blockchain_ethereum_mainnet_us",
+    "snapshot": "2026-11-26-review",
+    "source_scope": null,
+    "summary": "执行请求、回执和日志表达不同粒度。Analytics 同时暴露 trace、解码事件、状态与按地址查询的入口。",
+    "warehouse_labels": [
+      "BLOCK_CONSENSUS",
+      "TRANSACTION",
+      "EXECUTION_RESULT",
+      "EVENT_LOG",
+      "INTERNAL_CALL",
+      "ASSET_TRANSFER",
+      "ACCOUNT_STATE"
+    ]
+  },
+  {
+    "blockchain": "ethereum_classic",
+    "dataset_count": 2,
+    "display_name": "Ethereum Classic",
+    "edges": [
+      {
+        "class": "I",
+        "from": "logs",
+        "from_fields": [
+          "transaction_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 transaction_hash",
+        "to": "transactions",
+        "to_fields": [
+          "hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "traces",
+        "from_fields": [
+          "transaction_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 transaction_hash",
+        "to": "transactions",
+        "to_fields": [
+          "hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "token_transfers",
+        "from_fields": [
+          "block_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 block_hash",
+        "to": "blocks",
+        "to_fields": [
+          "hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "contracts",
+        "from_fields": [
+          "block_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 block_hash",
+        "to": "blocks",
+        "to_fields": [
+          "hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "token_transfers",
+        "from_fields": [
+          "transaction_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 transaction_hash",
+        "to": "transactions",
+        "to_fields": [
+          "hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "traces",
+        "from_fields": [
+          "block_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 block_hash",
+        "to": "blocks",
+        "to_fields": [
+          "hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "transactions",
+        "from_fields": [
+          "block_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 block_hash",
+        "to": "blocks",
+        "to_fields": [
+          "hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "logs",
+        "from_fields": [
+          "block_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 block_hash",
+        "to": "blocks",
+        "to_fields": [
+          "hash"
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "details": [
+          "区块与共识"
+        ],
+        "field": null,
+        "id": "blocks",
+        "table": "bigquery-public-data.crypto_ethereum_classic.blocks"
+      },
+      {
+        "details": [
+          "交易"
+        ],
+        "field": null,
+        "id": "transactions",
+        "table": "bigquery-public-data.crypto_ethereum_classic.transactions"
+      },
+      {
+        "details": [
+          "事件与日志"
+        ],
+        "field": null,
+        "id": "logs",
+        "table": "bigquery-public-data.crypto_ethereum_classic.logs"
+      },
+      {
+        "details": [
+          "内部调用与指令"
+        ],
+        "field": null,
+        "id": "traces",
+        "table": "bigquery-public-data.crypto_ethereum_classic.traces"
+      },
+      {
+        "details": [
+          "资产转移"
+        ],
+        "field": null,
+        "id": "token_transfers",
+        "table": "bigquery-public-data.crypto_ethereum_classic.token_transfers"
+      },
+      {
+        "details": [
+          "合约与模块"
+        ],
+        "field": null,
+        "id": "contracts",
+        "table": "bigquery-public-data.crypto_ethereum_classic.contracts"
+      },
+      {
+        "details": [
+          "余额状态"
+        ],
+        "field": null,
+        "id": "balances",
+        "table": "bigquery-public-data.crypto_ethereum_classic.balances"
+      }
+    ],
+    "protocol_basis": "V0_1_TAXONOMY_NOT_REVALIDATED",
+    "protocol_labels": [
+      "EVM",
+      "ACCOUNT_BASED"
+    ],
+    "protocol_sources": [],
+    "representative": "bigquery-public-data.crypto_ethereum_classic",
+    "snapshot": "2026-11-26-review",
+    "source_scope": null,
+    "summary": "以可读发布对象组织交易或操作、从属数据与状态。图中分区为观察角度，候选键不保证可连接或唯一。",
+    "warehouse_labels": [
+      "BLOCK_CONSENSUS",
+      "TRANSACTION",
+      "EVENT_LOG",
+      "INTERNAL_CALL",
+      "ASSET_TRANSFER",
+      "CONTRACT",
+      "BALANCE_STATE"
+    ]
+  },
+  {
+    "blockchain": "fantom",
+    "dataset_count": 1,
+    "display_name": "Fantom",
+    "edges": [
+      {
+        "class": "W",
+        "from": "blocks",
+        "from_fields": null,
+        "source": "V0.1 DWD 字段",
+        "summary": "同一对象中的字段结构",
+        "to": "blocks#difficulty",
+        "to_fields": null
+      },
+      {
+        "class": "W",
+        "from": "blocks",
+        "from_fields": null,
+        "source": "V0.1 DWD 字段",
+        "summary": "同一对象中的字段结构",
+        "to": "blocks#total_difficulty",
+        "to_fields": null
+      },
+      {
+        "class": "W",
+        "from": "transactions",
+        "from_fields": null,
+        "source": "V0.1 DWD 字段",
+        "summary": "同一对象中的字段结构",
+        "to": "transactions#access_list",
+        "to_fields": null
+      },
+      {
+        "class": "W",
+        "from": "transactions",
+        "from_fields": null,
+        "source": "V0.1 DWD 字段",
+        "summary": "同一对象中的字段结构",
+        "to": "transactions#gas_price",
+        "to_fields": null
+      },
+      {
+        "class": "I",
+        "from": "logs",
+        "from_fields": [
+          "block_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 block_hash",
+        "to": "blocks",
+        "to_fields": [
+          "block_hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "transactions",
+        "from_fields": [
+          "block_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 block_hash",
+        "to": "blocks",
+        "to_fields": [
+          "block_hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "receipts",
+        "from_fields": [
+          "transaction_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 transaction_hash",
+        "to": "transactions",
+        "to_fields": [
+          "transaction_hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "logs",
+        "from_fields": [
+          "transaction_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 transaction_hash",
+        "to": "transactions",
+        "to_fields": [
+          "transaction_hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "receipts",
+        "from_fields": [
+          "block_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 block_hash",
+        "to": "blocks",
+        "to_fields": [
+          "block_hash"
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "details": [
+          "区块与共识"
+        ],
+        "field": null,
+        "id": "blocks",
+        "table": "bigquery-public-data.goog_blockchain_fantom_opera_us.blocks"
+      },
+      {
+        "details": [
+          "交易"
+        ],
+        "field": null,
+        "id": "transactions",
+        "table": "bigquery-public-data.goog_blockchain_fantom_opera_us.transactions"
+      },
+      {
+        "details": [
+          "执行结果"
+        ],
+        "field": null,
+        "id": "receipts",
+        "table": "bigquery-public-data.goog_blockchain_fantom_opera_us.receipts"
+      },
+      {
+        "details": [
+          "事件与日志"
+        ],
+        "field": null,
+        "id": "logs",
+        "table": "bigquery-public-data.goog_blockchain_fantom_opera_us.logs"
+      },
+      {
+        "details": [
+          "RECORD NULLABLE"
+        ],
+        "field": "difficulty",
+        "id": "blocks#difficulty",
+        "table": "bigquery-public-data.goog_blockchain_fantom_opera_us.blocks"
+      },
+      {
+        "details": [
+          "RECORD NULLABLE"
+        ],
+        "field": "total_difficulty",
+        "id": "blocks#total_difficulty",
+        "table": "bigquery-public-data.goog_blockchain_fantom_opera_us.blocks"
+      },
+      {
+        "details": [
+          "RECORD REPEATED"
+        ],
+        "field": "access_list",
+        "id": "transactions#access_list",
+        "table": "bigquery-public-data.goog_blockchain_fantom_opera_us.transactions"
+      },
+      {
+        "details": [
+          "RECORD NULLABLE"
+        ],
+        "field": "gas_price",
+        "id": "transactions#gas_price",
+        "table": "bigquery-public-data.goog_blockchain_fantom_opera_us.transactions"
+      }
+    ],
+    "protocol_basis": "V0_1_TAXONOMY_NOT_REVALIDATED",
+    "protocol_labels": [
+      "EVM",
+      "ACCOUNT_BASED"
+    ],
+    "protocol_sources": [],
+    "representative": "bigquery-public-data.goog_blockchain_fantom_opera_us",
+    "snapshot": "2026-11-26-review",
+    "source_scope": null,
+    "summary": "以可读发布对象组织交易或操作、从属数据与状态。图中分区为观察角度，候选键不保证可连接或唯一。",
+    "warehouse_labels": [
+      "BLOCK_CONSENSUS",
+      "TRANSACTION",
+      "EXECUTION_RESULT",
+      "EVENT_LOG"
+    ]
+  },
+  {
+    "blockchain": "hedera",
+    "dataset_count": 1,
+    "display_name": "Hedera",
+    "edges": [
+      {
+        "class": "W",
+        "from": "transactions",
+        "from_fields": null,
+        "source": "V0.1 DWD 字段",
+        "summary": "同一对象中的字段结构",
+        "to": "transactions#nonFeeTransfers",
+        "to_fields": null
+      },
+      {
+        "class": "W",
+        "from": "transactions",
+        "from_fields": null,
+        "source": "V0.1 DWD 字段",
+        "summary": "同一对象中的字段结构",
+        "to": "transactions#entity",
+        "to_fields": null
+      }
+    ],
+    "nodes": [
+      {
+        "details": [
+          "交易"
+        ],
+        "field": null,
+        "id": "transactions",
+        "table": "hedera-etl.mainnet.transactions"
+      },
+      {
+        "details": [
+          "RECORD REPEATED"
+        ],
+        "field": "nonFeeTransfers",
+        "id": "transactions#nonFeeTransfers",
+        "table": "hedera-etl.mainnet.transactions"
+      },
+      {
+        "details": [
+          "RECORD NULLABLE"
+        ],
+        "field": "entity",
+        "id": "transactions#entity",
+        "table": "hedera-etl.mainnet.transactions"
+      }
+    ],
+    "protocol_basis": "V0_1_TAXONOMY_NOT_REVALIDATED",
+    "protocol_labels": [
+      "ACCOUNT_BASED"
+    ],
+    "protocol_sources": [],
+    "representative": "hedera-etl.mainnet",
+    "snapshot": "2026-11-26-review",
+    "source_scope": null,
+    "summary": "以可读发布对象组织交易或操作、从属数据与状态。图中分区为观察角度，候选键不保证可连接或唯一。",
+    "warehouse_labels": [
+      "TRANSACTION"
+    ]
+  },
+  {
+    "blockchain": "iotex",
+    "dataset_count": 2,
+    "display_name": "IoTeX",
+    "edges": [
+      {
+        "class": "W",
+        "from": "actions",
+        "from_fields": null,
+        "source": "V0.1 DWD 字段",
+        "summary": "同一对象中的字段结构",
+        "to": "actions#candidate_register",
+        "to_fields": null
+      },
+      {
+        "class": "W",
+        "from": "actions",
+        "from_fields": null,
+        "source": "V0.1 DWD 字段",
+        "summary": "同一对象中的字段结构",
+        "to": "actions#candidate_update",
+        "to_fields": null
+      }
+    ],
+    "nodes": [
+      {
+        "details": [
+          "区块与共识"
+        ],
+        "field": null,
+        "id": "blocks",
+        "table": "bigquery-public-data.crypto_iotex.blocks"
+      },
+      {
+        "details": [
+          "交易操作"
+        ],
+        "field": null,
+        "id": "actions",
+        "table": "bigquery-public-data.crypto_iotex.actions"
+      },
+      {
+        "details": [
+          "事件与日志"
+        ],
+        "field": null,
+        "id": "logs",
+        "table": "bigquery-public-data.crypto_iotex.logs"
+      },
+      {
+        "details": [
+          "余额状态"
+        ],
+        "field": null,
+        "id": "initial_balances",
+        "table": "bigquery-public-data.crypto_iotex.initial_balances"
+      },
+      {
+        "details": [
+          "RECORD NULLABLE"
+        ],
+        "field": "candidate_register",
+        "id": "actions#candidate_register",
+        "table": "bigquery-public-data.crypto_iotex.actions"
+      },
+      {
+        "details": [
+          "RECORD NULLABLE"
+        ],
+        "field": "candidate_update",
+        "id": "actions#candidate_update",
+        "table": "bigquery-public-data.crypto_iotex.actions"
+      }
+    ],
+    "protocol_basis": "V0_1_TAXONOMY_NOT_REVALIDATED",
+    "protocol_labels": [
+      "EVM",
+      "ACCOUNT_BASED"
+    ],
+    "protocol_sources": [],
+    "representative": "bigquery-public-data.crypto_iotex",
+    "snapshot": "2026-11-26-review",
+    "source_scope": null,
+    "summary": "以可读发布对象组织交易或操作、从属数据与状态。图中分区为观察角度，候选键不保证可连接或唯一。",
+    "warehouse_labels": [
+      "BLOCK_CONSENSUS",
+      "OPERATION",
+      "EVENT_LOG",
+      "BALANCE_STATE"
+    ]
+  },
+  {
+    "blockchain": "klaytn",
+    "dataset_count": 1,
+    "display_name": "Klaytn / Kaia",
+    "edges": [
+      {
+        "class": "W",
+        "from": "transactions",
+        "from_fields": null,
+        "source": "V0.1 DWD 字段",
+        "summary": "同一对象中的字段结构",
+        "to": "transactions#access_list",
+        "to_fields": null
+      },
+      {
+        "class": "W",
+        "from": "transactions",
+        "from_fields": null,
+        "source": "V0.1 DWD 字段",
+        "summary": "同一对象中的字段结构",
+        "to": "transactions#fee_payer_signatures",
+        "to_fields": null
+      },
+      {
+        "class": "I",
+        "from": "receipts",
+        "from_fields": [
+          "block_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 block_hash",
+        "to": "blocks",
+        "to_fields": [
+          "hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "receipts",
+        "from_fields": [
+          "transaction_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 transaction_hash",
+        "to": "transactions",
+        "to_fields": [
+          "hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "traces",
+        "from_fields": [
+          "block_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 block_hash",
+        "to": "blocks",
+        "to_fields": [
+          "hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "token_transfers",
+        "from_fields": [
+          "transaction_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 transaction_hash",
+        "to": "transactions",
+        "to_fields": [
+          "hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "logs",
+        "from_fields": [
+          "transaction_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 transaction_hash",
+        "to": "transactions",
+        "to_fields": [
+          "hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "contracts",
+        "from_fields": [
+          "block_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 block_hash",
+        "to": "blocks",
+        "to_fields": [
+          "hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "token_transfers",
+        "from_fields": [
+          "block_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 block_hash",
+        "to": "blocks",
+        "to_fields": [
+          "hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "contracts",
+        "from_fields": [
+          "transaction_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 transaction_hash",
+        "to": "transactions",
+        "to_fields": [
+          "hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "traces",
+        "from_fields": [
+          "transaction_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 transaction_hash",
+        "to": "transactions",
+        "to_fields": [
+          "hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "logs",
+        "from_fields": [
+          "block_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 block_hash",
+        "to": "blocks",
+        "to_fields": [
+          "hash"
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "details": [
+          "区块与共识"
+        ],
+        "field": null,
+        "id": "blocks",
+        "table": "public-data-finance.crypto_klaytn.blocks"
+      },
+      {
+        "details": [
+          "交易"
+        ],
+        "field": null,
+        "id": "transactions",
+        "table": "public-data-finance.crypto_klaytn.transactions"
+      },
+      {
+        "details": [
+          "执行结果"
+        ],
+        "field": null,
+        "id": "receipts",
+        "table": "public-data-finance.crypto_klaytn.receipts"
+      },
+      {
+        "details": [
+          "事件与日志"
+        ],
+        "field": null,
+        "id": "logs",
+        "table": "public-data-finance.crypto_klaytn.logs"
+      },
+      {
+        "details": [
+          "内部调用与指令"
+        ],
+        "field": null,
+        "id": "traces",
+        "table": "public-data-finance.crypto_klaytn.traces"
+      },
+      {
+        "details": [
+          "资产转移"
+        ],
+        "field": null,
+        "id": "token_transfers",
+        "table": "public-data-finance.crypto_klaytn.token_transfers"
+      },
+      {
+        "details": [
+          "合约与模块"
+        ],
+        "field": null,
+        "id": "contracts",
+        "table": "public-data-finance.crypto_klaytn.contracts"
+      },
+      {
+        "details": [
+          "RECORD REPEATED"
+        ],
+        "field": "access_list",
+        "id": "transactions#access_list",
+        "table": "public-data-finance.crypto_klaytn.transactions"
+      },
+      {
+        "details": [
+          "RECORD REPEATED"
+        ],
+        "field": "fee_payer_signatures",
+        "id": "transactions#fee_payer_signatures",
+        "table": "public-data-finance.crypto_klaytn.transactions"
+      }
+    ],
+    "protocol_basis": "V0_1_TAXONOMY_NOT_REVALIDATED",
+    "protocol_labels": [
+      "EVM",
+      "ACCOUNT_BASED"
+    ],
+    "protocol_sources": [],
+    "representative": "public-data-finance.crypto_klaytn",
+    "snapshot": "2026-11-26-review",
+    "source_scope": null,
+    "summary": "以可读发布对象组织交易或操作、从属数据与状态。图中分区为观察角度，候选键不保证可连接或唯一。",
+    "warehouse_labels": [
+      "BLOCK_CONSENSUS",
+      "TRANSACTION",
+      "EXECUTION_RESULT",
+      "EVENT_LOG",
+      "INTERNAL_CALL",
+      "ASSET_TRANSFER",
+      "CONTRACT"
+    ]
+  },
+  {
+    "blockchain": "litecoin",
+    "dataset_count": 1,
+    "display_name": "Litecoin",
+    "edges": [
+      {
+        "class": "W",
+        "from": "transactions",
+        "from_fields": null,
+        "source": "V0.1 DWD 字段",
+        "summary": "同一对象中的字段结构",
+        "to": "transactions#inputs",
+        "to_fields": null
+      },
+      {
+        "class": "W",
+        "from": "transactions",
+        "from_fields": null,
+        "source": "V0.1 DWD 字段",
+        "summary": "同一对象中的字段结构",
+        "to": "transactions#outputs",
+        "to_fields": null
+      },
+      {
+        "class": "I",
+        "from": "inputs",
+        "from_fields": [
+          "block_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 block_hash",
+        "to": "blocks",
+        "to_fields": [
+          "hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "outputs",
+        "from_fields": [
+          "transaction_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 transaction_hash",
+        "to": "transactions",
+        "to_fields": [
+          "hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "inputs",
+        "from_fields": [
+          "transaction_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 transaction_hash",
+        "to": "transactions",
+        "to_fields": [
+          "hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "outputs",
+        "from_fields": [
+          "block_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 block_hash",
+        "to": "blocks",
+        "to_fields": [
+          "hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "inputs",
+        "from_fields": [
+          "spent_transaction_hash",
+          "spent_output_index"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 spent_transaction_hash + spent_output_index",
+        "to": "outputs",
+        "to_fields": [
+          "transaction_hash",
+          "index"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "transactions",
+        "from_fields": [
+          "block_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 block_hash",
+        "to": "blocks",
+        "to_fields": [
+          "hash"
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "details": [
+          "区块与共识"
+        ],
+        "field": null,
+        "id": "blocks",
+        "table": "bigquery-public-data.crypto_litecoin.blocks"
+      },
+      {
+        "details": [
+          "交易",
+          "嵌套输入输出"
+        ],
+        "field": null,
+        "id": "transactions",
+        "table": "bigquery-public-data.crypto_litecoin.transactions"
+      },
+      {
+        "details": [
+          "UTXO 输入"
+        ],
+        "field": null,
+        "id": "inputs",
+        "table": "bigquery-public-data.crypto_litecoin.inputs"
+      },
+      {
+        "details": [
+          "UTXO 输出"
+        ],
+        "field": null,
+        "id": "outputs",
+        "table": "bigquery-public-data.crypto_litecoin.outputs"
+      },
+      {
+        "details": [
+          "RECORD REPEATED"
+        ],
+        "field": "inputs",
+        "id": "transactions#inputs",
+        "table": "bigquery-public-data.crypto_litecoin.transactions"
+      },
+      {
+        "details": [
+          "RECORD REPEATED"
+        ],
+        "field": "outputs",
+        "id": "transactions#outputs",
+        "table": "bigquery-public-data.crypto_litecoin.transactions"
+      }
+    ],
+    "protocol_basis": "V0_1_TAXONOMY_NOT_REVALIDATED",
+    "protocol_labels": [
+      "BITCOIN_LIKE",
+      "UTXO"
+    ],
+    "protocol_sources": [],
+    "representative": "bigquery-public-data.crypto_litecoin",
+    "snapshot": "2026-11-26-review",
+    "source_scope": null,
+    "summary": "以可读发布对象组织交易或操作、从属数据与状态。图中分区为观察角度，候选键不保证可连接或唯一。",
+    "warehouse_labels": [
+      "BLOCK_CONSENSUS",
+      "TRANSACTION",
+      "UTXO_INPUT",
+      "UTXO_OUTPUT"
+    ]
+  },
+  {
+    "blockchain": "multiversx",
+    "dataset_count": 1,
+    "display_name": "MultiversX",
+    "edges": [
+      {
+        "class": "P",
+        "from": "blocks",
+        "from_fields": null,
+        "source": "https://docs.multiversx.com/learn/transactions/",
+        "summary": "区块组织 miniblock",
+        "to": "miniblocks",
+        "to_fields": null
+      },
+      {
+        "class": "P",
+        "from": "miniblocks",
+        "from_fields": null,
+        "source": "https://docs.multiversx.com/learn/transactions/",
+        "summary": "miniblock 包含交易",
+        "to": "view_transactions",
+        "to_fields": null
+      },
+      {
+        "class": "I",
+        "from": "blocks",
+        "from_fields": [
+          "lastExecutionResultHash"
+        ],
+        "source": "V0.1 DWD 字段",
+        "summary": "候选执行结果哈希",
+        "to": "executionresults",
+        "to_fields": [
+          "_id"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "view_transactions",
+        "from_fields": [
+          "_id"
+        ],
+        "source": "V0.1 DWD 字段",
+        "summary": "候选交易哈希",
+        "to": "receipts",
+        "to_fields": [
+          "txHash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "view_transactions",
+        "from_fields": [
+          "_id"
+        ],
+        "source": "V0.1 DWD 字段",
+        "summary": "候选原交易哈希",
+        "to": "events",
+        "to_fields": [
+          "originalTxHash"
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "details": [
+          "区块与共识"
+        ],
+        "field": null,
+        "id": "blocks",
+        "table": "bigquery-public-data.crypto_multiversx_mainnet_eu.blocks"
+      },
+      {
+        "details": [
+          "区块与共识"
+        ],
+        "field": null,
+        "id": "miniblocks",
+        "table": "bigquery-public-data.crypto_multiversx_mainnet_eu.miniblocks"
+      },
+      {
+        "details": [
+          "交易"
+        ],
+        "field": null,
+        "id": "view_transactions",
+        "table": "bigquery-public-data.crypto_multiversx_mainnet_eu.view_transactions"
+      },
+      {
+        "details": [
+          "执行结果"
+        ],
+        "field": null,
+        "id": "executionresults",
+        "table": "bigquery-public-data.crypto_multiversx_mainnet_eu.executionresults"
+      },
+      {
+        "details": [
+          "事件与日志"
+        ],
+        "field": null,
+        "id": "events",
+        "table": "bigquery-public-data.crypto_multiversx_mainnet_eu.events"
+      },
+      {
+        "details": [
+          "执行结果"
+        ],
+        "field": null,
+        "id": "receipts",
+        "table": "bigquery-public-data.crypto_multiversx_mainnet_eu.receipts"
+      }
+    ],
+    "protocol_basis": "DOCUMENTED",
+    "protocol_labels": [
+      "ACCOUNT_BASED",
+      "SHARDED_ASYNC"
+    ],
+    "protocol_sources": [
+      "https://docs.multiversx.com/learn/transactions/",
+      "https://docs.multiversx.com/sdk-and-tools/google-bigquery/"
+    ],
+    "representative": "bigquery-public-data.crypto_multiversx_mainnet_eu",
+    "snapshot": "2026-11-26-review",
+    "source_scope": null,
+    "summary": "协议有块、miniblock 和异步执行。公开仓库有交易视图、executionresults、回执和事件入口。字段候选需数据验证。",
+    "warehouse_labels": [
+      "BLOCK_CONSENSUS",
+      "TRANSACTION",
+      "OPERATION",
+      "EXECUTION_RESULT",
+      "EVENT_LOG",
+      "ACCOUNT_STATE",
+      "VALIDATOR",
+      "CONTRACT",
+      "BALANCE_STATE"
+    ]
+  },
+  {
+    "blockchain": "near",
+    "dataset_count": 1,
+    "display_name": "NEAR",
+    "edges": [
+      {
+        "class": "P",
+        "from": "transactions",
+        "from_fields": null,
+        "source": "https://github.com/near/nearcore/blob/master/docs/RuntimeSpec/Receipts.md",
+        "summary": "交易和执行可产生回执",
+        "to": "receipt_details",
+        "to_fields": null
+      },
+      {
+        "class": "P",
+        "from": "receipt_details",
+        "from_fields": null,
+        "source": "https://github.com/near/nearcore/blob/master/docs/RuntimeSpec/Receipts.md",
+        "summary": "以回执为执行单位",
+        "to": "execution_outcomes",
+        "to_fields": null
+      },
+      {
+        "class": "I",
+        "from": "transaction_actions",
+        "from_fields": [
+          "converted_into_receipt_id"
+        ],
+        "source": "V0.1 DWD 字段",
+        "summary": "候选转换回执",
+        "to": "receipt_details",
+        "to_fields": [
+          "receipt_id"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "receipt_origin_transaction",
+        "from_fields": [
+          "receipt_id"
+        ],
+        "source": "V0.1 DWD 字段",
+        "summary": "候选回执标识",
+        "to": "receipt_details",
+        "to_fields": [
+          "receipt_id"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "account_changes",
+        "from_fields": [
+          "caused_by_receipt_id"
+        ],
+        "source": "V0.1 DWD 字段",
+        "summary": "候选触发回执",
+        "to": "receipt_details",
+        "to_fields": [
+          "receipt_id"
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "details": [
+          "交易"
+        ],
+        "field": null,
+        "id": "transactions",
+        "table": "bigquery-public-data.crypto_near_mainnet_us.transactions"
+      },
+      {
+        "details": [
+          "交易操作"
+        ],
+        "field": null,
+        "id": "transaction_actions",
+        "table": "bigquery-public-data.crypto_near_mainnet_us.transaction_actions"
+      },
+      {
+        "details": [
+          "回执来源与动作"
+        ],
+        "field": null,
+        "id": "receipt_origin_transaction",
+        "table": "bigquery-public-data.crypto_near_mainnet_us.receipt_origin_transaction"
+      },
+      {
+        "details": [
+          "执行结果"
+        ],
+        "field": null,
+        "id": "receipt_details",
+        "table": "bigquery-public-data.crypto_near_mainnet_us.receipt_details"
+      },
+      {
+        "details": [
+          "执行结果"
+        ],
+        "field": null,
+        "id": "execution_outcomes",
+        "table": "bigquery-public-data.crypto_near_mainnet_us.execution_outcomes"
+      },
+      {
+        "details": [
+          "状态变化"
+        ],
+        "field": null,
+        "id": "account_changes",
+        "table": "bigquery-public-data.crypto_near_mainnet_us.account_changes"
+      }
+    ],
+    "protocol_basis": "DOCUMENTED",
+    "protocol_labels": [
+      "ACCOUNT_BASED",
+      "ASYNCHRONOUS_RECEIPTS"
+    ],
+    "protocol_sources": [
+      "https://github.com/near/nearcore/blob/master/docs/RuntimeSpec/Receipts.md"
+    ],
+    "representative": "bigquery-public-data.crypto_near_mainnet_us",
+    "snapshot": "2026-11-26-review",
+    "source_scope": null,
+    "summary": "原始交易可转换成回执，执行回执能继续产生回执。数据仓库提供来源映射和独立执行结果，不能将 NEAR 回执套用单一 EVM 回执粒度。",
+    "warehouse_labels": [
+      "BLOCK_CONSENSUS",
+      "TRANSACTION",
+      "OPERATION",
+      "EXECUTION_RESULT",
+      "EVENT_LOG",
+      "ACCOUNT_STATE",
+      "STATE_CHANGE",
+      "BALANCE_STATE"
+    ]
+  },
+  {
+    "blockchain": "optimism",
+    "dataset_count": 1,
+    "display_name": "Optimism",
+    "edges": [
+      {
+        "class": "W",
+        "from": "blocks",
+        "from_fields": null,
+        "source": "V0.1 DWD 字段",
+        "summary": "同一对象中的字段结构",
+        "to": "blocks#difficulty",
+        "to_fields": null
+      },
+      {
+        "class": "W",
+        "from": "blocks",
+        "from_fields": null,
+        "source": "V0.1 DWD 字段",
+        "summary": "同一对象中的字段结构",
+        "to": "blocks#total_difficulty",
+        "to_fields": null
+      },
+      {
+        "class": "W",
+        "from": "transactions",
+        "from_fields": null,
+        "source": "V0.1 DWD 字段",
+        "summary": "同一对象中的字段结构",
+        "to": "transactions#access_list",
+        "to_fields": null
+      },
+      {
+        "class": "W",
+        "from": "transactions",
+        "from_fields": null,
+        "source": "V0.1 DWD 字段",
+        "summary": "同一对象中的字段结构",
+        "to": "transactions#gas_price",
+        "to_fields": null
+      },
+      {
+        "class": "I",
+        "from": "receipts",
+        "from_fields": [
+          "transaction_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 transaction_hash",
+        "to": "transactions",
+        "to_fields": [
+          "transaction_hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "transactions",
+        "from_fields": [
+          "block_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 block_hash",
+        "to": "blocks",
+        "to_fields": [
+          "block_hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "logs",
+        "from_fields": [
+          "block_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 block_hash",
+        "to": "blocks",
+        "to_fields": [
+          "block_hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "receipts",
+        "from_fields": [
+          "block_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 block_hash",
+        "to": "blocks",
+        "to_fields": [
+          "block_hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "logs",
+        "from_fields": [
+          "transaction_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 transaction_hash",
+        "to": "transactions",
+        "to_fields": [
+          "transaction_hash"
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "details": [
+          "区块与共识"
+        ],
+        "field": null,
+        "id": "blocks",
+        "table": "bigquery-public-data.goog_blockchain_optimism_mainnet_us.blocks"
+      },
+      {
+        "details": [
+          "交易"
+        ],
+        "field": null,
+        "id": "transactions",
+        "table": "bigquery-public-data.goog_blockchain_optimism_mainnet_us.transactions"
+      },
+      {
+        "details": [
+          "执行结果"
+        ],
+        "field": null,
+        "id": "receipts",
+        "table": "bigquery-public-data.goog_blockchain_optimism_mainnet_us.receipts"
+      },
+      {
+        "details": [
+          "事件与日志"
+        ],
+        "field": null,
+        "id": "logs",
+        "table": "bigquery-public-data.goog_blockchain_optimism_mainnet_us.logs"
+      },
+      {
+        "details": [
+          "RECORD NULLABLE"
+        ],
+        "field": "difficulty",
+        "id": "blocks#difficulty",
+        "table": "bigquery-public-data.goog_blockchain_optimism_mainnet_us.blocks"
+      },
+      {
+        "details": [
+          "RECORD NULLABLE"
+        ],
+        "field": "total_difficulty",
+        "id": "blocks#total_difficulty",
+        "table": "bigquery-public-data.goog_blockchain_optimism_mainnet_us.blocks"
+      },
+      {
+        "details": [
+          "RECORD REPEATED"
+        ],
+        "field": "access_list",
+        "id": "transactions#access_list",
+        "table": "bigquery-public-data.goog_blockchain_optimism_mainnet_us.transactions"
+      },
+      {
+        "details": [
+          "RECORD NULLABLE"
+        ],
+        "field": "gas_price",
+        "id": "transactions#gas_price",
+        "table": "bigquery-public-data.goog_blockchain_optimism_mainnet_us.transactions"
+      }
+    ],
+    "protocol_basis": "V0_1_TAXONOMY_NOT_REVALIDATED",
+    "protocol_labels": [
+      "EVM",
+      "ACCOUNT_BASED"
+    ],
+    "protocol_sources": [],
+    "representative": "bigquery-public-data.goog_blockchain_optimism_mainnet_us",
+    "snapshot": "2026-11-26-review",
+    "source_scope": null,
+    "summary": "以可读发布对象组织交易或操作、从属数据与状态。图中分区为观察角度，候选键不保证可连接或唯一。",
+    "warehouse_labels": [
+      "BLOCK_CONSENSUS",
+      "TRANSACTION",
+      "EXECUTION_RESULT",
+      "EVENT_LOG"
+    ]
+  },
+  {
+    "blockchain": "polygon",
+    "dataset_count": 3,
+    "display_name": "Polygon",
+    "edges": [
+      {
+        "class": "I",
+        "from": "token_transfers",
+        "from_fields": [
+          "transaction_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 transaction_hash",
+        "to": "transactions",
+        "to_fields": [
+          "hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "token_transfers",
+        "from_fields": [
+          "block_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 block_hash",
+        "to": "blocks",
+        "to_fields": [
+          "hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "traces",
+        "from_fields": [
+          "transaction_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 transaction_hash",
+        "to": "transactions",
+        "to_fields": [
+          "hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "transactions",
+        "from_fields": [
+          "block_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 block_hash",
+        "to": "blocks",
+        "to_fields": [
+          "hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "traces",
+        "from_fields": [
+          "block_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 block_hash",
+        "to": "blocks",
+        "to_fields": [
+          "hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "logs",
+        "from_fields": [
+          "block_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 block_hash",
+        "to": "blocks",
+        "to_fields": [
+          "hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "logs",
+        "from_fields": [
+          "transaction_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 transaction_hash",
+        "to": "transactions",
+        "to_fields": [
+          "hash"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "contracts",
+        "from_fields": [
+          "block_hash"
+        ],
+        "source": "V0.1 DWD 关系",
+        "summary": "候选键 block_hash",
+        "to": "blocks",
+        "to_fields": [
+          "hash"
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "details": [
+          "区块与共识"
+        ],
+        "field": null,
+        "id": "blocks",
+        "table": "bigquery-public-data.crypto_polygon.blocks"
+      },
+      {
+        "details": [
+          "交易"
+        ],
+        "field": null,
+        "id": "transactions",
+        "table": "bigquery-public-data.crypto_polygon.transactions"
+      },
+      {
+        "details": [
+          "事件与日志"
+        ],
+        "field": null,
+        "id": "logs",
+        "table": "bigquery-public-data.crypto_polygon.logs"
+      },
+      {
+        "details": [
+          "内部调用与指令"
+        ],
+        "field": null,
+        "id": "traces",
+        "table": "bigquery-public-data.crypto_polygon.traces"
+      },
+      {
+        "details": [
+          "资产转移"
+        ],
+        "field": null,
+        "id": "token_transfers",
+        "table": "bigquery-public-data.crypto_polygon.token_transfers"
+      },
+      {
+        "details": [
+          "合约与模块"
+        ],
+        "field": null,
+        "id": "contracts",
+        "table": "bigquery-public-data.crypto_polygon.contracts"
+      }
+    ],
+    "protocol_basis": "V0_1_TAXONOMY_NOT_REVALIDATED",
+    "protocol_labels": [
+      "EVM",
+      "ACCOUNT_BASED"
+    ],
+    "protocol_sources": [],
+    "representative": "bigquery-public-data.crypto_polygon",
+    "snapshot": "2026-11-26-review",
+    "source_scope": "Polygon PoS",
+    "summary": "以可读发布对象组织交易或操作、从属数据与状态。图中分区为观察角度，候选键不保证可连接或唯一。",
+    "warehouse_labels": [
+      "BLOCK_CONSENSUS",
+      "TRANSACTION",
+      "EVENT_LOG",
+      "INTERNAL_CALL",
+      "ASSET_TRANSFER",
+      "CONTRACT"
+    ]
+  },
+  {
+    "blockchain": "solana",
+    "dataset_count": 2,
+    "display_name": "Solana",
+    "edges": [
+      {
+        "class": "P",
+        "from": "Blocks",
+        "from_fields": null,
+        "source": "https://solana.com/developers/docs/core",
+        "summary": "区块内交易",
+        "to": "Transactions",
+        "to_fields": null
+      },
+      {
+        "class": "P",
+        "from": "Transactions",
+        "from_fields": null,
+        "source": "https://solana.com/developers/docs/core",
+        "summary": "一笔交易包含有序指令",
+        "to": "Instructions",
+        "to_fields": null
+      },
+      {
+        "class": "W",
+        "from": "Transactions",
+        "from_fields": null,
+        "source": "V0.1 DWD 表与字段",
+        "summary": "嵌套账户引用",
+        "to": "Transactions#accounts",
+        "to_fields": null
+      },
+      {
+        "class": "W",
+        "from": "Transactions",
+        "from_fields": null,
+        "source": "V0.1 DWD 表与字段",
+        "summary": "嵌套余额变化",
+        "to": "Transactions#balance_changes",
+        "to_fields": null
+      }
+    ],
+    "nodes": [
+      {
+        "details": [
+          "区块与共识"
+        ],
+        "field": null,
+        "id": "Blocks",
+        "table": "bigquery-public-data.crypto_solana_mainnet_us.Blocks"
+      },
+      {
+        "details": [
+          "交易",
+          "余额变化"
+        ],
+        "field": null,
+        "id": "Transactions",
+        "table": "bigquery-public-data.crypto_solana_mainnet_us.Transactions"
+      },
+      {
+        "details": [
+          "内部调用与指令"
+        ],
+        "field": null,
+        "id": "Instructions",
+        "table": "bigquery-public-data.crypto_solana_mainnet_us.Instructions"
+      },
+      {
+        "details": [
+          "RECORD REPEATED"
+        ],
+        "field": "accounts",
+        "id": "Transactions#accounts",
+        "table": "bigquery-public-data.crypto_solana_mainnet_us.Transactions"
+      },
+      {
+        "details": [
+          "RECORD REPEATED"
+        ],
+        "field": "balance_changes",
+        "id": "Transactions#balance_changes",
+        "table": "bigquery-public-data.crypto_solana_mainnet_us.Transactions"
+      },
+      {
+        "details": [
+          "账户状态"
+        ],
+        "field": null,
+        "id": "Accounts",
+        "table": "bigquery-public-data.crypto_solana_mainnet_us.Accounts"
+      },
+      {
+        "details": [
+          "资产转移"
+        ],
+        "field": null,
+        "id": "Token Transfers",
+        "table": "bigquery-public-data.crypto_solana_mainnet_us.Token Transfers"
+      }
+    ],
+    "protocol_basis": "DOCUMENTED",
+    "protocol_labels": [
+      "INSTRUCTION_BASED",
+      "ACCOUNT_BASED"
+    ],
+    "protocol_sources": [
+      "https://solana.com/developers/docs/core"
+    ],
+    "representative": "bigquery-public-data.crypto_solana_mainnet_us",
+    "snapshot": "2026-11-26-review",
+    "source_scope": null,
+    "summary": "带签名的交易按序执行指令；仓库拆出指令及账户入口，并在交易表保留账户、日志和余额变化子结构。",
+    "warehouse_labels": [
+      "BLOCK_CONSENSUS",
+      "TRANSACTION",
+      "INTERNAL_CALL",
+      "ASSET_TRANSFER",
+      "ACCOUNT_STATE",
+      "BALANCE_CHANGE",
+      "VALIDATOR"
+    ]
+  },
+  {
+    "blockchain": "stellar",
+    "dataset_count": 4,
+    "display_name": "Stellar",
+    "edges": [
+      {
+        "class": "L",
+        "from": "history_ledgers",
+        "from_fields": null,
+        "source": "https://stellar.org/blog/developers/try-our-new-analytics-dataset",
+        "summary": "发布方描述账本和交易",
+        "to": "history_transactions",
+        "to_fields": null
+      },
+      {
+        "class": "L",
+        "from": "history_transactions",
+        "from_fields": null,
+        "source": "https://stellar.org/blog/developers/try-our-new-analytics-dataset",
+        "summary": "交易拥有操作",
+        "to": "history_operations",
+        "to_fields": null
+      },
+      {
+        "class": "L",
+        "from": "history_operations",
+        "from_fields": null,
+        "source": "https://stellar.org/blog/developers/try-our-new-analytics-dataset",
+        "summary": "操作效果的数据关系",
+        "to": "history_effects",
+        "to_fields": null
+      },
+      {
+        "class": "W",
+        "from": "history_operations",
+        "from_fields": null,
+        "source": "V0.1 DWD 表与字段",
+        "summary": "并行版本；物理设计变化",
+        "to": "history_operations_v2",
+        "to_fields": null
+      }
+    ],
+    "nodes": [
+      {
+        "details": [
+          "区块与共识"
+        ],
+        "field": null,
+        "id": "history_ledgers",
+        "table": "crypto-stellar.crypto_stellar.history_ledgers"
+      },
+      {
+        "details": [
+          "交易"
+        ],
+        "field": null,
+        "id": "history_transactions",
+        "table": "crypto-stellar.crypto_stellar.history_transactions"
+      },
+      {
+        "details": [
+          "交易操作"
+        ],
+        "field": null,
+        "id": "history_operations",
+        "table": "crypto-stellar.crypto_stellar.history_operations"
+      },
+      {
+        "details": [
+          "交易操作"
+        ],
+        "field": null,
+        "id": "history_operations_v2",
+        "table": "crypto-stellar.crypto_stellar.history_operations_v2"
+      },
+      {
+        "details": [
+          "执行结果"
+        ],
+        "field": null,
+        "id": "history_effects",
+        "table": "crypto-stellar.crypto_stellar.history_effects"
+      },
+      {
+        "details": [
+          "账户状态"
+        ],
+        "field": null,
+        "id": "accounts",
+        "table": "crypto-stellar.crypto_stellar.accounts"
+      }
+    ],
+    "protocol_basis": "DOCUMENTED",
+    "protocol_labels": [
+      "ACCOUNT_BASED",
+      "OPERATION_BASED"
+    ],
+    "protocol_sources": [
+      "https://stellar.org/blog/developers/try-our-new-analytics-dataset",
+      "https://developers.stellar.org/docs/data/analytics/hubble/analyst-guide"
+    ],
+    "representative": "crypto-stellar.crypto_stellar",
+    "snapshot": "2026-11-26-review",
+    "source_scope": null,
+    "summary": "账本、交易、操作和操作效果有独立入口。账户状态和操作历史服务不同查询，v2 改用 closed_at 分区。",
+    "warehouse_labels": [
+      "BLOCK_CONSENSUS",
+      "TRANSACTION",
+      "OPERATION",
+      "EXECUTION_RESULT",
+      "EVENT_LOG",
+      "ASSET_TRANSFER",
+      "ACCOUNT_STATE",
+      "RESOURCE_STATE",
+      "CONTRACT",
+      "BALANCE_STATE"
+    ]
+  },
+  {
+    "blockchain": "sui",
+    "dataset_count": 1,
+    "display_name": "Sui",
+    "edges": [
+      {
+        "class": "P",
+        "from": "CHECKPOINT",
+        "from_fields": null,
+        "source": "https://docs.sui.io/develop/transactions/transaction-lifecycle",
+        "summary": "checkpoint 记录执行后的交易",
+        "to": "TRANSACTION",
+        "to_fields": null
+      },
+      {
+        "class": "W",
+        "from": "TRANSACTION",
+        "from_fields": null,
+        "source": "V0.1 DWD 表与字段",
+        "summary": "保留效果 JSON",
+        "to": "TRANSACTION#effects_json",
+        "to_fields": null
+      },
+      {
+        "class": "W",
+        "from": "TRANSACTION",
+        "from_fields": null,
+        "source": "V0.1 DWD 表与字段",
+        "summary": "另存交易和对象版本关联",
+        "to": "TRANSACTION_OBJECT",
+        "to_fields": null
+      },
+      {
+        "class": "P",
+        "from": "TRANSACTION",
+        "from_fields": null,
+        "source": "https://docs.sui.io/develop/transactions/transaction-lifecycle",
+        "summary": "执行可产生事件",
+        "to": "EVENT",
+        "to_fields": null
+      },
+      {
+        "class": "I",
+        "from": "TRANSACTION_OBJECT",
+        "from_fields": [
+          "object_id",
+          "version"
+        ],
+        "source": "V0.1 DWD 字段",
+        "summary": "候选复合键",
+        "to": "OBJECT",
+        "to_fields": [
+          "object_id",
+          "version"
+        ]
+      },
+      {
+        "class": "I",
+        "from": "TRANSACTION",
+        "from_fields": [
+          "transaction_digest"
+        ],
+        "source": "V0.1 DWD 字段",
+        "summary": "候选交易摘要",
+        "to": "MOVE_CALL",
+        "to_fields": [
+          "transaction_digest"
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "details": [
+          "区块与共识"
+        ],
+        "field": null,
+        "id": "CHECKPOINT",
+        "table": "bigquery-public-data.crypto_sui_mainnet_us.CHECKPOINT"
+      },
+      {
+        "details": [
+          "交易"
+        ],
+        "field": null,
+        "id": "TRANSACTION",
+        "table": "bigquery-public-data.crypto_sui_mainnet_us.TRANSACTION"
+      },
+      {
+        "details": [
+          "JSON NULLABLE"
+        ],
+        "field": "effects_json",
+        "id": "TRANSACTION#effects_json",
+        "table": "bigquery-public-data.crypto_sui_mainnet_us.TRANSACTION"
+      },
+      {
+        "details": [
+          "对象状态与关联",
+          "状态变化"
+        ],
+        "field": null,
+        "id": "TRANSACTION_OBJECT",
+        "table": "bigquery-public-data.crypto_sui_mainnet_us.TRANSACTION_OBJECT"
+      },
+      {
+        "details": [
+          "对象状态与关联"
+        ],
+        "field": null,
+        "id": "OBJECT",
+        "table": "bigquery-public-data.crypto_sui_mainnet_us.OBJECT"
+      },
+      {
+        "details": [
+          "事件与日志"
+        ],
+        "field": null,
+        "id": "EVENT",
+        "table": "bigquery-public-data.crypto_sui_mainnet_us.EVENT"
+      },
+      {
+        "details": [
+          "内部调用与指令"
+        ],
+        "field": null,
+        "id": "MOVE_CALL",
+        "table": "bigquery-public-data.crypto_sui_mainnet_us.MOVE_CALL"
+      }
+    ],
+    "protocol_basis": "DOCUMENTED",
+    "protocol_labels": [
+      "MOVE_BASED",
+      "OBJECT_BASED"
+    ],
+    "protocol_sources": [
+      "https://docs.sui.io/develop/sui-architecture/object-model",
+      "https://docs.sui.io/develop/transactions/transaction-lifecycle"
+    ],
+    "representative": "bigquery-public-data.crypto_sui_mainnet_us",
+    "snapshot": "2026-11-26-review",
+    "source_scope": null,
+    "summary": "交易的执行效果可改变带版本的对象并产生事件。仓库保留交易到对象版本的关联对象，checkpoint 是历史批次。",
+    "warehouse_labels": [
+      "BLOCK_CONSENSUS",
+      "TRANSACTION",
+      "EVENT_LOG",
+      "INTERNAL_CALL",
+      "OBJECT_STATE",
+      "STATE_CHANGE",
+      "CONTRACT"
+    ]
+  },
+  {
+    "blockchain": "tezos",
+    "dataset_count": 2,
+    "display_name": "Tezos",
+    "edges": [
+      {
+        "class": "P",
+        "from": "blocks",
+        "from_fields": null,
+        "source": "https://octez.tezos.com/docs/active/blocks_ops.html",
+        "summary": "块包含操作",
+        "to": "transaction_operations",
+        "to_fields": null
+      },
+      {
+        "class": "P",
+        "from": "blocks",
+        "from_fields": null,
+        "source": "https://octez.tezos.com/docs/active/blocks_ops.html",
+        "summary": "委托是操作类型",
+        "to": "delegation_operations",
+        "to_fields": null
+      },
+      {
+        "class": "P",
+        "from": "blocks",
+        "from_fields": null,
+        "source": "https://octez.tezos.com/docs/active/blocks_ops.html",
+        "summary": "区块记录共识操作",
+        "to": "endorsement_operations",
+        "to_fields": null
+      },
+      {
+        "class": "P",
+        "from": "blocks",
+        "from_fields": null,
+        "source": "https://octez.tezos.com/docs/active/blocks_ops.html",
+        "summary": "合约起源是操作类型",
+        "to": "origination_operations",
+        "to_fields": null
+      }
+    ],
+    "nodes": [
+      {
+        "details": [
+          "区块与共识"
+        ],
+        "field": null,
+        "id": "blocks",
+        "table": "bigquery-public-data.crypto_tezos.blocks"
+      },
+      {
+        "details": [
+          "交易操作"
+        ],
+        "field": null,
+        "id": "transaction_operations",
+        "table": "bigquery-public-data.crypto_tezos.transaction_operations"
+      },
+      {
+        "details": [
+          "交易操作",
+          "质押与委托"
+        ],
+        "field": null,
+        "id": "delegation_operations",
+        "table": "bigquery-public-data.crypto_tezos.delegation_operations"
+      },
+      {
+        "details": [
+          "交易操作",
+          "验证者"
+        ],
+        "field": null,
+        "id": "endorsement_operations",
+        "table": "bigquery-public-data.crypto_tezos.endorsement_operations"
+      },
+      {
+        "details": [
+          "状态变化",
+          "余额变化"
+        ],
+        "field": null,
+        "id": "balance_updates",
+        "table": "bigquery-public-data.crypto_tezos.balance_updates"
+      },
+      {
+        "details": [
+          "交易操作",
+          "合约与模块"
+        ],
+        "field": null,
+        "id": "origination_operations",
+        "table": "bigquery-public-data.crypto_tezos.origination_operations"
+      }
+    ],
+    "protocol_basis": "DOCUMENTED",
+    "protocol_labels": [
+      "ACCOUNT_BASED",
+      "OPERATION_BASED"
+    ],
+    "protocol_sources": [
+      "https://octez.tezos.com/docs/active/blocks_ops.html"
+    ],
+    "representative": "bigquery-public-data.crypto_tezos",
+    "snapshot": "2026-11-26-review",
+    "source_scope": null,
+    "summary": "Tezos 的操作组和操作项比单一交易更通用。发布方按交易、委托、背书等类型组织表，操作序号字段属于发布契约。",
+    "warehouse_labels": [
+      "BLOCK_CONSENSUS",
+      "OPERATION",
+      "STATE_CHANGE",
+      "BALANCE_CHANGE",
+      "VALIDATOR",
+      "CONTRACT"
+    ]
+  },
+  {
+    "blockchain": "theta",
+    "dataset_count": 2,
+    "display_name": "Theta",
+    "edges": [
+      {
+        "class": "W",
+        "from": "blocks_and_transactions",
+        "from_fields": null,
+        "source": "V0.1 DWD 字段",
+        "summary": "同一对象中的字段结构",
+        "to": "blocks_and_transactions#guardian_votes",
+        "to_fields": null
+      },
+      {
+        "class": "W",
+        "from": "blocks_and_transactions",
+        "from_fields": null,
+        "source": "V0.1 DWD 字段",
+        "summary": "同一对象中的字段结构",
+        "to": "blocks_and_transactions#transactions",
+        "to_fields": null
+      }
+    ],
+    "nodes": [
+      {
+        "details": [
+          "区块与共识",
+          "交易"
+        ],
+        "field": null,
+        "id": "blocks_and_transactions",
+        "table": "bigquery-public-data.crypto_theta.blocks_and_transactions"
+      },
+      {
+        "details": [
+          "RECORD REPEATED"
+        ],
+        "field": "guardian_votes",
+        "id": "blocks_and_transactions#guardian_votes",
+        "table": "bigquery-public-data.crypto_theta.blocks_and_transactions"
+      },
+      {
+        "details": [
+          "RECORD REPEATED"
+        ],
+        "field": "transactions",
+        "id": "blocks_and_transactions#transactions",
+        "table": "bigquery-public-data.crypto_theta.blocks_and_transactions"
+      }
+    ],
+    "protocol_basis": "V0_1_TAXONOMY_NOT_REVALIDATED",
+    "protocol_labels": [
+      "EVM",
+      "ACCOUNT_BASED"
+    ],
+    "protocol_sources": [],
+    "representative": "bigquery-public-data.crypto_theta",
+    "snapshot": "2026-11-26-review",
+    "source_scope": null,
+    "summary": "以可读发布对象组织交易或操作、从属数据与状态。图中分区为观察角度，候选键不保证可连接或唯一。",
+    "warehouse_labels": [
+      "BLOCK_CONSENSUS",
+      "TRANSACTION"
+    ]
+  },
+  {
+    "blockchain": "tron",
+    "dataset_count": 1,
+    "display_name": "TRON",
+    "edges": [
+      {
+        "class": "P",
+        "from": "blocks",
+        "from_fields": null,
+        "source": "https://developers.tron.network/docs/tron-protocol-transaction",
+        "summary": "在区块执行交易",
+        "to": "transactions",
+        "to_fields": null
+      },
+      {
+        "class": "P",
+        "from": "transactions",
+        "from_fields": null,
+        "source": "https://developers.tron.network/docs/tron-protocol-transaction",
+        "summary": "执行产生结果",
+        "to": "receipts",
+        "to_fields": null
+      },
+      {
+        "class": "P",
+        "from": "receipts",
+        "from_fields": null,
+        "source": "https://developers.tron.network/docs/tron-protocol-transaction",
+        "summary": "智能合约执行可含日志",
+        "to": "logs",
+        "to_fields": null
+      },
+      {
+        "class": "P",
+        "from": "receipts",
+        "from_fields": null,
+        "source": "https://developers.tron.network/docs/tron-protocol-transaction",
+        "summary": "合约执行可记录内部操作",
+        "to": "tron_internal_transactions",
+        "to_fields": null
+      },
+      {
+        "class": "W",
+        "from": "logs",
+        "from_fields": null,
+        "source": "https://docs.cloud.google.com/blockchain-analytics/docs/schema",
+        "summary": "原始日志和解码事件分开发布",
+        "to": "decoded_events",
+        "to_fields": null
+      }
+    ],
+    "nodes": [
+      {
+        "details": [
+          "区块与共识"
+        ],
+        "field": null,
+        "id": "blocks",
+        "table": "bigquery-public-data.goog_blockchain_tron_mainnet_us.blocks"
+      },
+      {
+        "details": [
+          "交易"
+        ],
+        "field": null,
+        "id": "transactions",
+        "table": "bigquery-public-data.goog_blockchain_tron_mainnet_us.transactions"
+      },
+      {
+        "details": [
+          "执行结果"
+        ],
+        "field": null,
+        "id": "receipts",
+        "table": "bigquery-public-data.goog_blockchain_tron_mainnet_us.receipts"
+      },
+      {
+        "details": [
+          "事件与日志"
+        ],
+        "field": null,
+        "id": "logs",
+        "table": "bigquery-public-data.goog_blockchain_tron_mainnet_us.logs"
+      },
+      {
+        "details": [
+          "事件与日志"
+        ],
+        "field": null,
+        "id": "decoded_events",
+        "table": "bigquery-public-data.goog_blockchain_tron_mainnet_us.decoded_events"
+      },
+      {
+        "details": [
+          "内部调用与指令"
+        ],
+        "field": null,
+        "id": "tron_internal_transactions",
+        "table": "bigquery-public-data.goog_blockchain_tron_mainnet_us.tron_internal_transactions"
+      }
+    ],
+    "protocol_basis": "DOCUMENTED",
+    "protocol_labels": [
+      "TVM",
+      "EVM_COMPATIBLE",
+      "ACCOUNT_BASED"
+    ],
+    "protocol_sources": [
+      "https://developers.tron.network/docs/tron-protocol-transaction",
+      "https://docs.cloud.google.com/blockchain-analytics/docs/schema"
+    ],
+    "representative": "bigquery-public-data.goog_blockchain_tron_mainnet_us",
+    "snapshot": "2026-11-26-review",
+    "source_scope": null,
+    "summary": "TRON 内部执行记录包含调用和转移，粒度不同于用户提交的链上交易。",
+    "warehouse_labels": [
+      "BLOCK_CONSENSUS",
+      "TRANSACTION",
+      "EXECUTION_RESULT",
+      "EVENT_LOG",
+      "INTERNAL_CALL"
+    ]
+  },
+  {
+    "blockchain": "xrp",
+    "dataset_count": 1,
+    "display_name": "XRP Ledger",
+    "edges": [
+      {
+        "class": "W",
+        "from": "transactions",
+        "from_fields": null,
+        "source": "V0.1 DWD 字段",
+        "summary": "同一对象中的字段结构",
+        "to": "transactions#Memos",
+        "to_fields": null
+      },
+      {
+        "class": "W",
+        "from": "transactions",
+        "from_fields": null,
+        "source": "V0.1 DWD 字段",
+        "summary": "同一对象中的字段结构",
+        "to": "transactions#SignerEntries",
+        "to_fields": null
+      }
+    ],
+    "nodes": [
+      {
+        "details": [
+          "区块与共识"
+        ],
+        "field": null,
+        "id": "ledgers",
+        "table": "xrpledgerdata.fullhistory.ledgers"
+      },
+      {
+        "details": [
+          "交易"
+        ],
+        "field": null,
+        "id": "transactions",
+        "table": "xrpledgerdata.fullhistory.transactions"
+      },
+      {
+        "details": [
+          "RECORD REPEATED"
+        ],
+        "field": "Memos",
+        "id": "transactions#Memos",
+        "table": "xrpledgerdata.fullhistory.transactions"
+      },
+      {
+        "details": [
+          "RECORD REPEATED"
+        ],
+        "field": "SignerEntries",
+        "id": "transactions#SignerEntries",
+        "table": "xrpledgerdata.fullhistory.transactions"
+      }
+    ],
+    "protocol_basis": "V0_1_TAXONOMY_NOT_REVALIDATED",
+    "protocol_labels": [
+      "ACCOUNT_BASED"
+    ],
+    "protocol_sources": [],
+    "representative": "xrpledgerdata.fullhistory",
+    "snapshot": "2026-11-26-review",
+    "source_scope": null,
+    "summary": "以可读发布对象组织交易或操作、从属数据与状态。图中分区为观察角度，候选键不保证可连接或唯一。",
+    "warehouse_labels": [
+      "BLOCK_CONSENSUS",
+      "TRANSACTION"
+    ]
+  },
+  {
+    "blockchain": "zcash",
+    "dataset_count": 1,
+    "display_name": "Zcash",
+    "edges": [
+      {
+        "class": "P",
+        "from": "blocks",
+        "from_fields": null,
+        "source": "https://zips.z.cash/protocol/protocol.pdf",
+        "summary": "区块包含交易",
+        "to": "transactions",
+        "to_fields": null
+      },
+      {
+        "class": "W",
+        "from": "transactions",
+        "from_fields": null,
+        "source": "V0.1 DWD 表与字段",
+        "summary": "包含映射的输入项",
+        "to": "transactions#inputs",
+        "to_fields": null
+      },
+      {
+        "class": "W",
+        "from": "transactions",
+        "from_fields": null,
+        "source": "V0.1 DWD 表与字段",
+        "summary": "包含映射的输出项",
+        "to": "transactions#outputs",
+        "to_fields": null
+      },
+      {
+        "class": "W",
+        "from": "transactions#inputs",
+        "from_fields": null,
+        "source": "V0.1 DWD 表与字段",
+        "summary": "独立输入入口",
+        "to": "inputs",
+        "to_fields": null
+      },
+      {
+        "class": "W",
+        "from": "transactions#outputs",
+        "from_fields": null,
+        "source": "V0.1 DWD 表与字段",
+        "summary": "独立输出入口",
+        "to": "outputs",
+        "to_fields": null
+      }
+    ],
+    "nodes": [
+      {
+        "details": [
+          "区块与共识"
+        ],
+        "field": null,
+        "id": "blocks",
+        "table": "bigquery-public-data.crypto_zcash.blocks"
+      },
+      {
+        "details": [
+          "交易",
+          "嵌套输入输出"
+        ],
+        "field": null,
+        "id": "transactions",
+        "table": "bigquery-public-data.crypto_zcash.transactions"
+      },
+      {
+        "details": [
+          "RECORD REPEATED"
+        ],
+        "field": "inputs",
+        "id": "transactions#inputs",
+        "table": "bigquery-public-data.crypto_zcash.transactions"
+      },
+      {
+        "details": [
+          "RECORD REPEATED"
+        ],
+        "field": "outputs",
+        "id": "transactions#outputs",
+        "table": "bigquery-public-data.crypto_zcash.transactions"
+      },
+      {
+        "details": [
+          "UTXO 输入"
+        ],
+        "field": null,
+        "id": "inputs",
+        "table": "bigquery-public-data.crypto_zcash.inputs"
+      },
+      {
+        "details": [
+          "UTXO 输出"
+        ],
+        "field": null,
+        "id": "outputs",
+        "table": "bigquery-public-data.crypto_zcash.outputs"
+      }
+    ],
+    "protocol_basis": "DOCUMENTED",
+    "protocol_labels": [
+      "UTXO",
+      "PRIVACY_TRANSACTION"
+    ],
+    "protocol_sources": [
+      "https://zips.z.cash/protocol/protocol.pdf",
+      "https://github.com/blockchain-etl/bitcoin-etl"
+    ],
+    "representative": "bigquery-public-data.crypto_zcash",
+    "snapshot": "2026-11-26-review",
+    "source_scope": null,
+    "summary": "透明输入输出沿用 UTXO。ETL 也会把部分 shielded 数据映射到输入输出结构。其粒度无法据此追溯屏蔽收款人。",
+    "warehouse_labels": [
+      "BLOCK_CONSENSUS",
+      "TRANSACTION",
+      "UTXO_INPUT",
+      "UTXO_OUTPUT"
+    ]
+  },
+  {
+    "blockchain": "zilliqa",
+    "dataset_count": 2,
+    "display_name": "Zilliqa",
+    "edges": [
+      {
+        "class": "I",
+        "from": "tx_blocks",
+        "from_fields": [
+          "number"
+        ],
+        "source": "V0.1 DWD 字段",
+        "summary": "候选区块序号",
+        "to": "transactions",
+        "to_fields": [
+          "block_number"
+        ]
+      },
+      {
+        "class": "P",
+        "from": "transactions",
+        "from_fields": null,
+        "source": "https://dev.zilliqa.com/zilliqa2/api/apis/api/zilliqa/GetTransaction/",
+        "summary": "执行可产生 Scilla 日志",
+        "to": "event_logs",
+        "to_fields": null
+      },
+      {
+        "class": "P",
+        "from": "transactions",
+        "from_fields": null,
+        "source": "https://dev.zilliqa.com/zilliqa2/api/apis/api/zilliqa/GetTransaction/",
+        "summary": "回执可记录 transitions",
+        "to": "transitions",
+        "to_fields": null
+      }
+    ],
+    "nodes": [
+      {
+        "details": [
+          "区块与共识"
+        ],
+        "field": null,
+        "id": "tx_blocks",
+        "table": "bigquery-public-data.crypto_zilliqa.tx_blocks"
+      },
+      {
+        "details": [
+          "交易"
+        ],
+        "field": null,
+        "id": "transactions",
+        "table": "bigquery-public-data.crypto_zilliqa.transactions"
+      },
+      {
+        "details": [
+          "事件与日志"
+        ],
+        "field": null,
+        "id": "event_logs",
+        "table": "bigquery-public-data.crypto_zilliqa.event_logs"
+      },
+      {
+        "details": [
+          "内部调用与指令"
+        ],
+        "field": null,
+        "id": "transitions",
+        "table": "bigquery-public-data.crypto_zilliqa.transitions"
+      }
+    ],
+    "protocol_basis": "DOCUMENTED",
+    "protocol_labels": [
+      "ACCOUNT_BASED",
+      "SCILLA_TRANSITIONS"
+    ],
+    "protocol_sources": [
+      "https://dev.zilliqa.com/zilliqa2/api/apis/api/zilliqa/GetTransaction/"
+    ],
+    "representative": "bigquery-public-data.crypto_zilliqa",
+    "snapshot": "2026-11-26-review",
+    "source_scope": null,
+    "summary": "Zilliqa RPC 中回执可暴露 Scilla 日志和 transitions。数据仓库以独立表暴露它们；不把该快照推及新版 EVM 日志。",
+    "warehouse_labels": [
+      "BLOCK_CONSENSUS",
+      "TRANSACTION",
+      "EVENT_LOG",
+      "INTERNAL_CALL"
+    ]
+  }
+]

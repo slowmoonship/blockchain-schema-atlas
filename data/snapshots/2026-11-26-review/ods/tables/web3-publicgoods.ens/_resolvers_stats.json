@@ -1,0 +1,86 @@
+{
+  "creationTime": "1795664120082",
+  "etag": "tNnPloD2VODzo9TAI54+RQ==",
+  "id": "web3-publicgoods:ens._resolvers_stats",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795664120083",
+  "location": "US",
+  "numActiveLogicalBytes": "112",
+  "numActivePhysicalBytes": "25645",
+  "numBytes": "112",
+  "numCurrentPhysicalBytes": "3207",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "1",
+  "numTimeTravelPhysicalBytes": "22438",
+  "numTotalLogicalBytes": "112",
+  "numTotalPhysicalBytes": "25645",
+  "schema": {
+    "fields": [
+      {
+        "name": "total_resolver_records",
+        "type": "INTEGER"
+      },
+      {
+        "name": "unique_resolver_addresses",
+        "type": "INTEGER"
+      },
+      {
+        "name": "unique_nodes",
+        "type": "INTEGER"
+      },
+      {
+        "name": "nodes_with_eth_address",
+        "type": "INTEGER"
+      },
+      {
+        "name": "nodes_with_text_records",
+        "type": "INTEGER"
+      },
+      {
+        "name": "nodes_with_multichain_addresses",
+        "type": "INTEGER"
+      },
+      {
+        "name": "nodes_with_contenthash",
+        "type": "INTEGER"
+      },
+      {
+        "name": "nodes_with_raw_contenthash",
+        "type": "INTEGER"
+      },
+      {
+        "name": "nodes_with_decoded_contenthash",
+        "type": "INTEGER"
+      },
+      {
+        "name": "nodes_with_ipfs_content",
+        "type": "INTEGER"
+      },
+      {
+        "name": "nodes_with_ipns_content",
+        "type": "INTEGER"
+      },
+      {
+        "name": "nodes_with_swarm_content",
+        "type": "INTEGER"
+      },
+      {
+        "name": "nodes_with_reverse_name",
+        "type": "INTEGER"
+      },
+      {
+        "name": "stats_generated_at",
+        "type": "TIMESTAMP"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/web3-publicgoods/datasets/ens/tables/_resolvers_stats",
+  "tableReference": {
+    "datasetId": "ens",
+    "projectId": "web3-publicgoods",
+    "tableId": "_resolvers_stats"
+  },
+  "type": "TABLE"
+}

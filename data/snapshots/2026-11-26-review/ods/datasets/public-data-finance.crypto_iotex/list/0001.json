@@ -1,0 +1,89 @@
+{
+  "etag": "vYyv1aDjTI8X4XCJYlBN4g==",
+  "kind": "bigquery#tableList",
+  "tables": [
+    {
+      "creationTime": "1598868337949",
+      "id": "public-data-finance:crypto_iotex.actions",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_iotex",
+        "projectId": "public-data-finance",
+        "tableId": "actions"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1598868408024",
+      "id": "public-data-finance:crypto_iotex.blocks",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_iotex",
+        "projectId": "public-data-finance",
+        "tableId": "blocks"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1599044345326",
+      "id": "public-data-finance:crypto_iotex.errors",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_iotex",
+        "projectId": "public-data-finance",
+        "tableId": "errors"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1598867281802",
+      "id": "public-data-finance:crypto_iotex.initial_balances",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_iotex",
+        "projectId": "public-data-finance",
+        "tableId": "initial_balances"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1598868381769",
+      "id": "public-data-finance:crypto_iotex.logs",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_iotex",
+        "projectId": "public-data-finance",
+        "tableId": "logs"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1598868405877",
+      "id": "public-data-finance:crypto_iotex.transaction_logs",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_iotex",
+        "projectId": "public-data-finance",
+        "tableId": "transaction_logs"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    }
+  ],
+  "totalItems": 6
+}

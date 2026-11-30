@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.env.*
+data/snapshots/.building-*
+data/snapshots/.running
+data/snapshots/.failed-*
+credentials.json
+*service-account*.json
+application_default_credentials.json
+adc.json
+.DS_Store

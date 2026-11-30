@@ -1,0 +1,83 @@
+{
+  "clustering": {
+    "fields": [
+      "contract_id"
+    ]
+  },
+  "creationTime": "1781630952324",
+  "description": "Denormalized Soroban host-emitted `core_metrics` diagnostic events extracted from `history_contract_events` and joined to the root contract from each transaction's `invoke_host_function` operation. One row per\n`(transaction_hash, metric_key)`.\n\nThe Soroban host emits 19 core_metrics events at the end of every transaction summarizing the resources consumed by the invocation: CPU instructions, memory bytes, ledger entries read/written, event emission,\ninvocation time, and per-category read/write/key/code byte counters. These events live inside JSON columns (`topics_decoded`, `data_decoded`) on `history_contract_events`, which makes them expensive to query at\nscale — dashboards that previously parsed JSON for every query now read pre-extracted INT64 columns from this mart.\n\n`contract_id` is sourced via LEFT JOIN to `enriched_history_operations_soroban` filtered to `invoke_host_function` ops (`op_type = 24`) with a populated, non-empty `contract_id`. Rows where the join misses\n(~0.001% of rows) are kept with `contract_id = NULL`; these correspond to:\n\n* `invoke_host_function` with sub-type `upload_wasm` — no contract exists yet; the uploaded artifact is a `ContractCode` entry identified by its Wasm hash.\n* `extend_footprint_ttl` / `restore_footprint` transactions with no accompanying `invoke_host_function` op.\n\nIncludes both successful and failed Soroban transactions, since the host emits core_metrics regardless of outcome and fees are charged on failed invocations.\n\nPartitioned by `closed_at` (daily), clustered by `contract_id`. Backfilled from 2024-02-20 (Soroban launch).",
+  "etag": "bWzQvIeFR2nKWtJops2RHg==",
+  "id": "crypto-stellar:crypto_stellar_dbt.soroban_core_metrics",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795612635962",
+  "location": "US",
+  "numActiveLogicalBytes": "556393225509",
+  "numActivePhysicalBytes": "109995224861",
+  "numBytes": "3222760191665",
+  "numCurrentPhysicalBytes": "625693941961",
+  "numLongTermBytes": "2666366966156",
+  "numLongTermLogicalBytes": "2666366966156",
+  "numLongTermPhysicalBytes": "523276473397",
+  "numPartitions": "1007",
+  "numRows": "17342055649",
+  "numTimeTravelPhysicalBytes": "7577756297",
+  "numTotalLogicalBytes": "3222760191665",
+  "numTotalPhysicalBytes": "633271698258",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "closed_at"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "Timestamp the ledger that included this transaction was closed by the Stellar network. Partition key for the table.",
+        "name": "closed_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Sequence number of the ledger that included this transaction. Allows ledger-grain analysis (e.g., aggregating metric_value per ledger to compute per-ledger resource utilization against the protocol's\nledger-level limits).",
+        "name": "ledger_sequence",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Hex hash of the Soroban transaction that produced this metric. Combined with `metric_key`, forms the table's unique grain (one row per metric per transaction).",
+        "name": "transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The Soroban smart contract address (strkey `C...`) invoked at the root of this transaction's `invoke_host_function` operation. Reflects the contract the user's wallet directly called — *not* contracts called\ninternally via cross-contract invocation. Cluster key for the table.\n\nNULL when the transaction has no `invoke_host_function` op with a populated root contract — i.e., `invoke_host_function` with sub-type `upload_wasm`, or transactions whose only Soroban ops are\n`extend_footprint_ttl` / `restore_footprint`. These cases are kept (LEFT JOIN) so per-metric `COUNT(*)` and `SUM(metric_value)` totals match the raw `history_contract_events` source row-for-row.",
+        "name": "contract_id",
+        "type": "STRING"
+      },
+      {
+        "description": "Symbol from `topics_decoded[1].symbol` on the host-emitted `core_metrics` diagnostic event. One of 19 values the Soroban host emits per transaction:\n\n* `cpu_insn` — CPU instructions consumed.\n* `mem_byte` — Memory bytes allocated during invocation.\n* `invoke_time_nsecs` — Invocation time in nanoseconds.\n* `read_entry` / `write_entry` — Count of ledger entries read or written.\n* `ledger_read_byte` / `ledger_write_byte` — Total bytes read/written to ledger.\n* `read_data_byte` / `write_data_byte` — Bytes read/written specifically to `ContractData` entries.\n* `read_code_byte` / `write_code_byte` — Bytes read/written to `ContractCode` entries.\n* `read_key_byte` / `write_key_byte` — Bytes read/written for ledger entry keys.\n* `max_rw_data_byte` / `max_rw_code_byte` / `max_rw_key_byte` — Resource limit caps per byte counter at execution.\n* `emit_event` — Count of contract-emitted events.\n* `emit_event_byte` — Total bytes of contract-emitted events.\n* `max_emit_event_byte` — Resource limit cap for event byte size.",
+        "name": "metric_key",
+        "type": "STRING"
+      },
+      {
+        "description": "The u64 value of the corresponding `metric_key`, extracted from `data_decoded.u64` and cast to INT64. Always non-null and non-negative. Semantic interpretation depends on `metric_key`: a count for entry/event\nmetrics, a byte total for byte metrics, a nanosecond duration for `invoke_time_nsecs`, or the protocol-level resource limit for `max_*` metrics.",
+        "name": "metric_value",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Timestamp when the Airflow DAG run started. Used for pipeline metadata and debugging.",
+        "name": "airflow_start_ts",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar_dbt/tables/soroban_core_metrics",
+  "tableReference": {
+    "datasetId": "crypto_stellar_dbt",
+    "projectId": "crypto-stellar",
+    "tableId": "soroban_core_metrics"
+  },
+  "timePartitioning": {
+    "field": "closed_at",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

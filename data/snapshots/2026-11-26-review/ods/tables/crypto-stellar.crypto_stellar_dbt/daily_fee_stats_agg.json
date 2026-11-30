@@ -1,0 +1,336 @@
+{
+  "clustering": {
+    "fields": [
+      "day_agg"
+    ]
+  },
+  "creationTime": "1795611931386",
+  "description": "Daily aggregation of ledger-grain fee statistics from `ledger_fee_stats_agg`. Rolls up ledger-level fee metrics to day grain, splitting transactions into Classic and Soroban categories. Includes surge pricing percentages and weighted-average inclusion fees per operation.",
+  "etag": "Q1QywjRUutEaqUezpodu1g==",
+  "id": "crypto-stellar:crypto_stellar_dbt.daily_fee_stats_agg",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795611932956",
+  "location": "US",
+  "numActiveLogicalBytes": "1611928",
+  "numActivePhysicalBytes": "3421020",
+  "numBytes": "1611928",
+  "numCurrentPhysicalBytes": "428285",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "4052",
+  "numTimeTravelPhysicalBytes": "2992735",
+  "numTotalLogicalBytes": "1611928",
+  "numTotalPhysicalBytes": "3421020",
+  "schema": {
+    "fields": [
+      {
+        "description": "Day when the ledger fee stats were aggregated.",
+        "name": "day_agg",
+        "type": "DATE"
+      },
+      {
+        "description": "Sum of fee_charged across all transactions (Classic + Soroban) in the ledger. This is the total fees actually paid.",
+        "name": "total_fee_charged",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Maximum fee_charged across all transactions (Classic + Soroban) in the ledger.",
+        "name": "max_fee_charged",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Total number of transactions (Classic + Soroban) in the ledger.",
+        "name": "txn_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Number of failed transactions (Classic + Soroban) in the ledger. Failed transactions are still included in all fee aggregates because inclusion_fee_charged and non_refundable_resource_fee_charged are charged regardless of transaction success.",
+        "name": "failed_txn_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Total number of effective operations across all transactions (Classic + Soroban) in the ledger. Uses effective_txn_operation_count, which adds 1 to the operation count for fee-bump transactions (where new_max_fee is not null) to account for the extra inner transaction. This is the same denominator used when calculating per-operation fee metrics.",
+        "name": "total_effective_txn_operation_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Total number of raw operations (txn_operation_count) across all transactions (Classic + Soroban) in the ledger. Unlike effective operation count, this does NOT include fee-bump transactions. Useful for reconciling with network-level operation counts reported elsewhere.",
+        "name": "total_raw_txn_operation_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "First (minimum) ledger sequence number for the day.",
+        "name": "min_ledger_sequence",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Last (maximum) ledger sequence number for the day.",
+        "name": "max_ledger_sequence",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Total number of ledgers processed for the day, regardless of whether they contain Classic or Soroban transactions. Used as the denominator for `total_pct_ledgers_in_surge`.",
+        "name": "total_ledgers",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Number of Classic transactions in the ledger. Classic transactions have resource_fee = 0.",
+        "name": "classic_txn_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Number of failed Classic transactions in the ledger.",
+        "name": "classic_failed_txn_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Total number of effective operations across Classic transactions in the ledger. Uses effective_txn_operation_count, which adds 1 for fee-bump transactions. This is the same denominator used in classic_max_inclusion_fee_per_op and classic_min_inclusion_fee_per_op.",
+        "name": "classic_total_effective_operation_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Total number of raw operations (txn_operation_count) across Classic transactions in the ledger. Unlike effective operation count, this does NOT include fee-bump transactions. Useful for reconciling with network-level operation counts.",
+        "name": "classic_total_raw_operation_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Sum of fee_charged across Classic transactions. For Classic txns, fee_charged is the inclusion fee (no resource_fee component).",
+        "name": "classic_sum_fee_charged",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Maximum fee_charged across Classic transactions in the ledger.",
+        "name": "classic_max_fee_charged",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Sum of COALESCE(new_max_fee, max_fee) across Classic transactions. Represents total willingness-to-pay.",
+        "name": "classic_sum_max_fee",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Maximum of COALESCE(new_max_fee, max_fee) across Classic transactions in the ledger.",
+        "name": "classic_max_max_fee",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Maximum inclusion fee per operation (fee_charged / effective_txn_operation_count) across Classic transactions. Fee-bump txns add 1 to the operation count.",
+        "name": "classic_max_inclusion_fee_per_op",
+        "type": "FLOAT"
+      },
+      {
+        "description": "Minimum inclusion fee per operation across Classic transactions in the ledger.",
+        "name": "classic_min_inclusion_fee_per_op",
+        "type": "FLOAT"
+      },
+      {
+        "description": "Total number of ledgers containing at least one Classic transaction for the day.",
+        "name": "classic_total_ledgers",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Number of ledgers where at least one Classic transaction experienced surge pricing for the day.",
+        "name": "classic_surge_ledger_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Total number of Classic transactions that experienced surge pricing across all ledgers for the day.",
+        "name": "classic_total_surge_txn_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Total operations in Classic transactions that experienced surge pricing across all ledgers for the day.",
+        "name": "classic_total_surge_operation_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Percentage of Classic-containing ledgers that experienced surge pricing for the day. Calculated as 100 * classic_surge_ledger_count / classic_total_ledgers.",
+        "name": "classic_pct_ledgers_in_surge",
+        "type": "FLOAT"
+      },
+      {
+        "description": "Number of Soroban transactions in the ledger. Soroban transactions have resource_fee > 0.",
+        "name": "soroban_txn_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Number of failed Soroban transactions in the ledger. Even failed Soroban transactions are charged inclusion_fee_charged and non_refundable_resource_fee_charged, so they are included in all fee aggregates.",
+        "name": "soroban_failed_txn_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Total number of effective operations across Soroban transactions in the ledger. Uses effective_txn_operation_count, which adds 1 for fee-bump transactions. This is the same denominator used in soroban_max_inclusion_fee_per_op and soroban_min_inclusion_fee_per_op.",
+        "name": "soroban_total_effective_operation_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Total number of raw operations (txn_operation_count) across Soroban transactions in the ledger. Unlike effective operation count, this does NOT include fee-bump transactions. Useful for reconciling with network-level operation counts.",
+        "name": "soroban_total_raw_operation_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Sum of fee_charged across Soroban transactions. fee_charged = inclusion_fee_charged + non_refundable_resource_fee_charged + refundable_resource_fee_charged.",
+        "name": "soroban_sum_fee_charged",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Maximum fee_charged across Soroban transactions in the ledger.",
+        "name": "soroban_max_fee_charged",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Sum of inclusion_fee_charged across Soroban transactions. Soroban transactions contain exactly 1 operation (invokeHostFunction). The base inclusion fee is 100 stroops per operation. For fee-bump transactions, the effective operation count increases by 1, so the base inclusion fee becomes (1 + 1) * 100 = 200 stroops per transaction. If inclusion_fee_charged exceeds this base, the ledger experienced inclusion fee surge pricing.",
+        "name": "soroban_sum_inclusion_fee_charged",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Maximum inclusion_fee_charged across Soroban transactions in the ledger.",
+        "name": "soroban_max_inclusion_fee_charged",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Sum of inclusion_fee_bid across Soroban transactions. inclusion_fee_bid = COALESCE(new_max_fee, max_fee) - resource_fee.",
+        "name": "soroban_sum_inclusion_fee_bid",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Maximum inclusion_fee_bid across Soroban transactions in the ledger.",
+        "name": "soroban_max_inclusion_fee_bid",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Maximum inclusion fee per operation (inclusion_fee_charged / effective_txn_operation_count) across Soroban transactions in the ledger.",
+        "name": "soroban_max_inclusion_fee_per_op",
+        "type": "FLOAT"
+      },
+      {
+        "description": "Minimum inclusion fee per operation across Soroban transactions in the ledger.",
+        "name": "soroban_min_inclusion_fee_per_op",
+        "type": "FLOAT"
+      },
+      {
+        "description": "Sum of resource_fee (the pre-execution budget for Soroban resource consumption) across Soroban transactions in the ledger.",
+        "name": "soroban_sum_resource_fee",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Maximum resource_fee across Soroban transactions in the ledger.",
+        "name": "soroban_max_resource_fee",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Minimum resource_fee across Soroban transactions in the ledger.",
+        "name": "soroban_min_resource_fee",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Sum of non_refundable_resource_fee_charged across Soroban transactions. Covers CPU instructions, read bytes, write bytes, and bandwidth. Charged based on declared resources regardless of tx success/failure.",
+        "name": "soroban_sum_non_refundable_resource_fee_charged",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Maximum non_refundable_resource_fee_charged across Soroban transactions in the ledger.",
+        "name": "soroban_max_non_refundable_resource_fee_charged",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Minimum non_refundable_resource_fee_charged across Soroban transactions in the ledger.",
+        "name": "soroban_min_non_refundable_resource_fee_charged",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Sum of refundable_resource_fee_charged across Soroban transactions. Covers rent, events, and return value. Based on actual usage; 0 for failed transactions.",
+        "name": "soroban_sum_refundable_resource_fee_charged",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Maximum refundable_resource_fee_charged across Soroban transactions in the ledger.",
+        "name": "soroban_max_refundable_resource_fee_charged",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Minimum refundable_resource_fee_charged across Soroban transactions in the ledger.",
+        "name": "soroban_min_refundable_resource_fee_charged",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Sum of resource_fee_refund across Soroban transactions. NOTE: Currently broken -- always 0. Should be: resource_fee - non_refundable_resource_fee_charged - refundable_resource_fee_charged.",
+        "name": "soroban_sum_resource_fee_refund",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Maximum resource_fee_refund across Soroban transactions. NOTE: Currently broken -- always 0.",
+        "name": "soroban_max_resource_fee_refund",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Minimum resource_fee_refund across Soroban transactions. NOTE: Currently broken -- always 0.",
+        "name": "soroban_min_resource_fee_refund",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Sum of rent_fee_charged across Soroban transactions. This is the portion of refundable_resource_fee_charged that went to ledger entry TTL extensions.",
+        "name": "soroban_sum_rent_fee_charged",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Maximum rent_fee_charged across Soroban transactions in the ledger.",
+        "name": "soroban_max_rent_fee_charged",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Minimum rent_fee_charged across Soroban transactions in the ledger. Will be 0 for ledgers where all Soroban transactions failed, as rent is not charged on failed transactions.",
+        "name": "soroban_min_rent_fee_charged",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Total number of ledgers containing at least one Soroban transaction for the day.",
+        "name": "soroban_total_ledgers",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Number of ledgers where at least one Soroban transaction experienced surge pricing for the day.",
+        "name": "soroban_surge_ledger_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Total number of Soroban transactions that experienced surge pricing across all ledgers for the day.",
+        "name": "soroban_total_surge_txn_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Total operations in Soroban transactions that experienced surge pricing across all ledgers for the day.",
+        "name": "soroban_total_surge_operation_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Percentage of Soroban-containing ledgers that experienced surge pricing for the day. Calculated as 100 * soroban_surge_ledger_count / soroban_total_ledgers.",
+        "name": "soroban_pct_ledgers_in_surge",
+        "type": "FLOAT"
+      },
+      {
+        "description": "Percentage of all ledgers for the day where at least one transaction (Classic or Soroban) experienced surge pricing. Calculated as 100 * count(ledgers where classic_is_surge_ledger or soroban_is_surge_ledger) / total ledgers.",
+        "name": "total_pct_ledgers_in_surge",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The cumulative fee pool balance (in stroops) at the end of the day, taken from the last ledger that closed on that day. This is a running total of all transaction fees ever collected by the network, not the fees for a single day. To see daily fees collected, use total_fee_charged instead.",
+        "name": "fee_pool",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Timestamp when the Airflow DAG run started. Used for pipeline metadata and debugging.",
+        "name": "airflow_start_ts",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar_dbt/tables/daily_fee_stats_agg",
+  "tableReference": {
+    "datasetId": "crypto_stellar_dbt",
+    "projectId": "crypto-stellar",
+    "tableId": "daily_fee_stats_agg"
+  },
+  "type": "TABLE"
+}

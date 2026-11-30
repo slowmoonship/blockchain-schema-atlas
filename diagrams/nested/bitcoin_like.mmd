@@ -1,0 +1,40 @@
+flowchart LR
+  n60a059ac2863["bigquery-public-data.crypto_zcash.transactions"]
+  nbcef88df4ab5["inputs · RECORD · REPEATED"]
+  n60a059ac2863 --> nbcef88df4ab5
+  n6bb6366353bc["addresses · STRING · REPEATED"]
+  nbcef88df4ab5 --> n6bb6366353bc
+  nf410f968f83a["index · INTEGER · REQUIRED"]
+  nbcef88df4ab5 --> nf410f968f83a
+  ndc115ade7c2b["required_signatures · INTEGER · NULLABLE"]
+  nbcef88df4ab5 --> ndc115ade7c2b
+  nb1dff32ce367["script_asm · STRING · NULLABLE"]
+  nbcef88df4ab5 --> nb1dff32ce367
+  n762750692bb9["script_hex · STRING · NULLABLE"]
+  nbcef88df4ab5 --> n762750692bb9
+  n8e682e46943a["sequence · INTEGER · NULLABLE"]
+  nbcef88df4ab5 --> n8e682e46943a
+  nea39b4c71b80["spent_output_index · INTEGER · NULLABLE"]
+  nbcef88df4ab5 --> nea39b4c71b80
+  n0ffcef79fd83["spent_transaction_hash · STRING · NULLABLE"]
+  nbcef88df4ab5 --> n0ffcef79fd83
+  n71e4ac71f8ab["type · STRING · NULLABLE"]
+  nbcef88df4ab5 --> n71e4ac71f8ab
+  ned8301eb3e65["value · NUMERIC · NULLABLE"]
+  nbcef88df4ab5 --> ned8301eb3e65
+  nd46be4f7927a["outputs · RECORD · REPEATED"]
+  n60a059ac2863 --> nd46be4f7927a
+  n62b4455812f5["addresses · STRING · REPEATED"]
+  nd46be4f7927a --> n62b4455812f5
+  n9a9753794800["index · INTEGER · REQUIRED"]
+  nd46be4f7927a --> n9a9753794800
+  n5371d653d8de["required_signatures · INTEGER · NULLABLE"]
+  nd46be4f7927a --> n5371d653d8de
+  n0ea46506db8f["script_asm · STRING · NULLABLE"]
+  nd46be4f7927a --> n0ea46506db8f
+  n037afe38d206["script_hex · STRING · NULLABLE"]
+  nd46be4f7927a --> n037afe38d206
+  nafe94ce8a52d["type · STRING · NULLABLE"]
+  nd46be4f7927a --> nafe94ce8a52d
+  nb004db3b81fb["value · NUMERIC · NULLABLE"]
+  nd46be4f7927a --> nb004db3b81fb

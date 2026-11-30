@@ -1,0 +1,89 @@
+{
+  "etag": "qE4XocapIl/SODEbcrRpHA==",
+  "kind": "bigquery#tableList",
+  "tables": [
+    {
+      "creationTime": "1662446597925",
+      "id": "bigquery-public-data:crypto_iotex.actions",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_iotex",
+        "projectId": "bigquery-public-data",
+        "tableId": "actions"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1662446600671",
+      "id": "bigquery-public-data:crypto_iotex.blocks",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_iotex",
+        "projectId": "bigquery-public-data",
+        "tableId": "blocks"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1662446539098",
+      "id": "bigquery-public-data:crypto_iotex.errors",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_iotex",
+        "projectId": "bigquery-public-data",
+        "tableId": "errors"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1662446540213",
+      "id": "bigquery-public-data:crypto_iotex.initial_balances",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_iotex",
+        "projectId": "bigquery-public-data",
+        "tableId": "initial_balances"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1662446587519",
+      "id": "bigquery-public-data:crypto_iotex.logs",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_iotex",
+        "projectId": "bigquery-public-data",
+        "tableId": "logs"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1662446593157",
+      "id": "bigquery-public-data:crypto_iotex.transaction_logs",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_iotex",
+        "projectId": "bigquery-public-data",
+        "tableId": "transaction_logs"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    }
+  ],
+  "totalItems": 6
+}

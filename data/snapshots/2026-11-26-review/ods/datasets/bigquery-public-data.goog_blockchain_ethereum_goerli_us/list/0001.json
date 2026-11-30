@@ -1,0 +1,107 @@
+{
+  "etag": "Au5Ol5eqaSwUrB6TfgR/Dw==",
+  "kind": "bigquery#tableList",
+  "tables": [
+    {
+      "clustering": {
+        "fields": [
+          "block_timestamp"
+        ]
+      },
+      "creationTime": "1701408609377",
+      "id": "bigquery-public-data:goog_blockchain_ethereum_goerli_us.blocks",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "goog_blockchain_ethereum_goerli_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "blocks"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "block_timestamp"
+        ]
+      },
+      "creationTime": "1716925716837",
+      "id": "bigquery-public-data:goog_blockchain_ethereum_goerli_us.decoded_events",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "goog_blockchain_ethereum_goerli_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "decoded_events"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "block_timestamp"
+        ]
+      },
+      "creationTime": "1701408609336",
+      "id": "bigquery-public-data:goog_blockchain_ethereum_goerli_us.logs",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "goog_blockchain_ethereum_goerli_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "logs"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "block_timestamp"
+        ]
+      },
+      "creationTime": "1701414426965",
+      "id": "bigquery-public-data:goog_blockchain_ethereum_goerli_us.receipts",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "goog_blockchain_ethereum_goerli_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "receipts"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "block_timestamp"
+        ]
+      },
+      "creationTime": "1701414426927",
+      "id": "bigquery-public-data:goog_blockchain_ethereum_goerli_us.transactions",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "goog_blockchain_ethereum_goerli_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "transactions"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    }
+  ],
+  "totalItems": 5
+}

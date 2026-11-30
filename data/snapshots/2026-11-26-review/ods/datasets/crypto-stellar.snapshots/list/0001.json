@@ -1,0 +1,178 @@
+{
+  "etag": "/hrpV8f/5HSLn41zq7v1yQ==",
+  "kind": "bigquery#tableList",
+  "tables": [
+    {
+      "clustering": {
+        "fields": [
+          "account_id"
+        ]
+      },
+      "creationTime": "1787842975092",
+      "id": "crypto-stellar:snapshots.accounts_snapshot",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "snapshots",
+        "projectId": "crypto-stellar",
+        "tableId": "accounts_snapshot"
+      },
+      "timePartitioning": {
+        "field": "valid_to",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "contract_id",
+          "ledger_key_hash"
+        ]
+      },
+      "creationTime": "1787842984184",
+      "id": "crypto-stellar:snapshots.contract_data_snapshot",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "snapshots",
+        "projectId": "crypto-stellar",
+        "tableId": "contract_data_snapshot"
+      },
+      "timePartitioning": {
+        "field": "valid_to",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "ledger_key_hash"
+        ]
+      },
+      "creationTime": "1787844812903",
+      "id": "crypto-stellar:snapshots.evicted_keys_snapshot",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "snapshots",
+        "projectId": "crypto-stellar",
+        "tableId": "evicted_keys_snapshot"
+      },
+      "timePartitioning": {
+        "field": "valid_to",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "liquidity_pool_id"
+        ]
+      },
+      "creationTime": "1787845735421",
+      "id": "crypto-stellar:snapshots.liquidity_pools_snapshot",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "snapshots",
+        "projectId": "crypto-stellar",
+        "tableId": "liquidity_pools_snapshot"
+      },
+      "timePartitioning": {
+        "field": "valid_to",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "asset_code"
+        ]
+      },
+      "creationTime": "1787845765984",
+      "id": "crypto-stellar:snapshots.reflector_prices_data_cex_snapshot",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "snapshots",
+        "projectId": "crypto-stellar",
+        "tableId": "reflector_prices_data_cex_snapshot"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "asset_code"
+        ]
+      },
+      "creationTime": "1787845788572",
+      "id": "crypto-stellar:snapshots.reflector_prices_data_fex_snapshot",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "snapshots",
+        "projectId": "crypto-stellar",
+        "tableId": "reflector_prices_data_fex_snapshot"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "asset_contract_id"
+        ]
+      },
+      "creationTime": "1793102033178",
+      "id": "crypto-stellar:snapshots.reflector_prices_data_sdex_snapshot",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "snapshots",
+        "projectId": "crypto-stellar",
+        "tableId": "reflector_prices_data_sdex_snapshot"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "account_id",
+          "asset_id"
+        ]
+      },
+      "creationTime": "1787845862176",
+      "id": "crypto-stellar:snapshots.trustlines_snapshot",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "snapshots",
+        "projectId": "crypto-stellar",
+        "tableId": "trustlines_snapshot"
+      },
+      "timePartitioning": {
+        "field": "valid_to",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "account_id",
+          "asset_id"
+        ]
+      },
+      "creationTime": "1785351663811",
+      "id": "crypto-stellar:snapshots.trustlines_snapshot_prefix_20260729",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "snapshots",
+        "projectId": "crypto-stellar",
+        "tableId": "trustlines_snapshot_prefix_20260729"
+      },
+      "timePartitioning": {
+        "field": "valid_to",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    }
+  ],
+  "totalItems": 9
+}

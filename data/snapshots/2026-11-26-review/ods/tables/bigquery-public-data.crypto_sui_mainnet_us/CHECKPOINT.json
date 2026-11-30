@@ -1,0 +1,147 @@
+{
+  "clustering": {
+    "fields": [
+      "epoch",
+      "sequence_number"
+    ]
+  },
+  "creationTime": "1764785788991",
+  "description": "Partitioned by Integer range. Clustered by epoch & sequence_number.",
+  "etag": "PMrAa/KMnaqsjfYzW/S3Qw==",
+  "id": "bigquery-public-data:crypto_sui_mainnet_us.CHECKPOINT",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795693516979",
+  "location": "US",
+  "numActiveLogicalBytes": "11936201513",
+  "numActivePhysicalBytes": "6097822111",
+  "numBytes": "119806089248",
+  "numCurrentPhysicalBytes": "61056349567",
+  "numLongTermBytes": "107869887735",
+  "numLongTermLogicalBytes": "107869887735",
+  "numLongTermPhysicalBytes": "54958527456",
+  "numPartitions": "134",
+  "numRows": "349401178",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "119806089248",
+  "numTotalPhysicalBytes": "61056349567",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "epoch"
+      }
+    ]
+  },
+  "rangePartitioning": {
+    "field": "epoch",
+    "range": {
+      "end": "100000",
+      "interval": "10",
+      "start": "0"
+    }
+  },
+  "schema": {
+    "fields": [
+      {
+        "mode": "REQUIRED",
+        "name": "checkpoint_digest",
+        "type": "STRING"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "sequence_number",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "epoch",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "timestamp_ms",
+        "type": "INTEGER"
+      },
+      {
+        "name": "previous_checkpoint_digest",
+        "type": "STRING"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "end_of_epoch",
+        "type": "BOOLEAN"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "total_gas_cost",
+        "precision": "20",
+        "type": "NUMERIC"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "computation_cost",
+        "precision": "20",
+        "type": "NUMERIC"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "storage_cost",
+        "precision": "20",
+        "type": "NUMERIC"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "storage_rebate",
+        "precision": "20",
+        "type": "NUMERIC"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "non_refundable_storage_fee",
+        "precision": "20",
+        "type": "NUMERIC"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "total_transaction_blocks",
+        "precision": "20",
+        "type": "NUMERIC"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "total_transactions",
+        "precision": "20",
+        "type": "NUMERIC"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "total_successful_transaction_blocks",
+        "precision": "20",
+        "type": "NUMERIC"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "total_successful_transactions",
+        "precision": "20",
+        "type": "NUMERIC"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "network_total_transaction",
+        "precision": "20",
+        "type": "NUMERIC"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "validator_signature",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_sui_mainnet_us/tables/CHECKPOINT",
+  "tableReference": {
+    "datasetId": "crypto_sui_mainnet_us",
+    "projectId": "bigquery-public-data",
+    "tableId": "CHECKPOINT"
+  },
+  "type": "TABLE"
+}

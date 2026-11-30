@@ -1,0 +1,133 @@
+{
+  "clustering": {
+    "fields": [
+      "block_timestamp",
+      "tx_version",
+      "change_type",
+      "state_key_hash"
+    ]
+  },
+  "creationTime": "1713443570523",
+  "etag": "z3xAVrGWdyT6pl7xS5C7iA==",
+  "id": "bigquery-public-data:crypto_aptos_testnet_us.changes",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795654827065",
+  "location": "US",
+  "numActiveLogicalBytes": "2437473947571",
+  "numActivePhysicalBytes": "83245591864",
+  "numBytes": "14462991041034",
+  "numCurrentPhysicalBytes": "1282539236587",
+  "numLongTermBytes": "12025517093463",
+  "numLongTermLogicalBytes": "12025517093463",
+  "numLongTermPhysicalBytes": "1199293644723",
+  "numPartitions": "668",
+  "numRows": "51557401801",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "14462991041034",
+  "numTotalPhysicalBytes": "1282539236587",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_height"
+      }
+    ]
+  },
+  "rangePartitioning": {
+    "field": "block_height",
+    "range": {
+      "end": "4000000000",
+      "interval": "1000000",
+      "start": "0"
+    }
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "The block height this change occurred during.",
+        "mode": "REQUIRED",
+        "name": "block_height",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The timestamp of the block this change occurred during.",
+        "mode": "REQUIRED",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The unix timestamp of when the block was finalized.",
+        "fields": [
+          {
+            "description": "The number of seconds since the unix epoch.",
+            "mode": "REQUIRED",
+            "name": "seconds",
+            "type": "INTEGER"
+          },
+          {
+            "description": "The number of nanoseconds that have elapsed since the beginning of the second specified in the seconds field.",
+            "mode": "REQUIRED",
+            "name": "nanos",
+            "type": "INTEGER"
+          }
+        ],
+        "mode": "REQUIRED",
+        "name": "block_unixtimestamp",
+        "type": "RECORD"
+      },
+      {
+        "description": "The version of the transaction containing the change.",
+        "mode": "REQUIRED",
+        "name": "tx_version",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The hash of the transaction containing the change.",
+        "mode": "REQUIRED",
+        "name": "tx_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Only applicable with changes occuring during a `user` transactions, represents the `n` transaction committed by the account, and is incremented each time an account commits a transaction.  Can be used as an unique identifier for a transaction among a singular user.",
+        "mode": "NULLABLE",
+        "name": "tx_sequence_number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The index of the change within the transaction.",
+        "mode": "REQUIRED",
+        "name": "change_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The type of change, either `delete_module`, `write_module`, `delete_resource`, `write_resource`, `delete_table_item`, or `write_table_item`.",
+        "mode": "REQUIRED",
+        "name": "change_type",
+        "type": "STRING"
+      },
+      {
+        "description": "A hex encoded 32 byte Aptos account address.  This is represented in a string as a 64 character hex string, left padded with zeros.",
+        "mode": "NULLABLE",
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "description": "The state key hash",
+        "mode": "REQUIRED",
+        "name": "state_key_hash",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "tx_sequence_number_big",
+        "type": "NUMERIC"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_aptos_testnet_us/tables/changes",
+  "tableReference": {
+    "datasetId": "crypto_aptos_testnet_us",
+    "projectId": "bigquery-public-data",
+    "tableId": "changes"
+  },
+  "type": "TABLE"
+}

@@ -1,0 +1,109 @@
+{
+  "creationTime": "1739964252003",
+  "description": "A structure that represents a chunk in the NEAR blockchain. Chunk of a Block is a part of a Block from a Shard. The collection of Chunks of the Block forms the NEAR Protocol Block. Chunk contains all the structures that make the Block: Transactions, Receipts, and Chunk Header.",
+  "etag": "W+cWRu6ODEHhcKpFFY9oKQ==",
+  "id": "bigquery-public-data:crypto_near_mainnet_us.chunks",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795691123664",
+  "location": "us-east1",
+  "numActiveLogicalBytes": "35018079018",
+  "numActivePhysicalBytes": "14501665000",
+  "numBytes": "324479101954",
+  "numCurrentPhysicalBytes": "145694882363",
+  "numLongTermBytes": "289461022936",
+  "numLongTermLogicalBytes": "289461022936",
+  "numLongTermPhysicalBytes": "131193217363",
+  "numPartitions": "2320",
+  "numRows": "1206498168",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "324479101954",
+  "numTotalPhysicalBytes": "145694882363",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_date"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "The date of the Block. Used to partition the table",
+        "mode": "NULLABLE",
+        "name": "block_date",
+        "type": "DATE"
+      },
+      {
+        "description": "The height of the Block",
+        "mode": "NULLABLE",
+        "name": "block_height",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The timestamp of the Block in nanoseconds",
+        "mode": "NULLABLE",
+        "name": "block_timestamp",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The timestamp of the Block in UTC",
+        "mode": "NULLABLE",
+        "name": "block_timestamp_utc",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The hash of the Block",
+        "mode": "NULLABLE",
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The hash of the Chunk",
+        "mode": "NULLABLE",
+        "name": "chunk_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The shard ID of the Chunk",
+        "mode": "NULLABLE",
+        "name": "shard_id",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The signature of the Chunk",
+        "mode": "NULLABLE",
+        "name": "signature",
+        "type": "STRING"
+      },
+      {
+        "description": "The gas limit of the Chunk",
+        "mode": "NULLABLE",
+        "name": "gas_limit",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The amount of gas spent on computations of the Chunk",
+        "mode": "NULLABLE",
+        "name": "gas_used",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The AccountId of the author of the Chunk",
+        "mode": "NULLABLE",
+        "name": "author_account_id",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_near_mainnet_us/tables/chunks",
+  "tableReference": {
+    "datasetId": "crypto_near_mainnet_us",
+    "projectId": "bigquery-public-data",
+    "tableId": "chunks"
+  },
+  "timePartitioning": {
+    "field": "block_date",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

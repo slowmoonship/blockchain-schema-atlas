@@ -1,0 +1,174 @@
+{
+  "creationTime": "1598858559992",
+  "etag": "fsHE0y+wya12WDyVCUK20w==",
+  "id": "public-data-finance:crypto_tezos.blocks",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1671588119329",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "1255059613",
+  "numCurrentPhysicalBytes": "521115715",
+  "numLongTermBytes": "1255059613",
+  "numLongTermLogicalBytes": "1255059613",
+  "numLongTermPhysicalBytes": "521115715",
+  "numPartitions": "1613",
+  "numRows": "2926050",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "1255059613",
+  "numTotalPhysicalBytes": "521115715",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "The height of the block, from the genesis block",
+        "mode": "REQUIRED",
+        "name": "level",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Number of protocol changes since genesis (mod 256)",
+        "mode": "REQUIRED",
+        "name": "proto",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The hash of the preceding block",
+        "mode": "REQUIRED",
+        "name": "predecessor",
+        "type": "STRING"
+      },
+      {
+        "description": "The timestamp at which the block is claimed to have been created",
+        "mode": "REQUIRED",
+        "name": "timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Number of validation passes (also number of lists of lists of operations)",
+        "mode": "REQUIRED",
+        "name": "validation_pass",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The hash of a list of root hashes of Merkle trees of operations. There is one list of operations per validation pass",
+        "mode": "REQUIRED",
+        "name": "operations_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "A sequence of sequences of unsigned bytes, ordered by length and then lexicographically. It represents the claimed fitness of the chain ending in this block",
+        "mode": "REPEATED",
+        "name": "fitness",
+        "type": "STRING"
+      },
+      {
+        "description": "Hash of context (Base58Check-encoded)",
+        "mode": "REQUIRED",
+        "name": "context",
+        "type": "STRING"
+      },
+      {
+        "description": "Protocol version",
+        "mode": "REQUIRED",
+        "name": "protocol",
+        "type": "STRING"
+      },
+      {
+        "description": "Network identifier (Base58Check-encoded)",
+        "mode": "REQUIRED",
+        "name": "chain_id",
+        "type": "STRING"
+      },
+      {
+        "description": "Block identifier (Base58Check-encoded)",
+        "mode": "REQUIRED",
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "A commitment to a random number, used to generate entropy on the chain",
+        "mode": "NULLABLE",
+        "name": "nonce_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Gas consumed in a block",
+        "mode": "NULLABLE",
+        "name": "consumed_gas",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Public key hash of block baker (Base58Check-encoded)",
+        "mode": "NULLABLE",
+        "name": "baker",
+        "type": "STRING"
+      },
+      {
+        "description": "The kind of the voting period",
+        "mode": "NULLABLE",
+        "name": "voting_period_kind",
+        "type": "STRING"
+      },
+      {
+        "description": "Block cycle",
+        "mode": "NULLABLE",
+        "name": "cycle",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Cycle position",
+        "mode": "NULLABLE",
+        "name": "cycle_position",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Voting period",
+        "mode": "NULLABLE",
+        "name": "voting_period",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Voting period position",
+        "mode": "NULLABLE",
+        "name": "voting_period_position",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Expected commitment",
+        "mode": "NULLABLE",
+        "name": "expected_commitment",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "The number of operation groups in a block",
+        "mode": "REQUIRED",
+        "name": "number_of_operation_groups",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The number of operations in a block",
+        "mode": "REQUIRED",
+        "name": "number_of_operations",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/public-data-finance/datasets/crypto_tezos/tables/blocks",
+  "tableReference": {
+    "datasetId": "crypto_tezos",
+    "projectId": "public-data-finance",
+    "tableId": "blocks"
+  },
+  "timePartitioning": {
+    "field": "timestamp",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

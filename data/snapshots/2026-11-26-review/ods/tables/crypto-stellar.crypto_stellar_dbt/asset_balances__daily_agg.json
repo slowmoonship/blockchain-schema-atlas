@@ -1,0 +1,127 @@
+{
+  "creationTime": "1787843044760",
+  "description": "Table containing the daily aggregate of asset balances.\n\nFor contract tokens, `asset_code` is resolved via `int_asset_metadata`: it coalesces the asset_code from SAC token transfer events with the SEP-41 `symbol` from contract storage metadata. The value is null when a contract publishes neither.",
+  "etag": "zAXpBKtvb2AGQbc4EloIWg==",
+  "id": "crypto-stellar:crypto_stellar_dbt.asset_balances__daily_agg",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795613103205",
+  "location": "US",
+  "numActiveLogicalBytes": "58894791622",
+  "numActivePhysicalBytes": "16520051972",
+  "numBytes": "87380621529",
+  "numCurrentPhysicalBytes": "24540187862",
+  "numLongTermBytes": "28485829907",
+  "numLongTermLogicalBytes": "28485829907",
+  "numLongTermPhysicalBytes": "8183769748",
+  "numPartitions": "4075",
+  "numRows": "391661814",
+  "numTimeTravelPhysicalBytes": "163633858",
+  "numTotalLogicalBytes": "87380621529",
+  "numTotalPhysicalBytes": "24703821720",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "day"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "Date by which all metrics are aggregated. In the agg_network_stats table, all aggregations are daily.",
+        "mode": "NULLABLE",
+        "name": "day",
+        "type": "DATE"
+      },
+      {
+        "description": "The identifier for type of asset code, can be an alphanumeric with 4 characters, 12 characters or the native asset to the network, XLM.\n\n- Required Field\n\n#### Notes:\n\nXLM is the native asset to the network. XLM has no asset code or issuer representation and will instead be displayed with an asset type of 'native'",
+        "mode": "NULLABLE",
+        "name": "asset_type",
+        "type": "STRING"
+      },
+      {
+        "description": "The 4 or 12 character code representation of the asset on the network.\n\n#### Notes:\n\nAsset codes have no guarantees of uniqueness. The combination of asset code, issuer and type represents a distinct asset.\n\nFor contract tokens, `asset_code` is resolved via `int_asset_metadata` (defined in `stellar-dbt-public`), which coalesces the asset_code from SAC transfer events with the SEP-41 `symbol` from contract storage metadata. The value is null when a contract publishes neither a SAC asset_code nor a SEP-41 `symbol`; recognized assets are enriched upstream in the `recognized_assets` seed, so a null `asset_code` on a contract-token row means the contract publishes no on-chain identifying metadata.",
+        "mode": "NULLABLE",
+        "name": "asset_code",
+        "type": "STRING"
+      },
+      {
+        "description": "The account address of the original asset issuer that created the asset.",
+        "mode": "NULLABLE",
+        "name": "asset_issuer",
+        "type": "STRING"
+      },
+      {
+        "description": "Soroban contract id",
+        "mode": "NULLABLE",
+        "name": "contract_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The sum of balances across all liquidity pools for a given asset.",
+        "mode": "NULLABLE",
+        "name": "liquidity_pool_balance",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The sum of balances across all selling liabilities(SDEX only) for a given asset.",
+        "mode": "NULLABLE",
+        "name": "offer_balance",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The sum of trustline balance for a given asset.",
+        "mode": "NULLABLE",
+        "name": "trustline_balance",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The sum of contract balance for a given asset.",
+        "mode": "NULLABLE",
+        "name": "contract_balance",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The count of positive liquidity pool balance holders for a given asset.",
+        "mode": "NULLABLE",
+        "name": "total_accounts_with_liquidity_pool_balance",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The count of positive offer balance holders for a given asset.",
+        "mode": "NULLABLE",
+        "name": "total_accounts_with_offer_balance",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The count of positive trustline balance holders for a given asset.",
+        "mode": "NULLABLE",
+        "name": "total_accounts_with_trustline_balance",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The count of positive contract balance holders for a given asset.",
+        "mode": "NULLABLE",
+        "name": "total_accounts_with_contract_balance",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Number of accounts holding a trustline for the asset on the day, regardless of balance. `total_accounts_with_trustline_balance` counts only the trustlines with a positive balance.",
+        "mode": "NULLABLE",
+        "name": "total_accounts_with_trustline",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar_dbt/tables/asset_balances__daily_agg",
+  "tableReference": {
+    "datasetId": "crypto_stellar_dbt",
+    "projectId": "crypto-stellar",
+    "tableId": "asset_balances__daily_agg"
+  },
+  "timePartitioning": {
+    "field": "day",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

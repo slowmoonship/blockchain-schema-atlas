@@ -1,0 +1,91 @@
+{
+  "creationTime": "1548355742492",
+  "description": "Some transactions create smart contracts from their input bytes, and this smart contract is stored at a particular 20-byte address.\nThis table contains a subset of Ethereum addresses that contain contract byte-code, as well as some basic analysis of that byte-code.\nData is exported using https://github.com/medvedev1088/ethereum-etl",
+  "etag": "rP/qdcFUwLrElyWxKqGESg==",
+  "id": "bigquery-public-data:crypto_ethereum_classic.contracts",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1606138961489",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "14553037294",
+  "numCurrentPhysicalBytes": "1805144592",
+  "numLongTermBytes": "14553037294",
+  "numLongTermLogicalBytes": "14553037294",
+  "numLongTermPhysicalBytes": "1805144592",
+  "numPartitions": "1864",
+  "numRows": "76444737",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "14553037294",
+  "numTotalPhysicalBytes": "1805144592",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "Address of the contract",
+        "mode": "REQUIRED",
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "description": "Bytecode of the contract",
+        "mode": "NULLABLE",
+        "name": "bytecode",
+        "type": "STRING"
+      },
+      {
+        "description": "4-byte function signature hashes",
+        "mode": "REPEATED",
+        "name": "function_sighashes",
+        "type": "STRING"
+      },
+      {
+        "description": "Whether this contract is an ERC20 contract",
+        "mode": "NULLABLE",
+        "name": "is_erc20",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "Whether this contract is an ERC721 contract",
+        "mode": "NULLABLE",
+        "name": "is_erc721",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "Timestamp of the block where this contract was created",
+        "mode": "REQUIRED",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Block number where this contract was created",
+        "mode": "REQUIRED",
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Hash of the block where this contract was created",
+        "mode": "REQUIRED",
+        "name": "block_hash",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_ethereum_classic/tables/contracts",
+  "tableReference": {
+    "datasetId": "crypto_ethereum_classic",
+    "projectId": "bigquery-public-data",
+    "tableId": "contracts"
+  },
+  "timePartitioning": {
+    "field": "block_timestamp",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

@@ -1,0 +1,872 @@
+{
+  "creationTime": "1598868337949",
+  "etag": "i5aI6Emw4IKSeno0Sj1NFw==",
+  "id": "public-data-finance:crypto_iotex.actions",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1700186668571",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "25356279986",
+  "numCurrentPhysicalBytes": "4500566134",
+  "numLongTermBytes": "25356279986",
+  "numLongTermLogicalBytes": "25356279986",
+  "numLongTermPhysicalBytes": "4500566134",
+  "numPartitions": "1670",
+  "numRows": "70933346",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "25356279986",
+  "numTotalPhysicalBytes": "4500566134",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "version",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "nonce",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "gas_limit",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "gas_price",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "sender",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "status",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "height",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "hash",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "gas_consumed",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "contract_address",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "action_type",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "fields": [
+          {
+            "mode": "REQUIRED",
+            "name": "amount",
+            "type": "NUMERIC"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "recipient",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "payload",
+            "type": "STRING"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "transfer",
+        "type": "RECORD"
+      },
+      {
+        "description": "",
+        "fields": [
+          {
+            "mode": "REQUIRED",
+            "name": "amount",
+            "type": "NUMERIC"
+          },
+          {
+            "mode": "REQUIRED",
+            "name": "contract",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "data",
+            "type": "BYTES"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "execution",
+        "type": "RECORD"
+      },
+      {
+        "description": "",
+        "fields": [
+          {
+            "mode": "REQUIRED",
+            "name": "chain_id",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "REQUIRED",
+            "name": "security_deposit",
+            "type": "STRING"
+          },
+          {
+            "mode": "REQUIRED",
+            "name": "operation_deposit",
+            "type": "STRING"
+          },
+          {
+            "mode": "REQUIRED",
+            "name": "start_height",
+            "type": "STRING"
+          },
+          {
+            "mode": "REQUIRED",
+            "name": "parent_height_offset",
+            "type": "STRING"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "start_sub_chain",
+        "type": "RECORD"
+      },
+      {
+        "description": "",
+        "fields": [
+          {
+            "mode": "REQUIRED",
+            "name": "chain_id",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "REQUIRED",
+            "name": "stop_height",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "sub_chain_address",
+            "type": "STRING"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "stop_sub_chain",
+        "type": "RECORD"
+      },
+      {
+        "description": "",
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "sub_chain_address",
+            "type": "STRING"
+          },
+          {
+            "mode": "REQUIRED",
+            "name": "height",
+            "type": "INTEGER"
+          },
+          {
+            "fields": [
+              {
+                "mode": "REQUIRED",
+                "name": "name",
+                "type": "STRING"
+              },
+              {
+                "mode": "REQUIRED",
+                "name": "value",
+                "type": "STRING"
+              }
+            ],
+            "mode": "REPEATED",
+            "name": "roots",
+            "type": "RECORD"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "put_block",
+        "type": "RECORD"
+      },
+      {
+        "description": "",
+        "fields": [
+          {
+            "mode": "REQUIRED",
+            "name": "chain_id",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "REQUIRED",
+            "name": "amount",
+            "type": "NUMERIC"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "recipient",
+            "type": "STRING"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "create_deposit",
+        "type": "RECORD"
+      },
+      {
+        "description": "",
+        "fields": [
+          {
+            "mode": "REQUIRED",
+            "name": "amount",
+            "type": "NUMERIC"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "recipient",
+            "type": "STRING"
+          },
+          {
+            "mode": "REQUIRED",
+            "name": "index",
+            "type": "INTEGER"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "settle_deposit",
+        "type": "RECORD"
+      },
+      {
+        "description": "",
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "sub_chain_address",
+            "type": "STRING"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "terminate_plum_chain",
+        "type": "RECORD"
+      },
+      {
+        "description": "",
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "sub_chain_address",
+            "type": "STRING"
+          },
+          {
+            "mode": "REQUIRED",
+            "name": "height",
+            "type": "INTEGER"
+          },
+          {
+            "fields": [
+              {
+                "mode": "REQUIRED",
+                "name": "name",
+                "type": "STRING"
+              },
+              {
+                "mode": "REQUIRED",
+                "name": "value",
+                "type": "STRING"
+              }
+            ],
+            "mode": "REPEATED",
+            "name": "roots",
+            "type": "RECORD"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "plum_put_block",
+        "type": "RECORD"
+      },
+      {
+        "description": "",
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "sub_chain_address",
+            "type": "STRING"
+          },
+          {
+            "mode": "REQUIRED",
+            "name": "amount",
+            "type": "NUMERIC"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "recipient",
+            "type": "STRING"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "plum_create_deposit",
+        "type": "RECORD"
+      },
+      {
+        "description": "",
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "sub_chain_address",
+            "type": "STRING"
+          },
+          {
+            "mode": "REQUIRED",
+            "name": "previous_transfer",
+            "type": "STRING"
+          },
+          {
+            "mode": "REQUIRED",
+            "name": "previous_transfer_block_proof",
+            "type": "STRING"
+          },
+          {
+            "mode": "REQUIRED",
+            "name": "previous_transfer_block_height",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "REQUIRED",
+            "name": "exit_transfer",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "REQUIRED",
+            "name": "exit_transfer_block_proof",
+            "type": "STRING"
+          },
+          {
+            "mode": "REQUIRED",
+            "name": "exit_transfer_block_height",
+            "type": "INTEGER"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "plum_start_exit",
+        "type": "RECORD"
+      },
+      {
+        "description": "",
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "sub_chain_address",
+            "type": "STRING"
+          },
+          {
+            "mode": "REQUIRED",
+            "name": "coin_id",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "REQUIRED",
+            "name": "challenge_transfer",
+            "type": "STRING"
+          },
+          {
+            "mode": "REQUIRED",
+            "name": "challenge_transfer_block_proof",
+            "type": "STRING"
+          },
+          {
+            "mode": "REQUIRED",
+            "name": "challenge_transfer_block_height",
+            "type": "INTEGER"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "plum_challenge_exit",
+        "type": "RECORD"
+      },
+      {
+        "description": "",
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "sub_chain_address",
+            "type": "STRING"
+          },
+          {
+            "mode": "REQUIRED",
+            "name": "coin_id",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "REQUIRED",
+            "name": "challenge_transfer",
+            "type": "STRING"
+          },
+          {
+            "mode": "REQUIRED",
+            "name": "response_transfer",
+            "type": "STRING"
+          },
+          {
+            "mode": "REQUIRED",
+            "name": "response_transfer_block_proof",
+            "type": "STRING"
+          },
+          {
+            "mode": "REQUIRED",
+            "name": "previous_transfer_block_height",
+            "type": "INTEGER"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "plum_response_challenge_exit",
+        "type": "RECORD"
+      },
+      {
+        "description": "",
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "sub_chain_address",
+            "type": "STRING"
+          },
+          {
+            "mode": "REQUIRED",
+            "name": "coin_id",
+            "type": "INTEGER"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "plum_finalize_exit",
+        "type": "RECORD"
+      },
+      {
+        "description": "",
+        "fields": [
+          {
+            "mode": "REQUIRED",
+            "name": "coin_id",
+            "type": "INTEGER"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "plum_settle_deposit",
+        "type": "RECORD"
+      },
+      {
+        "description": "",
+        "fields": [
+          {
+            "mode": "REQUIRED",
+            "name": "coin_id",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "REQUIRED",
+            "name": "denomination",
+            "type": "STRING"
+          },
+          {
+            "mode": "REQUIRED",
+            "name": "owner",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "recipient",
+            "type": "STRING"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "plum_transfer",
+        "type": "RECORD"
+      },
+      {
+        "description": "",
+        "fields": [
+          {
+            "mode": "REQUIRED",
+            "name": "amount",
+            "type": "NUMERIC"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "data",
+            "type": "BYTES"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "deposit_to_rewarding_fund",
+        "type": "RECORD"
+      },
+      {
+        "description": "",
+        "fields": [
+          {
+            "mode": "REQUIRED",
+            "name": "amount",
+            "type": "NUMERIC"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "data",
+            "type": "BYTES"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "claim_from_rewarding_fund",
+        "type": "RECORD"
+      },
+      {
+        "description": "",
+        "fields": [
+          {
+            "mode": "REQUIRED",
+            "name": "type",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "REQUIRED",
+            "name": "height",
+            "type": "INTEGER"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "grant_reward",
+        "type": "RECORD"
+      },
+      {
+        "description": "",
+        "fields": [
+          {
+            "mode": "REQUIRED",
+            "name": "candidate_name",
+            "type": "STRING"
+          },
+          {
+            "mode": "REQUIRED",
+            "name": "staked_amount",
+            "type": "NUMERIC"
+          },
+          {
+            "mode": "REQUIRED",
+            "name": "staked_duration",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "REQUIRED",
+            "name": "auto_stake",
+            "type": "BOOLEAN"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "payload",
+            "type": "BYTES"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "stake_create",
+        "type": "RECORD"
+      },
+      {
+        "description": "",
+        "fields": [
+          {
+            "mode": "REQUIRED",
+            "name": "bucket_index",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "payload",
+            "type": "BYTES"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "stake_unstake",
+        "type": "RECORD"
+      },
+      {
+        "description": "",
+        "fields": [
+          {
+            "mode": "REQUIRED",
+            "name": "bucket_index",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "payload",
+            "type": "BYTES"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "stake_withdraw",
+        "type": "RECORD"
+      },
+      {
+        "description": "",
+        "fields": [
+          {
+            "mode": "REQUIRED",
+            "name": "bucket_index",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "REQUIRED",
+            "name": "amount",
+            "type": "NUMERIC"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "payload",
+            "type": "BYTES"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "stake_add_deposit",
+        "type": "RECORD"
+      },
+      {
+        "description": "",
+        "fields": [
+          {
+            "mode": "REQUIRED",
+            "name": "bucket_index",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "REQUIRED",
+            "name": "staked_duration",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "REQUIRED",
+            "name": "auto_stake",
+            "type": "BOOLEAN"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "payload",
+            "type": "BYTES"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "stake_restake",
+        "type": "RECORD"
+      },
+      {
+        "description": "",
+        "fields": [
+          {
+            "mode": "REQUIRED",
+            "name": "bucket_index",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "REQUIRED",
+            "name": "candidate_name",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "payload",
+            "type": "BYTES"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "stake_change_candidate",
+        "type": "RECORD"
+      },
+      {
+        "description": "",
+        "fields": [
+          {
+            "mode": "REQUIRED",
+            "name": "bucket_index",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "voter_address",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "payload",
+            "type": "BYTES"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "stake_transfer_ownership",
+        "type": "RECORD"
+      },
+      {
+        "description": "",
+        "fields": [
+          {
+            "mode": "REQUIRED",
+            "name": "name",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "operator_address",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "reward_address",
+            "type": "STRING"
+          },
+          {
+            "mode": "REQUIRED",
+            "name": "staked_amount",
+            "type": "NUMERIC"
+          },
+          {
+            "mode": "REQUIRED",
+            "name": "staked_duration",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "REQUIRED",
+            "name": "auto_stake",
+            "type": "BOOLEAN"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "owner_address",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "payload",
+            "type": "BYTES"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "candidate_register",
+        "type": "RECORD"
+      },
+      {
+        "description": "",
+        "fields": [
+          {
+            "mode": "REQUIRED",
+            "name": "name",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "operator_address",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "reward_address",
+            "type": "STRING"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "candidate_update",
+        "type": "RECORD"
+      },
+      {
+        "description": "",
+        "fields": [
+          {
+            "mode": "REQUIRED",
+            "name": "height",
+            "type": "INTEGER"
+          },
+          {
+            "fields": [
+              {
+                "mode": "NULLABLE",
+                "name": "address",
+                "type": "STRING"
+              },
+              {
+                "mode": "REQUIRED",
+                "name": "votes",
+                "type": "STRING"
+              },
+              {
+                "mode": "NULLABLE",
+                "name": "pub_key",
+                "type": "STRING"
+              },
+              {
+                "mode": "NULLABLE",
+                "name": "reward_address",
+                "type": "STRING"
+              }
+            ],
+            "mode": "REPEATED",
+            "name": "candidates",
+            "type": "RECORD"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "put_poll_result",
+        "type": "RECORD"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/public-data-finance/datasets/crypto_iotex/tables/actions",
+  "tableReference": {
+    "datasetId": "crypto_iotex",
+    "projectId": "public-data-finance",
+    "tableId": "actions"
+  },
+  "timePartitioning": {
+    "field": "timestamp",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

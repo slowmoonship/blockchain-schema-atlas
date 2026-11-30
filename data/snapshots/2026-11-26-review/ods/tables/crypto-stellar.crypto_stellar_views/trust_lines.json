@@ -1,0 +1,118 @@
+{
+  "creationTime": "1793204206056",
+  "description": "trust_lines partitioned by closed_at (day). Reads crypto_stellar.trust_lines_v2.",
+  "etag": "bcanQnxgnDE+qX0nNJsC4A==",
+  "id": "crypto-stellar:crypto_stellar_views.trust_lines",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1793204206056",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numRows": "0",
+  "numTotalLogicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "name": "ledger_key",
+        "type": "STRING"
+      },
+      {
+        "name": "account_id",
+        "type": "STRING"
+      },
+      {
+        "name": "asset_type",
+        "type": "STRING"
+      },
+      {
+        "name": "asset_issuer",
+        "type": "STRING"
+      },
+      {
+        "name": "asset_code",
+        "type": "STRING"
+      },
+      {
+        "name": "asset_id",
+        "type": "INTEGER"
+      },
+      {
+        "name": "liquidity_pool_id",
+        "type": "STRING"
+      },
+      {
+        "name": "balance",
+        "type": "FLOAT"
+      },
+      {
+        "name": "trust_line_limit",
+        "type": "INTEGER"
+      },
+      {
+        "name": "buying_liabilities",
+        "type": "FLOAT"
+      },
+      {
+        "name": "selling_liabilities",
+        "type": "FLOAT"
+      },
+      {
+        "name": "flags",
+        "type": "INTEGER"
+      },
+      {
+        "name": "last_modified_ledger",
+        "type": "INTEGER"
+      },
+      {
+        "name": "ledger_entry_change",
+        "type": "INTEGER"
+      },
+      {
+        "name": "deleted",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "batch_id",
+        "type": "STRING"
+      },
+      {
+        "name": "batch_run_date",
+        "type": "DATETIME"
+      },
+      {
+        "name": "batch_insert_ts",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "sponsor",
+        "type": "STRING"
+      },
+      {
+        "name": "closed_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "ledger_sequence",
+        "type": "INTEGER"
+      },
+      {
+        "name": "liquidity_pool_id_strkey",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar_views/tables/trust_lines",
+  "tableReference": {
+    "datasetId": "crypto_stellar_views",
+    "projectId": "crypto-stellar",
+    "tableId": "trust_lines"
+  },
+  "type": "VIEW",
+  "view": {
+    "query": "SELECT * FROM `crypto-stellar.crypto_stellar.trust_lines_v2`",
+    "useLegacySql": false
+  }
+}

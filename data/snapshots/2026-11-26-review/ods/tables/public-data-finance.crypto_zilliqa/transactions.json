@@ -1,0 +1,144 @@
+{
+  "creationTime": "1599462463518",
+  "etag": "6O0EPV3jem2YrwcmSwCkCA==",
+  "id": "public-data-finance:crypto_zilliqa.transactions",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1662602781737",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "19907527843",
+  "numCurrentPhysicalBytes": "6677953568",
+  "numLongTermBytes": "19907527843",
+  "numLongTermLogicalBytes": "19907527843",
+  "numLongTermPhysicalBytes": "6677953568",
+  "numPartitions": "1255",
+  "numRows": "41271850",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "19907527843",
+  "numTotalPhysicalBytes": "6677953568",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "id",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "amount",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "code",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "data",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "gas_limit",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "gas_price",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "sender_pub_key",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "sender",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "signature",
+        "type": "BYTES"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "to_addr",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "version",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "accepted",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "success",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "cumulative_gas",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "epoch_num",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/public-data-finance/datasets/crypto_zilliqa/tables/transactions",
+  "tableReference": {
+    "datasetId": "crypto_zilliqa",
+    "projectId": "public-data-finance",
+    "tableId": "transactions"
+  },
+  "timePartitioning": {
+    "field": "block_timestamp",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

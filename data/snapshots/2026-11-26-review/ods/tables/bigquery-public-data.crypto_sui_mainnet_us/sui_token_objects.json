@@ -1,0 +1,82 @@
+{
+  "creationTime": "1764827385454",
+  "etag": "YEj3yUSGpdPKDj8el1yyYg==",
+  "id": "bigquery-public-data:crypto_sui_mainnet_us.sui_token_objects",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795693036295",
+  "location": "US",
+  "numActiveLogicalBytes": "2775416881088",
+  "numActivePhysicalBytes": "919458439047",
+  "numBytes": "2775416881088",
+  "numCurrentPhysicalBytes": "919458439047",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "9121827599",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "2775416881088",
+  "numTotalPhysicalBytes": "919458439047",
+  "schema": {
+    "fields": [
+      {
+        "name": "object_id",
+        "type": "STRING"
+      },
+      {
+        "name": "version",
+        "type": "INTEGER"
+      },
+      {
+        "name": "digest",
+        "type": "STRING"
+      },
+      {
+        "name": "type_",
+        "type": "STRING"
+      },
+      {
+        "name": "checkpoint",
+        "type": "INTEGER"
+      },
+      {
+        "name": "epoch",
+        "type": "INTEGER"
+      },
+      {
+        "name": "timestamp_ms",
+        "type": "INTEGER"
+      },
+      {
+        "name": "owner_type",
+        "type": "STRING"
+      },
+      {
+        "name": "owner_address",
+        "type": "STRING"
+      },
+      {
+        "name": "object_status",
+        "type": "STRING"
+      },
+      {
+        "name": "previous_transaction",
+        "type": "STRING"
+      },
+      {
+        "name": "coin_balance",
+        "type": "NUMERIC"
+      },
+      {
+        "name": "coin_type",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_sui_mainnet_us/tables/sui_token_objects",
+  "tableReference": {
+    "datasetId": "crypto_sui_mainnet_us",
+    "projectId": "bigquery-public-data",
+    "tableId": "sui_token_objects"
+  },
+  "type": "MATERIALIZED_VIEW"
+}

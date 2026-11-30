@@ -1,0 +1,38 @@
+blockchain,display_name,blockchain_family,classification_basis,collected_at
+0g,0G,"[""EVM"",""Account-based""]",Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets,2026-11-26T11:47:30+00:00
+aleo,Aleo,"[""Privacy-oriented""]",Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets,2026-11-26T11:47:30+00:00
+algorand,Algorand,"[""Account-based""]",Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets,2026-11-26T11:47:30+00:00
+aptos,Aptos,"[""Move-based"",""Account-based""]",Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets,2026-11-26T11:47:30+00:00
+arbitrum,Arbitrum,"[""EVM"",""Account-based""]",Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets,2026-11-26T11:47:30+00:00
+avalanche,Avalanche,"[""EVM"",""Account-based""]",Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets,2026-11-26T11:47:30+00:00
+band,Band Protocol,"[""Account-based""]",Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets,2026-11-26T11:47:30+00:00
+base,Base,"[""EVM"",""Account-based""]",Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets,2026-11-26T11:47:30+00:00
+bitcoin,Bitcoin,"[""Bitcoin-like"",""UTXO""]",Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets,2026-11-26T11:47:30+00:00
+bitcoin_cash,Bitcoin Cash,"[""Bitcoin-like"",""UTXO""]",Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets,2026-11-26T11:47:30+00:00
+celo,Celo,"[""EVM"",""Account-based""]",Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets,2026-11-26T11:47:30+00:00
+cronos,Cronos,"[""EVM"",""Account-based""]",Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets,2026-11-26T11:47:30+00:00
+dash,Dash,"[""Bitcoin-like"",""UTXO""]",Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets,2026-11-26T11:47:30+00:00
+dogecoin,Dogecoin,"[""Bitcoin-like"",""UTXO""]",Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets,2026-11-26T11:47:30+00:00
+ethereum,Ethereum,"[""EVM"",""Account-based""]",Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets,2026-11-26T11:47:30+00:00
+ethereum_classic,Ethereum Classic,"[""EVM"",""Account-based""]",Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets,2026-11-26T11:47:30+00:00
+fantom,Fantom,"[""EVM"",""Account-based""]",Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets,2026-11-26T11:47:30+00:00
+hedera,Hedera,"[""Account-based""]",Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets,2026-11-26T11:47:30+00:00
+iotex,IoTeX,"[""EVM"",""Account-based""]",Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets,2026-11-26T11:47:30+00:00
+klaytn,Klaytn / Kaia,"[""EVM"",""Account-based""]",Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets,2026-11-26T11:47:30+00:00
+kusama,Kusama,"[""Account-based""]",Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets,2026-11-26T11:47:30+00:00
+litecoin,Litecoin,"[""Bitcoin-like"",""UTXO""]",Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets,2026-11-26T11:47:30+00:00
+mantra,MANTRA,"[""Account-based""]",Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets,2026-11-26T11:47:30+00:00
+multiversx,MultiversX,"[""Account-based""]",Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets,2026-11-26T11:47:30+00:00
+near,NEAR,"[""Account-based""]",Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets,2026-11-26T11:47:30+00:00
+optimism,Optimism,"[""EVM"",""Account-based""]",Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets,2026-11-26T11:47:30+00:00
+polkadot,Polkadot,"[""Account-based""]",Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets,2026-11-26T11:47:30+00:00
+polygon,Polygon,"[""EVM"",""Account-based""]",Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets,2026-11-26T11:47:30+00:00
+solana,Solana,"[""Instruction-based"",""Account-based""]",Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets,2026-11-26T11:47:30+00:00
+stellar,Stellar,"[""Account-based""]",Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets,2026-11-26T11:47:30+00:00
+sui,Sui,"[""Move-based"",""Object-based""]",Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets,2026-11-26T11:47:30+00:00
+tezos,Tezos,"[""Account-based""]",Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets,2026-11-26T11:47:30+00:00
+theta,Theta,"[""EVM"",""Account-based""]",Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets,2026-11-26T11:47:30+00:00
+tron,TRON,"[""EVM-compatible"",""Account-based""]",Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets,2026-11-26T11:47:30+00:00
+xrp,XRP Ledger,"[""Account-based""]",Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets,2026-11-26T11:47:30+00:00
+zcash,Zcash,"[""Bitcoin-like"",""UTXO"",""Privacy-oriented""]",Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets,2026-11-26T11:47:30+00:00
+zilliqa,Zilliqa,"[""Account-based""]",Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets,2026-11-26T11:47:30+00:00

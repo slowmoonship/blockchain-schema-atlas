@@ -1,0 +1,84 @@
+{
+  "creationTime": "1795660355852",
+  "etag": "8hvStxl+Y2RRq+t4/Hcsbw==",
+  "id": "web3-publicgoods:ens._decoded_resolver_ContenthashChanged",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795660355853",
+  "location": "US",
+  "numActiveLogicalBytes": "49112101",
+  "numActivePhysicalBytes": "108301399",
+  "numBytes": "49112101",
+  "numCurrentPhysicalBytes": "13541576",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "75084",
+  "numTimeTravelPhysicalBytes": "94759823",
+  "numTotalLogicalBytes": "49112101",
+  "numTotalPhysicalBytes": "108301399",
+  "schema": {
+    "fields": [
+      {
+        "name": "transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "name": "log_index",
+        "type": "INTEGER"
+      },
+      {
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "name": "node",
+        "type": "STRING"
+      },
+      {
+        "name": "content_hash",
+        "type": "STRING"
+      },
+      {
+        "name": "raw_contenthash",
+        "type": "STRING"
+      },
+      {
+        "fields": [
+          {
+            "name": "decoded",
+            "type": "STRING"
+          },
+          {
+            "name": "content_type",
+            "type": "STRING"
+          }
+        ],
+        "name": "decoded_contenthash",
+        "type": "RECORD"
+      },
+      {
+        "name": "content_type",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/web3-publicgoods/datasets/ens/tables/_decoded_resolver_ContenthashChanged",
+  "tableReference": {
+    "datasetId": "ens",
+    "projectId": "web3-publicgoods",
+    "tableId": "_decoded_resolver_ContenthashChanged"
+  },
+  "type": "TABLE"
+}

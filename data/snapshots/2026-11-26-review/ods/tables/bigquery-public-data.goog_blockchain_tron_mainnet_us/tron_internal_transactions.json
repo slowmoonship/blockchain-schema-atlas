@@ -1,0 +1,101 @@
+{
+  "creationTime": "1787350415626",
+  "etag": "VsMKJUM1eoccfF/8nv0JPA==",
+  "id": "bigquery-public-data:goog_blockchain_tron_mainnet_us.tron_internal_transactions",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1787350428496",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numRows": "0",
+  "numTotalLogicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "description": "Hash of the block in which this internal transaction was located.",
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Number of the block in which this internal transaction was located.",
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Unix timestamp when the internal transaction was added to the blockchain.",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Hash of the parent transaction.",
+        "name": "transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Unique id of the internal transaction within the parent transaction.",
+        "name": "internal_transaction_id",
+        "type": "STRING"
+      },
+      {
+        "description": "Hash of the internal transaction.",
+        "name": "internal_transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Sender of the internal transaction.",
+        "name": "caller_address",
+        "type": "STRING"
+      },
+      {
+        "description": "Receiver of the internal transaction.",
+        "name": "to_address",
+        "type": "STRING"
+      },
+      {
+        "description": "Values transferred by the internal transaction.",
+        "fields": [
+          {
+            "description": "Value in sun for TRX, or in the token's smallest unit.",
+            "name": "call_value",
+            "type": "INTEGER"
+          },
+          {
+            "description": "Token ID; empty for TRX.",
+            "name": "token_id",
+            "type": "STRING"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "call_value_info",
+        "type": "RECORD"
+      },
+      {
+        "description": "Hex-encoded note of the internal transaction, prefixed with 0x.",
+        "name": "note",
+        "type": "STRING"
+      },
+      {
+        "description": "Whether the internal transaction is rejected.",
+        "name": "rejected",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "Extra information of the internal transaction.",
+        "name": "extra",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/goog_blockchain_tron_mainnet_us/tables/tron_internal_transactions",
+  "tableReference": {
+    "datasetId": "goog_blockchain_tron_mainnet_us",
+    "projectId": "bigquery-public-data",
+    "tableId": "tron_internal_transactions"
+  },
+  "type": "VIEW",
+  "view": {
+    "privacyPolicy": {}
+  }
+}

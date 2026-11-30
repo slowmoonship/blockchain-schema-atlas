@@ -1,0 +1,66 @@
+{
+  "creationTime": "1793204196792",
+  "description": "history_assets_staging partitioned by closed_at (day). Reads crypto_stellar.history_assets_staging_v2.",
+  "etag": "0+C2QtoLH4GPtO59gwbQlw==",
+  "id": "crypto-stellar:crypto_stellar_views.history_assets_staging",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1793204196792",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numRows": "0",
+  "numTotalLogicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "name": "asset_type",
+        "type": "STRING"
+      },
+      {
+        "name": "asset_code",
+        "type": "STRING"
+      },
+      {
+        "name": "asset_issuer",
+        "type": "STRING"
+      },
+      {
+        "name": "asset_id",
+        "type": "INTEGER"
+      },
+      {
+        "name": "batch_id",
+        "type": "STRING"
+      },
+      {
+        "name": "batch_run_date",
+        "type": "DATETIME"
+      },
+      {
+        "name": "batch_insert_ts",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "ledger_sequence",
+        "type": "INTEGER"
+      },
+      {
+        "name": "closed_at",
+        "type": "TIMESTAMP"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar_views/tables/history_assets_staging",
+  "tableReference": {
+    "datasetId": "crypto_stellar_views",
+    "projectId": "crypto-stellar",
+    "tableId": "history_assets_staging"
+  },
+  "type": "VIEW",
+  "view": {
+    "query": "SELECT * FROM `crypto-stellar.crypto_stellar.history_assets_staging_v2`",
+    "useLegacySql": false
+  }
+}

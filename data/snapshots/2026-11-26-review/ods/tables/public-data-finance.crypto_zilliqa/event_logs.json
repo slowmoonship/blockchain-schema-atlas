@@ -1,0 +1,84 @@
+{
+  "creationTime": "1599462400822",
+  "etag": "6QUxhBOPv7Dz4LJPbjdlFg==",
+  "id": "public-data-finance:crypto_zilliqa.event_logs",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1662602647756",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "6357317213",
+  "numCurrentPhysicalBytes": "756727150",
+  "numLongTermBytes": "6357317213",
+  "numLongTermLogicalBytes": "6357317213",
+  "numLongTermPhysicalBytes": "756727150",
+  "numPartitions": "1173",
+  "numRows": "15172371",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "6357317213",
+  "numTotalPhysicalBytes": "756727150",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "transaction_id",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "event_name",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REPEATED",
+        "name": "params",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/public-data-finance/datasets/crypto_zilliqa/tables/event_logs",
+  "tableReference": {
+    "datasetId": "crypto_zilliqa",
+    "projectId": "public-data-finance",
+    "tableId": "event_logs"
+  },
+  "timePartitioning": {
+    "field": "block_timestamp",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

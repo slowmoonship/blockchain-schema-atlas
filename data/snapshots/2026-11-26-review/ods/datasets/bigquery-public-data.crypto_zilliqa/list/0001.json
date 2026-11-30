@@ -1,0 +1,97 @@
+{
+  "etag": "NCyIkeafo0mGFUm0jwN1zg==",
+  "kind": "bigquery#tableList",
+  "tables": [
+    {
+      "creationTime": "1662725364325",
+      "id": "bigquery-public-data:crypto_zilliqa.ds_blocks",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_zilliqa",
+        "projectId": "bigquery-public-data",
+        "tableId": "ds_blocks"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1662725358427",
+      "id": "bigquery-public-data:crypto_zilliqa.event_logs",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_zilliqa",
+        "projectId": "bigquery-public-data",
+        "tableId": "event_logs"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1662725345590",
+      "id": "bigquery-public-data:crypto_zilliqa.exceptions",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_zilliqa",
+        "projectId": "bigquery-public-data",
+        "tableId": "exceptions"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1662725362522",
+      "id": "bigquery-public-data:crypto_zilliqa.transactions",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_zilliqa",
+        "projectId": "bigquery-public-data",
+        "tableId": "transactions"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1662725347857",
+      "id": "bigquery-public-data:crypto_zilliqa.transitions",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_zilliqa",
+        "projectId": "bigquery-public-data",
+        "tableId": "transitions"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1662725371504",
+      "id": "bigquery-public-data:crypto_zilliqa.tx_blocks",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_zilliqa",
+        "projectId": "bigquery-public-data",
+        "tableId": "tx_blocks"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    }
+  ],
+  "totalItems": 6
+}

@@ -1,0 +1,86 @@
+{
+  "creationTime": "1787148520779",
+  "etag": "P+GaFORR5nhvsu9QesRZOA==",
+  "id": "bigquery-public-data:blockchain_analytics_ethereum_mainnet_us.decoded_events",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1787148520779",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numRows": "0",
+  "numTotalLogicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "description": "Hash of the block this event was emitted from.",
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Number of the block this event was emitted from.",
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Unix timestamp when the block was added to the blockchain.",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Hash of the transaction this event was emitted from.",
+        "name": "transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The transaction's index position in the block.",
+        "name": "transaction_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The event's index position in the block.",
+        "name": "log_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Address from which this event originated.",
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "description": "Keccak hash of the event signature.",
+        "name": "event_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Function signature of the event.",
+        "name": "event_signature",
+        "type": "STRING"
+      },
+      {
+        "description": "The original indexed topics of the event.",
+        "mode": "REPEATED",
+        "name": "topics",
+        "type": "STRING"
+      },
+      {
+        "description": "The decoded arguments of the event as a JSON array.",
+        "name": "args",
+        "type": "JSON"
+      },
+      {
+        "description": "Whether or not the event was orphaned off the main chain.",
+        "name": "removed",
+        "type": "BOOLEAN"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/blockchain_analytics_ethereum_mainnet_us/tables/decoded_events",
+  "tableReference": {
+    "datasetId": "blockchain_analytics_ethereum_mainnet_us",
+    "projectId": "bigquery-public-data",
+    "tableId": "decoded_events"
+  },
+  "type": "VIEW"
+}

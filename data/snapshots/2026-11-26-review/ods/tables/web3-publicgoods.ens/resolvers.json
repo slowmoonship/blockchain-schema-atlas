@@ -1,0 +1,95 @@
+{
+  "creationTime": "1795664112926",
+  "etag": "J7H0avWAKG5gsmMNcuRbag==",
+  "id": "web3-publicgoods:ens.resolvers",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795664112927",
+  "location": "US",
+  "numActiveLogicalBytes": "1033366409",
+  "numActivePhysicalBytes": "1959157885",
+  "numBytes": "1033366409",
+  "numCurrentPhysicalBytes": "244896747",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "3898301",
+  "numTimeTravelPhysicalBytes": "1714261138",
+  "numTotalLogicalBytes": "1033366409",
+  "numTotalPhysicalBytes": "1959157885",
+  "schema": {
+    "fields": [
+      {
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "name": "node",
+        "type": "STRING"
+      },
+      {
+        "name": "addr",
+        "type": "STRING"
+      },
+      {
+        "fields": [
+          {
+            "name": "key",
+            "type": "STRING"
+          },
+          {
+            "name": "value",
+            "type": "STRING"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "text_records",
+        "type": "RECORD"
+      },
+      {
+        "name": "texts",
+        "type": "STRING"
+      },
+      {
+        "name": "addresses",
+        "type": "STRING"
+      },
+      {
+        "name": "contenthash",
+        "type": "STRING"
+      },
+      {
+        "name": "raw_contenthash",
+        "type": "STRING"
+      },
+      {
+        "fields": [
+          {
+            "name": "decoded",
+            "type": "STRING"
+          },
+          {
+            "name": "content_type",
+            "type": "STRING"
+          }
+        ],
+        "name": "decoded_contenthash",
+        "type": "RECORD"
+      },
+      {
+        "name": "content_type",
+        "type": "STRING"
+      },
+      {
+        "name": "reverseName",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/web3-publicgoods/datasets/ens/tables/resolvers",
+  "tableReference": {
+    "datasetId": "ens",
+    "projectId": "web3-publicgoods",
+    "tableId": "resolvers"
+  },
+  "type": "TABLE"
+}

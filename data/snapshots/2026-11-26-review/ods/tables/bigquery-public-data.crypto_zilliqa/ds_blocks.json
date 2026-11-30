@@ -1,0 +1,96 @@
+{
+  "creationTime": "1662725364325",
+  "etag": "It/dBa63CfnYDGoC+zlqrw==",
+  "id": "bigquery-public-data:crypto_zilliqa.ds_blocks",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1662725364325",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "7381416",
+  "numCurrentPhysicalBytes": "9555455",
+  "numLongTermBytes": "7381416",
+  "numLongTermLogicalBytes": "7381416",
+  "numLongTermPhysicalBytes": "9555455",
+  "numPartitions": "1316",
+  "numRows": "23212",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "7381416",
+  "numTotalPhysicalBytes": "9555455",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "difficulty",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "difficulty_ds",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "gas_price",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "ds_leader_pub_key",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "ds_leader_address",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "prev_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "signature",
+        "type": "BYTES"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_zilliqa/tables/ds_blocks",
+  "tableReference": {
+    "datasetId": "crypto_zilliqa",
+    "projectId": "bigquery-public-data",
+    "tableId": "ds_blocks"
+  },
+  "timePartitioning": {
+    "field": "timestamp",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

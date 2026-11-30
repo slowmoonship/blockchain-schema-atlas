@@ -1,0 +1,146 @@
+{
+  "creationTime": "1790241725601",
+  "etag": "3y7FAf+9nMoEkuNamasL6A==",
+  "id": "classix-etc-data:crypto_ethereum_classic.traces",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795693612164",
+  "location": "US",
+  "numActiveLogicalBytes": "150444764673",
+  "numActivePhysicalBytes": "24634585603",
+  "numBytes": "150444764673",
+  "numCurrentPhysicalBytes": "24634585603",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numPartitions": "139",
+  "numRows": "340895852",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "150444764673",
+  "numTotalPhysicalBytes": "24634585603",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "Transaction hash where this trace was in",
+        "name": "transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Integer of the transactions index position in the block",
+        "name": "transaction_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Address of the sender, null when trace_type is genesis or reward",
+        "name": "from_address",
+        "type": "STRING"
+      },
+      {
+        "description": "Address of the receiver if trace_type is call, address of new contract or null if trace_type is create, beneficiary address if trace_type is suicide, miner address if trace_type is reward, shareholder address if trace_type is genesis, WithdrawDAO address if trace_type is daofork",
+        "name": "to_address",
+        "type": "STRING"
+      },
+      {
+        "description": "Value transferred in Wei",
+        "name": "value",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "The data sent along with the message call",
+        "name": "input",
+        "type": "STRING"
+      },
+      {
+        "description": "The output of the message call, bytecode of contract when trace_type is create",
+        "name": "output",
+        "type": "STRING"
+      },
+      {
+        "description": "One of call, create, suicide, reward, genesis, daofork",
+        "mode": "REQUIRED",
+        "name": "trace_type",
+        "type": "STRING"
+      },
+      {
+        "description": "One of call, callcode, delegatecall, staticcall",
+        "name": "call_type",
+        "type": "STRING"
+      },
+      {
+        "description": "One of block, uncle",
+        "name": "reward_type",
+        "type": "STRING"
+      },
+      {
+        "description": "Gas provided with the message call",
+        "name": "gas",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Gas used by the message call",
+        "name": "gas_used",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Number of subtraces",
+        "name": "subtraces",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Comma separated list of trace address in call tree",
+        "name": "trace_address",
+        "type": "STRING"
+      },
+      {
+        "description": "Error if message call failed. This field doesn't contain top-level trace errors.",
+        "name": "error",
+        "type": "STRING"
+      },
+      {
+        "description": "Either 1 (success) or 0 (failure, due to any operation that can cause the call itself or any top-level call to revert)",
+        "name": "status",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Unique string that identifies the trace. For transaction-scoped traces it is {trace_type}_{transaction_hash}_{trace_address}. For block-scoped traces it is {trace_type}_{block_number}_{index_within_block}",
+        "name": "trace_id",
+        "type": "STRING"
+      },
+      {
+        "description": "Timestamp of the block where this trace was in",
+        "mode": "REQUIRED",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Block number where this trace was in",
+        "mode": "REQUIRED",
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Hash of the block where this trace was in",
+        "mode": "REQUIRED",
+        "name": "block_hash",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/classix-etc-data/datasets/crypto_ethereum_classic/tables/traces",
+  "tableReference": {
+    "datasetId": "crypto_ethereum_classic",
+    "projectId": "classix-etc-data",
+    "tableId": "traces"
+  },
+  "timePartitioning": {
+    "field": "block_timestamp",
+    "type": "MONTH"
+  },
+  "type": "TABLE"
+}

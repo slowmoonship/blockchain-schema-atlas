@@ -1,0 +1,102 @@
+{
+  "clustering": {
+    "fields": [
+      "last_modified_ledger",
+      "ledger_key_hash"
+    ]
+  },
+  "creationTime": "1756924473690",
+  "etag": "KCmA7PKV6Iu+3C7SyqWfzw==",
+  "id": "crypto-stellar:crypto_stellar.restored_key",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795693279156",
+  "location": "US",
+  "numActiveLogicalBytes": "32572510",
+  "numActivePhysicalBytes": "6798503",
+  "numBytes": "32572510",
+  "numCurrentPhysicalBytes": "6798503",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numPartitions": "16",
+  "numRows": "155908",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "32572510",
+  "numTotalPhysicalBytes": "6798503",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "closed_at"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "String representation of the run id for a given DAG in Airflow. Takes the form of \"scheduled__<batch_end_date>-<dag_alias>\". Batch ids are unique to the batch and help with monitoring and rerun capabilities",
+        "mode": "NULLABLE",
+        "name": "batch_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The timestamp in UTC when a batch of records was inserted into the database. This field can help identify if a batch executed in real time or as part of a backfill. The timestamp should not be used during ad hoc analysis and is useful for data engineering purposes.",
+        "mode": "NULLABLE",
+        "name": "batch_insert_ts",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The start date for the batch interval. When taken with the date in the batch_id, the date represents the interval of ledgers processed. The batch run date can be seen as a proxy of closed_at for a ledger.",
+        "mode": "NULLABLE",
+        "name": "batch_run_date",
+        "type": "DATETIME"
+      },
+      {
+        "description": "Timestamp in UTC when this ledger closed and committed to the network. Ledgers are expected to close ~every 5 seconds",
+        "mode": "NULLABLE",
+        "name": "closed_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Ledger close time in milliseconds since the Unix epoch",
+        "mode": "NULLABLE",
+        "name": "closed_at_ms",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The ledger sequence number when the ledger entry was last modified. Deletions do not count as a modification and will report the prior modification sequence number",
+        "mode": "NULLABLE",
+        "name": "last_modified_ledger",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The type ledger entry for data stored such as contract data or liquidity pools",
+        "mode": "NULLABLE",
+        "name": "ledger_entry_type",
+        "type": "STRING"
+      },
+      {
+        "description": "Either contract_id or contract_code_hash",
+        "mode": "NULLABLE",
+        "name": "ledger_key_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The sequence number that corresponds to the individual ledgers. As ledgers are written to the network, the sequence is incremented by 1",
+        "mode": "NULLABLE",
+        "name": "ledger_sequence",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar/tables/restored_key",
+  "tableReference": {
+    "datasetId": "crypto_stellar",
+    "projectId": "crypto-stellar",
+    "tableId": "restored_key"
+  },
+  "timePartitioning": {
+    "field": "closed_at",
+    "type": "MONTH"
+  },
+  "type": "TABLE"
+}

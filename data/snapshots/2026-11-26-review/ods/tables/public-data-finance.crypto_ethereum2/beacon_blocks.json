@@ -1,0 +1,400 @@
+{
+  "creationTime": "1606805193465",
+  "etag": "cICh+S9gHiXlvqZqLH+eWA==",
+  "id": "public-data-finance:crypto_ethereum2.beacon_blocks",
+  "kind": "bigquery#table",
+  "labels": {
+    "chain": "ethereum2"
+  },
+  "lastModifiedTime": "1780567682423",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "1052140426689",
+  "numCurrentPhysicalBytes": "152122019568",
+  "numLongTermBytes": "1052140426689",
+  "numLongTermLogicalBytes": "1052140426689",
+  "numLongTermPhysicalBytes": "152122019568",
+  "numPartitions": "2011",
+  "numRows": "14475599",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "1052140426689",
+  "numTotalPhysicalBytes": "152122019568",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "mode": "NULLABLE",
+        "name": "block_slot",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "block_epoch",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "proposer_index",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "skipped",
+        "type": "BOOLEAN"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "block_root",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "parent_root",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "state_root",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "randao_reveal",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "graffiti",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "eth1_block_hash",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "eth1_deposit_root",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "eth1_deposit_count",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "signature",
+        "type": "STRING"
+      },
+      {
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "aggregation_bits",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "slot",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "index",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "beacon_block_root",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "source_epoch",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "source_root",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "target_epoch",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "target_root",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "signature",
+            "type": "STRING"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "attestations",
+        "type": "RECORD"
+      },
+      {
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "pubkey",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "withdrawal_credentials",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "amount",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "signature",
+            "type": "STRING"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "deposits",
+        "type": "RECORD"
+      },
+      {
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "header_1_slot",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "header_1_proposer_index",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "header_1_parent_root",
+            "type": "FLOAT"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "header_1_state_root",
+            "type": "FLOAT"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "header_1_body_root",
+            "type": "FLOAT"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "header_1_signature",
+            "type": "FLOAT"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "header_2_slot",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "header_2_proposer_index",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "header_2_parent_root",
+            "type": "FLOAT"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "header_2_state_root",
+            "type": "FLOAT"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "header_2_body_root",
+            "type": "FLOAT"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "header_2_signature",
+            "type": "FLOAT"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "proposer_slashings",
+        "type": "RECORD"
+      },
+      {
+        "fields": [
+          {
+            "mode": "REPEATED",
+            "name": "attestation_1_attesting_indices",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "attestation_1_slot",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "attestation_1_index",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "attestation_1_beacon_block_root",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "attestation_1_source_epoch",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "attestation_1_source_root",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "attestation_1_target_epoch",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "attestation_1_target_root",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "attestation_1_signature",
+            "type": "STRING"
+          },
+          {
+            "mode": "REPEATED",
+            "name": "attestation_2_attesting_indices",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "attestation_2_slot",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "attestation_2_index",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "attestation_2_beacon_block_root",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "attestation_2_source_epoch",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "attestation_2_source_root",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "attestation_2_target_epoch",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "attestation_2_target_root",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "attestation_2_signature",
+            "type": "STRING"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "attester_slashings",
+        "type": "RECORD"
+      },
+      {
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "epoch",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "validator_index",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "signature",
+            "type": "STRING"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "voluntary_exits",
+        "type": "RECORD"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "sync_aggregate_sync_committee_bits",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "sync_aggregate_sync_committee_signature",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "execution_payload_block_number",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "execution_payload_block_hash",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/public-data-finance/datasets/crypto_ethereum2/tables/beacon_blocks",
+  "tableReference": {
+    "datasetId": "crypto_ethereum2",
+    "projectId": "public-data-finance",
+    "tableId": "beacon_blocks"
+  },
+  "timePartitioning": {
+    "field": "block_timestamp",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

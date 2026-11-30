@@ -1,0 +1,66 @@
+{
+  "creationTime": "1795647657775",
+  "etag": "0jDWN1O0ztLpKUa5s4pfdA==",
+  "id": "web3-publicgoods:ens._decoded_name_wrapper_ExpiryExtended",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795647657776",
+  "location": "US",
+  "numActiveLogicalBytes": "632160",
+  "numActivePhysicalBytes": "2016415",
+  "numBytes": "632160",
+  "numCurrentPhysicalBytes": "252177",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "2195",
+  "numTimeTravelPhysicalBytes": "1764238",
+  "numTotalLogicalBytes": "632160",
+  "numTotalPhysicalBytes": "2016415",
+  "schema": {
+    "fields": [
+      {
+        "name": "transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "name": "log_index",
+        "type": "INTEGER"
+      },
+      {
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "name": "node",
+        "type": "STRING"
+      },
+      {
+        "name": "expiry",
+        "type": "INTEGER"
+      },
+      {
+        "name": "expiry_timestamp",
+        "type": "TIMESTAMP"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/web3-publicgoods/datasets/ens/tables/_decoded_name_wrapper_ExpiryExtended",
+  "tableReference": {
+    "datasetId": "ens",
+    "projectId": "web3-publicgoods",
+    "tableId": "_decoded_name_wrapper_ExpiryExtended"
+  },
+  "type": "TABLE"
+}

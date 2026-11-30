@@ -1,0 +1,97 @@
+{
+  "etag": "+yfzNZjPORtjE3opCHtsmg==",
+  "kind": "bigquery#tableList",
+  "tables": [
+    {
+      "creationTime": "1599462446406",
+      "id": "public-data-finance:crypto_zilliqa.ds_blocks",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_zilliqa",
+        "projectId": "public-data-finance",
+        "tableId": "ds_blocks"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1599462400822",
+      "id": "public-data-finance:crypto_zilliqa.event_logs",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_zilliqa",
+        "projectId": "public-data-finance",
+        "tableId": "event_logs"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1599891286836",
+      "id": "public-data-finance:crypto_zilliqa.exceptions",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_zilliqa",
+        "projectId": "public-data-finance",
+        "tableId": "exceptions"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1599462463518",
+      "id": "public-data-finance:crypto_zilliqa.transactions",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_zilliqa",
+        "projectId": "public-data-finance",
+        "tableId": "transactions"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1599462360539",
+      "id": "public-data-finance:crypto_zilliqa.transitions",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_zilliqa",
+        "projectId": "public-data-finance",
+        "tableId": "transitions"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1599462364978",
+      "id": "public-data-finance:crypto_zilliqa.tx_blocks",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_zilliqa",
+        "projectId": "public-data-finance",
+        "tableId": "tx_blocks"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    }
+  ],
+  "totalItems": 6
+}

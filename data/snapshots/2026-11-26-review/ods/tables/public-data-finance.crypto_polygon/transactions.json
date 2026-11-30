@@ -1,0 +1,169 @@
+{
+  "creationTime": "1701966699334",
+  "description": "Each block in the blockchain is composed of zero or more transactions. Each transaction has a source address, a target address, an amount of Matic transferred, and an array of input bytes.\nThis table contains a set of all transactions from all blocks, and contains a block identifier to get associated block-specific information associated with each transaction.\nData is exported using https://github.com/blockchain-etl/polygon-etl\n",
+  "etag": "WMYkNbjpxQUkDhAjiKejiA==",
+  "id": "public-data-finance:crypto_polygon.transactions",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1725260507923",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "5897621389378",
+  "numCurrentPhysicalBytes": "1025675098862",
+  "numLongTermBytes": "5897621389378",
+  "numLongTermLogicalBytes": "5897621389378",
+  "numLongTermPhysicalBytes": "1025675098862",
+  "numPartitions": "1539",
+  "numRows": "4389454797",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "5897621389378",
+  "numTotalPhysicalBytes": "1025675098862",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "Hash of the transaction",
+        "mode": "REQUIRED",
+        "name": "hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The number of transactions made by the sender prior to this one",
+        "mode": "REQUIRED",
+        "name": "nonce",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Integer of the transactions index position in the block",
+        "mode": "REQUIRED",
+        "name": "transaction_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Address of the sender",
+        "mode": "REQUIRED",
+        "name": "from_address",
+        "type": "STRING"
+      },
+      {
+        "description": "Address of the receiver. null when its a contract creation transaction",
+        "mode": "NULLABLE",
+        "name": "to_address",
+        "type": "STRING"
+      },
+      {
+        "description": "Value transferred in Wei",
+        "mode": "NULLABLE",
+        "name": "value",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "Gas provided by the sender",
+        "mode": "NULLABLE",
+        "name": "gas",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Gas price provided by the sender in Wei",
+        "mode": "NULLABLE",
+        "name": "gas_price",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The data sent along with the transaction",
+        "mode": "NULLABLE",
+        "name": "input",
+        "type": "STRING"
+      },
+      {
+        "description": "The total amount of gas used when this transaction was executed in the block",
+        "mode": "NULLABLE",
+        "name": "receipt_cumulative_gas_used",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The amount of gas used by this specific transaction alone",
+        "mode": "NULLABLE",
+        "name": "receipt_gas_used",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The contract address created, if the transaction was a contract creation, otherwise null",
+        "mode": "NULLABLE",
+        "name": "receipt_contract_address",
+        "type": "STRING"
+      },
+      {
+        "description": "32 bytes of post-transaction stateroot (pre Byzantium)",
+        "mode": "NULLABLE",
+        "name": "receipt_root",
+        "type": "STRING"
+      },
+      {
+        "description": "Either 1 (success) or 0 (failure) (post Byzantium)",
+        "mode": "NULLABLE",
+        "name": "receipt_status",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Timestamp of the block where this transaction was in",
+        "mode": "REQUIRED",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Block number where this transaction was in",
+        "mode": "REQUIRED",
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Hash of the block where this transaction was in",
+        "mode": "REQUIRED",
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Total fee that covers both base and priority fees",
+        "mode": "NULLABLE",
+        "name": "max_fee_per_gas",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Fee given to miners to incentivize them to include the transaction",
+        "mode": "NULLABLE",
+        "name": "max_priority_fee_per_gas",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Transaction type. One of 0 (Legacy), 1 (Legacy), 2 (EIP-1559)",
+        "mode": "NULLABLE",
+        "name": "transaction_type",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The actual value per gas deducted from the senders account. Replacement of gas_price after EIP-1559",
+        "mode": "NULLABLE",
+        "name": "receipt_effective_gas_price",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/public-data-finance/datasets/crypto_polygon/tables/transactions",
+  "tableReference": {
+    "datasetId": "crypto_polygon",
+    "projectId": "public-data-finance",
+    "tableId": "transactions"
+  },
+  "timePartitioning": {
+    "field": "block_timestamp",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

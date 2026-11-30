@@ -1,0 +1,68 @@
+{
+  "etag": "0HqJFnD5LnMWkrCbo32hnQ==",
+  "kind": "bigquery#tableList",
+  "tables": [
+    {
+      "creationTime": "1787261751628",
+      "id": "bigquery-public-data:goog_blockchain_optimism_mainnet_us.blocks",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "goog_blockchain_optimism_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "blocks"
+      },
+      "type": "VIEW",
+      "view": {
+        "privacyPolicy": {}
+      }
+    },
+    {
+      "creationTime": "1787261759717",
+      "id": "bigquery-public-data:goog_blockchain_optimism_mainnet_us.decoded_events",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "goog_blockchain_optimism_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "decoded_events"
+      },
+      "type": "VIEW"
+    },
+    {
+      "creationTime": "1787261767830",
+      "id": "bigquery-public-data:goog_blockchain_optimism_mainnet_us.logs",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "goog_blockchain_optimism_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "logs"
+      },
+      "type": "VIEW"
+    },
+    {
+      "creationTime": "1787261775839",
+      "id": "bigquery-public-data:goog_blockchain_optimism_mainnet_us.receipts",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "goog_blockchain_optimism_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "receipts"
+      },
+      "type": "VIEW"
+    },
+    {
+      "creationTime": "1787261783531",
+      "id": "bigquery-public-data:goog_blockchain_optimism_mainnet_us.transactions",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "goog_blockchain_optimism_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "transactions"
+      },
+      "type": "VIEW",
+      "view": {
+        "privacyPolicy": {}
+      }
+    }
+  ],
+  "totalItems": 5
+}

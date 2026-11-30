@@ -1,0 +1,32 @@
+[
+  {
+    "dataset": "bigquery-public-data.goog_blockchain_ethereum_mainnet_us",
+    "from_table": "receipts",
+    "from_fields": [
+      "block_number",
+      "transaction_hash"
+    ],
+    "to_table": "transactions",
+    "to_fields": [
+      "block_number",
+      "transaction_hash"
+    ],
+    "source": "examples",
+    "evidence": "Ethereum Mainnet example: Earned mining transaction fees since EIP-1559, CTE tgas.",
+    "source_excerpt": "ON t.block_number = r.block_number AND t.transaction_hash = r.transaction_hash"
+  },
+  {
+    "dataset": "bigquery-public-data.goog_blockchain_ethereum_mainnet_us",
+    "from_table": "transactions",
+    "from_fields": [
+      "block_number"
+    ],
+    "to_table": "blocks",
+    "to_fields": [
+      "block_number"
+    ],
+    "source": "examples",
+    "evidence": "Ethereum Mainnet example: Earned mining transaction fees since EIP-1559 joins blocks to tgas.block_number from transactions.",
+    "source_excerpt": "ON b.block_number = tgas.block_number"
+  }
+]

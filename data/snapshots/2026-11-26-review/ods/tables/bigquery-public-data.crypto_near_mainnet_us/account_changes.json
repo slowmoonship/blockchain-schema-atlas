@@ -1,0 +1,127 @@
+{
+  "creationTime": "1739964250958",
+  "description": "Describes how account's state has changed and the reason.",
+  "etag": "A+U3tBZ3dWKsxaxULLxIgw==",
+  "id": "bigquery-public-data:crypto_near_mainnet_us.account_changes",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795691108516",
+  "location": "us-east1",
+  "numActiveLogicalBytes": "143837527704",
+  "numActivePhysicalBytes": "25404931630",
+  "numBytes": "8892013512848",
+  "numCurrentPhysicalBytes": "2202035177051",
+  "numLongTermBytes": "8748175985144",
+  "numLongTermLogicalBytes": "8748175985144",
+  "numLongTermPhysicalBytes": "2176630245421",
+  "numPartitions": "2320",
+  "numRows": "36618353152",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "8892013512848",
+  "numTotalPhysicalBytes": "2202035177051",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_date"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "The date of the Block. Used to partition the table",
+        "mode": "NULLABLE",
+        "name": "block_date",
+        "type": "DATE"
+      },
+      {
+        "description": "The height of the Block",
+        "mode": "NULLABLE",
+        "name": "block_height",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The timestamp of the Block in nanoseconds",
+        "mode": "NULLABLE",
+        "name": "block_timestamp",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The timestamp of the Block in UTC",
+        "mode": "NULLABLE",
+        "name": "block_timestamp_utc",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The hash of the Block",
+        "mode": "NULLABLE",
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The hash of the Chunk",
+        "mode": "NULLABLE",
+        "name": "chunk_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The index in the Block",
+        "mode": "NULLABLE",
+        "name": "index_in_block",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Account ID affected by the change",
+        "mode": "NULLABLE",
+        "name": "affected_account_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The transaction hash that caused the change",
+        "mode": "NULLABLE",
+        "name": "caused_by_transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The receipt ID that caused the change",
+        "mode": "NULLABLE",
+        "name": "caused_by_receipt_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The update reason",
+        "mode": "NULLABLE",
+        "name": "update_reason",
+        "type": "STRING"
+      },
+      {
+        "description": "Non stacked balance",
+        "mode": "NULLABLE",
+        "name": "affected_account_nonstaked_balance",
+        "type": "FLOAT"
+      },
+      {
+        "description": "Stacked balance",
+        "mode": "NULLABLE",
+        "name": "affected_account_staked_balance",
+        "type": "FLOAT"
+      },
+      {
+        "description": "Storage usage",
+        "mode": "NULLABLE",
+        "name": "affected_account_storage_usage",
+        "type": "FLOAT"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_near_mainnet_us/tables/account_changes",
+  "tableReference": {
+    "datasetId": "crypto_near_mainnet_us",
+    "projectId": "bigquery-public-data",
+    "tableId": "account_changes"
+  },
+  "timePartitioning": {
+    "field": "block_date",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

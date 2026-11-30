@@ -1,0 +1,62 @@
+{
+  "creationTime": "1795663510898",
+  "etag": "McVLs0gEBE07RMgDtsE0aw==",
+  "id": "web3-publicgoods:ens._agg_registry_hierarchy",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795663510899",
+  "location": "US",
+  "numActiveLogicalBytes": "1431101830",
+  "numActivePhysicalBytes": "3681978717",
+  "numBytes": "1431101830",
+  "numCurrentPhysicalBytes": "460256350",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "4915926",
+  "numTimeTravelPhysicalBytes": "3221722367",
+  "numTotalLogicalBytes": "1431101830",
+  "numTotalPhysicalBytes": "3681978717",
+  "schema": {
+    "fields": [
+      {
+        "name": "node",
+        "type": "STRING"
+      },
+      {
+        "name": "parent_node",
+        "type": "STRING"
+      },
+      {
+        "name": "label_hash",
+        "type": "STRING"
+      },
+      {
+        "name": "label_text",
+        "type": "STRING"
+      },
+      {
+        "name": "name",
+        "type": "STRING"
+      },
+      {
+        "name": "parent_type",
+        "type": "STRING"
+      },
+      {
+        "name": "creation_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "creator",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/web3-publicgoods/datasets/ens/tables/_agg_registry_hierarchy",
+  "tableReference": {
+    "datasetId": "ens",
+    "projectId": "web3-publicgoods",
+    "tableId": "_agg_registry_hierarchy"
+  },
+  "type": "TABLE"
+}

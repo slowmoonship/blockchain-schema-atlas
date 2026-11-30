@@ -1,0 +1,416 @@
+{
+  "clustering": {
+    "fields": [
+      "block_timestamp",
+      "tx_version",
+      "sender",
+      "sequence_number"
+    ]
+  },
+  "creationTime": "1713443560142",
+  "etag": "II35T98KjcOKqsHAJYybnA==",
+  "id": "bigquery-public-data:crypto_aptos_testnet_us.transactions",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795654822706",
+  "location": "US",
+  "numActiveLogicalBytes": "929063417898",
+  "numActivePhysicalBytes": "131355093746",
+  "numBytes": "8233360248607",
+  "numCurrentPhysicalBytes": "1343723414814",
+  "numLongTermBytes": "7304296830709",
+  "numLongTermLogicalBytes": "7304296830709",
+  "numLongTermPhysicalBytes": "1212368321068",
+  "numPartitions": "668",
+  "numRows": "9716218304",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "8233360248607",
+  "numTotalPhysicalBytes": "1343723414814",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_height"
+      }
+    ]
+  },
+  "rangePartitioning": {
+    "field": "block_height",
+    "range": {
+      "end": "4000000000",
+      "interval": "1000000",
+      "start": "0"
+    }
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "The height of the block containing this transaction.",
+        "mode": "REQUIRED",
+        "name": "block_height",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Timestamp of when the block containing this transaction was finalized.",
+        "mode": "REQUIRED",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The unix timestamp of when the block was finalized.",
+        "fields": [
+          {
+            "description": "The number of seconds since the unix epoch.",
+            "mode": "REQUIRED",
+            "name": "seconds",
+            "type": "INTEGER"
+          },
+          {
+            "description": "The number of nanoseconds that have elapsed since the beginning of the second specified in the seconds field.",
+            "mode": "REQUIRED",
+            "name": "nanos",
+            "type": "INTEGER"
+          }
+        ],
+        "mode": "REQUIRED",
+        "name": "block_unixtimestamp",
+        "type": "RECORD"
+      },
+      {
+        "description": "The type of the transaction, limited to `user`, `genesis`, `block_metadata`, and `state_checkpoint`.  No `pending` transactions are added.",
+        "mode": "REQUIRED",
+        "name": "tx_type",
+        "type": "STRING"
+      },
+      {
+        "description": "An unique identifier for a transaction.",
+        "mode": "REQUIRED",
+        "name": "tx_version",
+        "type": "INTEGER"
+      },
+      {
+        "description": "A hash representing this transaction.",
+        "mode": "REQUIRED",
+        "name": "tx_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "A hash representing the changes of the blockchain state after the transaction",
+        "mode": "REQUIRED",
+        "name": "state_change_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The event root hash of the transaction.",
+        "mode": "REQUIRED",
+        "name": "event_root_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "A hash representing the state of the blockchain at the moment of this transaction.",
+        "mode": "NULLABLE",
+        "name": "state_checkpoint_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The amount of computational resources consumed to process this transaction, measured in Octa (APT = Octa / 1E8).",
+        "mode": "NULLABLE",
+        "name": "gas_used",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Whether the transaction was successful.",
+        "mode": "REQUIRED",
+        "name": "success",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "The VM status of the transaction; can be useful during failure.",
+        "mode": "NULLABLE",
+        "name": "vm_status",
+        "type": "STRING"
+      },
+      {
+        "description": "The root hash of the Merkle accumulator.",
+        "mode": "NULLABLE",
+        "name": "accumulator_root_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Only applicable with `user` transactions, represents the `n` transaction committed by the account, and is incremented each time an account commits a transaction.  Can be used as an unique identifier for a transaction among a singular user.",
+        "mode": "NULLABLE",
+        "name": "sequence_number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The maximum amount of gas that a sender is willing to pay for a transaction. Gas charges are equal to the base gas cost covered by computation and IO multiplied by the gas price. Gas costs also include storage with an Apt-fixed priced storage model. This is represented as Octas or units of 10E-8 Aptos utility tokens.",
+        "mode": "NULLABLE",
+        "name": "max_gas_amount",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The price per unit of gas that a sender is willing to pay to execute a transaction represented as Octa or units of 10E-8 utility tokens.",
+        "mode": "NULLABLE",
+        "name": "gas_unit_price",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Sender is the address of the originator account for a transaction, represented as a 64 character hex string, left-padded with zeros.",
+        "mode": "NULLABLE",
+        "name": "sender",
+        "type": "STRING"
+      },
+      {
+        "description": "The number of events that occurred.  If null, no events can occur in that type of transaction, if 0 then no events occurred.",
+        "mode": "NULLABLE",
+        "name": "num_events",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The number of changes that occured, organized per change type.  The `total` field represents the total of all the different changes.",
+        "fields": [
+          {
+            "description": "The total amount of changes to occur in this transaction.",
+            "mode": "REQUIRED",
+            "name": "total",
+            "type": "INTEGER"
+          },
+          {
+            "description": "The total number of changes deleting modules occured.",
+            "mode": "REQUIRED",
+            "name": "delete_module",
+            "type": "INTEGER"
+          },
+          {
+            "description": "The total number of changes deleting resources occured.",
+            "mode": "REQUIRED",
+            "name": "delete_resource",
+            "type": "INTEGER"
+          },
+          {
+            "description": "The total number of changes deleting table items occured.",
+            "mode": "REQUIRED",
+            "name": "delete_table_item",
+            "type": "INTEGER"
+          },
+          {
+            "description": "The total number of changes writing modules occured.",
+            "mode": "REQUIRED",
+            "name": "write_module",
+            "type": "INTEGER"
+          },
+          {
+            "description": "The total number of changes writing resources occured.",
+            "mode": "REQUIRED",
+            "name": "write_resource",
+            "type": "INTEGER"
+          },
+          {
+            "description": "The total number of changes writing table items occured.",
+            "mode": "REQUIRED",
+            "name": "write_table_item",
+            "type": "INTEGER"
+          }
+        ],
+        "mode": "REQUIRED",
+        "name": "num_changes",
+        "type": "RECORD"
+      },
+      {
+        "description": "Time that user transaction would expire, only applicable for `user` transactions.  Some timestamps far from the Unix epoch may be null for user transactions, whereas the column `expiration_unixtimestamp` should always be filled.",
+        "mode": "NULLABLE",
+        "name": "expiration_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The Unix timestamp that the user transaction would expire.  Only applicable for `user` transactions.",
+        "fields": [
+          {
+            "description": "The number of seconds since the unix epoch.",
+            "mode": "REQUIRED",
+            "name": "seconds",
+            "type": "INTEGER"
+          },
+          {
+            "description": "The number of nanoseconds that have elapsed since the beginning of the second specified in the seconds field.",
+            "mode": "REQUIRED",
+            "name": "nanos",
+            "type": "INTEGER"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "expiration_unixtimestamp",
+        "type": "RECORD"
+      },
+      {
+        "description": "One of the following payload types: `entry_function`, `script`, `module_bundle`, `multisig`.",
+        "mode": "NULLABLE",
+        "name": "payload_type",
+        "type": "STRING"
+      },
+      {
+        "description": "The core content or instructions of the transactions, the payload indicates an action or set of actions to occur on the blockchain.",
+        "fields": [
+          {
+            "description": "Applicable when type is `entry_function`. Entry function id is string representation of a entry function defined on-chain. The format {address}::{module name}::{function name}.  Both module name and function name are case-sensitive.  Addresses are represented as a 64 character hex string.",
+            "mode": "NULLABLE",
+            "name": "function",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "entry_function_id_str",
+            "type": "STRING"
+          },
+          {
+            "description": "Applicable when type is `entry_function` or `script`. Type arguments of the function.",
+            "mode": "REPEATED",
+            "name": "type_arguments",
+            "type": "STRING"
+          },
+          {
+            "description": "Applicable when type is `entry_function` or `script`. Arguments of the function.",
+            "mode": "REPEATED",
+            "name": "arguments",
+            "type": "STRING"
+          },
+          {
+            "description": "A hex encoded 32 byte Aptos account address, address represented as a 64 character string, left-padded with zeroes.",
+            "mode": "NULLABLE",
+            "name": "execute_as",
+            "type": "STRING"
+          },
+          {
+            "description": "Applicable when type is `script_payload`, contains the bytecode and its ABI.",
+            "fields": [
+              {
+                "description": "The bytecode of the code.",
+                "mode": "NULLABLE",
+                "name": "bytecode",
+                "type": "BYTES"
+              },
+              {
+                "description": "The application binary interface associated with the code.",
+                "fields": [
+                  {
+                    "description": "Name associated with the code.",
+                    "mode": "REQUIRED",
+                    "name": "name",
+                    "type": "STRING"
+                  },
+                  {
+                    "description": "The visibility; should be `unspecified`, `private`, `public`, or `friend`.",
+                    "mode": "REQUIRED",
+                    "name": "visibility",
+                    "type": "STRING"
+                  },
+                  {
+                    "description": "Whether the code can be invoked by other users or contracts.",
+                    "mode": "REQUIRED",
+                    "name": "is_entry",
+                    "type": "BOOLEAN"
+                  },
+                  {
+                    "description": "Indicates the code is read only.",
+                    "mode": "NULLABLE",
+                    "name": "is_view",
+                    "type": "BOOLEAN"
+                  },
+                  {
+                    "description": "The generic types associated with the different parameters.",
+                    "fields": [
+                      {
+                        "description": "DEPRECATED",
+                        "mode": "REPEATED",
+                        "name": "generics_types",
+                        "type": "STRING"
+                      },
+                      {
+                        "description": "The generic types.",
+                        "mode": "REPEATED",
+                        "name": "constraints",
+                        "type": "STRING"
+                      }
+                    ],
+                    "mode": "REPEATED",
+                    "name": "generic_type_params",
+                    "type": "RECORD"
+                  },
+                  {
+                    "description": "The parameters applied.",
+                    "mode": "REPEATED",
+                    "name": "params",
+                    "type": "STRING"
+                  },
+                  {
+                    "description": "The return values.",
+                    "mode": "REPEATED",
+                    "name": "return",
+                    "type": "STRING"
+                  }
+                ],
+                "mode": "NULLABLE",
+                "name": "abi",
+                "type": "RECORD"
+              }
+            ],
+            "mode": "NULLABLE",
+            "name": "code",
+            "type": "RECORD"
+          },
+          {
+            "description": "The multisig address, applicable when payload type is `multisig`.",
+            "mode": "NULLABLE",
+            "name": "multisig_address",
+            "type": "STRING"
+          },
+          {
+            "description": "Sometimes applicable when the payload type is `multisig`, containing additional payload.",
+            "fields": [
+              {
+                "description": "Location of the function being called.",
+                "mode": "REQUIRED",
+                "name": "function",
+                "type": "STRING"
+              },
+              {
+                "description": "The types of the arguments.",
+                "mode": "REPEATED",
+                "name": "type_arguments",
+                "type": "STRING"
+              },
+              {
+                "description": "The argument values.",
+                "mode": "REPEATED",
+                "name": "arguments",
+                "type": "STRING"
+              }
+            ],
+            "mode": "NULLABLE",
+            "name": "tx_payload",
+            "type": "RECORD"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "payload",
+        "type": "RECORD"
+      },
+      {
+        "description": "The number of signature records produced.",
+        "mode": "NULLABLE",
+        "name": "num_signatures",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "sequence_number_big",
+        "type": "NUMERIC"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_aptos_testnet_us/tables/transactions",
+  "tableReference": {
+    "datasetId": "crypto_aptos_testnet_us",
+    "projectId": "bigquery-public-data",
+    "tableId": "transactions"
+  },
+  "type": "TABLE"
+}

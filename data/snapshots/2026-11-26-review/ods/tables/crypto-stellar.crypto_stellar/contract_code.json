@@ -1,0 +1,186 @@
+{
+  "clustering": {
+    "fields": [
+      "last_modified_ledger",
+      "contract_code_hash"
+    ]
+  },
+  "creationTime": "1725497236777",
+  "etag": "SoUCoIjgJlygzFNFju3H/Q==",
+  "id": "crypto-stellar:crypto_stellar.contract_code",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795693279263",
+  "location": "US",
+  "numActiveLogicalBytes": "2435244",
+  "numActivePhysicalBytes": "1099289",
+  "numBytes": "2435244",
+  "numCurrentPhysicalBytes": "1099289",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numPartitions": "35",
+  "numRows": "6564",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "2435244",
+  "numTotalPhysicalBytes": "1099289",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "closed_at"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "Soroban contract code hash",
+        "mode": "NULLABLE",
+        "name": "contract_code_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Contract code extention version",
+        "mode": "NULLABLE",
+        "name": "contract_code_ext_v",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The ledger sequence number when the ledger entry was last modified. Deletions do not count as a modification and will report the prior modification sequence number",
+        "mode": "NULLABLE",
+        "name": "last_modified_ledger",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Code that describes the ledger entry change type that was applied to the ledger entry.",
+        "mode": "NULLABLE",
+        "name": "ledger_entry_change",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Indicates whether the ledger entry (account, claimable balance, trust line, offer, liquidity pool) has been deleted or not. Once an entry is deleted, it cannot be recovered.",
+        "mode": "NULLABLE",
+        "name": "deleted",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "String representation of the run id for a given DAG in Airflow. Takes the form of \"scheduled__<batch_end_date>-<dag_alias>\". Batch ids are unique to the batch and help with monitoring and rerun capabilities",
+        "mode": "NULLABLE",
+        "name": "batch_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The start date for the batch interval. When taken with the date in the batch_id, the date represents the interval of ledgers processed. The batch run date can be seen as a proxy of closed_at for a ledger.",
+        "mode": "NULLABLE",
+        "name": "batch_run_date",
+        "type": "DATETIME"
+      },
+      {
+        "description": "The timestamp in UTC when a batch of records was inserted into the database. This field can help identify if a batch executed in real time or as part of a backfill. The timestamp should not be used during ad hoc analysis and is useful for data engineering purposes.",
+        "mode": "NULLABLE",
+        "name": "batch_insert_ts",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Timestamp in UTC when this ledger closed and committed to the network. Ledgers are expected to close ~every 5 seconds",
+        "mode": "NULLABLE",
+        "name": "closed_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Ledger close time in milliseconds since the Unix epoch",
+        "mode": "NULLABLE",
+        "name": "closed_at_ms",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The sequence number of this ledger. It represents the order of the ledger within the Stellar blockchain. Each ledger has a unique sequence number that increments with every new ledger, ensuring that ledgers are processed in the correct order.",
+        "mode": "NULLABLE",
+        "name": "ledger_sequence",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Hash of the ledgerKey which is a subset of the ledgerEntry. The subset of ledgerEntry fields depends on ledgerEntryType.",
+        "mode": "NULLABLE",
+        "name": "ledger_key_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The total number of instructions in the contract code. Instructions are the individual operations that the WebAssembly module can execute.",
+        "mode": "NULLABLE",
+        "name": "n_instructions",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The number of functions defined in the contract code. This includes all the functions that can be executed within the WebAssembly (WASM) module.",
+        "mode": "NULLABLE",
+        "name": "n_functions",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The number of global variables in the contract code. Globals are variables that hold a single value and can be accessed and modified by the WebAssembly module.",
+        "mode": "NULLABLE",
+        "name": "n_globals",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The number of entries in the tables defined by the contract code. Tables are used to store function references in WebAssembly (WASM) modules.",
+        "mode": "NULLABLE",
+        "name": "n_table_entries",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The number of types defined in the contract code. Types define the signatures of functions, including the number and type of arguments and return values.",
+        "mode": "NULLABLE",
+        "name": "n_types",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The number of data segments in the contract code. Data segments define the sections of memory that are initialized with specific values when the WebAssembly module is instantiated.",
+        "mode": "NULLABLE",
+        "name": "n_data_segments",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The number of element segments in the contract code. Element segments are used to initialize the tables in a WebAssembly (WASM) module, typically used for functions.",
+        "mode": "NULLABLE",
+        "name": "n_elem_segments",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The number of imports in the contract code. Imports are functions, memories, tables, or globals that the WebAssembly module requires from the host environment.",
+        "mode": "NULLABLE",
+        "name": "n_imports",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The number of exports in the contract code. Exports are functions, memories, tables, or globals that are made available to the host environment by the WebAssembly module.",
+        "mode": "NULLABLE",
+        "name": "n_exports",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The total number of bytes used by the data segments in the contract code. Data segments are used to initialize the linear memory of a WebAssembly (WASM) module.",
+        "mode": "NULLABLE",
+        "name": "n_data_segment_bytes",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The ledger key of the entry as base64-encoded XDR, the form Soroban RPC's `getLedgerEntries` accepts. `ledger_key_hash` is the hex hash of this same key.",
+        "mode": "NULLABLE",
+        "name": "ledger_key_hash_base_64",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar/tables/contract_code",
+  "tableReference": {
+    "datasetId": "crypto_stellar",
+    "projectId": "crypto-stellar",
+    "tableId": "contract_code"
+  },
+  "timePartitioning": {
+    "field": "closed_at",
+    "type": "MONTH"
+  },
+  "type": "TABLE"
+}

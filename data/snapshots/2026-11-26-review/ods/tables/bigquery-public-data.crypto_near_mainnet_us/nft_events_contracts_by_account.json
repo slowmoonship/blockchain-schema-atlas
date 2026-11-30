@@ -1,0 +1,43 @@
+{
+  "creationTime": "1739967539731",
+  "description": "NEAR Non Fungible Tokens event logs contracts by account",
+  "etag": "xeE9E/JNiRS1T+YjcTmbqQ==",
+  "id": "bigquery-public-data:crypto_near_mainnet_us.nft_events_contracts_by_account",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795691469867",
+  "location": "us-east1",
+  "numActiveLogicalBytes": "3091619432",
+  "numActivePhysicalBytes": "6479598390",
+  "numBytes": "3091619432",
+  "numCurrentPhysicalBytes": "1177347581",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "41835446",
+  "numTimeTravelPhysicalBytes": "5302250809",
+  "numTotalLogicalBytes": "3091619432",
+  "numTotalPhysicalBytes": "6479598390",
+  "schema": {
+    "fields": [
+      {
+        "name": "old_owner_account_id",
+        "type": "STRING"
+      },
+      {
+        "name": "new_owner_account_id",
+        "type": "STRING"
+      },
+      {
+        "name": "contract_account_id",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_near_mainnet_us/tables/nft_events_contracts_by_account",
+  "tableReference": {
+    "datasetId": "crypto_near_mainnet_us",
+    "projectId": "bigquery-public-data",
+    "tableId": "nft_events_contracts_by_account"
+  },
+  "type": "MATERIALIZED_VIEW"
+}

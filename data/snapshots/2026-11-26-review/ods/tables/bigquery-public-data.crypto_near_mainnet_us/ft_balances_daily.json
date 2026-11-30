@@ -1,0 +1,126 @@
+{
+  "clustering": {
+    "fields": [
+      "account_id"
+    ]
+  },
+  "creationTime": "1739964253420",
+  "description": "Fungible Tokens daily balances",
+  "etag": "vPUKy87goEWZNglvcK9ABw==",
+  "id": "bigquery-public-data:crypto_near_mainnet_us.ft_balances_daily",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795654669707",
+  "location": "us-east1",
+  "numActiveLogicalBytes": "536884316",
+  "numActivePhysicalBytes": "165455572",
+  "numBytes": "4992749583",
+  "numCurrentPhysicalBytes": "1399713632",
+  "numLongTermBytes": "4455865267",
+  "numLongTermLogicalBytes": "4455865267",
+  "numLongTermPhysicalBytes": "1234258060",
+  "numPartitions": "1408",
+  "numRows": "27961350",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "4992749583",
+  "numTotalPhysicalBytes": "1399713632",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "epoch_date"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "The date of the Epoch. Used to partition the table",
+        "mode": "NULLABLE",
+        "name": "epoch_date",
+        "type": "DATE"
+      },
+      {
+        "description": "The max height of the Block in the epoch",
+        "mode": "NULLABLE",
+        "name": "epoch_block_height",
+        "type": "STRING"
+      },
+      {
+        "description": "The delegator Account ID",
+        "mode": "NULLABLE",
+        "name": "account_id",
+        "type": "STRING"
+      },
+      {
+        "description": "Liquid balance",
+        "mode": "NULLABLE",
+        "name": "liquid",
+        "type": "FLOAT"
+      },
+      {
+        "description": "Storage Usage",
+        "mode": "NULLABLE",
+        "name": "storage_usage",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Unstaked balance",
+        "mode": "NULLABLE",
+        "name": "unstaked_not_liquid",
+        "type": "FLOAT"
+      },
+      {
+        "description": "Staked balance",
+        "mode": "NULLABLE",
+        "name": "staked",
+        "type": "FLOAT"
+      },
+      {
+        "description": "Reward",
+        "mode": "NULLABLE",
+        "name": "reward",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The lockup delegator Account ID",
+        "mode": "NULLABLE",
+        "name": "lockup_account_id",
+        "type": "STRING"
+      },
+      {
+        "description": "Lockup liquid balance",
+        "mode": "NULLABLE",
+        "name": "lockup_liquid",
+        "type": "FLOAT"
+      },
+      {
+        "description": "Lockup unstaked balance",
+        "mode": "NULLABLE",
+        "name": "lockup_unstaked_not_liquid",
+        "type": "FLOAT"
+      },
+      {
+        "description": "Lockup staked balance",
+        "mode": "NULLABLE",
+        "name": "lockup_staked",
+        "type": "FLOAT"
+      },
+      {
+        "description": "Lockup Reward",
+        "mode": "NULLABLE",
+        "name": "lockup_reward",
+        "type": "FLOAT"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_near_mainnet_us/tables/ft_balances_daily",
+  "tableReference": {
+    "datasetId": "crypto_near_mainnet_us",
+    "projectId": "bigquery-public-data",
+    "tableId": "ft_balances_daily"
+  },
+  "timePartitioning": {
+    "field": "epoch_date",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

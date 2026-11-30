@@ -1,0 +1,69 @@
+{
+  "creationTime": "1718881878012",
+  "etag": "N8dXa+Ub2B8MEUm32niaag==",
+  "id": "nodely-data-pub:algorand_mainnet_daily.v_flows_simple",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1718881878012",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numRows": "0",
+  "numTotalLogicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "addr_id",
+        "type": "INTEGER"
+      },
+      {
+        "name": "other_addr_id",
+        "type": "INTEGER"
+      },
+      {
+        "name": "dir",
+        "type": "STRING"
+      },
+      {
+        "name": "flow_value",
+        "type": "FLOAT"
+      },
+      {
+        "name": "gas_algo",
+        "type": "FLOAT"
+      },
+      {
+        "name": "xfer",
+        "type": "STRING"
+      },
+      {
+        "name": "token_id",
+        "type": "INTEGER"
+      },
+      {
+        "name": "is_inner",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "transaction_type",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/nodely-data-pub/datasets/algorand_mainnet_daily/tables/v_flows_simple",
+  "tableReference": {
+    "datasetId": "algorand_mainnet_daily",
+    "projectId": "nodely-data-pub",
+    "tableId": "v_flows_simple"
+  },
+  "type": "VIEW",
+  "view": {
+    "query": "select\nblock_timestamp \n, from_addr_id addr_id\n, to_addr_id other_addr_id\n, 'outflow' as dir\n, value_float as flow_value\n, gas / pow(10,6) gas_algo\n, case when t.transaction_type like 'acc%' then 'algo' when token_total = 1 then 'nft' else 'token' end xfer\n, token_id\n, t.is_inner \n, t.transaction_type\nfrom \n`algorand_mainnet_daily.transactions` t \nwhere \n(t.transaction_type like 'acc%' or t.transaction_type like 'asa%')\nUNION ALL\nselect\nblock_timestamp \n, from_addr_id addr_id\n, close_to_addr_id other_addr_id\n, 'outflow' as dir\n, close_value_float as flow_value\n, 0 gas_algo\n, case when t.transaction_type like 'acc%' then 'algo' when token_total = 1 then 'nft' else 'token' end xfer\n, token_id\n, t.is_inner \n, t.transaction_type\nfrom \n`algorand_mainnet_daily.transactions` t \nwhere \n(t.transaction_type like 'acc%' or t.transaction_type like 'asa%')\nand close_to_addr_id IS NOT NULL\nUNION ALL\nselect\nblock_timestamp \n, to_addr_id addr_id\n, from_addr_id other_addr_id\n, 'inflow' as dir\n, value_float as flow_value\n, 0 gas_algo\n, case when t.transaction_type like 'acc%' then 'algo' when token_total = 1 then 'nft' else 'token' end xfer\n, token_id\n, t.is_inner \n, t.transaction_type\nfrom \n`algorand_mainnet_daily.transactions` t \nwhere \n(t.transaction_type like 'acc%' or t.transaction_type like 'asa%')\nUNION ALL\nselect\nblock_timestamp \n, close_to_addr_id addr_id\n, from_addr_id other_addr_id\n, 'inflow' as dir\n, close_value_float as flow_value\n, 0 gas_algo\n, case when t.transaction_type like 'acc%' then 'algo' when token_total = 1 then 'nft' else 'token' end xfer\n, token_id\n, t.is_inner \n, t.transaction_type\nfrom \n`algorand_mainnet_daily.transactions` t \nwhere \n(t.transaction_type like 'acc%' or t.transaction_type like 'asa%')\nand close_to_addr_id IS NOT NULL",
+    "useLegacySql": false
+  }
+}

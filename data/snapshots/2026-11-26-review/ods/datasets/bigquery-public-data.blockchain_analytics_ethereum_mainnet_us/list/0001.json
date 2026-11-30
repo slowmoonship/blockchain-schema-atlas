@@ -1,0 +1,154 @@
+{
+  "etag": "TerE3LCfLqiU9afZISpYzQ==",
+  "kind": "bigquery#tableList",
+  "tables": [
+    {
+      "creationTime": "1791478981610",
+      "id": "bigquery-public-data:blockchain_analytics_ethereum_mainnet_us.accounts",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "blockchain_analytics_ethereum_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "accounts"
+      },
+      "type": "VIEW"
+    },
+    {
+      "creationTime": "1791478976279",
+      "id": "bigquery-public-data:blockchain_analytics_ethereum_mainnet_us.accounts_state",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "blockchain_analytics_ethereum_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "accounts_state"
+      },
+      "type": "VIEW"
+    },
+    {
+      "creationTime": "1791479778950",
+      "id": "bigquery-public-data:blockchain_analytics_ethereum_mainnet_us.accounts_state_by_address",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "blockchain_analytics_ethereum_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "accounts_state_by_address"
+      },
+      "type": "VIEW"
+    },
+    {
+      "creationTime": "1786722379039",
+      "id": "bigquery-public-data:blockchain_analytics_ethereum_mainnet_us.blocks",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "blockchain_analytics_ethereum_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "blocks"
+      },
+      "type": "VIEW",
+      "view": {
+        "privacyPolicy": {}
+      }
+    },
+    {
+      "creationTime": "1787148520779",
+      "id": "bigquery-public-data:blockchain_analytics_ethereum_mainnet_us.decoded_events",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "blockchain_analytics_ethereum_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "decoded_events"
+      },
+      "type": "VIEW"
+    },
+    {
+      "creationTime": "1786722384243",
+      "id": "bigquery-public-data:blockchain_analytics_ethereum_mainnet_us.logs",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "blockchain_analytics_ethereum_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "logs"
+      },
+      "type": "VIEW"
+    },
+    {
+      "creationTime": "1786722389547",
+      "id": "bigquery-public-data:blockchain_analytics_ethereum_mainnet_us.receipts",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "blockchain_analytics_ethereum_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "receipts"
+      },
+      "type": "VIEW"
+    },
+    {
+      "creationTime": "1786722395130",
+      "id": "bigquery-public-data:blockchain_analytics_ethereum_mainnet_us.token_transfers",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "blockchain_analytics_ethereum_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "token_transfers"
+      },
+      "type": "VIEW"
+    },
+    {
+      "creationTime": "1787066577290",
+      "id": "bigquery-public-data:blockchain_analytics_ethereum_mainnet_us.traces",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "blockchain_analytics_ethereum_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "traces"
+      },
+      "type": "VIEW",
+      "view": {
+        "privacyPolicy": {}
+      }
+    },
+    {
+      "creationTime": "1787022426895",
+      "id": "bigquery-public-data:blockchain_analytics_ethereum_mainnet_us.transactions",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "blockchain_analytics_ethereum_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "transactions"
+      },
+      "type": "VIEW",
+      "view": {
+        "privacyPolicy": {}
+      }
+    },
+    {
+      "creationTime": "1787022482897",
+      "id": "bigquery-public-data:blockchain_analytics_ethereum_mainnet_us.transactions_by_from_address",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "blockchain_analytics_ethereum_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "transactions_by_from_address"
+      },
+      "type": "VIEW",
+      "view": {
+        "privacyPolicy": {}
+      }
+    },
+    {
+      "creationTime": "1787022485836",
+      "id": "bigquery-public-data:blockchain_analytics_ethereum_mainnet_us.transactions_by_to_address",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "blockchain_analytics_ethereum_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "transactions_by_to_address"
+      },
+      "type": "VIEW",
+      "view": {
+        "privacyPolicy": {}
+      }
+    }
+  ],
+  "totalItems": 12
+}

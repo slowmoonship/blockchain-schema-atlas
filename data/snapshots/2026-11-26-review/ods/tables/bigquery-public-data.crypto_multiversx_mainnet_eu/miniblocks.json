@@ -1,0 +1,101 @@
+{
+  "clustering": {
+    "fields": [
+      "timestamp"
+    ]
+  },
+  "creationTime": "1698649702219",
+  "description": "Miniblocks (sub-components of blocks).",
+  "etag": "DFo5pzGWZVK/IxcdXTb0FQ==",
+  "id": "bigquery-public-data:crypto_multiversx_mainnet_eu.miniblocks",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1790936695051",
+  "location": "EU",
+  "numActiveLogicalBytes": "44875451845",
+  "numActivePhysicalBytes": "14459492978",
+  "numBytes": "44875451845",
+  "numCurrentPhysicalBytes": "14459492978",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "165563936",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "44875451845",
+  "numTotalPhysicalBytes": "14459492978",
+  "schema": {
+    "fields": [
+      {
+        "description": "The miniblock hash.",
+        "mode": "NULLABLE",
+        "name": "_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The processing type at the destination shard. It can be `Normal` or `Scheduled`.",
+        "mode": "NULLABLE",
+        "name": "procTypeD",
+        "type": "STRING"
+      },
+      {
+        "description": "The processing type at the source shard. It can be `Normal` or `Scheduled`.",
+        "mode": "NULLABLE",
+        "name": "procTypeS",
+        "type": "STRING"
+      },
+      {
+        "description": "The hash (hex encoded) of the destination block in which the miniblock was included.",
+        "mode": "NULLABLE",
+        "name": "receiverBlockHash",
+        "type": "STRING"
+      },
+      {
+        "description": "The shard ID of the destination block.",
+        "mode": "NULLABLE",
+        "name": "receiverShard",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "reserved",
+        "type": "STRING"
+      },
+      {
+        "description": "The hash (hex encoded) of the source block in which the miniblock was included.",
+        "mode": "NULLABLE",
+        "name": "senderBlockHash",
+        "type": "STRING"
+      },
+      {
+        "description": "The shard ID of the source block.",
+        "mode": "NULLABLE",
+        "name": "senderShard",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "The timestamp of the block in which the miniblock was executed.",
+        "mode": "NULLABLE",
+        "name": "timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The type of the miniblock. It can be `TxBlock` (if it contains transactions) or `SmartContractResultBlock` (if it contains smart contracts results).",
+        "mode": "NULLABLE",
+        "name": "type",
+        "type": "STRING"
+      },
+      {
+        "description": "The timestamp of the block in which the miniblock was executed, in milliseconds.",
+        "name": "timestampMs",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_multiversx_mainnet_eu/tables/miniblocks",
+  "tableReference": {
+    "datasetId": "crypto_multiversx_mainnet_eu",
+    "projectId": "bigquery-public-data",
+    "tableId": "miniblocks"
+  },
+  "type": "TABLE"
+}

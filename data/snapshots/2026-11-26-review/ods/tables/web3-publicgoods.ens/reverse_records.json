@@ -1,0 +1,42 @@
+{
+  "creationTime": "1795665348801",
+  "etag": "gy4GMeWCl9vJMOLXXiea+w==",
+  "id": "web3-publicgoods:ens.reverse_records",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795665348802",
+  "location": "US",
+  "numActiveLogicalBytes": "57884467",
+  "numActivePhysicalBytes": "224403423",
+  "numBytes": "57884467",
+  "numCurrentPhysicalBytes": "28049997",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "958938",
+  "numTimeTravelPhysicalBytes": "196353426",
+  "numTotalLogicalBytes": "57884467",
+  "numTotalPhysicalBytes": "224403423",
+  "schema": {
+    "fields": [
+      {
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "name": "name",
+        "type": "STRING"
+      },
+      {
+        "name": "forward_resolution",
+        "type": "BOOLEAN"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/web3-publicgoods/datasets/ens/tables/reverse_records",
+  "tableReference": {
+    "datasetId": "ens",
+    "projectId": "web3-publicgoods",
+    "tableId": "reverse_records"
+  },
+  "type": "TABLE"
+}

@@ -1,0 +1,75 @@
+{
+  "creationTime": "1581059052814",
+  "description": "Live Ethereum data in bigquery-public-data.crypto_ethereum dataset",
+  "etag": "QRa0wzmyJ/DySeI4/ANbSw==",
+  "id": "bigquery-public-data:ethereum_blockchain.live_contracts",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1581059052919",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "0",
+  "numCurrentPhysicalBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "0",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "0",
+  "numTotalPhysicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "mode": "NULLABLE",
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "bytecode",
+        "type": "STRING"
+      },
+      {
+        "mode": "REPEATED",
+        "name": "function_sighashes",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "is_erc20",
+        "type": "BOOLEAN"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "is_erc721",
+        "type": "BOOLEAN"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "block_hash",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/ethereum_blockchain/tables/live_contracts",
+  "tableReference": {
+    "datasetId": "ethereum_blockchain",
+    "projectId": "bigquery-public-data",
+    "tableId": "live_contracts"
+  },
+  "type": "VIEW",
+  "view": {
+    "query": "SELECT * FROM `bigquery-public-data.crypto_ethereum.contracts`",
+    "useLegacySql": false
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "creationTime": "1795665354262",
+  "etag": "Vi6aeyVx8Ue9txH1wQZxAg==",
+  "id": "web3-publicgoods:ens._debug_reverse_records_unvalidated",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795665354263",
+  "location": "US",
+  "numActiveLogicalBytes": "57208689",
+  "numActivePhysicalBytes": "210718995",
+  "numBytes": "57208689",
+  "numCurrentPhysicalBytes": "26340021",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "959467",
+  "numTimeTravelPhysicalBytes": "184378974",
+  "numTotalLogicalBytes": "57208689",
+  "numTotalPhysicalBytes": "210718995",
+  "schema": {
+    "fields": [
+      {
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "name": "name",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/web3-publicgoods/datasets/ens/tables/_debug_reverse_records_unvalidated",
+  "tableReference": {
+    "datasetId": "ens",
+    "projectId": "web3-publicgoods",
+    "tableId": "_debug_reverse_records_unvalidated"
+  },
+  "type": "TABLE"
+}

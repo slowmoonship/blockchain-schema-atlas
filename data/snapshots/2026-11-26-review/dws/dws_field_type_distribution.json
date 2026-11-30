@@ -1,0 +1,4781 @@
+[
+  {
+    "data_type": "BYTES",
+    "dataset_id": "bitcoin_blockchain",
+    "field_count": 4,
+    "mode": "NULLABLE",
+    "nested_count": 4,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 0
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "bitcoin_blockchain",
+    "field_count": 14,
+    "mode": "NULLABLE",
+    "nested_count": 4,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 10
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "bitcoin_blockchain",
+    "field_count": 5,
+    "mode": "REPEATED",
+    "nested_count": 2,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "bitcoin_blockchain",
+    "field_count": 26,
+    "mode": "NULLABLE",
+    "nested_count": 17,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 9
+  },
+  {
+    "data_type": "BIGNUMERIC",
+    "dataset_id": "blockchain_analytics_ethereum_mainnet_us",
+    "field_count": 10,
+    "mode": "NULLABLE",
+    "nested_count": 3,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 7
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "blockchain_analytics_ethereum_mainnet_us",
+    "field_count": 4,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 4
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "blockchain_analytics_ethereum_mainnet_us",
+    "field_count": 60,
+    "mode": "NULLABLE",
+    "nested_count": 4,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 56
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "blockchain_analytics_ethereum_mainnet_us",
+    "field_count": 1,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "JSON",
+    "dataset_id": "blockchain_analytics_ethereum_mainnet_us",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "blockchain_analytics_ethereum_mainnet_us",
+    "field_count": 2,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "blockchain_analytics_ethereum_mainnet_us",
+    "field_count": 4,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 4
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "blockchain_analytics_ethereum_mainnet_us",
+    "field_count": 107,
+    "mode": "NULLABLE",
+    "nested_count": 19,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 88
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "blockchain_analytics_ethereum_mainnet_us",
+    "field_count": 7,
+    "mode": "REPEATED",
+    "nested_count": 3,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 4
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "blockchain_analytics_ethereum_mainnet_us",
+    "field_count": 11,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 11
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "crypto_aptos_mainnet_us",
+    "field_count": 4,
+    "mode": "NULLABLE",
+    "nested_count": 1,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "crypto_aptos_mainnet_us",
+    "field_count": 5,
+    "mode": "REQUIRED",
+    "nested_count": 4,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "BYTES",
+    "dataset_id": "crypto_aptos_mainnet_us",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 1,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 0
+  },
+  {
+    "data_type": "BYTES",
+    "dataset_id": "crypto_aptos_mainnet_us",
+    "field_count": 2,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_aptos_mainnet_us",
+    "field_count": 14,
+    "mode": "NULLABLE",
+    "nested_count": 2,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 12
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_aptos_mainnet_us",
+    "field_count": 48,
+    "mode": "REQUIRED",
+    "nested_count": 25,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 23
+  },
+  {
+    "data_type": "JSON",
+    "dataset_id": "crypto_aptos_mainnet_us",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "JSON",
+    "dataset_id": "crypto_aptos_mainnet_us",
+    "field_count": 1,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "NUMERIC",
+    "dataset_id": "crypto_aptos_mainnet_us",
+    "field_count": 5,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 5
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "crypto_aptos_mainnet_us",
+    "field_count": 8,
+    "mode": "NULLABLE",
+    "nested_count": 3,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 5
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "crypto_aptos_mainnet_us",
+    "field_count": 7,
+    "mode": "REPEATED",
+    "nested_count": 4,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "crypto_aptos_mainnet_us",
+    "field_count": 11,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 11
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_aptos_mainnet_us",
+    "field_count": 14,
+    "mode": "NULLABLE",
+    "nested_count": 4,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 10
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_aptos_mainnet_us",
+    "field_count": 14,
+    "mode": "REPEATED",
+    "nested_count": 14,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 0
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_aptos_mainnet_us",
+    "field_count": 44,
+    "mode": "REQUIRED",
+    "nested_count": 21,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 23
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_aptos_mainnet_us",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_aptos_mainnet_us",
+    "field_count": 8,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 8
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "crypto_aptos_testnet_us",
+    "field_count": 4,
+    "mode": "NULLABLE",
+    "nested_count": 1,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "crypto_aptos_testnet_us",
+    "field_count": 5,
+    "mode": "REQUIRED",
+    "nested_count": 4,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "BYTES",
+    "dataset_id": "crypto_aptos_testnet_us",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 1,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 0
+  },
+  {
+    "data_type": "BYTES",
+    "dataset_id": "crypto_aptos_testnet_us",
+    "field_count": 2,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_aptos_testnet_us",
+    "field_count": 14,
+    "mode": "NULLABLE",
+    "nested_count": 2,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 12
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_aptos_testnet_us",
+    "field_count": 48,
+    "mode": "REQUIRED",
+    "nested_count": 25,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 23
+  },
+  {
+    "data_type": "JSON",
+    "dataset_id": "crypto_aptos_testnet_us",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "JSON",
+    "dataset_id": "crypto_aptos_testnet_us",
+    "field_count": 1,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "NUMERIC",
+    "dataset_id": "crypto_aptos_testnet_us",
+    "field_count": 5,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 5
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "crypto_aptos_testnet_us",
+    "field_count": 8,
+    "mode": "NULLABLE",
+    "nested_count": 3,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 5
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "crypto_aptos_testnet_us",
+    "field_count": 7,
+    "mode": "REPEATED",
+    "nested_count": 4,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "crypto_aptos_testnet_us",
+    "field_count": 11,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 11
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_aptos_testnet_us",
+    "field_count": 14,
+    "mode": "NULLABLE",
+    "nested_count": 4,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 10
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_aptos_testnet_us",
+    "field_count": 14,
+    "mode": "REPEATED",
+    "nested_count": 14,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 0
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_aptos_testnet_us",
+    "field_count": 44,
+    "mode": "REQUIRED",
+    "nested_count": 21,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 23
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_aptos_testnet_us",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_aptos_testnet_us",
+    "field_count": 8,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 8
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "crypto_band",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 1,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 0
+  },
+  {
+    "data_type": "BYTES",
+    "dataset_id": "crypto_band",
+    "field_count": 4,
+    "mode": "NULLABLE",
+    "nested_count": 4,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 0
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_band",
+    "field_count": 47,
+    "mode": "NULLABLE",
+    "nested_count": 41,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 6
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_band",
+    "field_count": 3,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "NUMERIC",
+    "dataset_id": "crypto_band",
+    "field_count": 2,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "crypto_band",
+    "field_count": 44,
+    "mode": "NULLABLE",
+    "nested_count": 13,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 31
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "crypto_band",
+    "field_count": 14,
+    "mode": "REPEATED",
+    "nested_count": 10,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 4
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_band",
+    "field_count": 119,
+    "mode": "NULLABLE",
+    "nested_count": 108,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 11
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_band",
+    "field_count": 1,
+    "mode": "REPEATED",
+    "nested_count": 1,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 0
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_band",
+    "field_count": 16,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 16
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_band",
+    "field_count": 7,
+    "mode": "NULLABLE",
+    "nested_count": 3,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 4
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_band",
+    "field_count": 3,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "crypto_bitcoin",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "DATE",
+    "dataset_id": "crypto_bitcoin",
+    "field_count": 2,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_bitcoin",
+    "field_count": 27,
+    "mode": "NULLABLE",
+    "nested_count": 6,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 21
+  },
+  {
+    "data_type": "NUMERIC",
+    "dataset_id": "crypto_bitcoin",
+    "field_count": 7,
+    "mode": "NULLABLE",
+    "nested_count": 2,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 5
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "crypto_bitcoin",
+    "field_count": 2,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_bitcoin",
+    "field_count": 25,
+    "mode": "NULLABLE",
+    "nested_count": 7,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 18
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_bitcoin",
+    "field_count": 4,
+    "mode": "REPEATED",
+    "nested_count": 2,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_bitcoin",
+    "field_count": 4,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 4
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "crypto_bitcoin_cash",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "DATE",
+    "dataset_id": "crypto_bitcoin_cash",
+    "field_count": 2,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_bitcoin_cash",
+    "field_count": 23,
+    "mode": "NULLABLE",
+    "nested_count": 4,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 19
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_bitcoin_cash",
+    "field_count": 4,
+    "mode": "REQUIRED",
+    "nested_count": 2,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "NUMERIC",
+    "dataset_id": "crypto_bitcoin_cash",
+    "field_count": 7,
+    "mode": "NULLABLE",
+    "nested_count": 2,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 5
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "crypto_bitcoin_cash",
+    "field_count": 2,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_bitcoin_cash",
+    "field_count": 22,
+    "mode": "NULLABLE",
+    "nested_count": 7,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 15
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_bitcoin_cash",
+    "field_count": 4,
+    "mode": "REPEATED",
+    "nested_count": 2,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_bitcoin_cash",
+    "field_count": 3,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_bitcoin_cash",
+    "field_count": 2,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_bitcoin_cash",
+    "field_count": 2,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "crypto_dash",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "DATE",
+    "dataset_id": "crypto_dash",
+    "field_count": 2,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_dash",
+    "field_count": 23,
+    "mode": "NULLABLE",
+    "nested_count": 4,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 19
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_dash",
+    "field_count": 4,
+    "mode": "REQUIRED",
+    "nested_count": 2,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "NUMERIC",
+    "dataset_id": "crypto_dash",
+    "field_count": 7,
+    "mode": "NULLABLE",
+    "nested_count": 2,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 5
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "crypto_dash",
+    "field_count": 2,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_dash",
+    "field_count": 22,
+    "mode": "NULLABLE",
+    "nested_count": 7,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 15
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_dash",
+    "field_count": 4,
+    "mode": "REPEATED",
+    "nested_count": 2,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_dash",
+    "field_count": 3,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_dash",
+    "field_count": 2,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_dash",
+    "field_count": 2,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "crypto_dogecoin",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "DATE",
+    "dataset_id": "crypto_dogecoin",
+    "field_count": 2,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_dogecoin",
+    "field_count": 23,
+    "mode": "NULLABLE",
+    "nested_count": 4,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 19
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_dogecoin",
+    "field_count": 4,
+    "mode": "REQUIRED",
+    "nested_count": 2,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "NUMERIC",
+    "dataset_id": "crypto_dogecoin",
+    "field_count": 7,
+    "mode": "NULLABLE",
+    "nested_count": 2,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 5
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "crypto_dogecoin",
+    "field_count": 2,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_dogecoin",
+    "field_count": 22,
+    "mode": "NULLABLE",
+    "nested_count": 7,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 15
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_dogecoin",
+    "field_count": 4,
+    "mode": "REPEATED",
+    "nested_count": 2,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_dogecoin",
+    "field_count": 3,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_dogecoin",
+    "field_count": 2,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_dogecoin",
+    "field_count": 2,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "BIGNUMERIC",
+    "dataset_id": "crypto_ethereum",
+    "field_count": 2,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "crypto_ethereum",
+    "field_count": 8,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 8
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_ethereum",
+    "field_count": 43,
+    "mode": "NULLABLE",
+    "nested_count": 2,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 41
+  },
+  {
+    "data_type": "NUMERIC",
+    "dataset_id": "crypto_ethereum",
+    "field_count": 5,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 5
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "crypto_ethereum",
+    "field_count": 1,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_ethereum",
+    "field_count": 74,
+    "mode": "NULLABLE",
+    "nested_count": 2,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 72
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_ethereum",
+    "field_count": 5,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 5
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_ethereum",
+    "field_count": 11,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 11
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "crypto_ethereum_classic",
+    "field_count": 2,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_ethereum_classic",
+    "field_count": 14,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 14
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_ethereum_classic",
+    "field_count": 12,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 12
+  },
+  {
+    "data_type": "NUMERIC",
+    "dataset_id": "crypto_ethereum_classic",
+    "field_count": 5,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 5
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_ethereum_classic",
+    "field_count": 32,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 32
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_ethereum_classic",
+    "field_count": 2,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_ethereum_classic",
+    "field_count": 17,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 17
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_ethereum_classic",
+    "field_count": 7,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 7
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "crypto_iotex",
+    "field_count": 3,
+    "mode": "REQUIRED",
+    "nested_count": 3,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 0
+  },
+  {
+    "data_type": "BYTES",
+    "dataset_id": "crypto_iotex",
+    "field_count": 12,
+    "mode": "NULLABLE",
+    "nested_count": 11,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "BYTES",
+    "dataset_id": "crypto_iotex",
+    "field_count": 1,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "BYTES",
+    "dataset_id": "crypto_iotex",
+    "field_count": 4,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 4
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_iotex",
+    "field_count": 41,
+    "mode": "REQUIRED",
+    "nested_count": 29,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 12
+  },
+  {
+    "data_type": "NUMERIC",
+    "dataset_id": "crypto_iotex",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "NUMERIC",
+    "dataset_id": "crypto_iotex",
+    "field_count": 14,
+    "mode": "REQUIRED",
+    "nested_count": 10,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 4
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "crypto_iotex",
+    "field_count": 29,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 29
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "crypto_iotex",
+    "field_count": 3,
+    "mode": "REPEATED",
+    "nested_count": 3,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 0
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_iotex",
+    "field_count": 31,
+    "mode": "NULLABLE",
+    "nested_count": 24,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 7
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_iotex",
+    "field_count": 33,
+    "mode": "REQUIRED",
+    "nested_count": 24,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 9
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_iotex",
+    "field_count": 4,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 4
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "crypto_litecoin",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "DATE",
+    "dataset_id": "crypto_litecoin",
+    "field_count": 2,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_litecoin",
+    "field_count": 23,
+    "mode": "NULLABLE",
+    "nested_count": 4,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 19
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_litecoin",
+    "field_count": 4,
+    "mode": "REQUIRED",
+    "nested_count": 2,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "NUMERIC",
+    "dataset_id": "crypto_litecoin",
+    "field_count": 7,
+    "mode": "NULLABLE",
+    "nested_count": 2,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 5
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "crypto_litecoin",
+    "field_count": 2,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_litecoin",
+    "field_count": 22,
+    "mode": "NULLABLE",
+    "nested_count": 7,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 15
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_litecoin",
+    "field_count": 4,
+    "mode": "REPEATED",
+    "nested_count": 2,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_litecoin",
+    "field_count": 3,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_litecoin",
+    "field_count": 2,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_litecoin",
+    "field_count": 2,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "crypto_multiversx_mainnet_eu",
+    "field_count": 52,
+    "mode": "NULLABLE",
+    "nested_count": 15,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 37
+  },
+  {
+    "data_type": "FLOAT",
+    "dataset_id": "crypto_multiversx_mainnet_eu",
+    "field_count": 32,
+    "mode": "NULLABLE",
+    "nested_count": 4,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 28
+  },
+  {
+    "data_type": "FLOAT",
+    "dataset_id": "crypto_multiversx_mainnet_eu",
+    "field_count": 3,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_multiversx_mainnet_eu",
+    "field_count": 20,
+    "mode": "NULLABLE",
+    "nested_count": 5,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 15
+  },
+  {
+    "data_type": "NUMERIC",
+    "dataset_id": "crypto_multiversx_mainnet_eu",
+    "field_count": 78,
+    "mode": "NULLABLE",
+    "nested_count": 23,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 55
+  },
+  {
+    "data_type": "NUMERIC",
+    "dataset_id": "crypto_multiversx_mainnet_eu",
+    "field_count": 7,
+    "mode": "REPEATED",
+    "nested_count": 2,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 5
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "crypto_multiversx_mainnet_eu",
+    "field_count": 7,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 7
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "crypto_multiversx_mainnet_eu",
+    "field_count": 8,
+    "mode": "REPEATED",
+    "nested_count": 1,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 7
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_multiversx_mainnet_eu",
+    "field_count": 217,
+    "mode": "NULLABLE",
+    "nested_count": 42,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 175
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_multiversx_mainnet_eu",
+    "field_count": 38,
+    "mode": "REPEATED",
+    "nested_count": 22,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 16
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_multiversx_mainnet_eu",
+    "field_count": 22,
+    "mode": "NULLABLE",
+    "nested_count": 5,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 17
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "crypto_near_mainnet_us",
+    "field_count": 2,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "DATE",
+    "dataset_id": "crypto_near_mainnet_us",
+    "field_count": 14,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 14
+  },
+  {
+    "data_type": "FLOAT",
+    "dataset_id": "crypto_near_mainnet_us",
+    "field_count": 20,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 20
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_near_mainnet_us",
+    "field_count": 43,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 43
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "crypto_near_mainnet_us",
+    "field_count": 2,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "crypto_near_mainnet_us",
+    "field_count": 2,
+    "mode": "REPEATED",
+    "nested_count": 2,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 0
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_near_mainnet_us",
+    "field_count": 100,
+    "mode": "NULLABLE",
+    "nested_count": 2,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 98
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_near_mainnet_us",
+    "field_count": 12,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 12
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "crypto_polygon",
+    "field_count": 3,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "DATE",
+    "dataset_id": "crypto_polygon",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_polygon",
+    "field_count": 19,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 19
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_polygon",
+    "field_count": 12,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 12
+  },
+  {
+    "data_type": "NUMERIC",
+    "dataset_id": "crypto_polygon",
+    "field_count": 3,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_polygon",
+    "field_count": 35,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 35
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_polygon",
+    "field_count": 2,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_polygon",
+    "field_count": 16,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 16
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_polygon",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_polygon",
+    "field_count": 7,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 7
+  },
+  {
+    "data_type": "BIGNUMERIC",
+    "dataset_id": "crypto_solana_mainnet_us",
+    "field_count": 2,
+    "mode": "NULLABLE",
+    "nested_count": 2,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 0
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "crypto_solana_mainnet_us",
+    "field_count": 8,
+    "mode": "NULLABLE",
+    "nested_count": 3,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 5
+  },
+  {
+    "data_type": "FLOAT",
+    "dataset_id": "crypto_solana_mainnet_us",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_solana_mainnet_us",
+    "field_count": 30,
+    "mode": "NULLABLE",
+    "nested_count": 12,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 18
+  },
+  {
+    "data_type": "NUMERIC",
+    "dataset_id": "crypto_solana_mainnet_us",
+    "field_count": 15,
+    "mode": "NULLABLE",
+    "nested_count": 2,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 13
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "crypto_solana_mainnet_us",
+    "field_count": 12,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 12
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_solana_mainnet_us",
+    "field_count": 60,
+    "mode": "NULLABLE",
+    "nested_count": 15,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 45
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_solana_mainnet_us",
+    "field_count": 2,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_solana_mainnet_us",
+    "field_count": 11,
+    "mode": "NULLABLE",
+    "nested_count": 1,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 10
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "crypto_sui_mainnet_us",
+    "field_count": 21,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 21
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "crypto_sui_mainnet_us",
+    "field_count": 5,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 5
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_sui_mainnet_us",
+    "field_count": 71,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 71
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_sui_mainnet_us",
+    "field_count": 41,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 41
+  },
+  {
+    "data_type": "JSON",
+    "dataset_id": "crypto_sui_mainnet_us",
+    "field_count": 3,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "NUMERIC",
+    "dataset_id": "crypto_sui_mainnet_us",
+    "field_count": 22,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 22
+  },
+  {
+    "data_type": "NUMERIC",
+    "dataset_id": "crypto_sui_mainnet_us",
+    "field_count": 17,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 17
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_sui_mainnet_us",
+    "field_count": 125,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 125
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_sui_mainnet_us",
+    "field_count": 28,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 28
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "crypto_tezos",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_tezos",
+    "field_count": 77,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 77
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_tezos",
+    "field_count": 3,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_tezos",
+    "field_count": 71,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 71
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_tezos",
+    "field_count": 97,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 97
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_tezos",
+    "field_count": 5,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 5
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_tezos",
+    "field_count": 41,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 41
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_tezos",
+    "field_count": 3,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_tezos",
+    "field_count": 18,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 18
+  },
+  {
+    "data_type": "BYTES",
+    "dataset_id": "crypto_theta",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 1,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 0
+  },
+  {
+    "data_type": "BYTES",
+    "dataset_id": "crypto_theta",
+    "field_count": 1,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "NUMERIC",
+    "dataset_id": "crypto_theta",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 1,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 0
+  },
+  {
+    "data_type": "NUMERIC",
+    "dataset_id": "crypto_theta",
+    "field_count": 1,
+    "mode": "REPEATED",
+    "nested_count": 1,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 0
+  },
+  {
+    "data_type": "NUMERIC",
+    "dataset_id": "crypto_theta",
+    "field_count": 5,
+    "mode": "REQUIRED",
+    "nested_count": 4,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "crypto_theta",
+    "field_count": 10,
+    "mode": "NULLABLE",
+    "nested_count": 9,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "crypto_theta",
+    "field_count": 7,
+    "mode": "REPEATED",
+    "nested_count": 4,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "crypto_theta",
+    "field_count": 11,
+    "mode": "REQUIRED",
+    "nested_count": 11,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 0
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_theta",
+    "field_count": 15,
+    "mode": "NULLABLE",
+    "nested_count": 12,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_theta",
+    "field_count": 2,
+    "mode": "REPEATED",
+    "nested_count": 1,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_theta",
+    "field_count": 86,
+    "mode": "REQUIRED",
+    "nested_count": 77,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 9
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_theta",
+    "field_count": 2,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "crypto_zcash",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "DATE",
+    "dataset_id": "crypto_zcash",
+    "field_count": 2,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_zcash",
+    "field_count": 23,
+    "mode": "NULLABLE",
+    "nested_count": 4,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 19
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_zcash",
+    "field_count": 4,
+    "mode": "REQUIRED",
+    "nested_count": 2,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "NUMERIC",
+    "dataset_id": "crypto_zcash",
+    "field_count": 7,
+    "mode": "NULLABLE",
+    "nested_count": 2,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 5
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "crypto_zcash",
+    "field_count": 2,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_zcash",
+    "field_count": 22,
+    "mode": "NULLABLE",
+    "nested_count": 7,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 15
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_zcash",
+    "field_count": 4,
+    "mode": "REPEATED",
+    "nested_count": 2,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_zcash",
+    "field_count": 3,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_zcash",
+    "field_count": 2,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_zcash",
+    "field_count": 2,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "crypto_zilliqa",
+    "field_count": 3,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "BYTES",
+    "dataset_id": "crypto_zilliqa",
+    "field_count": 3,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_zilliqa",
+    "field_count": 4,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 4
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_zilliqa",
+    "field_count": 23,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 23
+  },
+  {
+    "data_type": "NUMERIC",
+    "dataset_id": "crypto_zilliqa",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "NUMERIC",
+    "dataset_id": "crypto_zilliqa",
+    "field_count": 1,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_zilliqa",
+    "field_count": 2,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_zilliqa",
+    "field_count": 2,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_zilliqa",
+    "field_count": 22,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 22
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_zilliqa",
+    "field_count": 6,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 6
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "ethereum_blockchain",
+    "field_count": 4,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 4
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "ethereum_blockchain",
+    "field_count": 40,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 40
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "ethereum_blockchain",
+    "field_count": 12,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 12
+  },
+  {
+    "data_type": "NUMERIC",
+    "dataset_id": "ethereum_blockchain",
+    "field_count": 8,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 8
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "ethereum_blockchain",
+    "field_count": 78,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 78
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "ethereum_blockchain",
+    "field_count": 4,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 4
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "ethereum_blockchain",
+    "field_count": 16,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 16
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "ethereum_blockchain",
+    "field_count": 7,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 7
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "ethereum_blockchain",
+    "field_count": 7,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 7
+  },
+  {
+    "data_type": "BIGNUMERIC",
+    "dataset_id": "goog_blockchain_arbitrum_one_us",
+    "field_count": 9,
+    "mode": "NULLABLE",
+    "nested_count": 7,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "goog_blockchain_arbitrum_one_us",
+    "field_count": 2,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "goog_blockchain_arbitrum_one_us",
+    "field_count": 21,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 21
+  },
+  {
+    "data_type": "JSON",
+    "dataset_id": "goog_blockchain_arbitrum_one_us",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "goog_blockchain_arbitrum_one_us",
+    "field_count": 7,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 7
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "goog_blockchain_arbitrum_one_us",
+    "field_count": 1,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "goog_blockchain_arbitrum_one_us",
+    "field_count": 38,
+    "mode": "NULLABLE",
+    "nested_count": 8,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 30
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "goog_blockchain_arbitrum_one_us",
+    "field_count": 4,
+    "mode": "REPEATED",
+    "nested_count": 1,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "goog_blockchain_arbitrum_one_us",
+    "field_count": 5,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 5
+  },
+  {
+    "data_type": "BIGNUMERIC",
+    "dataset_id": "goog_blockchain_avalanche_contract_chain_us",
+    "field_count": 9,
+    "mode": "NULLABLE",
+    "nested_count": 7,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "goog_blockchain_avalanche_contract_chain_us",
+    "field_count": 2,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "goog_blockchain_avalanche_contract_chain_us",
+    "field_count": 21,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 21
+  },
+  {
+    "data_type": "JSON",
+    "dataset_id": "goog_blockchain_avalanche_contract_chain_us",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "goog_blockchain_avalanche_contract_chain_us",
+    "field_count": 7,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 7
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "goog_blockchain_avalanche_contract_chain_us",
+    "field_count": 1,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "goog_blockchain_avalanche_contract_chain_us",
+    "field_count": 38,
+    "mode": "NULLABLE",
+    "nested_count": 8,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 30
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "goog_blockchain_avalanche_contract_chain_us",
+    "field_count": 4,
+    "mode": "REPEATED",
+    "nested_count": 1,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "goog_blockchain_avalanche_contract_chain_us",
+    "field_count": 5,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 5
+  },
+  {
+    "data_type": "BIGNUMERIC",
+    "dataset_id": "goog_blockchain_cronos_mainnet_us",
+    "field_count": 9,
+    "mode": "NULLABLE",
+    "nested_count": 7,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "goog_blockchain_cronos_mainnet_us",
+    "field_count": 2,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "goog_blockchain_cronos_mainnet_us",
+    "field_count": 21,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 21
+  },
+  {
+    "data_type": "JSON",
+    "dataset_id": "goog_blockchain_cronos_mainnet_us",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "goog_blockchain_cronos_mainnet_us",
+    "field_count": 7,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 7
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "goog_blockchain_cronos_mainnet_us",
+    "field_count": 1,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "goog_blockchain_cronos_mainnet_us",
+    "field_count": 38,
+    "mode": "NULLABLE",
+    "nested_count": 8,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 30
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "goog_blockchain_cronos_mainnet_us",
+    "field_count": 4,
+    "mode": "REPEATED",
+    "nested_count": 1,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "goog_blockchain_cronos_mainnet_us",
+    "field_count": 5,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 5
+  },
+  {
+    "data_type": "BIGNUMERIC",
+    "dataset_id": "goog_blockchain_ethereum_goerli_us",
+    "field_count": 9,
+    "mode": "NULLABLE",
+    "nested_count": 7,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "goog_blockchain_ethereum_goerli_us",
+    "field_count": 2,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "goog_blockchain_ethereum_goerli_us",
+    "field_count": 21,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 21
+  },
+  {
+    "data_type": "JSON",
+    "dataset_id": "goog_blockchain_ethereum_goerli_us",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "goog_blockchain_ethereum_goerli_us",
+    "field_count": 7,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 7
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "goog_blockchain_ethereum_goerli_us",
+    "field_count": 1,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "goog_blockchain_ethereum_goerli_us",
+    "field_count": 38,
+    "mode": "NULLABLE",
+    "nested_count": 8,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 30
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "goog_blockchain_ethereum_goerli_us",
+    "field_count": 4,
+    "mode": "REPEATED",
+    "nested_count": 1,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "goog_blockchain_ethereum_goerli_us",
+    "field_count": 5,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 5
+  },
+  {
+    "data_type": "BIGNUMERIC",
+    "dataset_id": "goog_blockchain_ethereum_mainnet_us",
+    "field_count": 10,
+    "mode": "NULLABLE",
+    "nested_count": 3,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 7
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "goog_blockchain_ethereum_mainnet_us",
+    "field_count": 4,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 4
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "goog_blockchain_ethereum_mainnet_us",
+    "field_count": 60,
+    "mode": "NULLABLE",
+    "nested_count": 4,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 56
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "goog_blockchain_ethereum_mainnet_us",
+    "field_count": 1,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "JSON",
+    "dataset_id": "goog_blockchain_ethereum_mainnet_us",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "goog_blockchain_ethereum_mainnet_us",
+    "field_count": 2,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "goog_blockchain_ethereum_mainnet_us",
+    "field_count": 4,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 4
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "goog_blockchain_ethereum_mainnet_us",
+    "field_count": 107,
+    "mode": "NULLABLE",
+    "nested_count": 19,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 88
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "goog_blockchain_ethereum_mainnet_us",
+    "field_count": 7,
+    "mode": "REPEATED",
+    "nested_count": 3,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 4
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "goog_blockchain_ethereum_mainnet_us",
+    "field_count": 11,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 11
+  },
+  {
+    "data_type": "BIGNUMERIC",
+    "dataset_id": "goog_blockchain_fantom_opera_us",
+    "field_count": 9,
+    "mode": "NULLABLE",
+    "nested_count": 7,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "goog_blockchain_fantom_opera_us",
+    "field_count": 2,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "goog_blockchain_fantom_opera_us",
+    "field_count": 21,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 21
+  },
+  {
+    "data_type": "JSON",
+    "dataset_id": "goog_blockchain_fantom_opera_us",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "goog_blockchain_fantom_opera_us",
+    "field_count": 7,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 7
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "goog_blockchain_fantom_opera_us",
+    "field_count": 1,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "goog_blockchain_fantom_opera_us",
+    "field_count": 38,
+    "mode": "NULLABLE",
+    "nested_count": 8,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 30
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "goog_blockchain_fantom_opera_us",
+    "field_count": 4,
+    "mode": "REPEATED",
+    "nested_count": 1,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "goog_blockchain_fantom_opera_us",
+    "field_count": 5,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 5
+  },
+  {
+    "data_type": "BIGNUMERIC",
+    "dataset_id": "goog_blockchain_optimism_mainnet_us",
+    "field_count": 9,
+    "mode": "NULLABLE",
+    "nested_count": 7,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "goog_blockchain_optimism_mainnet_us",
+    "field_count": 2,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "goog_blockchain_optimism_mainnet_us",
+    "field_count": 21,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 21
+  },
+  {
+    "data_type": "JSON",
+    "dataset_id": "goog_blockchain_optimism_mainnet_us",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "goog_blockchain_optimism_mainnet_us",
+    "field_count": 7,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 7
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "goog_blockchain_optimism_mainnet_us",
+    "field_count": 1,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "goog_blockchain_optimism_mainnet_us",
+    "field_count": 38,
+    "mode": "NULLABLE",
+    "nested_count": 8,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 30
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "goog_blockchain_optimism_mainnet_us",
+    "field_count": 4,
+    "mode": "REPEATED",
+    "nested_count": 1,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "goog_blockchain_optimism_mainnet_us",
+    "field_count": 5,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 5
+  },
+  {
+    "data_type": "BIGNUMERIC",
+    "dataset_id": "goog_blockchain_polygon_mainnet_us",
+    "field_count": 9,
+    "mode": "NULLABLE",
+    "nested_count": 7,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "goog_blockchain_polygon_mainnet_us",
+    "field_count": 2,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "goog_blockchain_polygon_mainnet_us",
+    "field_count": 21,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 21
+  },
+  {
+    "data_type": "JSON",
+    "dataset_id": "goog_blockchain_polygon_mainnet_us",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "goog_blockchain_polygon_mainnet_us",
+    "field_count": 7,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 7
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "goog_blockchain_polygon_mainnet_us",
+    "field_count": 1,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "goog_blockchain_polygon_mainnet_us",
+    "field_count": 38,
+    "mode": "NULLABLE",
+    "nested_count": 8,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 30
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "goog_blockchain_polygon_mainnet_us",
+    "field_count": 4,
+    "mode": "REPEATED",
+    "nested_count": 1,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "goog_blockchain_polygon_mainnet_us",
+    "field_count": 5,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 5
+  },
+  {
+    "data_type": "BIGNUMERIC",
+    "dataset_id": "goog_blockchain_tron_mainnet_us",
+    "field_count": 9,
+    "mode": "NULLABLE",
+    "nested_count": 7,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "goog_blockchain_tron_mainnet_us",
+    "field_count": 3,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "goog_blockchain_tron_mainnet_us",
+    "field_count": 23,
+    "mode": "NULLABLE",
+    "nested_count": 1,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 22
+  },
+  {
+    "data_type": "JSON",
+    "dataset_id": "goog_blockchain_tron_mainnet_us",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "goog_blockchain_tron_mainnet_us",
+    "field_count": 7,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 7
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "goog_blockchain_tron_mainnet_us",
+    "field_count": 2,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "goog_blockchain_tron_mainnet_us",
+    "field_count": 47,
+    "mode": "NULLABLE",
+    "nested_count": 9,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 38
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "goog_blockchain_tron_mainnet_us",
+    "field_count": 4,
+    "mode": "REPEATED",
+    "nested_count": 1,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "goog_blockchain_tron_mainnet_us",
+    "field_count": 6,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "bigquery-public-data",
+    "top_level_count": 6
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "crypto_ethereum_classic",
+    "field_count": 2,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "classix-etc-data",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_ethereum_classic",
+    "field_count": 26,
+    "mode": "NULLABLE",
+    "nested_count": 2,
+    "project_id": "classix-etc-data",
+    "top_level_count": 24
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_ethereum_classic",
+    "field_count": 12,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "classix-etc-data",
+    "top_level_count": 12
+  },
+  {
+    "data_type": "NUMERIC",
+    "dataset_id": "crypto_ethereum_classic",
+    "field_count": 5,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "classix-etc-data",
+    "top_level_count": 5
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "crypto_ethereum_classic",
+    "field_count": 1,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "classix-etc-data",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_ethereum_classic",
+    "field_count": 36,
+    "mode": "NULLABLE",
+    "nested_count": 2,
+    "project_id": "classix-etc-data",
+    "top_level_count": 34
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_ethereum_classic",
+    "field_count": 3,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "classix-etc-data",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_ethereum_classic",
+    "field_count": 16,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "classix-etc-data",
+    "top_level_count": 16
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_ethereum_classic",
+    "field_count": 7,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "classix-etc-data",
+    "top_level_count": 7
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "crypto_stellar",
+    "field_count": 159,
+    "mode": "NULLABLE",
+    "nested_count": 127,
+    "project_id": "crypto-stellar",
+    "top_level_count": 32
+  },
+  {
+    "data_type": "BYTES",
+    "dataset_id": "crypto_stellar",
+    "field_count": 2,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "crypto-stellar",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "DATETIME",
+    "dataset_id": "crypto_stellar",
+    "field_count": 38,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "crypto-stellar",
+    "top_level_count": 38
+  },
+  {
+    "data_type": "DATETIME",
+    "dataset_id": "crypto_stellar",
+    "field_count": 2,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "crypto-stellar",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "FLOAT",
+    "dataset_id": "crypto_stellar",
+    "field_count": 87,
+    "mode": "NULLABLE",
+    "nested_count": 39,
+    "project_id": "crypto-stellar",
+    "top_level_count": 48
+  },
+  {
+    "data_type": "FLOAT",
+    "dataset_id": "crypto_stellar",
+    "field_count": 2,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "crypto-stellar",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_stellar",
+    "field_count": 705,
+    "mode": "NULLABLE",
+    "nested_count": 274,
+    "project_id": "crypto-stellar",
+    "top_level_count": 431
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_stellar",
+    "field_count": 12,
+    "mode": "REPEATED",
+    "nested_count": 4,
+    "project_id": "crypto-stellar",
+    "top_level_count": 8
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_stellar",
+    "field_count": 4,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "crypto-stellar",
+    "top_level_count": 4
+  },
+  {
+    "data_type": "JSON",
+    "dataset_id": "crypto_stellar",
+    "field_count": 23,
+    "mode": "NULLABLE",
+    "nested_count": 4,
+    "project_id": "crypto-stellar",
+    "top_level_count": 19
+  },
+  {
+    "data_type": "NUMERIC",
+    "dataset_id": "crypto_stellar",
+    "field_count": 30,
+    "mode": "NULLABLE",
+    "nested_count": 30,
+    "project_id": "crypto-stellar",
+    "top_level_count": 0
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "crypto_stellar",
+    "field_count": 8,
+    "mode": "NULLABLE",
+    "nested_count": 4,
+    "project_id": "crypto-stellar",
+    "top_level_count": 4
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "crypto_stellar",
+    "field_count": 144,
+    "mode": "REPEATED",
+    "nested_count": 131,
+    "project_id": "crypto-stellar",
+    "top_level_count": 13
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_stellar",
+    "field_count": 729,
+    "mode": "NULLABLE",
+    "nested_count": 387,
+    "project_id": "crypto-stellar",
+    "top_level_count": 342
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_stellar",
+    "field_count": 32,
+    "mode": "REPEATED",
+    "nested_count": 8,
+    "project_id": "crypto-stellar",
+    "top_level_count": 24
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_stellar",
+    "field_count": 14,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "crypto-stellar",
+    "top_level_count": 14
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_stellar",
+    "field_count": 120,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "crypto-stellar",
+    "top_level_count": 120
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_stellar",
+    "field_count": 4,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "crypto-stellar",
+    "top_level_count": 4
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "crypto_stellar_dbt",
+    "field_count": 49,
+    "mode": "NULLABLE",
+    "nested_count": 30,
+    "project_id": "crypto-stellar",
+    "top_level_count": 19
+  },
+  {
+    "data_type": "DATE",
+    "dataset_id": "crypto_stellar_dbt",
+    "field_count": 7,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "crypto-stellar",
+    "top_level_count": 7
+  },
+  {
+    "data_type": "DATETIME",
+    "dataset_id": "crypto_stellar_dbt",
+    "field_count": 14,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "crypto-stellar",
+    "top_level_count": 14
+  },
+  {
+    "data_type": "FLOAT",
+    "dataset_id": "crypto_stellar_dbt",
+    "field_count": 110,
+    "mode": "NULLABLE",
+    "nested_count": 2,
+    "project_id": "crypto-stellar",
+    "top_level_count": 108
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_stellar_dbt",
+    "field_count": 419,
+    "mode": "NULLABLE",
+    "nested_count": 64,
+    "project_id": "crypto-stellar",
+    "top_level_count": 355
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_stellar_dbt",
+    "field_count": 3,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "crypto-stellar",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "JSON",
+    "dataset_id": "crypto_stellar_dbt",
+    "field_count": 6,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "crypto-stellar",
+    "top_level_count": 6
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "crypto_stellar_dbt",
+    "field_count": 43,
+    "mode": "REPEATED",
+    "nested_count": 30,
+    "project_id": "crypto-stellar",
+    "top_level_count": 13
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_stellar_dbt",
+    "field_count": 284,
+    "mode": "NULLABLE",
+    "nested_count": 61,
+    "project_id": "crypto-stellar",
+    "top_level_count": 223
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_stellar_dbt",
+    "field_count": 12,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "crypto-stellar",
+    "top_level_count": 12
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_stellar_dbt",
+    "field_count": 22,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "crypto-stellar",
+    "top_level_count": 22
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "crypto_stellar_views",
+    "field_count": 89,
+    "mode": "NULLABLE",
+    "nested_count": 71,
+    "project_id": "crypto-stellar",
+    "top_level_count": 18
+  },
+  {
+    "data_type": "BYTES",
+    "dataset_id": "crypto_stellar_views",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "crypto-stellar",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "DATETIME",
+    "dataset_id": "crypto_stellar_views",
+    "field_count": 21,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "crypto-stellar",
+    "top_level_count": 21
+  },
+  {
+    "data_type": "FLOAT",
+    "dataset_id": "crypto_stellar_views",
+    "field_count": 54,
+    "mode": "NULLABLE",
+    "nested_count": 20,
+    "project_id": "crypto-stellar",
+    "top_level_count": 34
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_stellar_views",
+    "field_count": 393,
+    "mode": "NULLABLE",
+    "nested_count": 153,
+    "project_id": "crypto-stellar",
+    "top_level_count": 240
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_stellar_views",
+    "field_count": 7,
+    "mode": "REPEATED",
+    "nested_count": 2,
+    "project_id": "crypto-stellar",
+    "top_level_count": 5
+  },
+  {
+    "data_type": "JSON",
+    "dataset_id": "crypto_stellar_views",
+    "field_count": 12,
+    "mode": "NULLABLE",
+    "nested_count": 2,
+    "project_id": "crypto-stellar",
+    "top_level_count": 10
+  },
+  {
+    "data_type": "NUMERIC",
+    "dataset_id": "crypto_stellar_views",
+    "field_count": 15,
+    "mode": "NULLABLE",
+    "nested_count": 15,
+    "project_id": "crypto-stellar",
+    "top_level_count": 0
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "crypto_stellar_views",
+    "field_count": 4,
+    "mode": "NULLABLE",
+    "nested_count": 2,
+    "project_id": "crypto-stellar",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "crypto_stellar_views",
+    "field_count": 83,
+    "mode": "REPEATED",
+    "nested_count": 73,
+    "project_id": "crypto-stellar",
+    "top_level_count": 10
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_stellar_views",
+    "field_count": 433,
+    "mode": "NULLABLE",
+    "nested_count": 208,
+    "project_id": "crypto-stellar",
+    "top_level_count": 225
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_stellar_views",
+    "field_count": 18,
+    "mode": "REPEATED",
+    "nested_count": 4,
+    "project_id": "crypto-stellar",
+    "top_level_count": 14
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_stellar_views",
+    "field_count": 43,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "crypto-stellar",
+    "top_level_count": 43
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "snapshots",
+    "field_count": 6,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "crypto-stellar",
+    "top_level_count": 6
+  },
+  {
+    "data_type": "DATE",
+    "dataset_id": "snapshots",
+    "field_count": 3,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "crypto-stellar",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "DATETIME",
+    "dataset_id": "snapshots",
+    "field_count": 5,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "crypto-stellar",
+    "top_level_count": 5
+  },
+  {
+    "data_type": "FLOAT",
+    "dataset_id": "snapshots",
+    "field_count": 24,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "crypto-stellar",
+    "top_level_count": 24
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "snapshots",
+    "field_count": 36,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "crypto-stellar",
+    "top_level_count": 36
+  },
+  {
+    "data_type": "JSON",
+    "dataset_id": "snapshots",
+    "field_count": 4,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "crypto-stellar",
+    "top_level_count": 4
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "snapshots",
+    "field_count": 55,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "crypto-stellar",
+    "top_level_count": 55
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "snapshots",
+    "field_count": 34,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "crypto-stellar",
+    "top_level_count": 34
+  },
+  {
+    "data_type": "BYTES",
+    "dataset_id": "mainnet",
+    "field_count": 11,
+    "mode": "NULLABLE",
+    "nested_count": 11,
+    "project_id": "hedera-etl",
+    "top_level_count": 0
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "mainnet",
+    "field_count": 41,
+    "mode": "NULLABLE",
+    "nested_count": 37,
+    "project_id": "hedera-etl",
+    "top_level_count": 4
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "mainnet",
+    "field_count": 26,
+    "mode": "NULLABLE",
+    "nested_count": 23,
+    "project_id": "hedera-etl",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "mainnet",
+    "field_count": 2,
+    "mode": "REPEATED",
+    "nested_count": 1,
+    "project_id": "hedera-etl",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "mainnet",
+    "field_count": 9,
+    "mode": "NULLABLE",
+    "nested_count": 5,
+    "project_id": "hedera-etl",
+    "top_level_count": 4
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "mainnet",
+    "field_count": 1,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "hedera-etl",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "mainnet",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "hedera-etl",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "algorand_mainnet_daily",
+    "field_count": 5,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "nodely-data-pub",
+    "top_level_count": 5
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "algorand_mainnet_daily",
+    "field_count": 11,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "nodely-data-pub",
+    "top_level_count": 11
+  },
+  {
+    "data_type": "BYTES",
+    "dataset_id": "algorand_mainnet_daily",
+    "field_count": 6,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "nodely-data-pub",
+    "top_level_count": 6
+  },
+  {
+    "data_type": "FLOAT",
+    "dataset_id": "algorand_mainnet_daily",
+    "field_count": 5,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "nodely-data-pub",
+    "top_level_count": 5
+  },
+  {
+    "data_type": "FLOAT",
+    "dataset_id": "algorand_mainnet_daily",
+    "field_count": 5,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "nodely-data-pub",
+    "top_level_count": 5
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "algorand_mainnet_daily",
+    "field_count": 65,
+    "mode": "NULLABLE",
+    "nested_count": 4,
+    "project_id": "nodely-data-pub",
+    "top_level_count": 61
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "algorand_mainnet_daily",
+    "field_count": 46,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "nodely-data-pub",
+    "top_level_count": 46
+  },
+  {
+    "data_type": "NUMERIC",
+    "dataset_id": "algorand_mainnet_daily",
+    "field_count": 5,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "nodely-data-pub",
+    "top_level_count": 5
+  },
+  {
+    "data_type": "NUMERIC",
+    "dataset_id": "algorand_mainnet_daily",
+    "field_count": 6,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "nodely-data-pub",
+    "top_level_count": 6
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "algorand_mainnet_daily",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "nodely-data-pub",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "algorand_mainnet_daily",
+    "field_count": 4,
+    "mode": "REPEATED",
+    "nested_count": 4,
+    "project_id": "nodely-data-pub",
+    "top_level_count": 0
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "algorand_mainnet_daily",
+    "field_count": 3,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "nodely-data-pub",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "algorand_mainnet_daily",
+    "field_count": 20,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "nodely-data-pub",
+    "top_level_count": 20
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "algorand_mainnet_daily",
+    "field_count": 4,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "nodely-data-pub",
+    "top_level_count": 4
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "algorand_mainnet_daily",
+    "field_count": 8,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "nodely-data-pub",
+    "top_level_count": 8
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "algorand_mainnet_daily",
+    "field_count": 6,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "nodely-data-pub",
+    "top_level_count": 6
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "crypto_band",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 1,
+    "project_id": "public-data-finance",
+    "top_level_count": 0
+  },
+  {
+    "data_type": "BYTES",
+    "dataset_id": "crypto_band",
+    "field_count": 4,
+    "mode": "NULLABLE",
+    "nested_count": 4,
+    "project_id": "public-data-finance",
+    "top_level_count": 0
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_band",
+    "field_count": 47,
+    "mode": "NULLABLE",
+    "nested_count": 41,
+    "project_id": "public-data-finance",
+    "top_level_count": 6
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_band",
+    "field_count": 3,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "NUMERIC",
+    "dataset_id": "crypto_band",
+    "field_count": 2,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "crypto_band",
+    "field_count": 44,
+    "mode": "NULLABLE",
+    "nested_count": 13,
+    "project_id": "public-data-finance",
+    "top_level_count": 31
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "crypto_band",
+    "field_count": 14,
+    "mode": "REPEATED",
+    "nested_count": 10,
+    "project_id": "public-data-finance",
+    "top_level_count": 4
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_band",
+    "field_count": 119,
+    "mode": "NULLABLE",
+    "nested_count": 108,
+    "project_id": "public-data-finance",
+    "top_level_count": 11
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_band",
+    "field_count": 1,
+    "mode": "REPEATED",
+    "nested_count": 1,
+    "project_id": "public-data-finance",
+    "top_level_count": 0
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_band",
+    "field_count": 16,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 16
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_band",
+    "field_count": 7,
+    "mode": "NULLABLE",
+    "nested_count": 3,
+    "project_id": "public-data-finance",
+    "top_level_count": 4
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_band",
+    "field_count": 3,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "crypto_ethereum2",
+    "field_count": 4,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 4
+  },
+  {
+    "data_type": "DATE",
+    "dataset_id": "crypto_ethereum2",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "FLOAT",
+    "dataset_id": "crypto_ethereum2",
+    "field_count": 8,
+    "mode": "NULLABLE",
+    "nested_count": 8,
+    "project_id": "public-data-finance",
+    "top_level_count": 0
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_ethereum2",
+    "field_count": 31,
+    "mode": "NULLABLE",
+    "nested_count": 19,
+    "project_id": "public-data-finance",
+    "top_level_count": 12
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_ethereum2",
+    "field_count": 3,
+    "mode": "REPEATED",
+    "nested_count": 2,
+    "project_id": "public-data-finance",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "NUMERIC",
+    "dataset_id": "crypto_ethereum2",
+    "field_count": 4,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 4
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "crypto_ethereum2",
+    "field_count": 5,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 5
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_ethereum2",
+    "field_count": 44,
+    "mode": "NULLABLE",
+    "nested_count": 17,
+    "project_id": "public-data-finance",
+    "top_level_count": 27
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_ethereum2",
+    "field_count": 7,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 7
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "crypto_ethereum2_medalla",
+    "field_count": 2,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "FLOAT",
+    "dataset_id": "crypto_ethereum2_medalla",
+    "field_count": 8,
+    "mode": "NULLABLE",
+    "nested_count": 8,
+    "project_id": "public-data-finance",
+    "top_level_count": 0
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_ethereum2_medalla",
+    "field_count": 27,
+    "mode": "NULLABLE",
+    "nested_count": 19,
+    "project_id": "public-data-finance",
+    "top_level_count": 8
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_ethereum2_medalla",
+    "field_count": 3,
+    "mode": "REPEATED",
+    "nested_count": 2,
+    "project_id": "public-data-finance",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "NUMERIC",
+    "dataset_id": "crypto_ethereum2_medalla",
+    "field_count": 2,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "crypto_ethereum2_medalla",
+    "field_count": 5,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 5
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_ethereum2_medalla",
+    "field_count": 32,
+    "mode": "NULLABLE",
+    "nested_count": 17,
+    "project_id": "public-data-finance",
+    "top_level_count": 15
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_ethereum2_medalla",
+    "field_count": 2,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "crypto_ethereum_kovan",
+    "field_count": 2,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "FLOAT",
+    "dataset_id": "crypto_ethereum_kovan",
+    "field_count": 2,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_ethereum_kovan",
+    "field_count": 23,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 23
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_ethereum_kovan",
+    "field_count": 8,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 8
+  },
+  {
+    "data_type": "NUMERIC",
+    "dataset_id": "crypto_ethereum_kovan",
+    "field_count": 3,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_ethereum_kovan",
+    "field_count": 37,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 37
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_ethereum_kovan",
+    "field_count": 2,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_ethereum_kovan",
+    "field_count": 12,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 12
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_ethereum_kovan",
+    "field_count": 2,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_ethereum_kovan",
+    "field_count": 5,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 5
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "crypto_iotex",
+    "field_count": 3,
+    "mode": "REQUIRED",
+    "nested_count": 3,
+    "project_id": "public-data-finance",
+    "top_level_count": 0
+  },
+  {
+    "data_type": "BYTES",
+    "dataset_id": "crypto_iotex",
+    "field_count": 12,
+    "mode": "NULLABLE",
+    "nested_count": 11,
+    "project_id": "public-data-finance",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "BYTES",
+    "dataset_id": "crypto_iotex",
+    "field_count": 1,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "BYTES",
+    "dataset_id": "crypto_iotex",
+    "field_count": 4,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 4
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_iotex",
+    "field_count": 41,
+    "mode": "REQUIRED",
+    "nested_count": 29,
+    "project_id": "public-data-finance",
+    "top_level_count": 12
+  },
+  {
+    "data_type": "NUMERIC",
+    "dataset_id": "crypto_iotex",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "NUMERIC",
+    "dataset_id": "crypto_iotex",
+    "field_count": 14,
+    "mode": "REQUIRED",
+    "nested_count": 10,
+    "project_id": "public-data-finance",
+    "top_level_count": 4
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "crypto_iotex",
+    "field_count": 29,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 29
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "crypto_iotex",
+    "field_count": 3,
+    "mode": "REPEATED",
+    "nested_count": 3,
+    "project_id": "public-data-finance",
+    "top_level_count": 0
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_iotex",
+    "field_count": 31,
+    "mode": "NULLABLE",
+    "nested_count": 24,
+    "project_id": "public-data-finance",
+    "top_level_count": 7
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_iotex",
+    "field_count": 33,
+    "mode": "REQUIRED",
+    "nested_count": 24,
+    "project_id": "public-data-finance",
+    "top_level_count": 9
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_iotex",
+    "field_count": 4,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 4
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "crypto_klaytn",
+    "field_count": 7,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 7
+  },
+  {
+    "data_type": "FLOAT",
+    "dataset_id": "crypto_klaytn",
+    "field_count": 8,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 8
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_klaytn",
+    "field_count": 44,
+    "mode": "NULLABLE",
+    "nested_count": 3,
+    "project_id": "public-data-finance",
+    "top_level_count": 41
+  },
+  {
+    "data_type": "NUMERIC",
+    "dataset_id": "crypto_klaytn",
+    "field_count": 18,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 18
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "crypto_klaytn",
+    "field_count": 3,
+    "mode": "NULLABLE",
+    "nested_count": 2,
+    "project_id": "public-data-finance",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "crypto_klaytn",
+    "field_count": 6,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 6
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_klaytn",
+    "field_count": 88,
+    "mode": "NULLABLE",
+    "nested_count": 22,
+    "project_id": "public-data-finance",
+    "top_level_count": 66
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_klaytn",
+    "field_count": 5,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 5
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_klaytn",
+    "field_count": 8,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 8
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "crypto_polygon",
+    "field_count": 3,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "DATE",
+    "dataset_id": "crypto_polygon",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_polygon",
+    "field_count": 19,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 19
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_polygon",
+    "field_count": 12,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 12
+  },
+  {
+    "data_type": "NUMERIC",
+    "dataset_id": "crypto_polygon",
+    "field_count": 3,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_polygon",
+    "field_count": 35,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 35
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_polygon",
+    "field_count": 2,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_polygon",
+    "field_count": 16,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 16
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_polygon",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_polygon",
+    "field_count": 7,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 7
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "crypto_tezos",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_tezos",
+    "field_count": 89,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 89
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_tezos",
+    "field_count": 3,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_tezos",
+    "field_count": 75,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 75
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_tezos",
+    "field_count": 106,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 106
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_tezos",
+    "field_count": 5,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 5
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_tezos",
+    "field_count": 43,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 43
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_tezos",
+    "field_count": 4,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 4
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_tezos",
+    "field_count": 19,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 19
+  },
+  {
+    "data_type": "BYTES",
+    "dataset_id": "crypto_theta",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 1,
+    "project_id": "public-data-finance",
+    "top_level_count": 0
+  },
+  {
+    "data_type": "BYTES",
+    "dataset_id": "crypto_theta",
+    "field_count": 1,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "NUMERIC",
+    "dataset_id": "crypto_theta",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 1,
+    "project_id": "public-data-finance",
+    "top_level_count": 0
+  },
+  {
+    "data_type": "NUMERIC",
+    "dataset_id": "crypto_theta",
+    "field_count": 1,
+    "mode": "REPEATED",
+    "nested_count": 1,
+    "project_id": "public-data-finance",
+    "top_level_count": 0
+  },
+  {
+    "data_type": "NUMERIC",
+    "dataset_id": "crypto_theta",
+    "field_count": 5,
+    "mode": "REQUIRED",
+    "nested_count": 4,
+    "project_id": "public-data-finance",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "crypto_theta",
+    "field_count": 10,
+    "mode": "NULLABLE",
+    "nested_count": 9,
+    "project_id": "public-data-finance",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "crypto_theta",
+    "field_count": 7,
+    "mode": "REPEATED",
+    "nested_count": 4,
+    "project_id": "public-data-finance",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "crypto_theta",
+    "field_count": 11,
+    "mode": "REQUIRED",
+    "nested_count": 11,
+    "project_id": "public-data-finance",
+    "top_level_count": 0
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_theta",
+    "field_count": 15,
+    "mode": "NULLABLE",
+    "nested_count": 12,
+    "project_id": "public-data-finance",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_theta",
+    "field_count": 2,
+    "mode": "REPEATED",
+    "nested_count": 1,
+    "project_id": "public-data-finance",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_theta",
+    "field_count": 86,
+    "mode": "REQUIRED",
+    "nested_count": 77,
+    "project_id": "public-data-finance",
+    "top_level_count": 9
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_theta",
+    "field_count": 2,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "crypto_zilliqa",
+    "field_count": 3,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "BYTES",
+    "dataset_id": "crypto_zilliqa",
+    "field_count": 3,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_zilliqa",
+    "field_count": 4,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 4
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_zilliqa",
+    "field_count": 23,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 23
+  },
+  {
+    "data_type": "NUMERIC",
+    "dataset_id": "crypto_zilliqa",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "NUMERIC",
+    "dataset_id": "crypto_zilliqa",
+    "field_count": 1,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_zilliqa",
+    "field_count": 2,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_zilliqa",
+    "field_count": 2,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_zilliqa",
+    "field_count": 22,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 22
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_zilliqa",
+    "field_count": 6,
+    "mode": "REQUIRED",
+    "nested_count": 0,
+    "project_id": "public-data-finance",
+    "top_level_count": 6
+  },
+  {
+    "data_type": "BIGNUMERIC",
+    "dataset_id": "crypto_solana_mainnet_us",
+    "field_count": 2,
+    "mode": "NULLABLE",
+    "nested_count": 2,
+    "project_id": "solana-data-sandbox",
+    "top_level_count": 0
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "crypto_solana_mainnet_us",
+    "field_count": 8,
+    "mode": "NULLABLE",
+    "nested_count": 3,
+    "project_id": "solana-data-sandbox",
+    "top_level_count": 5
+  },
+  {
+    "data_type": "FLOAT",
+    "dataset_id": "crypto_solana_mainnet_us",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "solana-data-sandbox",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "crypto_solana_mainnet_us",
+    "field_count": 30,
+    "mode": "NULLABLE",
+    "nested_count": 12,
+    "project_id": "solana-data-sandbox",
+    "top_level_count": 18
+  },
+  {
+    "data_type": "NUMERIC",
+    "dataset_id": "crypto_solana_mainnet_us",
+    "field_count": 15,
+    "mode": "NULLABLE",
+    "nested_count": 2,
+    "project_id": "solana-data-sandbox",
+    "top_level_count": 13
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "crypto_solana_mainnet_us",
+    "field_count": 12,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "solana-data-sandbox",
+    "top_level_count": 12
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_solana_mainnet_us",
+    "field_count": 60,
+    "mode": "NULLABLE",
+    "nested_count": 15,
+    "project_id": "solana-data-sandbox",
+    "top_level_count": 45
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "crypto_solana_mainnet_us",
+    "field_count": 2,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "solana-data-sandbox",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "crypto_solana_mainnet_us",
+    "field_count": 11,
+    "mode": "NULLABLE",
+    "nested_count": 1,
+    "project_id": "solana-data-sandbox",
+    "top_level_count": 10
+  },
+  {
+    "data_type": "BIGNUMERIC",
+    "dataset_id": "ens",
+    "field_count": 26,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "web3-publicgoods",
+    "top_level_count": 26
+  },
+  {
+    "data_type": "BOOLEAN",
+    "dataset_id": "ens",
+    "field_count": 6,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "web3-publicgoods",
+    "top_level_count": 6
+  },
+  {
+    "data_type": "BYTES",
+    "dataset_id": "ens",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "web3-publicgoods",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "DATE",
+    "dataset_id": "ens",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "web3-publicgoods",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "FLOAT",
+    "dataset_id": "ens",
+    "field_count": 21,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "web3-publicgoods",
+    "top_level_count": 21
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "ens",
+    "field_count": 150,
+    "mode": "NULLABLE",
+    "nested_count": 2,
+    "project_id": "web3-publicgoods",
+    "top_level_count": 148
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "ens",
+    "field_count": 4,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "web3-publicgoods",
+    "top_level_count": 4
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "ens",
+    "field_count": 6,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "web3-publicgoods",
+    "top_level_count": 6
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "ens",
+    "field_count": 350,
+    "mode": "NULLABLE",
+    "nested_count": 19,
+    "project_id": "web3-publicgoods",
+    "top_level_count": 331
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "ens",
+    "field_count": 10,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "web3-publicgoods",
+    "top_level_count": 10
+  },
+  {
+    "data_type": "TIMESTAMP",
+    "dataset_id": "ens",
+    "field_count": 71,
+    "mode": "NULLABLE",
+    "nested_count": 1,
+    "project_id": "web3-publicgoods",
+    "top_level_count": 70
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "mempool_dumpster",
+    "field_count": 2,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "web3-publicgoods",
+    "top_level_count": 2
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "mempool_dumpster",
+    "field_count": 16,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "web3-publicgoods",
+    "top_level_count": 16
+  },
+  {
+    "data_type": "DATETIME",
+    "dataset_id": "fullhistory",
+    "field_count": 1,
+    "mode": "NULLABLE",
+    "nested_count": 0,
+    "project_id": "xrpledgerdata",
+    "top_level_count": 1
+  },
+  {
+    "data_type": "FLOAT",
+    "dataset_id": "fullhistory",
+    "field_count": 7,
+    "mode": "NULLABLE",
+    "nested_count": 7,
+    "project_id": "xrpledgerdata",
+    "top_level_count": 0
+  },
+  {
+    "data_type": "INTEGER",
+    "dataset_id": "fullhistory",
+    "field_count": 37,
+    "mode": "NULLABLE",
+    "nested_count": 1,
+    "project_id": "xrpledgerdata",
+    "top_level_count": 36
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "fullhistory",
+    "field_count": 10,
+    "mode": "NULLABLE",
+    "nested_count": 3,
+    "project_id": "xrpledgerdata",
+    "top_level_count": 7
+  },
+  {
+    "data_type": "RECORD",
+    "dataset_id": "fullhistory",
+    "field_count": 3,
+    "mode": "REPEATED",
+    "nested_count": 0,
+    "project_id": "xrpledgerdata",
+    "top_level_count": 3
+  },
+  {
+    "data_type": "STRING",
+    "dataset_id": "fullhistory",
+    "field_count": 45,
+    "mode": "NULLABLE",
+    "nested_count": 21,
+    "project_id": "xrpledgerdata",
+    "top_level_count": 24
+  }
+]

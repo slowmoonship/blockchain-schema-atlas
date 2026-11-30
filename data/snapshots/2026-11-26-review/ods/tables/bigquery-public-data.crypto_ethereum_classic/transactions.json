@@ -1,0 +1,145 @@
+{
+  "creationTime": "1548355780439",
+  "description": "Each block in the blockchain is composed of zero or more transactions. Each transaction has a source address, a target address, an amount of Ether transferred, and an array of input bytes.\nThis table contains a set of all transactions from all blocks, and contains a block identifier to get associated block-specific information associated with each transaction.\nData is exported using https://github.com/medvedev1088/ethereum-etl\n",
+  "etag": "7MO5OLOAnoEUC3T0i3tKmA==",
+  "id": "bigquery-public-data:crypto_ethereum_classic.transactions",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1606138962132",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "25665563036",
+  "numCurrentPhysicalBytes": "6538627265",
+  "numLongTermBytes": "25665563036",
+  "numLongTermLogicalBytes": "25665563036",
+  "numLongTermPhysicalBytes": "6538627265",
+  "numPartitions": "1935",
+  "numRows": "63560582",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "25665563036",
+  "numTotalPhysicalBytes": "6538627265",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "Hash of the transaction",
+        "mode": "REQUIRED",
+        "name": "hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The number of transactions made by the sender prior to this one",
+        "mode": "REQUIRED",
+        "name": "nonce",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Integer of the transactions index position in the block",
+        "mode": "REQUIRED",
+        "name": "transaction_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Address of the sender",
+        "mode": "REQUIRED",
+        "name": "from_address",
+        "type": "STRING"
+      },
+      {
+        "description": "Address of the receiver. null when its a contract creation transaction",
+        "mode": "NULLABLE",
+        "name": "to_address",
+        "type": "STRING"
+      },
+      {
+        "description": "Value transferred in Wei",
+        "mode": "NULLABLE",
+        "name": "value",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "Gas provided by the sender",
+        "mode": "NULLABLE",
+        "name": "gas",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Gas price provided by the sender in Wei",
+        "mode": "NULLABLE",
+        "name": "gas_price",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The data sent along with the transaction",
+        "mode": "NULLABLE",
+        "name": "input",
+        "type": "STRING"
+      },
+      {
+        "description": "The total amount of gas used when this transaction was executed in the block",
+        "mode": "NULLABLE",
+        "name": "receipt_cumulative_gas_used",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The amount of gas used by this specific transaction alone",
+        "mode": "NULLABLE",
+        "name": "receipt_gas_used",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The contract address created, if the transaction was a contract creation, otherwise null",
+        "mode": "NULLABLE",
+        "name": "receipt_contract_address",
+        "type": "STRING"
+      },
+      {
+        "description": "32 bytes of post-transaction stateroot (pre Byzantium)",
+        "mode": "NULLABLE",
+        "name": "receipt_root",
+        "type": "STRING"
+      },
+      {
+        "description": "Either 1 (success) or 0 (failure) (post Byzantium)",
+        "mode": "NULLABLE",
+        "name": "receipt_status",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Timestamp of the block where this transaction was in",
+        "mode": "REQUIRED",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Block number where this transaction was in",
+        "mode": "REQUIRED",
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Hash of the block where this transaction was in",
+        "mode": "REQUIRED",
+        "name": "block_hash",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_ethereum_classic/tables/transactions",
+  "tableReference": {
+    "datasetId": "crypto_ethereum_classic",
+    "projectId": "bigquery-public-data",
+    "tableId": "transactions"
+  },
+  "timePartitioning": {
+    "field": "block_timestamp",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

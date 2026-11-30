@@ -1,0 +1,440 @@
+flowchart LR
+  nb0d9813631f7["crypto-stellar.crypto_stellar.history_operations"]
+  n521bcb5e201a["details · RECORD · NULLABLE"]
+  nb0d9813631f7 --> n521bcb5e201a
+  n1e53d8314b2c["account · STRING · NULLABLE"]
+  n521bcb5e201a --> n1e53d8314b2c
+  ne48f9779be6a["account_id · STRING · NULLABLE"]
+  n521bcb5e201a --> ne48f9779be6a
+  n1ed492b78340["account_muxed · STRING · NULLABLE"]
+  n521bcb5e201a --> n1ed492b78340
+  n6e504ba6856d["account_muxed_id · STRING · NULLABLE"]
+  n521bcb5e201a --> n6e504ba6856d
+  n5ad6f026e35c["address · STRING · NULLABLE"]
+  n521bcb5e201a --> n5ad6f026e35c
+  n41b901f13acb["amount · FLOAT · NULLABLE"]
+  n521bcb5e201a --> n41b901f13acb
+  nbd9790a16cd5["asset · STRING · NULLABLE"]
+  n521bcb5e201a --> nbd9790a16cd5
+  n66818ea6ffda["asset_balance_changes · RECORD · REPEATED"]
+  n521bcb5e201a --> n66818ea6ffda
+  n1be27cba41f0["amount · FLOAT · NULLABLE"]
+  n66818ea6ffda --> n1be27cba41f0
+  n7018d849fb6f["asset_code · STRING · NULLABLE"]
+  n66818ea6ffda --> n7018d849fb6f
+  na44bda02898b["asset_issuer · STRING · NULLABLE"]
+  n66818ea6ffda --> na44bda02898b
+  n27f37a741f83["asset_type · STRING · NULLABLE"]
+  n66818ea6ffda --> n27f37a741f83
+  n33371fbaf1eb["from · STRING · NULLABLE"]
+  n66818ea6ffda --> n33371fbaf1eb
+  nc0616fd1a129["to · STRING · NULLABLE"]
+  n66818ea6ffda --> nc0616fd1a129
+  n8d769b1ff0e3["type · STRING · NULLABLE"]
+  n66818ea6ffda --> n8d769b1ff0e3
+  n661f37425187["asset_code · STRING · NULLABLE"]
+  n521bcb5e201a --> n661f37425187
+  n20540d44273b["asset_id · INTEGER · NULLABLE"]
+  n521bcb5e201a --> n20540d44273b
+  n846feb543480["asset_issuer · STRING · NULLABLE"]
+  n521bcb5e201a --> n846feb543480
+  nfa77e35c7af6["asset_type · STRING · NULLABLE"]
+  n521bcb5e201a --> nfa77e35c7af6
+  nffed4b0153f1["authorize · BOOLEAN · NULLABLE"]
+  n521bcb5e201a --> nffed4b0153f1
+  nebae8d0558f7["authorize_to_maintain_liabilities · BOOLEAN · NULLABLE"]
+  n521bcb5e201a --> nebae8d0558f7
+  n0f98980344f7["balance_id · STRING · NULLABLE"]
+  n521bcb5e201a --> n0f98980344f7
+  n1804d08cf85b["balance_id_strkey · STRING · NULLABLE"]
+  n521bcb5e201a --> n1804d08cf85b
+  n4be32a25fda6["begin_sponsor · STRING · NULLABLE"]
+  n521bcb5e201a --> n4be32a25fda6
+  n8de5bc6511b1["begin_sponsor_muxed · STRING · NULLABLE"]
+  n521bcb5e201a --> n8de5bc6511b1
+  nf16828d19a00["begin_sponsor_muxed_id · STRING · NULLABLE"]
+  n521bcb5e201a --> nf16828d19a00
+  n0f19912fa1b0["bump_to · STRING · NULLABLE"]
+  n521bcb5e201a --> n0f19912fa1b0
+  ne144307f4882["buying_asset_code · STRING · NULLABLE"]
+  n521bcb5e201a --> ne144307f4882
+  n9ed11f342dfe["buying_asset_id · INTEGER · NULLABLE"]
+  n521bcb5e201a --> n9ed11f342dfe
+  n0fda075433e9["buying_asset_issuer · STRING · NULLABLE"]
+  n521bcb5e201a --> n0fda075433e9
+  n93d1c3a67675["buying_asset_type · STRING · NULLABLE"]
+  n521bcb5e201a --> n93d1c3a67675
+  nd750e988f27f["claimable_balance_id · STRING · NULLABLE"]
+  n521bcb5e201a --> nd750e988f27f
+  ne9bbada9e732["claimable_balance_id_strkey · STRING · NULLABLE"]
+  n521bcb5e201a --> ne9bbada9e732
+  nb92cb44b77ff["claimant · STRING · NULLABLE"]
+  n521bcb5e201a --> nb92cb44b77ff
+  n4da9a7bc126d["claimant_muxed · STRING · NULLABLE"]
+  n521bcb5e201a --> n4da9a7bc126d
+  nec234800dea1["claimant_muxed_id · STRING · NULLABLE"]
+  n521bcb5e201a --> nec234800dea1
+  n281f48d417f4["claimants · RECORD · REPEATED"]
+  n521bcb5e201a --> n281f48d417f4
+  n9b71da882dd2["destination · STRING · NULLABLE"]
+  n281f48d417f4 --> n9b71da882dd2
+  nd46a35ee18cd["predicate · RECORD · REPEATED"]
+  n281f48d417f4 --> nd46a35ee18cd
+  n2358106dcbc7["abs_before · STRING · NULLABLE"]
+  nd46a35ee18cd --> n2358106dcbc7
+  n0c1fe220556c["abs_before_epoch · INTEGER · NULLABLE"]
+  nd46a35ee18cd --> n0c1fe220556c
+  n872727ad4d4b["and · RECORD · REPEATED"]
+  nd46a35ee18cd --> n872727ad4d4b
+  n046682edafd0["abs_before · STRING · NULLABLE"]
+  n872727ad4d4b --> n046682edafd0
+  n42ad4520adfc["abs_before_epoch · INTEGER · NULLABLE"]
+  n872727ad4d4b --> n42ad4520adfc
+  necb684cfe95b["and · RECORD · REPEATED"]
+  n872727ad4d4b --> necb684cfe95b
+  ndbf20f9ea0e8["abs_before · STRING · NULLABLE"]
+  necb684cfe95b --> ndbf20f9ea0e8
+  n47c88811b114["abs_before_epoch · INTEGER · NULLABLE"]
+  necb684cfe95b --> n47c88811b114
+  n31ef421a983e["rel_before · INTEGER · NULLABLE"]
+  necb684cfe95b --> n31ef421a983e
+  nd206e91a10ce["unconditional · BOOLEAN · NULLABLE"]
+  necb684cfe95b --> nd206e91a10ce
+  n5e433119e47b["not · RECORD · REPEATED"]
+  n872727ad4d4b --> n5e433119e47b
+  n3b5229fde145["abs_before · STRING · NULLABLE"]
+  n5e433119e47b --> n3b5229fde145
+  nbf5ce2cecbb0["abs_before_epoch · INTEGER · NULLABLE"]
+  n5e433119e47b --> nbf5ce2cecbb0
+  nd028815ebec6["rel_before · INTEGER · NULLABLE"]
+  n5e433119e47b --> nd028815ebec6
+  n594f29451f15["unconditional · BOOLEAN · NULLABLE"]
+  n5e433119e47b --> n594f29451f15
+  n493ec4d13dac["or · RECORD · REPEATED"]
+  n872727ad4d4b --> n493ec4d13dac
+  nc47f5415e34c["abs_before · STRING · NULLABLE"]
+  n493ec4d13dac --> nc47f5415e34c
+  n29d5be18dd65["abs_before_epoch · INTEGER · NULLABLE"]
+  n493ec4d13dac --> n29d5be18dd65
+  n7433c2a0f15d["or · RECORD · REPEATED"]
+  n493ec4d13dac --> n7433c2a0f15d
+  n414f8d3977f1["abs_before · STRING · NULLABLE"]
+  n7433c2a0f15d --> n414f8d3977f1
+  n6ab65e68089d["abs_before_epoch · INTEGER · NULLABLE"]
+  n7433c2a0f15d --> n6ab65e68089d
+  nc48cb6db5c43["rel_before · INTEGER · NULLABLE"]
+  n7433c2a0f15d --> nc48cb6db5c43
+  n642262c30df7["unconditional · BOOLEAN · NULLABLE"]
+  n7433c2a0f15d --> n642262c30df7
+  n94cda076b432["rel_before · INTEGER · NULLABLE"]
+  n493ec4d13dac --> n94cda076b432
+  n11cd131c48d0["unconditional · BOOLEAN · NULLABLE"]
+  n493ec4d13dac --> n11cd131c48d0
+  n58abf61711c9["rel_before · INTEGER · NULLABLE"]
+  n872727ad4d4b --> n58abf61711c9
+  n7339bd38d683["unconditional · BOOLEAN · NULLABLE"]
+  n872727ad4d4b --> n7339bd38d683
+  nba160075a14b["not · RECORD · REPEATED"]
+  nd46a35ee18cd --> nba160075a14b
+  ndf7df36a17dd["abs_before · STRING · NULLABLE"]
+  nba160075a14b --> ndf7df36a17dd
+  nc64753d862c2["abs_before_epoch · INTEGER · NULLABLE"]
+  nba160075a14b --> nc64753d862c2
+  n0e55076cd3da["and · RECORD · REPEATED"]
+  nba160075a14b --> n0e55076cd3da
+  nae39e5322473["abs_before · STRING · NULLABLE"]
+  n0e55076cd3da --> nae39e5322473
+  n0963c0586530["abs_before_epoch · INTEGER · NULLABLE"]
+  n0e55076cd3da --> n0963c0586530
+  n167215ad3908["rel_before · INTEGER · NULLABLE"]
+  n0e55076cd3da --> n167215ad3908
+  ndd950a623d85["unconditional · BOOLEAN · NULLABLE"]
+  n0e55076cd3da --> ndd950a623d85
+  n492f108dbf46["not · RECORD · REPEATED"]
+  nba160075a14b --> n492f108dbf46
+  n766b06d90967["abs_before · STRING · NULLABLE"]
+  n492f108dbf46 --> n766b06d90967
+  n3d7dcfe5d534["abs_before_epoch · INTEGER · NULLABLE"]
+  n492f108dbf46 --> n3d7dcfe5d534
+  nc9e6e5956733["rel_before · INTEGER · NULLABLE"]
+  n492f108dbf46 --> nc9e6e5956733
+  ndabb7b59cb8f["unconditional · BOOLEAN · NULLABLE"]
+  n492f108dbf46 --> ndabb7b59cb8f
+  n5a0a4fc0f36b["or · RECORD · REPEATED"]
+  nba160075a14b --> n5a0a4fc0f36b
+  ne8a13602a6da["abs_before · STRING · NULLABLE"]
+  n5a0a4fc0f36b --> ne8a13602a6da
+  n6adbaa8e86f7["abs_before_epoch · INTEGER · NULLABLE"]
+  n5a0a4fc0f36b --> n6adbaa8e86f7
+  neaf0d5d78370["rel_before · INTEGER · NULLABLE"]
+  n5a0a4fc0f36b --> neaf0d5d78370
+  n6dd0c10abf0a["unconditional · BOOLEAN · NULLABLE"]
+  n5a0a4fc0f36b --> n6dd0c10abf0a
+  n34432ac2af19["rel_before · INTEGER · NULLABLE"]
+  nba160075a14b --> n34432ac2af19
+  nf3f1693b8417["unconditional · BOOLEAN · NULLABLE"]
+  nba160075a14b --> nf3f1693b8417
+  ne4d4db0b51e6["or · RECORD · REPEATED"]
+  nd46a35ee18cd --> ne4d4db0b51e6
+  n61131a4c238b["abs_before · STRING · NULLABLE"]
+  ne4d4db0b51e6 --> n61131a4c238b
+  nf49231a5633f["abs_before_epoch · INTEGER · NULLABLE"]
+  ne4d4db0b51e6 --> nf49231a5633f
+  n0571e5252794["and · RECORD · REPEATED"]
+  ne4d4db0b51e6 --> n0571e5252794
+  n3ed94a8f26cd["abs_before · STRING · NULLABLE"]
+  n0571e5252794 --> n3ed94a8f26cd
+  n7bbf1ac0e4dd["abs_before_epoch · INTEGER · NULLABLE"]
+  n0571e5252794 --> n7bbf1ac0e4dd
+  nfbe238528c30["not · RECORD · REPEATED"]
+  n0571e5252794 --> nfbe238528c30
+  n2d80163e9bf8["abs_before · STRING · NULLABLE"]
+  nfbe238528c30 --> n2d80163e9bf8
+  n752544025d88["abs_before_epoch · INTEGER · NULLABLE"]
+  nfbe238528c30 --> n752544025d88
+  n7ef5c161aaf0["rel_before · INTEGER · NULLABLE"]
+  nfbe238528c30 --> n7ef5c161aaf0
+  n1c49d69f4fff["unconditional · BOOLEAN · NULLABLE"]
+  nfbe238528c30 --> n1c49d69f4fff
+  n855d5070e9fd["rel_before · INTEGER · NULLABLE"]
+  n0571e5252794 --> n855d5070e9fd
+  n4af286d7acb9["unconditional · BOOLEAN · NULLABLE"]
+  n0571e5252794 --> n4af286d7acb9
+  n901e5a993e74["not · RECORD · REPEATED"]
+  ne4d4db0b51e6 --> n901e5a993e74
+  na98bb1142bc7["abs_before · STRING · NULLABLE"]
+  n901e5a993e74 --> na98bb1142bc7
+  nec51297bc9b7["abs_before_epoch · INTEGER · NULLABLE"]
+  n901e5a993e74 --> nec51297bc9b7
+  ne3639a09f70a["rel_before · INTEGER · NULLABLE"]
+  n901e5a993e74 --> ne3639a09f70a
+  n08c68eba6d3d["unconditional · BOOLEAN · NULLABLE"]
+  n901e5a993e74 --> n08c68eba6d3d
+  ne35d14c6d574["or · RECORD · REPEATED"]
+  ne4d4db0b51e6 --> ne35d14c6d574
+  n722947b6c2a3["abs_before · STRING · NULLABLE"]
+  ne35d14c6d574 --> n722947b6c2a3
+  n43b0eadf3ffa["abs_before_epoch · INTEGER · NULLABLE"]
+  ne35d14c6d574 --> n43b0eadf3ffa
+  n44f6bc090d09["rel_before · INTEGER · NULLABLE"]
+  ne35d14c6d574 --> n44f6bc090d09
+  n322f55a8b751["unconditional · BOOLEAN · NULLABLE"]
+  ne35d14c6d574 --> n322f55a8b751
+  n9b1a8861d02c["rel_before · INTEGER · NULLABLE"]
+  ne4d4db0b51e6 --> n9b1a8861d02c
+  ndb92e774d8f0["unconditional · BOOLEAN · NULLABLE"]
+  ne4d4db0b51e6 --> ndb92e774d8f0
+  n90c5d6faf2ca["rel_before · INTEGER · NULLABLE"]
+  nd46a35ee18cd --> n90c5d6faf2ca
+  na8c3abec9d66["unconditional · BOOLEAN · NULLABLE"]
+  nd46a35ee18cd --> na8c3abec9d66
+  n9351ba9586f6["clawback_enabled · BOOLEAN · NULLABLE"]
+  n521bcb5e201a --> n9351ba9586f6
+  naa99e69f2a80["clear_flags · INTEGER · REPEATED"]
+  n521bcb5e201a --> naa99e69f2a80
+  n4c8726a73f96["clear_flags_s · STRING · REPEATED"]
+  n521bcb5e201a --> n4c8726a73f96
+  n18b22c377514["contract_code_hash · STRING · NULLABLE"]
+  n521bcb5e201a --> n18b22c377514
+  nfbb7ff7fc7ab["contract_id · STRING · NULLABLE"]
+  n521bcb5e201a --> nfbb7ff7fc7ab
+  nb0a5c786dd5b["data_account_id · STRING · NULLABLE"]
+  n521bcb5e201a --> nb0a5c786dd5b
+  n966518d7a60d["data_name · STRING · NULLABLE"]
+  n521bcb5e201a --> n966518d7a60d
+  nb01237a4f871["destination_min · STRING · NULLABLE"]
+  n521bcb5e201a --> nb01237a4f871
+  nad8985cf80e4["extend_to · INTEGER · NULLABLE"]
+  n521bcb5e201a --> nad8985cf80e4
+  nc92a42477574["from · STRING · NULLABLE"]
+  n521bcb5e201a --> nc92a42477574
+  n869f2221ce7c["from_muxed · STRING · NULLABLE"]
+  n521bcb5e201a --> n869f2221ce7c
+  n071d38b838ed["from_muxed_id · STRING · NULLABLE"]
+  n521bcb5e201a --> n071d38b838ed
+  n2b547305e950["function · STRING · NULLABLE"]
+  n521bcb5e201a --> n2b547305e950
+  n602370223812["funder · STRING · NULLABLE"]
+  n521bcb5e201a --> n602370223812
+  nabba1f9030c2["funder_muxed · STRING · NULLABLE"]
+  n521bcb5e201a --> nabba1f9030c2
+  nf97b1bb51d9f["funder_muxed_id · STRING · NULLABLE"]
+  n521bcb5e201a --> nf97b1bb51d9f
+  n9df556d377eb["high_threshold · INTEGER · NULLABLE"]
+  n521bcb5e201a --> n9df556d377eb
+  n6f8fe7bc1343["home_domain · STRING · NULLABLE"]
+  n521bcb5e201a --> n6f8fe7bc1343
+  n2c4753112f06["inflation_dest · STRING · NULLABLE"]
+  n521bcb5e201a --> n2c4753112f06
+  n3bd7f4c62d8d["into · STRING · NULLABLE"]
+  n521bcb5e201a --> n3bd7f4c62d8d
+  n1de739b1d694["into_muxed · STRING · NULLABLE"]
+  n521bcb5e201a --> n1de739b1d694
+  n673fa71469d9["into_muxed_id · STRING · NULLABLE"]
+  n521bcb5e201a --> n673fa71469d9
+  n968686502011["ledger_key_hash · STRING · REPEATED"]
+  n521bcb5e201a --> n968686502011
+  n1bbef58720b4["ledgers_to_expire · INTEGER · NULLABLE"]
+  n521bcb5e201a --> n1bbef58720b4
+  nbfd575acd223["limit · FLOAT · NULLABLE"]
+  n521bcb5e201a --> nbfd575acd223
+  n22bacfe77fc4["liquidity_pool_id · STRING · NULLABLE"]
+  n521bcb5e201a --> n22bacfe77fc4
+  n3733bc59b71c["liquidity_pool_id_strkey · STRING · NULLABLE"]
+  n521bcb5e201a --> n3733bc59b71c
+  n00ec9451ab7e["low_threshold · INTEGER · NULLABLE"]
+  n521bcb5e201a --> n00ec9451ab7e
+  nb0d31aaf6026["master_key_weight · INTEGER · NULLABLE"]
+  n521bcb5e201a --> nb0d31aaf6026
+  n987dd1c166ab["max_price · FLOAT · NULLABLE"]
+  n521bcb5e201a --> n987dd1c166ab
+  n63f3971a629a["max_price_r · RECORD · REPEATED"]
+  n521bcb5e201a --> n63f3971a629a
+  n3ea80ca6a3d6["d · INTEGER · NULLABLE"]
+  n63f3971a629a --> n3ea80ca6a3d6
+  n67c8b2b23322["n · INTEGER · NULLABLE"]
+  n63f3971a629a --> n67c8b2b23322
+  nce4c59a5d300["med_threshold · INTEGER · NULLABLE"]
+  n521bcb5e201a --> nce4c59a5d300
+  n5e1ba6b15f74["min_price · FLOAT · NULLABLE"]
+  n521bcb5e201a --> n5e1ba6b15f74
+  n272e211e29cc["min_price_r · RECORD · REPEATED"]
+  n521bcb5e201a --> n272e211e29cc
+  n43ea61c3cd73["d · INTEGER · NULLABLE"]
+  n272e211e29cc --> n43ea61c3cd73
+  nb065bf531682["n · INTEGER · NULLABLE"]
+  n272e211e29cc --> nb065bf531682
+  n9c41d8c70ce0["name · STRING · NULLABLE"]
+  n521bcb5e201a --> n9c41d8c70ce0
+  nfccb3e11d951["offer_id · INTEGER · NULLABLE"]
+  n521bcb5e201a --> nfccb3e11d951
+  n98bb89ca8a51["parameters · RECORD · REPEATED"]
+  n521bcb5e201a --> n98bb89ca8a51
+  nb1325f0c56f6["type · STRING · NULLABLE"]
+  n98bb89ca8a51 --> nb1325f0c56f6
+  n3687e36b2044["value · STRING · NULLABLE"]
+  n98bb89ca8a51 --> n3687e36b2044
+  na1ff393e1efe["parameters_decoded · RECORD · REPEATED"]
+  n521bcb5e201a --> na1ff393e1efe
+  ne94e133eff29["type · STRING · NULLABLE"]
+  na1ff393e1efe --> ne94e133eff29
+  n52261a980099["value · STRING · NULLABLE"]
+  na1ff393e1efe --> n52261a980099
+  n35c6a42f8113["parameters_json · JSON · NULLABLE"]
+  n521bcb5e201a --> n35c6a42f8113
+  n8d6ec0bbb36c["parameters_json_decoded · JSON · NULLABLE"]
+  n521bcb5e201a --> n8d6ec0bbb36c
+  nca57e634f4fb["path · RECORD · REPEATED"]
+  n521bcb5e201a --> nca57e634f4fb
+  n280d02fec6c5["asset_code · STRING · NULLABLE"]
+  nca57e634f4fb --> n280d02fec6c5
+  n45e9e64e87ee["asset_issuer · STRING · NULLABLE"]
+  nca57e634f4fb --> n45e9e64e87ee
+  ndba98329d100["asset_type · STRING · NULLABLE"]
+  nca57e634f4fb --> ndba98329d100
+  nb5a4a141799c["price · FLOAT · NULLABLE"]
+  n521bcb5e201a --> nb5a4a141799c
+  nd5d12a7b1ac7["price_r · RECORD · NULLABLE"]
+  n521bcb5e201a --> nd5d12a7b1ac7
+  nd23e879c855f["d · INTEGER · NULLABLE"]
+  nd5d12a7b1ac7 --> nd23e879c855f
+  n9b4d5e5746ef["n · INTEGER · NULLABLE"]
+  nd5d12a7b1ac7 --> n9b4d5e5746ef
+  nfe6ce268ec50["reserve_a_asset_code · STRING · NULLABLE"]
+  n521bcb5e201a --> nfe6ce268ec50
+  nd33b5e3ff108["reserve_a_asset_id · INTEGER · NULLABLE"]
+  n521bcb5e201a --> nd33b5e3ff108
+  n19a2b6c24e36["reserve_a_asset_issuer · STRING · NULLABLE"]
+  n521bcb5e201a --> n19a2b6c24e36
+  n37cf76c6615a["reserve_a_asset_type · STRING · NULLABLE"]
+  n521bcb5e201a --> n37cf76c6615a
+  n5bb1a38a3b33["reserve_a_deposit_amount · FLOAT · NULLABLE"]
+  n521bcb5e201a --> n5bb1a38a3b33
+  n09f87aa9d33e["reserve_a_max_amount · FLOAT · NULLABLE"]
+  n521bcb5e201a --> n09f87aa9d33e
+  n779e66306753["reserve_a_min_amount · FLOAT · NULLABLE"]
+  n521bcb5e201a --> n779e66306753
+  n6cf75cb24c25["reserve_a_withdraw_amount · FLOAT · NULLABLE"]
+  n521bcb5e201a --> n6cf75cb24c25
+  n8c65d355fc3f["reserve_b_asset_code · STRING · NULLABLE"]
+  n521bcb5e201a --> n8c65d355fc3f
+  ne70593a6ce95["reserve_b_asset_id · INTEGER · NULLABLE"]
+  n521bcb5e201a --> ne70593a6ce95
+  n793f45f36eb2["reserve_b_asset_issuer · STRING · NULLABLE"]
+  n521bcb5e201a --> n793f45f36eb2
+  n91f92d7bf400["reserve_b_asset_type · STRING · NULLABLE"]
+  n521bcb5e201a --> n91f92d7bf400
+  n85f07adc58b0["reserve_b_deposit_amount · FLOAT · NULLABLE"]
+  n521bcb5e201a --> n85f07adc58b0
+  n627516eaa5b1["reserve_b_max_amount · FLOAT · NULLABLE"]
+  n521bcb5e201a --> n627516eaa5b1
+  n9d0b64013190["reserve_b_min_amount · FLOAT · NULLABLE"]
+  n521bcb5e201a --> n9d0b64013190
+  n2e43e583426b["reserve_b_withdraw_amount · FLOAT · NULLABLE"]
+  n521bcb5e201a --> n2e43e583426b
+  n7bd142587543["selling_asset_code · STRING · NULLABLE"]
+  n521bcb5e201a --> n7bd142587543
+  ncae7675935fa["selling_asset_id · INTEGER · NULLABLE"]
+  n521bcb5e201a --> ncae7675935fa
+  n154cf9d27c1f["selling_asset_issuer · STRING · NULLABLE"]
+  n521bcb5e201a --> n154cf9d27c1f
+  n08d86ee02c45["selling_asset_type · STRING · NULLABLE"]
+  n521bcb5e201a --> n08d86ee02c45
+  n801285264963["set_flags · INTEGER · REPEATED"]
+  n521bcb5e201a --> n801285264963
+  nb7a10a81e807["set_flags_s · STRING · REPEATED"]
+  n521bcb5e201a --> nb7a10a81e807
+  n84bd557c7b2d["shares · FLOAT · NULLABLE"]
+  n521bcb5e201a --> n84bd557c7b2d
+  nac89b0e64390["shares_received · FLOAT · NULLABLE"]
+  n521bcb5e201a --> nac89b0e64390
+  nb6738955b161["signer_account_id · STRING · NULLABLE"]
+  n521bcb5e201a --> nb6738955b161
+  n6ea1368cd78b["signer_key · STRING · NULLABLE"]
+  n521bcb5e201a --> n6ea1368cd78b
+  n5225b9cd8931["signer_weight · INTEGER · NULLABLE"]
+  n521bcb5e201a --> n5225b9cd8931
+  n7ceb7e6fae61["source_amount · FLOAT · NULLABLE"]
+  n521bcb5e201a --> n7ceb7e6fae61
+  ndc35f8fb3d15["source_asset_code · STRING · NULLABLE"]
+  n521bcb5e201a --> ndc35f8fb3d15
+  nd325845bb397["source_asset_id · INTEGER · NULLABLE"]
+  n521bcb5e201a --> nd325845bb397
+  nc32916d7d93c["source_asset_issuer · STRING · NULLABLE"]
+  n521bcb5e201a --> nc32916d7d93c
+  nc8183155fa28["source_asset_type · STRING · NULLABLE"]
+  n521bcb5e201a --> nc8183155fa28
+  ne0c66c153c8b["source_max · FLOAT · NULLABLE"]
+  n521bcb5e201a --> ne0c66c153c8b
+  n6a5976901641["sponsor · STRING · NULLABLE"]
+  n521bcb5e201a --> n6a5976901641
+  n45a3e6c044c8["sponsored_id · STRING · NULLABLE"]
+  n521bcb5e201a --> n45a3e6c044c8
+  nd2c946bc8beb["starting_balance · FLOAT · NULLABLE"]
+  n521bcb5e201a --> nd2c946bc8beb
+  ne8bb84650f3b["to · STRING · NULLABLE"]
+  n521bcb5e201a --> ne8bb84650f3b
+  nd995b0d5e880["to_muxed · STRING · NULLABLE"]
+  n521bcb5e201a --> nd995b0d5e880
+  n44a126c02c32["to_muxed_id · STRING · NULLABLE"]
+  n521bcb5e201a --> n44a126c02c32
+  nf525c8af5570["trustee · STRING · NULLABLE"]
+  n521bcb5e201a --> nf525c8af5570
+  nab40fa6e3e38["trustee_muxed · STRING · NULLABLE"]
+  n521bcb5e201a --> nab40fa6e3e38
+  ne74a0684bf7b["trustee_muxed_id · STRING · NULLABLE"]
+  n521bcb5e201a --> ne74a0684bf7b
+  ncb50c1ffb0c7["trustline_account_id · STRING · NULLABLE"]
+  n521bcb5e201a --> ncb50c1ffb0c7
+  n608f47125796["trustline_asset · STRING · NULLABLE"]
+  n521bcb5e201a --> n608f47125796
+  nb7e17911623b["trustor · STRING · NULLABLE"]
+  n521bcb5e201a --> nb7e17911623b
+  nee1be9ca456d["trustor_muxed · STRING · NULLABLE"]
+  n521bcb5e201a --> nee1be9ca456d
+  n83a7519d8af4["trustor_muxed_id · STRING · NULLABLE"]
+  n521bcb5e201a --> n83a7519d8af4
+  n870b81fa808f["type · STRING · NULLABLE"]
+  n521bcb5e201a --> n870b81fa808f
+  n457366f48e1d["value · STRING · NULLABLE"]
+  n521bcb5e201a --> n457366f48e1d

@@ -1,0 +1,108 @@
+{
+  "creationTime": "1662446600671",
+  "etag": "ntDonP7abS/FPgdEZnWe7A==",
+  "id": "bigquery-public-data:crypto_iotex.blocks",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1662446600671",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "7330591128",
+  "numCurrentPhysicalBytes": "5248321786",
+  "numLongTermBytes": "7330591128",
+  "numLongTermLogicalBytes": "7330591128",
+  "numLongTermPhysicalBytes": "5248321786",
+  "numPartitions": "1234",
+  "numRows": "19496253",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "7330591128",
+  "numTotalPhysicalBytes": "5248321786",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "version",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "height",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "hash",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "prev_block_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "tx_root",
+        "type": "BYTES"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "receipt_root",
+        "type": "BYTES"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "delta_state_digest",
+        "type": "BYTES"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "producer",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "signature",
+        "type": "BYTES"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "number_of_actions",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_iotex/tables/blocks",
+  "tableReference": {
+    "datasetId": "crypto_iotex",
+    "projectId": "bigquery-public-data",
+    "tableId": "blocks"
+  },
+  "timePartitioning": {
+    "field": "timestamp",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

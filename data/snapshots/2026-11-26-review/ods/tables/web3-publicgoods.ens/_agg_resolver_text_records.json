@@ -1,0 +1,65 @@
+{
+  "creationTime": "1795663216570",
+  "etag": "HhEK52e6TndoYJEX2XNf7g==",
+  "id": "web3-publicgoods:ens._agg_resolver_text_records",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795663216571",
+  "location": "US",
+  "numActiveLogicalBytes": "58463454",
+  "numActivePhysicalBytes": "129425939",
+  "numBytes": "58463454",
+  "numCurrentPhysicalBytes": "16175974",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "308665",
+  "numTimeTravelPhysicalBytes": "113249965",
+  "numTotalLogicalBytes": "58463454",
+  "numTotalPhysicalBytes": "129425939",
+  "schema": {
+    "fields": [
+      {
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "name": "node",
+        "type": "STRING"
+      },
+      {
+        "fields": [
+          {
+            "name": "key",
+            "type": "STRING"
+          },
+          {
+            "name": "value",
+            "type": "STRING"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "text_records",
+        "type": "RECORD"
+      },
+      {
+        "name": "text_keys_csv",
+        "type": "STRING"
+      },
+      {
+        "name": "text_record_count",
+        "type": "INTEGER"
+      },
+      {
+        "name": "last_updated_timestamp",
+        "type": "TIMESTAMP"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/web3-publicgoods/datasets/ens/tables/_agg_resolver_text_records",
+  "tableReference": {
+    "datasetId": "ens",
+    "projectId": "web3-publicgoods",
+    "tableId": "_agg_resolver_text_records"
+  },
+  "type": "TABLE"
+}

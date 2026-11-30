@@ -1,0 +1,25 @@
+{
+  "datasets": [
+    {
+      "datasetReference": {
+        "datasetId": "crypto_solana_mainnet_us",
+        "projectId": "solana-data-sandbox"
+      },
+      "id": "solana-data-sandbox:crypto_solana_mainnet_us",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dataplex-data-documentation-published-location": "us-central1",
+        "dataplex-data-documentation-published-project": "solana-data-sandbox",
+        "dataplex-data-documentation-published-scan": "ac14a713a-9790-4d9d-9bdf-95252fbba339",
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public",
+        "env": "prod"
+      },
+      "location": "us-central1",
+      "type": "DEFAULT"
+    }
+  ],
+  "etag": "K1MLYo3OZtRVPRIFJDh9Ww==",
+  "kind": "bigquery#datasetList"
+}

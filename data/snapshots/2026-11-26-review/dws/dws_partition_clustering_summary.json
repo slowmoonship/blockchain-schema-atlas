@@ -1,0 +1,1586 @@
+[
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "bitcoin_blockchain",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 2
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "blockchain_analytics_ethereum_mainnet_us",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 12
+  },
+  {
+    "clustering_signature": "[\"block_timestamp\",\"blockmetadata_tx_version\",\"proposer\",\"round\"]",
+    "dataset_id": "crypto_aptos_mainnet_us",
+    "partition_granularity": "NONE",
+    "partition_type": "INTEGER_RANGE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"block_timestamp\",\"tx_version\",\"build_type\",\"signer\"]",
+    "dataset_id": "crypto_aptos_mainnet_us",
+    "partition_granularity": "NONE",
+    "partition_type": "INTEGER_RANGE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"block_timestamp\",\"tx_version\",\"change_type\",\"address\"]",
+    "dataset_id": "crypto_aptos_mainnet_us",
+    "partition_granularity": "NONE",
+    "partition_type": "INTEGER_RANGE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 2
+  },
+  {
+    "clustering_signature": "[\"block_timestamp\",\"tx_version\",\"change_type\",\"state_key_hash\"]",
+    "dataset_id": "crypto_aptos_mainnet_us",
+    "partition_granularity": "NONE",
+    "partition_type": "INTEGER_RANGE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"block_timestamp\",\"tx_version\",\"event_type\",\"address\"]",
+    "dataset_id": "crypto_aptos_mainnet_us",
+    "partition_granularity": "NONE",
+    "partition_type": "INTEGER_RANGE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"block_timestamp\",\"tx_version\",\"name\",\"address\"]",
+    "dataset_id": "crypto_aptos_mainnet_us",
+    "partition_granularity": "NONE",
+    "partition_type": "INTEGER_RANGE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"block_timestamp\",\"tx_version\",\"sender\",\"sequence_number\"]",
+    "dataset_id": "crypto_aptos_mainnet_us",
+    "partition_granularity": "NONE",
+    "partition_type": "INTEGER_RANGE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"block_timestamp\",\"blockmetadata_tx_version\",\"proposer\",\"round\"]",
+    "dataset_id": "crypto_aptos_testnet_us",
+    "partition_granularity": "NONE",
+    "partition_type": "INTEGER_RANGE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"block_timestamp\",\"tx_version\",\"build_type\",\"signer\"]",
+    "dataset_id": "crypto_aptos_testnet_us",
+    "partition_granularity": "NONE",
+    "partition_type": "INTEGER_RANGE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"block_timestamp\",\"tx_version\",\"change_type\",\"address\"]",
+    "dataset_id": "crypto_aptos_testnet_us",
+    "partition_granularity": "NONE",
+    "partition_type": "INTEGER_RANGE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 2
+  },
+  {
+    "clustering_signature": "[\"block_timestamp\",\"tx_version\",\"change_type\",\"state_key_hash\"]",
+    "dataset_id": "crypto_aptos_testnet_us",
+    "partition_granularity": "NONE",
+    "partition_type": "INTEGER_RANGE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"block_timestamp\",\"tx_version\",\"event_type\",\"address\"]",
+    "dataset_id": "crypto_aptos_testnet_us",
+    "partition_granularity": "NONE",
+    "partition_type": "INTEGER_RANGE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"block_timestamp\",\"tx_version\",\"name\",\"address\"]",
+    "dataset_id": "crypto_aptos_testnet_us",
+    "partition_granularity": "NONE",
+    "partition_type": "INTEGER_RANGE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"block_timestamp\",\"tx_version\",\"sender\",\"sequence_number\"]",
+    "dataset_id": "crypto_aptos_testnet_us",
+    "partition_granularity": "NONE",
+    "partition_type": "INTEGER_RANGE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_band",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_band",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 6
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_bitcoin",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 4
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_bitcoin_cash",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 2
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_bitcoin_cash",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 2
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_dash",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 2
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_dash",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 2
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_dogecoin",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 2
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_dogecoin",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 2
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_ethereum",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 11
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_ethereum_classic",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 2
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_ethereum_classic",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 6
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_iotex",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 2
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_iotex",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 4
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_litecoin",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 2
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_litecoin",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 2
+  },
+  {
+    "clustering_signature": "[\"timestamp\"]",
+    "dataset_id": "crypto_multiversx_mainnet_eu",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 7
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_multiversx_mainnet_eu",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 10
+  },
+  {
+    "clustering_signature": "[\"timestamp\"]",
+    "dataset_id": "crypto_multiversx_mainnet_eu",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_near_mainnet_us",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 4
+  },
+  {
+    "clustering_signature": "[\"account_id\"]",
+    "dataset_id": "crypto_near_mainnet_us",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"contract_account_id\"]",
+    "dataset_id": "crypto_near_mainnet_us",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 2
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_near_mainnet_us",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 9
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_polygon",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_polygon",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 7
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_solana_mainnet_us",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"program_id\"]",
+    "dataset_id": "crypto_solana_mainnet_us",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 1,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"signature\"]",
+    "dataset_id": "crypto_solana_mainnet_us",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 1,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_solana_mainnet_us",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 1,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"pubkey\"]",
+    "dataset_id": "crypto_solana_mainnet_us",
+    "partition_granularity": "MONTH",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 1,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_solana_mainnet_us",
+    "partition_granularity": "MONTH",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 3
+  },
+  {
+    "clustering_signature": "[\"epoch\",\"sequence_number\"]",
+    "dataset_id": "crypto_sui_mainnet_us",
+    "partition_granularity": "NONE",
+    "partition_type": "INTEGER_RANGE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"object_id\",\"version\"]",
+    "dataset_id": "crypto_sui_mainnet_us",
+    "partition_granularity": "NONE",
+    "partition_type": "INTEGER_RANGE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"package_id\"]",
+    "dataset_id": "crypto_sui_mainnet_us",
+    "partition_granularity": "NONE",
+    "partition_type": "INTEGER_RANGE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"transaction_digest\",\"event_index\"]",
+    "dataset_id": "crypto_sui_mainnet_us",
+    "partition_granularity": "NONE",
+    "partition_type": "INTEGER_RANGE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"transaction_digest\",\"object_id\",\"version\"]",
+    "dataset_id": "crypto_sui_mainnet_us",
+    "partition_granularity": "NONE",
+    "partition_type": "INTEGER_RANGE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"transaction_digest\"]",
+    "dataset_id": "crypto_sui_mainnet_us",
+    "partition_granularity": "NONE",
+    "partition_type": "INTEGER_RANGE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 3
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_sui_mainnet_us",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 11
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_tezos",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_tezos",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 18
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_theta",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 2
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_zcash",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 2
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_zcash",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 2
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_zilliqa",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 6
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "ethereum_blockchain",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 8
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "ethereum_blockchain",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 6
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "goog_blockchain_arbitrum_one_us",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 5
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "goog_blockchain_avalanche_contract_chain_us",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 5
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "goog_blockchain_cronos_mainnet_us",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 5
+  },
+  {
+    "clustering_signature": "[\"block_timestamp\"]",
+    "dataset_id": "goog_blockchain_ethereum_goerli_us",
+    "partition_granularity": "MONTH",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 5
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "goog_blockchain_ethereum_mainnet_us",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 12
+  },
+  {
+    "clustering_signature": "[\"block_timestamp\"]",
+    "dataset_id": "goog_blockchain_fantom_opera_us",
+    "partition_granularity": "MONTH",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 5
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "goog_blockchain_optimism_mainnet_us",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 5
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "goog_blockchain_polygon_mainnet_us",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 5
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "goog_blockchain_tron_mainnet_us",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "bigquery-public-data",
+    "require_partition_filter_count": 0,
+    "table_count": 6
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_ethereum_classic",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "classix-etc-data",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_ethereum_classic",
+    "partition_granularity": "MONTH",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "classix-etc-data",
+    "require_partition_filter_count": 0,
+    "table_count": 7
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_stellar",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 2
+  },
+  {
+    "clustering_signature": "[\"account\",\"ledger_sequence\",\"successful\"]",
+    "dataset_id": "crypto_stellar",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"account_id\",\"asset_id\",\"liquidity_pool_id\"]",
+    "dataset_id": "crypto_stellar",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"account_id\",\"signer\"]",
+    "dataset_id": "crypto_stellar",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"account_id\"]",
+    "dataset_id": "crypto_stellar",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"address\",\"operation_id\",\"type\"]",
+    "dataset_id": "crypto_stellar",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"asset_code\",\"asset_issuer\",\"asset_type\"]",
+    "dataset_id": "crypto_stellar",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"asset_id\"]",
+    "dataset_id": "crypto_stellar",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"contract_id\",\"asset\"]",
+    "dataset_id": "crypto_stellar",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 2
+  },
+  {
+    "clustering_signature": "[\"contract_id\"]",
+    "dataset_id": "crypto_stellar",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 2
+  },
+  {
+    "clustering_signature": "[\"key_hash\"]",
+    "dataset_id": "crypto_stellar",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"last_modified_ledger\",\"contract_code_hash\"]",
+    "dataset_id": "crypto_stellar",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"last_modified_ledger\"]",
+    "dataset_id": "crypto_stellar",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"ledger_key_hash\"]",
+    "dataset_id": "crypto_stellar",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"liquidity_pool_id\",\"asset_a_id\",\"asset_b_id\"]",
+    "dataset_id": "crypto_stellar",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"selling_asset_id\",\"buying_asset_id\",\"trade_type\"]",
+    "dataset_id": "crypto_stellar",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"selling_asset_id\",\"buying_asset_id\"]",
+    "dataset_id": "crypto_stellar",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"sequence\"]",
+    "dataset_id": "crypto_stellar",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"transaction_id\",\"source_account\",\"type\"]",
+    "dataset_id": "crypto_stellar",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"account\",\"ledger_sequence\",\"successful\"]",
+    "dataset_id": "crypto_stellar",
+    "partition_granularity": "MONTH",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"account_id\",\"asset_id\",\"liquidity_pool_id\",\"last_modified_ledger\"]",
+    "dataset_id": "crypto_stellar",
+    "partition_granularity": "MONTH",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"account_id\",\"last_modified_ledger\"]",
+    "dataset_id": "crypto_stellar",
+    "partition_granularity": "MONTH",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"account_id\",\"signer\",\"last_modified_ledger\"]",
+    "dataset_id": "crypto_stellar",
+    "partition_granularity": "MONTH",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"address\",\"operation_id\",\"type\"]",
+    "dataset_id": "crypto_stellar",
+    "partition_granularity": "MONTH",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"asset_code\",\"asset_issuer\",\"asset_type\"]",
+    "dataset_id": "crypto_stellar",
+    "partition_granularity": "MONTH",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"asset_id\",\"last_modified_ledger\"]",
+    "dataset_id": "crypto_stellar",
+    "partition_granularity": "MONTH",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"contract_id\"]",
+    "dataset_id": "crypto_stellar",
+    "partition_granularity": "MONTH",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"last_modified_ledger\",\"contract_code_hash\"]",
+    "dataset_id": "crypto_stellar",
+    "partition_granularity": "MONTH",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"last_modified_ledger\",\"contract_id\"]",
+    "dataset_id": "crypto_stellar",
+    "partition_granularity": "MONTH",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"last_modified_ledger\",\"key_hash\"]",
+    "dataset_id": "crypto_stellar",
+    "partition_granularity": "MONTH",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"last_modified_ledger\",\"ledger_key_hash\"]",
+    "dataset_id": "crypto_stellar",
+    "partition_granularity": "MONTH",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"last_modified_ledger\"]",
+    "dataset_id": "crypto_stellar",
+    "partition_granularity": "MONTH",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"liquidity_pool_id\",\"asset_a_id\",\"asset_b_id\",\"last_modified_ledger\"]",
+    "dataset_id": "crypto_stellar",
+    "partition_granularity": "MONTH",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"selling_asset_id\",\"buying_asset_id\",\"last_modified_ledger\"]",
+    "dataset_id": "crypto_stellar",
+    "partition_granularity": "MONTH",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"selling_asset_id\",\"buying_asset_id\",\"trade_type\"]",
+    "dataset_id": "crypto_stellar",
+    "partition_granularity": "MONTH",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"sequence\",\"closed_at\"]",
+    "dataset_id": "crypto_stellar",
+    "partition_granularity": "MONTH",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"transaction_id\",\"source_account\",\"type\"]",
+    "dataset_id": "crypto_stellar",
+    "partition_granularity": "MONTH",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"account_id\"]",
+    "dataset_id": "crypto_stellar_dbt",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"asset_a_code\",\"asset_a_issuer\",\"asset_b_code\",\"asset_b_issuer\"]",
+    "dataset_id": "crypto_stellar_dbt",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"asset_code\",\"asset_issuer\"]",
+    "dataset_id": "crypto_stellar_dbt",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"asset_id\"]",
+    "dataset_id": "crypto_stellar_dbt",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"contract_code_hash\"]",
+    "dataset_id": "crypto_stellar_dbt",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"contract_id\"]",
+    "dataset_id": "crypto_stellar_dbt",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"day_agg\"]",
+    "dataset_id": "crypto_stellar_dbt",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"key_hash\"]",
+    "dataset_id": "crypto_stellar_dbt",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"selling_asset_code\",\"selling_asset_issuer\",\"buying_asset_code\",\"buying_asset_issuer\"]",
+    "dataset_id": "crypto_stellar_dbt",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_stellar_dbt",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 6
+  },
+  {
+    "clustering_signature": "[\"account_id\",\"contract_id\"]",
+    "dataset_id": "crypto_stellar_dbt",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"contract_id\"]",
+    "dataset_id": "crypto_stellar_dbt",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"day_agg\",\"ledger_sequence\"]",
+    "dataset_id": "crypto_stellar_dbt",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"hour_agg\",\"contract_id\"]",
+    "dataset_id": "crypto_stellar_dbt",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"hour_agg\",\"fee_source_account\"]",
+    "dataset_id": "crypto_stellar_dbt",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"ledger_sequence\",\"transaction_id\",\"op_account_id\",\"type\"]",
+    "dataset_id": "crypto_stellar_dbt",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"ledger_sequence\",\"transaction_id\",\"op_type\"]",
+    "dataset_id": "crypto_stellar_dbt",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_stellar_dbt",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"asset_a\",\"asset_b\"]",
+    "dataset_id": "crypto_stellar_dbt",
+    "partition_granularity": "MONTH",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_stellar_dbt",
+    "partition_granularity": "MONTH",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_stellar_views",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 21
+  },
+  {
+    "clustering_signature": "[\"asset_code\"]",
+    "dataset_id": "snapshots",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 2
+  },
+  {
+    "clustering_signature": "[\"asset_contract_id\"]",
+    "dataset_id": "snapshots",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"account_id\",\"asset_id\"]",
+    "dataset_id": "snapshots",
+    "partition_granularity": "MONTH",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 2
+  },
+  {
+    "clustering_signature": "[\"account_id\"]",
+    "dataset_id": "snapshots",
+    "partition_granularity": "MONTH",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"contract_id\",\"ledger_key_hash\"]",
+    "dataset_id": "snapshots",
+    "partition_granularity": "MONTH",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"ledger_key_hash\"]",
+    "dataset_id": "snapshots",
+    "partition_granularity": "MONTH",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"liquidity_pool_id\"]",
+    "dataset_id": "snapshots",
+    "partition_granularity": "MONTH",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "crypto-stellar",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "mainnet",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "hedera-etl",
+    "require_partition_filter_count": 0,
+    "table_count": 3
+  },
+  {
+    "clustering_signature": "[\"transactionType\"]",
+    "dataset_id": "mainnet",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "hedera-etl",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"address\"]",
+    "dataset_id": "algorand_mainnet_daily",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "nodely-data-pub",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "algorand_mainnet_daily",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "nodely-data-pub",
+    "require_partition_filter_count": 0,
+    "table_count": 3
+  },
+  {
+    "clustering_signature": "[\"addr_id\"]",
+    "dataset_id": "algorand_mainnet_daily",
+    "partition_granularity": "MONTH",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "nodely-data-pub",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"block_number\",\"transaction_offset\"]",
+    "dataset_id": "algorand_mainnet_daily",
+    "partition_granularity": "MONTH",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "nodely-data-pub",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"block_number\"]",
+    "dataset_id": "algorand_mainnet_daily",
+    "partition_granularity": "MONTH",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "nodely-data-pub",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"contract_id\"]",
+    "dataset_id": "algorand_mainnet_daily",
+    "partition_granularity": "MONTH",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "nodely-data-pub",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"token_id\",\"addr_id\"]",
+    "dataset_id": "algorand_mainnet_daily",
+    "partition_granularity": "MONTH",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "nodely-data-pub",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"token_id\"]",
+    "dataset_id": "algorand_mainnet_daily",
+    "partition_granularity": "MONTH",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "nodely-data-pub",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_band",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "public-data-finance",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_band",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "public-data-finance",
+    "require_partition_filter_count": 0,
+    "table_count": 6
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_ethereum2",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "public-data-finance",
+    "require_partition_filter_count": 0,
+    "table_count": 2
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_ethereum2",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "public-data-finance",
+    "require_partition_filter_count": 0,
+    "table_count": 3
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_ethereum2_medalla",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "public-data-finance",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_ethereum2_medalla",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "public-data-finance",
+    "require_partition_filter_count": 0,
+    "table_count": 2
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_ethereum_kovan",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "public-data-finance",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_ethereum_kovan",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "public-data-finance",
+    "require_partition_filter_count": 0,
+    "table_count": 7
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_iotex",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "public-data-finance",
+    "require_partition_filter_count": 0,
+    "table_count": 2
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_iotex",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "public-data-finance",
+    "require_partition_filter_count": 0,
+    "table_count": 4
+  },
+  {
+    "clustering_signature": "[\"block_timestamp\"]",
+    "dataset_id": "crypto_klaytn",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "public-data-finance",
+    "require_partition_filter_count": 0,
+    "table_count": 8
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_polygon",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "public-data-finance",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_polygon",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "public-data-finance",
+    "require_partition_filter_count": 0,
+    "table_count": 7
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_tezos",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "public-data-finance",
+    "require_partition_filter_count": 0,
+    "table_count": 2
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_tezos",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "public-data-finance",
+    "require_partition_filter_count": 0,
+    "table_count": 19
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_theta",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "public-data-finance",
+    "require_partition_filter_count": 0,
+    "table_count": 2
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_zilliqa",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "public-data-finance",
+    "require_partition_filter_count": 0,
+    "table_count": 6
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_solana_mainnet_us",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "solana-data-sandbox",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"program_id\"]",
+    "dataset_id": "crypto_solana_mainnet_us",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "solana-data-sandbox",
+    "require_partition_filter_count": 1,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"signature\"]",
+    "dataset_id": "crypto_solana_mainnet_us",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "solana-data-sandbox",
+    "require_partition_filter_count": 1,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_solana_mainnet_us",
+    "partition_granularity": "DAY",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "solana-data-sandbox",
+    "require_partition_filter_count": 1,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"pubkey\"]",
+    "dataset_id": "crypto_solana_mainnet_us",
+    "partition_granularity": "MONTH",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "solana-data-sandbox",
+    "require_partition_filter_count": 1,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "crypto_solana_mainnet_us",
+    "partition_granularity": "MONTH",
+    "partition_type": "TIME_UNIT_COLUMN",
+    "project_id": "solana-data-sandbox",
+    "require_partition_filter_count": 0,
+    "table_count": 3
+  },
+  {
+    "clustering_signature": "[\"address\",\"node\"]",
+    "dataset_id": "ens",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "web3-publicgoods",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[\"labelhash\"]",
+    "dataset_id": "ens",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "web3-publicgoods",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "ens",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "web3-publicgoods",
+    "require_partition_filter_count": 0,
+    "table_count": 70
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "mempool_dumpster",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "web3-publicgoods",
+    "require_partition_filter_count": 0,
+    "table_count": 1
+  },
+  {
+    "clustering_signature": "[]",
+    "dataset_id": "fullhistory",
+    "partition_granularity": "NONE",
+    "partition_type": "NONE",
+    "project_id": "xrpledgerdata",
+    "require_partition_filter_count": 0,
+    "table_count": 2
+  }
+]

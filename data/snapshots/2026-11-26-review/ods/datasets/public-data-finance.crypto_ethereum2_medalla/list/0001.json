@@ -1,0 +1,48 @@
+{
+  "etag": "l7FToO089suFk7yYmupTkw==",
+  "kind": "bigquery#tableList",
+  "tables": [
+    {
+      "creationTime": "1602690356269",
+      "id": "public-data-finance:crypto_ethereum2_medalla.beacon_blocks",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_ethereum2_medalla",
+        "projectId": "public-data-finance",
+        "tableId": "beacon_blocks"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1602690556652",
+      "id": "public-data-finance:crypto_ethereum2_medalla.beacon_committees",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_ethereum2_medalla",
+        "projectId": "public-data-finance",
+        "tableId": "beacon_committees"
+      },
+      "timePartitioning": {
+        "field": "epoch_timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1602700121918",
+      "id": "public-data-finance:crypto_ethereum2_medalla.beacon_validators",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_ethereum2_medalla",
+        "projectId": "public-data-finance",
+        "tableId": "beacon_validators"
+      },
+      "type": "TABLE"
+    }
+  ],
+  "totalItems": 3
+}

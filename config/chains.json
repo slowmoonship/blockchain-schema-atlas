@@ -1,0 +1,249 @@
+{
+  "0g": [
+    "0G",
+    [
+      "EVM",
+      "Account-based"
+    ]
+  ],
+  "aleo": [
+    "Aleo",
+    [
+      "Privacy-oriented"
+    ]
+  ],
+  "algorand": [
+    "Algorand",
+    [
+      "Account-based"
+    ]
+  ],
+  "aptos": [
+    "Aptos",
+    [
+      "Move-based",
+      "Account-based"
+    ]
+  ],
+  "arbitrum": [
+    "Arbitrum",
+    [
+      "EVM",
+      "Account-based"
+    ]
+  ],
+  "avalanche": [
+    "Avalanche",
+    [
+      "EVM",
+      "Account-based"
+    ]
+  ],
+  "band": [
+    "Band Protocol",
+    [
+      "Account-based"
+    ]
+  ],
+  "base": [
+    "Base",
+    [
+      "EVM",
+      "Account-based"
+    ]
+  ],
+  "bitcoin": [
+    "Bitcoin",
+    [
+      "Bitcoin-like",
+      "UTXO"
+    ]
+  ],
+  "bitcoin_cash": [
+    "Bitcoin Cash",
+    [
+      "Bitcoin-like",
+      "UTXO"
+    ]
+  ],
+  "celo": [
+    "Celo",
+    [
+      "EVM",
+      "Account-based"
+    ]
+  ],
+  "cronos": [
+    "Cronos",
+    [
+      "EVM",
+      "Account-based"
+    ]
+  ],
+  "dash": [
+    "Dash",
+    [
+      "Bitcoin-like",
+      "UTXO"
+    ]
+  ],
+  "dogecoin": [
+    "Dogecoin",
+    [
+      "Bitcoin-like",
+      "UTXO"
+    ]
+  ],
+  "ethereum": [
+    "Ethereum",
+    [
+      "EVM",
+      "Account-based"
+    ]
+  ],
+  "ethereum_classic": [
+    "Ethereum Classic",
+    [
+      "EVM",
+      "Account-based"
+    ]
+  ],
+  "fantom": [
+    "Fantom",
+    [
+      "EVM",
+      "Account-based"
+    ]
+  ],
+  "hedera": [
+    "Hedera",
+    [
+      "Account-based"
+    ]
+  ],
+  "iotex": [
+    "IoTeX",
+    [
+      "EVM",
+      "Account-based"
+    ]
+  ],
+  "klaytn": [
+    "Klaytn / Kaia",
+    [
+      "EVM",
+      "Account-based"
+    ]
+  ],
+  "kusama": [
+    "Kusama",
+    [
+      "Account-based"
+    ]
+  ],
+  "litecoin": [
+    "Litecoin",
+    [
+      "Bitcoin-like",
+      "UTXO"
+    ]
+  ],
+  "mantra": [
+    "MANTRA",
+    [
+      "Account-based"
+    ]
+  ],
+  "multiversx": [
+    "MultiversX",
+    [
+      "Account-based"
+    ]
+  ],
+  "near": [
+    "NEAR",
+    [
+      "Account-based"
+    ]
+  ],
+  "optimism": [
+    "Optimism",
+    [
+      "EVM",
+      "Account-based"
+    ]
+  ],
+  "polkadot": [
+    "Polkadot",
+    [
+      "Account-based"
+    ]
+  ],
+  "polygon": [
+    "Polygon",
+    [
+      "EVM",
+      "Account-based"
+    ]
+  ],
+  "solana": [
+    "Solana",
+    [
+      "Instruction-based",
+      "Account-based"
+    ]
+  ],
+  "stellar": [
+    "Stellar",
+    [
+      "Account-based"
+    ]
+  ],
+  "sui": [
+    "Sui",
+    [
+      "Move-based",
+      "Object-based"
+    ]
+  ],
+  "tezos": [
+    "Tezos",
+    [
+      "Account-based"
+    ]
+  ],
+  "theta": [
+    "Theta",
+    [
+      "EVM",
+      "Account-based"
+    ]
+  ],
+  "tron": [
+    "TRON",
+    [
+      "EVM-compatible",
+      "Account-based"
+    ]
+  ],
+  "xrp": [
+    "XRP Ledger",
+    [
+      "Account-based"
+    ]
+  ],
+  "zcash": [
+    "Zcash",
+    [
+      "Bitcoin-like",
+      "UTXO",
+      "Privacy-oriented"
+    ]
+  ],
+  "zilliqa": [
+    "Zilliqa",
+    [
+      "Account-based"
+    ]
+  ]
+}

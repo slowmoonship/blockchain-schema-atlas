@@ -1,0 +1,213 @@
+{
+  "creationTime": "1793204201638",
+  "description": "history_transactions partitioned by closed_at (day). Reads crypto_stellar.history_transactions_v2.",
+  "etag": "OwNcu0+evYFNwJyPM2i0pw==",
+  "id": "crypto-stellar:crypto_stellar_views.history_transactions",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1793204201638",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numRows": "0",
+  "numTotalLogicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "name": "id",
+        "type": "INTEGER"
+      },
+      {
+        "name": "transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "name": "ledger_sequence",
+        "type": "INTEGER"
+      },
+      {
+        "name": "account",
+        "type": "STRING"
+      },
+      {
+        "name": "account_sequence",
+        "type": "INTEGER"
+      },
+      {
+        "name": "max_fee",
+        "type": "INTEGER"
+      },
+      {
+        "name": "operation_count",
+        "type": "INTEGER"
+      },
+      {
+        "name": "created_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "memo_type",
+        "type": "STRING"
+      },
+      {
+        "name": "memo",
+        "type": "STRING"
+      },
+      {
+        "name": "time_bounds",
+        "type": "STRING"
+      },
+      {
+        "name": "successful",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "fee_charged",
+        "type": "INTEGER"
+      },
+      {
+        "name": "inner_transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "name": "fee_account",
+        "type": "STRING"
+      },
+      {
+        "name": "new_max_fee",
+        "type": "INTEGER"
+      },
+      {
+        "name": "account_muxed",
+        "type": "STRING"
+      },
+      {
+        "name": "fee_account_muxed",
+        "type": "STRING"
+      },
+      {
+        "name": "batch_id",
+        "type": "STRING"
+      },
+      {
+        "name": "batch_run_date",
+        "type": "DATETIME"
+      },
+      {
+        "name": "batch_insert_ts",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "ledger_bounds",
+        "type": "STRING"
+      },
+      {
+        "name": "min_account_sequence",
+        "type": "INTEGER"
+      },
+      {
+        "name": "min_account_sequence_age",
+        "type": "INTEGER"
+      },
+      {
+        "name": "min_account_sequence_ledger_gap",
+        "type": "INTEGER"
+      },
+      {
+        "name": "tx_envelope",
+        "type": "STRING"
+      },
+      {
+        "name": "tx_result",
+        "type": "STRING"
+      },
+      {
+        "name": "tx_meta",
+        "type": "STRING"
+      },
+      {
+        "name": "tx_fee_meta",
+        "type": "STRING"
+      },
+      {
+        "mode": "REPEATED",
+        "name": "extra_signers",
+        "type": "STRING"
+      },
+      {
+        "name": "resource_fee",
+        "type": "INTEGER"
+      },
+      {
+        "name": "soroban_resources_instructions",
+        "type": "INTEGER"
+      },
+      {
+        "name": "soroban_resources_read_bytes",
+        "type": "INTEGER"
+      },
+      {
+        "name": "soroban_resources_write_bytes",
+        "type": "INTEGER"
+      },
+      {
+        "name": "closed_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "transaction_result_code",
+        "type": "STRING"
+      },
+      {
+        "name": "inclusion_fee_bid",
+        "type": "INTEGER"
+      },
+      {
+        "name": "inclusion_fee_charged",
+        "type": "INTEGER"
+      },
+      {
+        "name": "resource_fee_refund",
+        "type": "INTEGER"
+      },
+      {
+        "name": "non_refundable_resource_fee_charged",
+        "type": "INTEGER"
+      },
+      {
+        "name": "refundable_resource_fee_charged",
+        "type": "INTEGER"
+      },
+      {
+        "name": "rent_fee_charged",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "REPEATED",
+        "name": "tx_signers",
+        "type": "STRING"
+      },
+      {
+        "name": "soroban_resources_disk_read_bytes",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "REPEATED",
+        "name": "soroban_resources_archived_entries",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar_views/tables/history_transactions",
+  "tableReference": {
+    "datasetId": "crypto_stellar_views",
+    "projectId": "crypto-stellar",
+    "tableId": "history_transactions"
+  },
+  "type": "VIEW",
+  "view": {
+    "query": "SELECT * FROM `crypto-stellar.crypto_stellar.history_transactions_v2`",
+    "useLegacySql": false
+  }
+}

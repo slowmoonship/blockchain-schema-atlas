@@ -1,0 +1,150 @@
+{
+  "creationTime": "1517334072059",
+  "description": "****NOTE: This dataset has been migrated to `bigquery-public-data.crypto_bitcoin`. Updates to the data are being sent to the new version of this dataset, whose schema is better aligned with our other cryptocurrency offerings. \n\nThis version of the data is no longer being updated and will be removed within the next 15 days.",
+  "etag": "cXmsZhVvPxjsjamAu99VKg==",
+  "id": "bigquery-public-data:bitcoin_blockchain.transactions",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1565630752730",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "630440706916",
+  "numCurrentPhysicalBytes": "419867046253",
+  "numLongTermBytes": "630440706916",
+  "numLongTermLogicalBytes": "630440706916",
+  "numLongTermPhysicalBytes": "419867046253",
+  "numRows": "340311544",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "630440706916",
+  "numTotalPhysicalBytes": "419867046253",
+  "schema": {
+    "fields": [
+      {
+        "mode": "NULLABLE",
+        "name": "timestamp",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "transaction_id",
+        "type": "STRING"
+      },
+      {
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "input_script_bytes",
+            "type": "BYTES"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "input_script_string",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "input_script_string_error",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "input_sequence_number",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "input_pubkey_base58",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "input_pubkey_base58_error",
+            "type": "STRING"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "inputs",
+        "type": "RECORD"
+      },
+      {
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "output_satoshis",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "output_script_bytes",
+            "type": "BYTES"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "output_script_string",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "output_script_string_error",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "output_pubkey_base58",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "output_pubkey_base58_error",
+            "type": "STRING"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "outputs",
+        "type": "RECORD"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "block_id",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "previous_block",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "merkle_root",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "nonce",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "version",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "work_terahash",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "work_error",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/bitcoin_blockchain/tables/transactions",
+  "tableReference": {
+    "datasetId": "bitcoin_blockchain",
+    "projectId": "bigquery-public-data",
+    "tableId": "transactions"
+  },
+  "type": "TABLE"
+}

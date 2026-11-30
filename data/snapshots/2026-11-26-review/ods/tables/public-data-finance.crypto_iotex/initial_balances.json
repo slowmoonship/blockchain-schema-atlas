@@ -1,0 +1,42 @@
+{
+  "creationTime": "1598867281802",
+  "etag": "57bbT5LuRuSM145VbowBpw==",
+  "id": "public-data-finance:crypto_iotex.initial_balances",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1760148034479",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "1652",
+  "numCurrentPhysicalBytes": "2070",
+  "numLongTermBytes": "1652",
+  "numLongTermLogicalBytes": "1652",
+  "numLongTermPhysicalBytes": "2070",
+  "numRows": "28",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "1652",
+  "numTotalPhysicalBytes": "2070",
+  "schema": {
+    "fields": [
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "balance",
+        "type": "NUMERIC"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/public-data-finance/datasets/crypto_iotex/tables/initial_balances",
+  "tableReference": {
+    "datasetId": "crypto_iotex",
+    "projectId": "public-data-finance",
+    "tableId": "initial_balances"
+  },
+  "type": "TABLE"
+}

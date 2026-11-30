@@ -1,0 +1,192 @@
+{
+  "creationTime": "1787350409756",
+  "etag": "/S3Oc95XvvXQ7kYESUcmDA==",
+  "id": "bigquery-public-data:goog_blockchain_tron_mainnet_us.transactions",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1787350424932",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numRows": "0",
+  "numTotalLogicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "description": "Hash of the block in which this transaction was located.",
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Unix timestamp when the transaction was added to the blockchain.",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Hash of the transaction.",
+        "name": "transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The transaction's index position in the block.",
+        "name": "transaction_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "EVM-compatible nonce placeholder; always 0 for TRON.",
+        "name": "nonce",
+        "type": "BIGNUMERIC"
+      },
+      {
+        "description": "Address of the sender.",
+        "name": "from_address",
+        "type": "STRING"
+      },
+      {
+        "description": "Address of the receiver.",
+        "name": "to_address",
+        "type": "STRING"
+      },
+      {
+        "description": "Transaction value, denominated in sun.",
+        "fields": [
+          {
+            "description": "Transaction value in sun stored as a decimal string.",
+            "name": "string_value",
+            "type": "STRING"
+          },
+          {
+            "description": "Transaction value in sun stored as a bignumeric.",
+            "name": "bignumeric_value",
+            "type": "BIGNUMERIC"
+          }
+        ],
+        "name": "value",
+        "type": "RECORD"
+      },
+      {
+        "description": "Smart-contract call data as a lowercase hex-encoded string prefixed with 0x; 0x for other transaction types.",
+        "name": "input",
+        "type": "STRING"
+      },
+      {
+        "description": "Energy used by this transaction.",
+        "name": "gas",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Governance Energy price, denominated in sun per Energy unit.",
+        "fields": [
+          {
+            "description": "Energy price in sun per Energy unit stored as a decimal string.",
+            "name": "string_value",
+            "type": "STRING"
+          },
+          {
+            "description": "Energy price in sun per Energy unit stored as a bignumeric.",
+            "name": "bignumeric_value",
+            "type": "BIGNUMERIC"
+          }
+        ],
+        "name": "gas_price",
+        "type": "RECORD"
+      },
+      {
+        "description": "EVM-compatible maximum-fee placeholder; always null for TRON.",
+        "name": "max_fee_per_gas",
+        "type": "INTEGER"
+      },
+      {
+        "description": "EVM-compatible maximum-priority-fee placeholder; always null for TRON.",
+        "name": "max_priority_fee_per_gas",
+        "type": "INTEGER"
+      },
+      {
+        "description": "EVM-compatible transaction-type placeholder; always 0 for TRON.",
+        "name": "transaction_type",
+        "type": "INTEGER"
+      },
+      {
+        "description": "EVM-compatible access list; always empty for TRON.",
+        "fields": [
+          {
+            "description": "Address in an EVM-compatible access-list entry; unused for TRON.",
+            "name": "address",
+            "type": "STRING"
+          },
+          {
+            "description": "Storage keys in an EVM-compatible access-list entry; unused for TRON.",
+            "mode": "REPEATED",
+            "name": "storage_keys",
+            "type": "STRING"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "access_list",
+        "type": "RECORD"
+      },
+      {
+        "description": "ECDSA signature r.",
+        "fields": [
+          {
+            "description": "ECDSA signature r stored as a decimal string.",
+            "name": "string_value",
+            "type": "STRING"
+          },
+          {
+            "description": "BIGNUMERIC representation of signature r; always null for TRON.",
+            "name": "bignumeric_value",
+            "type": "BIGNUMERIC"
+          }
+        ],
+        "name": "r",
+        "type": "RECORD"
+      },
+      {
+        "description": "ECDSA signature s.",
+        "fields": [
+          {
+            "description": "ECDSA signature s stored as a decimal string.",
+            "name": "string_value",
+            "type": "STRING"
+          },
+          {
+            "description": "BIGNUMERIC representation of signature s; always null for TRON.",
+            "name": "bignumeric_value",
+            "type": "BIGNUMERIC"
+          }
+        ],
+        "name": "s",
+        "type": "RECORD"
+      },
+      {
+        "description": "ECDSA signature v.",
+        "fields": [
+          {
+            "description": "ECDSA signature v stored as a decimal string.",
+            "name": "string_value",
+            "type": "STRING"
+          },
+          {
+            "description": "BIGNUMERIC representation of signature v; always null for TRON.",
+            "name": "bignumeric_value",
+            "type": "BIGNUMERIC"
+          }
+        ],
+        "name": "v",
+        "type": "RECORD"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/goog_blockchain_tron_mainnet_us/tables/transactions",
+  "tableReference": {
+    "datasetId": "goog_blockchain_tron_mainnet_us",
+    "projectId": "bigquery-public-data",
+    "tableId": "transactions"
+  },
+  "type": "VIEW",
+  "view": {
+    "privacyPolicy": {}
+  }
+}

@@ -1,0 +1,854 @@
+{
+  "etag": "xwM7XXJ+igksm2fYkAQ05Q==",
+  "kind": "bigquery#tableList",
+  "tables": [
+    {
+      "creationTime": "1795663519640",
+      "id": "web3-publicgoods:ens._agg_registry_activity",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_agg_registry_activity"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795663510898",
+      "id": "web3-publicgoods:ens._agg_registry_hierarchy",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_agg_registry_hierarchy"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795663223346",
+      "id": "web3-publicgoods:ens._agg_resolver_activity",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_agg_resolver_activity"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795663212289",
+      "id": "web3-publicgoods:ens._agg_resolver_addresses",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_agg_resolver_addresses"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795663216570",
+      "id": "web3-publicgoods:ens._agg_resolver_text_records",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_agg_resolver_text_records"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795663206518",
+      "id": "web3-publicgoods:ens._agg_resolver_texts",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_agg_resolver_texts"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795665354262",
+      "id": "web3-publicgoods:ens._debug_reverse_records_unvalidated",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_debug_reverse_records_unvalidated"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1756819511861",
+      "id": "web3-publicgoods:ens._decoded_base_registrar_NameMigrated",
+      "kind": "bigquery#table",
+      "labels": {
+        "dataplex-data-documentation-published-location": "us-central1",
+        "dataplex-data-documentation-published-project": "web3-publicgoods",
+        "dataplex-data-documentation-published-scan": "aec3b1fb2-c7a9-458e-bf84-af8fe2d3a007"
+      },
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_decoded_base_registrar_NameMigrated"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1756819517224",
+      "id": "web3-publicgoods:ens._decoded_base_registrar_NameRegistered",
+      "kind": "bigquery#table",
+      "labels": {
+        "dataplex-data-documentation-published-location": "us-central1",
+        "dataplex-data-documentation-published-project": "web3-publicgoods",
+        "dataplex-data-documentation-published-scan": "a5cea257c-8775-4ae5-a263-88248d232f8d"
+      },
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_decoded_base_registrar_NameRegistered"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1756819521848",
+      "id": "web3-publicgoods:ens._decoded_base_registrar_NameRenewed",
+      "kind": "bigquery#table",
+      "labels": {
+        "dataplex-data-documentation-published-location": "us-central1",
+        "dataplex-data-documentation-published-project": "web3-publicgoods",
+        "dataplex-data-documentation-published-scan": "ae22d36a0-3675-47b7-92da-90e46a72db6c"
+      },
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_decoded_base_registrar_NameRenewed"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795659753368",
+      "id": "web3-publicgoods:ens._decoded_controller_NameRegistered",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_decoded_controller_NameRegistered"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1765969844643",
+      "id": "web3-publicgoods:ens._decoded_controller_NameRegistered_v1",
+      "kind": "bigquery#table",
+      "labels": {
+        "dataplex-data-documentation-published-location": "us-central1",
+        "dataplex-data-documentation-published-project": "web3-publicgoods",
+        "dataplex-data-documentation-published-scan": "aab461db9-4ac0-46da-85b8-8a69c0fe9afd"
+      },
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_decoded_controller_NameRegistered_v1"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1765969779195",
+      "id": "web3-publicgoods:ens._decoded_controller_NameRegistered_v4",
+      "kind": "bigquery#table",
+      "labels": {
+        "dataplex-data-documentation-published-location": "us-central1",
+        "dataplex-data-documentation-published-project": "web3-publicgoods",
+        "dataplex-data-documentation-published-scan": "aff31ed55-d07c-418f-a27f-0903bcf5d7b4"
+      },
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_decoded_controller_NameRegistered_v4"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1765969756888",
+      "id": "web3-publicgoods:ens._decoded_controller_NameRegistered_v5",
+      "kind": "bigquery#table",
+      "labels": {
+        "dataplex-data-documentation-published-location": "us-central1",
+        "dataplex-data-documentation-published-project": "web3-publicgoods",
+        "dataplex-data-documentation-published-scan": "ae2143346-ebf1-439f-910f-09b21a6232ce"
+      },
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_decoded_controller_NameRegistered_v5"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795659777822",
+      "id": "web3-publicgoods:ens._decoded_controller_NameRenewed",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_decoded_controller_NameRenewed"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795647698362",
+      "id": "web3-publicgoods:ens._decoded_name_wrapper_ApprovalForAll",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_decoded_name_wrapper_ApprovalForAll"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795647657775",
+      "id": "web3-publicgoods:ens._decoded_name_wrapper_ExpiryExtended",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_decoded_name_wrapper_ExpiryExtended"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795647649309",
+      "id": "web3-publicgoods:ens._decoded_name_wrapper_FusesSet",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_decoded_name_wrapper_FusesSet"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795647641136",
+      "id": "web3-publicgoods:ens._decoded_name_wrapper_NameUnwrapped",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_decoded_name_wrapper_NameUnwrapped"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795647633322",
+      "id": "web3-publicgoods:ens._decoded_name_wrapper_NameWrapped",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_decoded_name_wrapper_NameWrapped"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795647688372",
+      "id": "web3-publicgoods:ens._decoded_name_wrapper_TransferBatch",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_decoded_name_wrapper_TransferBatch"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795647677674",
+      "id": "web3-publicgoods:ens._decoded_name_wrapper_TransferSingle",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_decoded_name_wrapper_TransferSingle"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795660824109",
+      "id": "web3-publicgoods:ens._decoded_registry_NewOwner",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_decoded_registry_NewOwner"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795660833536",
+      "id": "web3-publicgoods:ens._decoded_registry_NewResolver",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_decoded_registry_NewResolver"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795660830071",
+      "id": "web3-publicgoods:ens._decoded_registry_Transfer",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_decoded_registry_Transfer"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795660235466",
+      "id": "web3-publicgoods:ens._decoded_resolver_ABIChanged",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_decoded_resolver_ABIChanged"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795660267464",
+      "id": "web3-publicgoods:ens._decoded_resolver_AddrChanged",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_decoded_resolver_AddrChanged"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795660295093",
+      "id": "web3-publicgoods:ens._decoded_resolver_AddressChanged",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_decoded_resolver_AddressChanged"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795660318944",
+      "id": "web3-publicgoods:ens._decoded_resolver_AuthorisationChanged",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_decoded_resolver_AuthorisationChanged"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795660355852",
+      "id": "web3-publicgoods:ens._decoded_resolver_ContenthashChanged",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_decoded_resolver_ContenthashChanged"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795660384934",
+      "id": "web3-publicgoods:ens._decoded_resolver_InterfaceChanged",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_decoded_resolver_InterfaceChanged"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795660432563",
+      "id": "web3-publicgoods:ens._decoded_resolver_NameChanged",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_decoded_resolver_NameChanged"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795660456251",
+      "id": "web3-publicgoods:ens._decoded_resolver_PubkeyChanged",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_decoded_resolver_PubkeyChanged"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795660490829",
+      "id": "web3-publicgoods:ens._decoded_resolver_TextChanged_v3",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_decoded_resolver_TextChanged_v3"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795660518581",
+      "id": "web3-publicgoods:ens._decoded_resolver_TextChanged_v4",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_decoded_resolver_TextChanged_v4"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795660540106",
+      "id": "web3-publicgoods:ens._decoded_resolver_VersionChanged",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_decoded_resolver_VersionChanged"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1756830301159",
+      "id": "web3-publicgoods:ens._historical_reverse_traces",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_historical_reverse_traces"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1756826618659",
+      "id": "web3-publicgoods:ens._raw_base_registrar_events",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_raw_base_registrar_events"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1767860003759",
+      "id": "web3-publicgoods:ens._raw_controller_events",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_raw_controller_events"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1767600176105",
+      "id": "web3-publicgoods:ens._raw_name_wrapper_events",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_raw_name_wrapper_events"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1767600163657",
+      "id": "web3-publicgoods:ens._raw_registrar_events",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_raw_registrar_events"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1767600143627",
+      "id": "web3-publicgoods:ens._raw_registry_events",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_raw_registry_events"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1767600153210",
+      "id": "web3-publicgoods:ens._raw_resolver_events",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_raw_resolver_events"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795664120082",
+      "id": "web3-publicgoods:ens._resolvers_stats",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_resolvers_stats"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795647707897",
+      "id": "web3-publicgoods:ens._state_effective_owners",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_state_effective_owners"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795647702903",
+      "id": "web3-publicgoods:ens._state_name_wrapper_owners",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_state_name_wrapper_owners"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795662916022",
+      "id": "web3-publicgoods:ens._state_registry_labels",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_state_registry_labels"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795662907255",
+      "id": "web3-publicgoods:ens._state_registry_owners",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_state_registry_owners"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795662911002",
+      "id": "web3-publicgoods:ens._state_registry_resolvers",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_state_registry_resolvers"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795662326308",
+      "id": "web3-publicgoods:ens._state_resolver_abi",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_state_resolver_abi"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795662329271",
+      "id": "web3-publicgoods:ens._state_resolver_authorizations",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_state_resolver_authorizations"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795662312784",
+      "id": "web3-publicgoods:ens._state_resolver_contenthashes",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_state_resolver_contenthashes"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795662310521",
+      "id": "web3-publicgoods:ens._state_resolver_eth_addresses",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_state_resolver_eth_addresses"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795662327729",
+      "id": "web3-publicgoods:ens._state_resolver_interfaces",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_state_resolver_interfaces"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795662324869",
+      "id": "web3-publicgoods:ens._state_resolver_pubkeys",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_state_resolver_pubkeys"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795662323072",
+      "id": "web3-publicgoods:ens._state_resolver_reverse_names",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_state_resolver_reverse_names"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1765969450684",
+      "id": "web3-publicgoods:ens._test_v1_full",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_test_v1_full"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1765969378332",
+      "id": "web3-publicgoods:ens._test_v1_registered",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_test_v1_registered"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1765968975866",
+      "id": "web3-publicgoods:ens._test_v4_registered",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_test_v4_registered"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1765968956629",
+      "id": "web3-publicgoods:ens._test_v5_registered",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_test_v5_registered"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1760428636084",
+      "id": "web3-publicgoods:ens._tmp_registration_sample",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "_tmp_registration_sample"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "labelhash"
+        ]
+      },
+      "creationTime": "1778495393407",
+      "id": "web3-publicgoods:ens.historical_vickrey_registrations",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "historical_vickrey_registrations"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1756816094316",
+      "id": "web3-publicgoods:ens.labels",
+      "kind": "bigquery#table",
+      "labels": {
+        "dataplex-data-documentation-published-location": "us-central1",
+        "dataplex-data-documentation-published-project": "web3-publicgoods",
+        "dataplex-data-documentation-published-scan": "a0bf8d3ef-451e-4b8e-b444-0b6c9e5e7925"
+      },
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "labels"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795664733757",
+      "id": "web3-publicgoods:ens.registration_periods",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "registration_periods"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1778496078579",
+      "id": "web3-publicgoods:ens.registration_periods_with_history",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "registration_periods_with_history"
+      },
+      "type": "VIEW",
+      "view": {
+        "useLegacySql": false
+      }
+    },
+    {
+      "creationTime": "1795664421409",
+      "id": "web3-publicgoods:ens.registry",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "registry"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795665619414",
+      "id": "web3-publicgoods:ens.resolutions",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "resolutions"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795664112926",
+      "id": "web3-publicgoods:ens.resolvers",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "resolvers"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "address",
+          "node"
+        ]
+      },
+      "creationTime": "1795664116783",
+      "id": "web3-publicgoods:ens.resolvers_clustered",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "resolvers_clustered"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1795664118136",
+      "id": "web3-publicgoods:ens.resolvers_extended",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "resolvers_extended"
+      },
+      "type": "VIEW",
+      "view": {
+        "useLegacySql": false
+      }
+    },
+    {
+      "creationTime": "1795665348801",
+      "id": "web3-publicgoods:ens.reverse_records",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "reverse_records"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1766065836484",
+      "id": "web3-publicgoods:ens.view_daily_summary",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ens",
+        "projectId": "web3-publicgoods",
+        "tableId": "view_daily_summary"
+      },
+      "type": "VIEW",
+      "view": {
+        "useLegacySql": false
+      }
+    }
+  ],
+  "totalItems": 72
+}

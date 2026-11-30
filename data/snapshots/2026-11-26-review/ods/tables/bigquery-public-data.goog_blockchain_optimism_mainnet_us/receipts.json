@@ -1,0 +1,85 @@
+{
+  "creationTime": "1787261775839",
+  "etag": "MsJ9JJ0lGbBjcS2vdbDqCQ==",
+  "id": "bigquery-public-data:goog_blockchain_optimism_mainnet_us.receipts",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1787261775839",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numRows": "0",
+  "numTotalLogicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "description": "Hash of the block in which this transaction was located.",
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Unix timestamp when the transaction was added to the blockchain.",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Hash of the transaction.",
+        "name": "transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The transaction's index position in the block.",
+        "name": "transaction_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Address of the sender.",
+        "name": "from_address",
+        "type": "STRING"
+      },
+      {
+        "description": "Address of the receiver.",
+        "name": "to_address",
+        "type": "STRING"
+      },
+      {
+        "description": "Hexadecimal-encoded address of new contract or absent if no contract was created.",
+        "name": "contract_address",
+        "type": "STRING"
+      },
+      {
+        "description": "Gas used by this and all preceding transactions in the block.",
+        "name": "cumulative_gas_used",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Gas used by this transaction alone.",
+        "name": "gas_used",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Actual value per gas deducted from the sender's account.",
+        "name": "effective_gas_price",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Post-transaction state root.",
+        "name": "root",
+        "type": "STRING"
+      },
+      {
+        "description": "Either 1 (success) or 0 (failure).",
+        "name": "status",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/goog_blockchain_optimism_mainnet_us/tables/receipts",
+  "tableReference": {
+    "datasetId": "goog_blockchain_optimism_mainnet_us",
+    "projectId": "bigquery-public-data",
+    "tableId": "receipts"
+  },
+  "type": "VIEW"
+}

@@ -1,0 +1,51 @@
+{
+  "creationTime": "1795691310986",
+  "description": "The Evicted keys table tracks eviction and restoration of ledger entry keys.",
+  "etag": "Atxb2nBIY0/v5O6alcLZAQ==",
+  "id": "crypto-stellar:crypto_stellar_dbt.evicted_keys",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795691312754",
+  "location": "US",
+  "numActiveLogicalBytes": "73678985916",
+  "numActivePhysicalBytes": "5194170806703",
+  "numBytes": "73678985916",
+  "numCurrentPhysicalBytes": "31043986870",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "756345516",
+  "numTimeTravelPhysicalBytes": "5163126819833",
+  "numTotalLogicalBytes": "73678985916",
+  "numTotalPhysicalBytes": "5194170806703",
+  "schema": {
+    "fields": [
+      {
+        "description": "Hash of the ledgerKey which is a subset of the ledgerEntry. The subset of ledgerEntry fields depends on ledgerEntryType.",
+        "name": "ledger_key_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Timestamp in UTC when this ledger closed and committed to the network. Ledgers are expected to close ~every 5 seconds",
+        "name": "closed_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Status flag indicates whether an entry is evicted or not. false signifies key has been restored.",
+        "name": "is_evicted",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "The sequence number of this ledger. It represents the order of the ledger within the Stellar blockchain. Each ledger has a unique sequence number that increments with every new ledger, ensuring that ledgers are processed in the correct order.\n\n- Cluster Field\n- Required Field",
+        "name": "ledger_sequence",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar_dbt/tables/evicted_keys",
+  "tableReference": {
+    "datasetId": "crypto_stellar_dbt",
+    "projectId": "crypto-stellar",
+    "tableId": "evicted_keys"
+  },
+  "type": "TABLE"
+}

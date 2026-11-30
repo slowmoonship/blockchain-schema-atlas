@@ -1,0 +1,70 @@
+{
+  "creationTime": "1791479778950",
+  "etag": "5p8Wqdz9LZt/yzBcgGAk3Q==",
+  "id": "bigquery-public-data:goog_blockchain_ethereum_mainnet_us.accounts_state_by_address",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1791479778950",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numRows": "0",
+  "numTotalLogicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "name": "nonce",
+        "type": "INTEGER"
+      },
+      {
+        "name": "balance",
+        "type": "BIGNUMERIC"
+      },
+      {
+        "name": "balance_lossless",
+        "type": "STRING"
+      },
+      {
+        "name": "code_hash",
+        "type": "STRING"
+      },
+      {
+        "name": "code",
+        "type": "STRING"
+      },
+      {
+        "mode": "REPEATED",
+        "name": "account_proof",
+        "type": "STRING"
+      },
+      {
+        "name": "storage_hash",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/goog_blockchain_ethereum_mainnet_us/tables/accounts_state_by_address",
+  "tableReference": {
+    "datasetId": "goog_blockchain_ethereum_mainnet_us",
+    "projectId": "bigquery-public-data",
+    "tableId": "accounts_state_by_address"
+  },
+  "type": "VIEW"
+}

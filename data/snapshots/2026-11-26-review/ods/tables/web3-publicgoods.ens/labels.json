@@ -1,0 +1,46 @@
+{
+  "creationTime": "1756816094316",
+  "description": "This table stores the association between human-readable labels and their hashed representations. It serves as a lookup for resolving names within the Ethereum Name Service. The table facilitates the process of translating names into a format suitable for on-chain storage and retrieval. It is a core component for name resolution.",
+  "etag": "M9H7bn3Tzc7zkM8uyJ1IpQ==",
+  "id": "web3-publicgoods:ens.labels",
+  "kind": "bigquery#table",
+  "labels": {
+    "dataplex-data-documentation-published-location": "us-central1",
+    "dataplex-data-documentation-published-project": "web3-publicgoods",
+    "dataplex-data-documentation-published-scan": "a0bf8d3ef-451e-4b8e-b444-0b6c9e5e7925"
+  },
+  "lastModifiedTime": "1770082018962",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "6534167800",
+  "numCurrentPhysicalBytes": "5324474660",
+  "numLongTermBytes": "6534167800",
+  "numLongTermLogicalBytes": "6534167800",
+  "numLongTermPhysicalBytes": "5324474660",
+  "numRows": "133849702",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "6534167800",
+  "numTotalPhysicalBytes": "5324474660",
+  "schema": {
+    "fields": [
+      {
+        "description": "Hashed representation of a label.",
+        "name": "labelHash",
+        "type": "BYTES"
+      },
+      {
+        "description": "Human-readable label.",
+        "name": "label",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/web3-publicgoods/datasets/ens/tables/labels",
+  "tableReference": {
+    "datasetId": "ens",
+    "projectId": "web3-publicgoods",
+    "tableId": "labels"
+  },
+  "type": "TABLE"
+}

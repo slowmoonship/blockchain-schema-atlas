@@ -1,0 +1,119 @@
+{
+  "creationTime": "1627925917192",
+  "etag": "ZX/v0a6uN1uGll4Li3ICEA==",
+  "id": "public-data-finance:crypto_ethereum_kovan.blocks",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1629376390179",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "28808041468",
+  "numCurrentPhysicalBytes": "4768315966",
+  "numLongTermBytes": "28808041468",
+  "numLongTermLogicalBytes": "28808041468",
+  "numLongTermPhysicalBytes": "4768315966",
+  "numPartitions": "1632",
+  "numRows": "26789281",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "28808041468",
+  "numTotalPhysicalBytes": "4768315966",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "name": "timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "number",
+        "type": "INTEGER"
+      },
+      {
+        "name": "hash",
+        "type": "STRING"
+      },
+      {
+        "name": "parent_hash",
+        "type": "STRING"
+      },
+      {
+        "name": "nonce",
+        "type": "STRING"
+      },
+      {
+        "name": "sha3_uncles",
+        "type": "STRING"
+      },
+      {
+        "name": "logs_bloom",
+        "type": "STRING"
+      },
+      {
+        "name": "transactions_root",
+        "type": "STRING"
+      },
+      {
+        "name": "state_root",
+        "type": "STRING"
+      },
+      {
+        "name": "receipts_root",
+        "type": "STRING"
+      },
+      {
+        "name": "miner",
+        "type": "STRING"
+      },
+      {
+        "name": "size",
+        "type": "INTEGER"
+      },
+      {
+        "name": "extra_data",
+        "type": "STRING"
+      },
+      {
+        "name": "gas_limit",
+        "type": "INTEGER"
+      },
+      {
+        "name": "gas_used",
+        "type": "INTEGER"
+      },
+      {
+        "name": "transaction_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Protocol base fee per gas, which can move up or down",
+        "name": "base_fee_per_gas",
+        "type": "INTEGER"
+      },
+      {
+        "name": "difficulty",
+        "type": "FLOAT"
+      },
+      {
+        "name": "total_difficulty",
+        "type": "FLOAT"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/public-data-finance/datasets/crypto_ethereum_kovan/tables/blocks",
+  "tableReference": {
+    "datasetId": "crypto_ethereum_kovan",
+    "projectId": "public-data-finance",
+    "tableId": "blocks"
+  },
+  "timePartitioning": {
+    "field": "timestamp",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

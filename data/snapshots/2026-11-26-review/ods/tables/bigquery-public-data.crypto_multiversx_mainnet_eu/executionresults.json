@@ -1,0 +1,199 @@
+{
+  "clustering": {
+    "fields": [
+      "timestamp"
+    ]
+  },
+  "creationTime": "1789646123946",
+  "description": "Execution results (notarized in blocks).",
+  "etag": "nVqKwEZD2BJ6MheSvP4Isg==",
+  "id": "bigquery-public-data:crypto_multiversx_mainnet_eu.executionresults",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1790936694982",
+  "location": "EU",
+  "numActiveLogicalBytes": "4624161769",
+  "numActivePhysicalBytes": "1211241129",
+  "numBytes": "4624161769",
+  "numCurrentPhysicalBytes": "1211241129",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numPartitions": "21",
+  "numRows": "9368456",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "4624161769",
+  "numTotalPhysicalBytes": "1211241129",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "The execution result header hash.",
+        "name": "_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The accumulated fees that were payed in the execution result.",
+        "name": "accumulatedFees",
+        "type": "STRING"
+      },
+      {
+        "description": "The developer fees that were accumulated in the execution result.",
+        "name": "developerFees",
+        "type": "STRING"
+      },
+      {
+        "description": "The epoch when the execution result was produced.",
+        "name": "epoch",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "The total gas penalized in the execution result.",
+        "name": "gasPenalized",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "The total gas provided in the execution result.",
+        "name": "gasProvided",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "The total gas refunded in the execution result.",
+        "name": "gasRefunded",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "The total gas used in the execution result.",
+        "name": "gasUsed",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "The maximum gas limit allowed for the execution result.",
+        "name": "maxGasLimit",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "An array of structures with information about the miniblocks within the execution result.",
+        "fields": [
+          {
+            "description": "The index of the first transaction that was processed in the miniblock.",
+            "name": "firstProcessedTx",
+            "type": "NUMERIC"
+          },
+          {
+            "description": "The index of the last transaction that was processed in the miniblock.",
+            "name": "lastProcessedTx",
+            "type": "NUMERIC"
+          },
+          {
+            "description": "The sender shard.",
+            "name": "senderShard",
+            "type": "NUMERIC"
+          },
+          {
+            "description": "The receiver shard.",
+            "name": "receiverShard",
+            "type": "NUMERIC"
+          },
+          {
+            "description": "The index of the miniblock.",
+            "name": "mbIndex",
+            "type": "NUMERIC"
+          },
+          {
+            "description": "The type of the miniblock.",
+            "name": "type",
+            "type": "STRING"
+          },
+          {
+            "description": "The processing type of the miniblock.",
+            "name": "procType",
+            "type": "STRING"
+          },
+          {
+            "description": "The hashes of the transactions that were included in the miniblock.",
+            "mode": "REPEATED",
+            "name": "txsHashes",
+            "type": "STRING"
+          },
+          {
+            "description": "",
+            "mode": "REPEATED",
+            "name": "executionOrderTxsIndices",
+            "type": "NUMERIC"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "miniBlocksDetails",
+        "type": "RECORD"
+      },
+      {
+        "description": "An array of the miniblock hashes (hexadecimal encoded) that were included in the execution result.",
+        "mode": "REPEATED",
+        "name": "miniBlocksHashes",
+        "type": "STRING"
+      },
+      {
+        "description": "The sequence number of the execution result header.",
+        "name": "nonce",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "The hash of the block in which the execution result was notarized.",
+        "name": "notarizedInBlockHash",
+        "type": "STRING"
+      },
+      {
+        "description": "The state root hash after applying the execution result.",
+        "name": "rootHash",
+        "type": "STRING"
+      },
+      {
+        "description": "The round when the execution result was produced.",
+        "name": "round",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "The shard this execution result belongs to.",
+        "name": "shardId",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "The timestamp when the execution result was produced. Derived from `timestampMs`, which is the only timestamp provided by the indexer for this index.",
+        "name": "timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The timestamp when the execution result was produced, in milliseconds.",
+        "name": "timestampMs",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The number of transactions that were executed in the execution result.",
+        "name": "txCount",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "Unique identifier used for ES queries.",
+        "name": "uuid",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_multiversx_mainnet_eu/tables/executionresults",
+  "tableReference": {
+    "datasetId": "crypto_multiversx_mainnet_eu",
+    "projectId": "bigquery-public-data",
+    "tableId": "executionresults"
+  },
+  "timePartitioning": {
+    "field": "timestamp",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

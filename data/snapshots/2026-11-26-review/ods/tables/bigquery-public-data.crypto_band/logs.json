@@ -1,0 +1,106 @@
+{
+  "creationTime": "1662446550994",
+  "etag": "7g6zDBB6yVt8zY2ryyipTw==",
+  "id": "bigquery-public-data:crypto_band.logs",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1662446550994",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "106498277939",
+  "numCurrentPhysicalBytes": "12314973067",
+  "numLongTermBytes": "106498277939",
+  "numLongTermLogicalBytes": "106498277939",
+  "numLongTermPhysicalBytes": "12314973067",
+  "numPartitions": "344",
+  "numRows": "306385922",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "106498277939",
+  "numTotalPhysicalBytes": "12314973067",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_timestamp_truncated"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "mode": "NULLABLE",
+        "name": "block_height",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "block_timestamp_truncated",
+        "type": "TIMESTAMP"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "txhash",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "log_index",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "msg_index",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "log",
+        "type": "STRING"
+      },
+      {
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "type",
+            "type": "STRING"
+          },
+          {
+            "fields": [
+              {
+                "mode": "NULLABLE",
+                "name": "key",
+                "type": "STRING"
+              },
+              {
+                "mode": "NULLABLE",
+                "name": "value",
+                "type": "STRING"
+              }
+            ],
+            "mode": "REPEATED",
+            "name": "attributes",
+            "type": "RECORD"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "events",
+        "type": "RECORD"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_band/tables/logs",
+  "tableReference": {
+    "datasetId": "crypto_band",
+    "projectId": "bigquery-public-data",
+    "tableId": "logs"
+  },
+  "timePartitioning": {
+    "field": "block_timestamp_truncated",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

@@ -1,0 +1,17 @@
+digraph model {
+  graph [rankdir=LR, bgcolor="#ffffff", pad=0.25, nodesep=0.33, ranksep=0.65, labelloc=t, labeljust=l, fontname="Noto Sans CJK SC", fontsize=16];
+  label="NEAR · 数据仓库模型\nP 协议   D 声明   I 推测   W 仓库   L 文档";
+  node [shape=box, style="rounded,filled", color="#335a76", fillcolor="#eef4f8", fontcolor="#17324a", fontname="Noto Sans CJK SC", fontsize=12, margin="0.18,0.10"];
+  edge [fontname="Noto Sans CJK SC", fontsize=10, arrowsize=0.66];
+  n200e0224a26e [label="transactions\n交易"];
+  nf39c32c36f8b [label="transaction_actions\n交易操作"];
+  n4f5e6f82af34 [label="receipt_origin_transaction\n回执来源与动作"];
+  n7bcbf5f83e7d [label="receipt_details\n执行结果"];
+  n6bef15ee1b63 [label="execution_outcomes\n执行结果"];
+  n59e453aa7b59 [label="account_changes\n状态变化"];
+  n200e0224a26e -> n7bcbf5f83e7d [label="P · 交易和执行可产生回执", color="#245f64", fontcolor="#245f64", style=solid];
+  n7bcbf5f83e7d -> n6bef15ee1b63 [label="P · 以回执为执行单位", color="#245f64", fontcolor="#245f64", style=solid];
+  nf39c32c36f8b -> n7bcbf5f83e7d [label="I · 候选转换回执", color="#876320", fontcolor="#876320", style=dashed, constraint=false];
+  n4f5e6f82af34 -> n7bcbf5f83e7d [label="I · 候选回执标识", color="#876320", fontcolor="#876320", style=dashed, constraint=false];
+  n59e453aa7b59 -> n7bcbf5f83e7d [label="I · 候选触发回执", color="#876320", fontcolor="#876320", style=dashed, constraint=false];
+}

@@ -1,0 +1,143 @@
+{
+  "clustering": {
+    "fields": [
+      "block_timestamp"
+    ]
+  },
+  "creationTime": "1670837017500",
+  "etag": "uV8vBdawfDLtpIKYMbwNDQ==",
+  "id": "public-data-finance:crypto_klaytn.contracts",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1727856232259",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "37182550057",
+  "numCurrentPhysicalBytes": "453035257",
+  "numLongTermBytes": "37182550057",
+  "numLongTermLogicalBytes": "37182550057",
+  "numLongTermPhysicalBytes": "453035257",
+  "numPartitions": "1928",
+  "numRows": "1776273",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "37182550057",
+  "numTotalPhysicalBytes": "453035257",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "Address of the contract",
+        "mode": "NULLABLE",
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "description": "Bytecode of the contract",
+        "mode": "NULLABLE",
+        "name": "bytecode",
+        "type": "STRING"
+      },
+      {
+        "description": "4-byte function signature hashes",
+        "mode": "REPEATED",
+        "name": "function_sighashes",
+        "type": "STRING"
+      },
+      {
+        "description": "Whether this contract is an ERC20 contract",
+        "mode": "NULLABLE",
+        "name": "is_erc20",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "Whether this contract is an ERC721 contract",
+        "mode": "NULLABLE",
+        "name": "is_erc721",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "Whether this contract is an ERC1155 contract",
+        "mode": "NULLABLE",
+        "name": "is_erc1155",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "Block number corresponding",
+        "mode": "NULLABLE",
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Hash of the block",
+        "mode": "NULLABLE",
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The UTC timestamp for when the block was collated",
+        "mode": "NULLABLE",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The unix timestamp for when the block was collated",
+        "mode": "NULLABLE",
+        "name": "block_unix_timestamp",
+        "type": "FLOAT"
+      },
+      {
+        "description": "Hash of the transactions",
+        "mode": "NULLABLE",
+        "name": "transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Integer of the transactions index position in the block",
+        "mode": "NULLABLE",
+        "name": "transaction_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Either 1 (success) or 0 (failure) (post Byzantium)",
+        "mode": "NULLABLE",
+        "name": "transaction_receipt_status",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Index of the trace",
+        "mode": "NULLABLE",
+        "name": "trace_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Either 1 (success) or 0 (failure, due to any operation that can cause the call itself or any top-level call to revert)",
+        "mode": "NULLABLE",
+        "name": "trace_status",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Token creator address",
+        "mode": "NULLABLE",
+        "name": "creator_address",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/public-data-finance/datasets/crypto_klaytn/tables/contracts",
+  "tableReference": {
+    "datasetId": "crypto_klaytn",
+    "projectId": "public-data-finance",
+    "tableId": "contracts"
+  },
+  "timePartitioning": {
+    "field": "block_timestamp",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

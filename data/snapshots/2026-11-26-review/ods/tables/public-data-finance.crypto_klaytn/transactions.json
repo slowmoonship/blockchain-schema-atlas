@@ -1,0 +1,256 @@
+{
+  "clustering": {
+    "fields": [
+      "block_timestamp"
+    ]
+  },
+  "creationTime": "1670837006076",
+  "etag": "T/dPTOo+H6qw/s8fK7SFlA==",
+  "id": "public-data-finance:crypto_klaytn.transactions",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1727858619867",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "2967291643619",
+  "numCurrentPhysicalBytes": "470865959172",
+  "numLongTermBytes": "2967291643619",
+  "numLongTermLogicalBytes": "2967291643619",
+  "numLongTermPhysicalBytes": "470865959172",
+  "numPartitions": "1928",
+  "numRows": "2233660970",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "2967291643619",
+  "numTotalPhysicalBytes": "470865959172",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "Hash of the transaction",
+        "mode": "NULLABLE",
+        "name": "hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The number of transactions made by the sender prior to this one",
+        "mode": "NULLABLE",
+        "name": "nonce",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Hash of the block",
+        "mode": "NULLABLE",
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Block number corresponding",
+        "mode": "NULLABLE",
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Integer of the transactions index position in the block",
+        "mode": "NULLABLE",
+        "name": "transaction_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Address of the sender",
+        "mode": "NULLABLE",
+        "name": "from_address",
+        "type": "STRING"
+      },
+      {
+        "description": "Address of the receiver. null when its a contract creation transaction",
+        "mode": "NULLABLE",
+        "name": "to_address",
+        "type": "STRING"
+      },
+      {
+        "description": "Value transferred in Peb",
+        "mode": "NULLABLE",
+        "name": "value",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "Gas provided by the sender",
+        "mode": "NULLABLE",
+        "name": "gas",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "Gas price provided by the sender in Peb",
+        "mode": "NULLABLE",
+        "name": "gas_price",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "The data sent along with the transaction",
+        "mode": "NULLABLE",
+        "name": "input",
+        "type": "STRING"
+      },
+      {
+        "description": "(optional) Address of the fee payer",
+        "mode": "NULLABLE",
+        "name": "fee_payer",
+        "type": "STRING"
+      },
+      {
+        "description": "(optional) An array of fee payer’s signature objects. A signature object contains three fields (V, R, and S). V contains ECDSA recovery id. R contains ECDSA signature r while S contains ECDSA signature s",
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "V",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "R",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "S",
+            "type": "STRING"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "fee_payer_signatures",
+        "type": "RECORD"
+      },
+      {
+        "description": "(optional) Fee ratio of the fee payer. If it is 30, 30% of the fee will be paid by the fee payer. 70% will be paid by the sender",
+        "mode": "NULLABLE",
+        "name": "fee_ratio",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Hash of a transaction that is signed only by the sender",
+        "mode": "NULLABLE",
+        "name": "sender_tx_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "An array of signature objects. A signature object contains three fields (V, R, and S). V contains ECDSA recovery id. R contains ECDSA signature r while S contains ECDSA signature s",
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "V",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "R",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "S",
+            "type": "STRING"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "signatures",
+        "type": "RECORD"
+      },
+      {
+        "description": "A string representing the type of the transaction",
+        "mode": "NULLABLE",
+        "name": "tx_type",
+        "type": "STRING"
+      },
+      {
+        "description": "An integer representing the type of the transaction",
+        "mode": "NULLABLE",
+        "name": "tx_type_int",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The UTC timestamp for when the block was collated",
+        "mode": "NULLABLE",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The unix timestamp for when the block was collated",
+        "mode": "NULLABLE",
+        "name": "block_unix_timestamp",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The amount of gas used by this specific transaction alone",
+        "mode": "NULLABLE",
+        "name": "receipt_gas_used",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "The contract address created, if the transaction was a contract creation, otherwise null",
+        "mode": "NULLABLE",
+        "name": "receipt_contract_address",
+        "type": "STRING"
+      },
+      {
+        "description": "Either 1 (success) or 0 (failure) (post Byzantium)",
+        "mode": "NULLABLE",
+        "name": "receipt_status",
+        "type": "INTEGER"
+      },
+      {
+        "description": "A maximum amount to pay for the transaction to execute",
+        "mode": "NULLABLE",
+        "name": "max_priority_fee_per_gas",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "Gas tip cap for dynamic fee transaction in peb",
+        "mode": "NULLABLE",
+        "name": "max_fee_per_gas",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "An array of accessList",
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "address",
+            "type": "STRING"
+          },
+          {
+            "fields": [
+              {
+                "mode": "NULLABLE",
+                "name": "hash",
+                "type": "STRING"
+              }
+            ],
+            "mode": "NULLABLE",
+            "name": "storage_keys",
+            "type": "RECORD"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "access_list",
+        "type": "RECORD"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/public-data-finance/datasets/crypto_klaytn/tables/transactions",
+  "tableReference": {
+    "datasetId": "crypto_klaytn",
+    "projectId": "public-data-finance",
+    "tableId": "transactions"
+  },
+  "timePartitioning": {
+    "field": "block_timestamp",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

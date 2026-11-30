@@ -1,0 +1,151 @@
+{
+  "creationTime": "1534263142634",
+  "description": "The Ethereum blockchain is composed of a series of blocks. This table contains a set of all blocks in the blockchain and their attributes. \nData is exported using https://github.com/medvedev1088/ethereum-etl",
+  "etag": "43LLjgnojWB1/s4M5wrTcg==",
+  "id": "bigquery-public-data:ethereum_blockchain.blocks",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1577882119715",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "10168466028",
+  "numCurrentPhysicalBytes": "3160830086",
+  "numLongTermBytes": "10168466028",
+  "numLongTermLogicalBytes": "10168466028",
+  "numLongTermPhysicalBytes": "3160830086",
+  "numPartitions": "1617",
+  "numRows": "9193266",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "10168466028",
+  "numTotalPhysicalBytes": "3160830086",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "The timestamp for when the block was collated",
+        "mode": "REQUIRED",
+        "name": "timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The block number",
+        "mode": "REQUIRED",
+        "name": "number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Hash of the block",
+        "mode": "REQUIRED",
+        "name": "hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Hash of the parent block",
+        "mode": "NULLABLE",
+        "name": "parent_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Hash of the generated proof-of-work",
+        "mode": "REQUIRED",
+        "name": "nonce",
+        "type": "STRING"
+      },
+      {
+        "description": "SHA3 of the uncles data in the block",
+        "mode": "NULLABLE",
+        "name": "sha3_uncles",
+        "type": "STRING"
+      },
+      {
+        "description": "The bloom filter for the logs of the block",
+        "mode": "NULLABLE",
+        "name": "logs_bloom",
+        "type": "STRING"
+      },
+      {
+        "description": "The root of the transaction trie of the block",
+        "mode": "NULLABLE",
+        "name": "transactions_root",
+        "type": "STRING"
+      },
+      {
+        "description": "The root of the final state trie of the block",
+        "mode": "NULLABLE",
+        "name": "state_root",
+        "type": "STRING"
+      },
+      {
+        "description": "The root of the receipts trie of the block",
+        "mode": "NULLABLE",
+        "name": "receipts_root",
+        "type": "STRING"
+      },
+      {
+        "description": "The address of the beneficiary to whom the mining rewards were given",
+        "mode": "NULLABLE",
+        "name": "miner",
+        "type": "STRING"
+      },
+      {
+        "description": "Integer of the difficulty for this block",
+        "mode": "NULLABLE",
+        "name": "difficulty",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "Integer of the total difficulty of the chain until this block",
+        "mode": "NULLABLE",
+        "name": "total_difficulty",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "The size of this block in bytes",
+        "mode": "NULLABLE",
+        "name": "size",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The extra data field of this block",
+        "mode": "NULLABLE",
+        "name": "extra_data",
+        "type": "STRING"
+      },
+      {
+        "description": "The maximum gas allowed in this block",
+        "mode": "NULLABLE",
+        "name": "gas_limit",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The total used gas by all transactions in this block",
+        "mode": "NULLABLE",
+        "name": "gas_used",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The number of transactions in the block",
+        "mode": "NULLABLE",
+        "name": "transaction_count",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/ethereum_blockchain/tables/blocks",
+  "tableReference": {
+    "datasetId": "ethereum_blockchain",
+    "projectId": "bigquery-public-data",
+    "tableId": "blocks"
+  },
+  "timePartitioning": {
+    "field": "timestamp",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

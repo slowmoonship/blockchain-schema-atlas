@@ -1,0 +1,168 @@
+{
+  "creationTime": "1598858559305",
+  "etag": "n5M/CzoKJJ6YsOY93/2pIQ==",
+  "id": "public-data-finance:crypto_tezos.transaction_operations",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1671588248150",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "83337915683",
+  "numCurrentPhysicalBytes": "9835559025",
+  "numLongTermBytes": "83337915683",
+  "numLongTermLogicalBytes": "83337915683",
+  "numLongTermPhysicalBytes": "9835559025",
+  "numPartitions": "1608",
+  "numRows": "139969660",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "83337915683",
+  "numTotalPhysicalBytes": "9835559025",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "Block level",
+        "mode": "REQUIRED",
+        "name": "level",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Block timestamp",
+        "mode": "REQUIRED",
+        "name": "timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Block hash",
+        "mode": "REQUIRED",
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Branch",
+        "mode": "NULLABLE",
+        "name": "branch",
+        "type": "STRING"
+      },
+      {
+        "description": "Operation signature",
+        "mode": "NULLABLE",
+        "name": "signature",
+        "type": "STRING"
+      },
+      {
+        "description": "Operation hash",
+        "mode": "REQUIRED",
+        "name": "operation_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Operation group index",
+        "mode": "REQUIRED",
+        "name": "operation_group_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Operation index",
+        "mode": "REQUIRED",
+        "name": "operation_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Operation content index",
+        "mode": "REQUIRED",
+        "name": "content_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "If operation is found in internal operation results, this field contains internal operation index",
+        "mode": "NULLABLE",
+        "name": "internal_operation_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "source",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "destination",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "fee",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "amount",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "counter",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "gas_limit",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "storage_limit",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "status",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "consumed_gas",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "storage_size",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "parameters",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/public-data-finance/datasets/crypto_tezos/tables/transaction_operations",
+  "tableReference": {
+    "datasetId": "crypto_tezos",
+    "projectId": "public-data-finance",
+    "tableId": "transaction_operations"
+  },
+  "timePartitioning": {
+    "field": "timestamp",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

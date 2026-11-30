@@ -1,0 +1,223 @@
+{
+  "cloneDefinition": {
+    "baseTableReference": {
+      "datasetId": "algorand_mainnet",
+      "projectId": "nodely-data",
+      "tableId": "blocks"
+    },
+    "cloneTime": "2026-11-26T00:11:12.881Z"
+  },
+  "clustering": {
+    "fields": [
+      "block_number"
+    ]
+  },
+  "creationTime": "1795651876158",
+  "description": "Blocks stats. See: https://nodely.io/docs/public/bigquery",
+  "etag": "ZRG58LwK7Us1NgSEdxHGqA==",
+  "id": "nodely-data-pub:algorand_mainnet_daily.blocks",
+  "kind": "bigquery#table",
+  "labels": {
+    "status": "production"
+  },
+  "lastModifiedTime": "1795651922354",
+  "location": "US",
+  "numActiveLogicalBytes": "4604891376",
+  "numActivePhysicalBytes": "531008206",
+  "numBytes": "49655701296",
+  "numCurrentPhysicalBytes": "4649992875",
+  "numLongTermBytes": "45050809920",
+  "numLongTermLogicalBytes": "45050809920",
+  "numLongTermPhysicalBytes": "4118984669",
+  "numPartitions": "91",
+  "numRows": "67305113",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "49655701296",
+  "numTotalPhysicalBytes": "4649992875",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "block timestamp",
+        "mode": "REQUIRED",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "block number",
+        "mode": "REQUIRED",
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "address id of block proposer",
+        "mode": "REQUIRED",
+        "name": "proposer_addr_id",
+        "type": "INTEGER"
+      },
+      {
+        "description": "list of cert voters addr ids, up to 75% threshold, random node sample",
+        "fields": [
+          {
+            "fields": [
+              {
+                "name": "element",
+                "type": "INTEGER"
+              }
+            ],
+            "mode": "REPEATED",
+            "name": "list",
+            "type": "RECORD"
+          }
+        ],
+        "mode": "REQUIRED",
+        "name": "voter_addr_ids",
+        "type": "RECORD"
+      },
+      {
+        "description": "sum of Algo transacted in the block",
+        "mode": "REQUIRED",
+        "name": "block_algo_sum",
+        "type": "FLOAT"
+      },
+      {
+        "description": "total fees in microAlgos",
+        "mode": "REQUIRED",
+        "name": "block_gas_sum_malgo",
+        "type": "INTEGER"
+      },
+      {
+        "description": "rewards to proposer in microAlgos",
+        "mode": "REQUIRED",
+        "name": "block_rewards_malgo",
+        "type": "INTEGER"
+      },
+      {
+        "description": "successful transactions in the block",
+        "mode": "REQUIRED",
+        "name": "block_tx_cnt",
+        "type": "INTEGER"
+      },
+      {
+        "description": "tokens distinct count in the block",
+        "mode": "REQUIRED",
+        "name": "tokens_dc",
+        "type": "INTEGER"
+      },
+      {
+        "description": "NFTs distinct count in the block",
+        "mode": "REQUIRED",
+        "name": "nft_dc",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Contracts distinct count in the block",
+        "mode": "REQUIRED",
+        "name": "contract_dc",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Top transacted token id in the block",
+        "mode": "REQUIRED",
+        "name": "token_id_top",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Top called contract id in the block",
+        "mode": "REQUIRED",
+        "name": "constract_id_top",
+        "type": "INTEGER"
+      },
+      {
+        "description": "New addresses seen in the block",
+        "mode": "REQUIRED",
+        "name": "addresses_new_cnt",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Atomic group count in the block",
+        "mode": "REQUIRED",
+        "name": "group_cnt",
+        "type": "INTEGER"
+      },
+      {
+        "description": "TX count in the largest group",
+        "mode": "REQUIRED",
+        "name": "group_max",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Addresses distinct count in the block",
+        "mode": "REQUIRED",
+        "name": "addresses_dc",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Count of Algo payment TX",
+        "mode": "REQUIRED",
+        "name": "pay_cnt",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Count of key (un)registration TX",
+        "mode": "REQUIRED",
+        "name": "keyreg_cnt",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Count of token configuration TX",
+        "mode": "REQUIRED",
+        "name": "acfg_cnt",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Count of token transfer TX",
+        "mode": "REQUIRED",
+        "name": "axfer_cnt",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Count of token (un)freeze TX",
+        "mode": "REQUIRED",
+        "name": "afrz_cnt",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Count of contract call TX",
+        "mode": "REQUIRED",
+        "name": "appl_cnt",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Count of state proof TX",
+        "mode": "REQUIRED",
+        "name": "stpf_cnt",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/nodely-data-pub/datasets/algorand_mainnet_daily/tables/blocks",
+  "tableConstraints": {
+    "primaryKey": {
+      "columns": [
+        "block_number"
+      ]
+    }
+  },
+  "tableReference": {
+    "datasetId": "algorand_mainnet_daily",
+    "projectId": "nodely-data-pub",
+    "tableId": "blocks"
+  },
+  "timePartitioning": {
+    "field": "block_timestamp",
+    "type": "MONTH"
+  },
+  "type": "TABLE"
+}

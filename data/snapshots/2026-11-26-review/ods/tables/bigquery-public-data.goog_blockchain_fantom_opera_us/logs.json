@@ -1,0 +1,98 @@
+{
+  "clustering": {
+    "fields": [
+      "block_timestamp"
+    ]
+  },
+  "creationTime": "1701719153792",
+  "etag": "hR9m5/Ff6/UdHT9p5CEv7g==",
+  "id": "bigquery-public-data:goog_blockchain_fantom_opera_us.logs",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795036583156",
+  "location": "US",
+  "numActiveLogicalBytes": "24178539709",
+  "numActivePhysicalBytes": "1011254801",
+  "numBytes": "2200455359698",
+  "numCurrentPhysicalBytes": "98311954897",
+  "numLongTermBytes": "2176276819989",
+  "numLongTermLogicalBytes": "2176276819989",
+  "numLongTermPhysicalBytes": "97300700096",
+  "numPartitions": "84",
+  "numRows": "4295857666",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "2200455359698",
+  "numTotalPhysicalBytes": "98311954897",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "Hash of the block this log was created from.",
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Number of the block this log was created from.",
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Unix timestamp when the log was added to the blockchain.",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Hash of the transaction this log was created from.",
+        "name": "transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The transaction's index position in the block.",
+        "name": "transaction_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The log's index position in the block.",
+        "name": "log_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Address from which this log originated.",
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "description": "Contains one or more 32-byte non-indexed arguments of the log.",
+        "name": "data",
+        "type": "STRING"
+      },
+      {
+        "description": "Array of 0 to 4 32-byte hex of indexed log arguments.",
+        "mode": "REPEATED",
+        "name": "topics",
+        "type": "STRING"
+      },
+      {
+        "description": "Whether or not the log was orphaned off the main chain.",
+        "name": "removed",
+        "type": "BOOLEAN"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/goog_blockchain_fantom_opera_us/tables/logs",
+  "tableReference": {
+    "datasetId": "goog_blockchain_fantom_opera_us",
+    "projectId": "bigquery-public-data",
+    "tableId": "logs"
+  },
+  "timePartitioning": {
+    "field": "block_timestamp",
+    "type": "MONTH"
+  },
+  "type": "TABLE"
+}

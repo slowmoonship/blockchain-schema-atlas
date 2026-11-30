@@ -1,0 +1,192 @@
+{
+  "clustering": {
+    "fields": [
+      "last_modified_ledger",
+      "contract_id"
+    ]
+  },
+  "creationTime": "1725497228707",
+  "etag": "ZldrXB7GmQzmbOfY9DyEUQ==",
+  "id": "crypto-stellar:crypto_stellar.contract_data",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795693303451",
+  "location": "US",
+  "numActiveLogicalBytes": "1721871021501",
+  "numActivePhysicalBytes": "168577662565",
+  "numBytes": "1721871021501",
+  "numCurrentPhysicalBytes": "168577662565",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numPartitions": "35",
+  "numRows": "1392727629",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "1721871021501",
+  "numTotalPhysicalBytes": "168577662565",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "closed_at"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "Soroban contract id",
+        "mode": "NULLABLE",
+        "name": "contract_id",
+        "type": "STRING"
+      },
+      {
+        "description": "Contract key type which is an ScVal that can have the following values",
+        "mode": "NULLABLE",
+        "name": "contract_key_type",
+        "type": "STRING"
+      },
+      {
+        "description": "Contract can either be temporary or persistent",
+        "mode": "NULLABLE",
+        "name": "contract_durability",
+        "type": "STRING"
+      },
+      {
+        "description": "The 4 or 12 character code representation of the asset on the network.",
+        "mode": "NULLABLE",
+        "name": "asset_code",
+        "type": "STRING"
+      },
+      {
+        "description": "The account address of the original asset issuer that created the asset.",
+        "mode": "NULLABLE",
+        "name": "asset_issuer",
+        "type": "STRING"
+      },
+      {
+        "description": "The identifier for type of asset code, can be an alphanumeric with 4 characters, 12 characters or the native asset to the network, XLM.",
+        "mode": "NULLABLE",
+        "name": "asset_type",
+        "type": "STRING"
+      },
+      {
+        "description": "The address/account that holds the balance of the asset in contract data",
+        "mode": "NULLABLE",
+        "name": "balance_holder",
+        "type": "STRING"
+      },
+      {
+        "description": "The number of units of XLM held by the account",
+        "mode": "NULLABLE",
+        "name": "balance",
+        "type": "STRING"
+      },
+      {
+        "description": "The ledger sequence number when the ledger entry was last modified. Deletions do not count as a modification and will report the prior modification sequence number",
+        "mode": "NULLABLE",
+        "name": "last_modified_ledger",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Code that describes the ledger entry change type that was applied to the ledger entry.",
+        "mode": "NULLABLE",
+        "name": "ledger_entry_change",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Indicates whether the ledger entry (account, claimable balance, trust line, offer, liquidity pool) has been deleted or not. Once an entry is deleted, it cannot be recovered.",
+        "mode": "NULLABLE",
+        "name": "deleted",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "String representation of the run id for a given DAG in Airflow. Takes the form of \"scheduled__<batch_end_date>-<dag_alias>\". Batch ids are unique to the batch and help with monitoring and rerun capabilities",
+        "mode": "NULLABLE",
+        "name": "batch_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The start date for the batch interval. When taken with the date in the batch_id, the date represents the interval of ledgers processed. The batch run date can be seen as a proxy of closed_at for a ledger.",
+        "mode": "NULLABLE",
+        "name": "batch_run_date",
+        "type": "DATETIME"
+      },
+      {
+        "description": "The timestamp in UTC when a batch of records was inserted into the database. This field can help identify if a batch executed in real time or as part of a backfill. The timestamp should not be used during ad hoc analysis and is useful for data engineering purposes.",
+        "mode": "NULLABLE",
+        "name": "batch_insert_ts",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Timestamp in UTC when this ledger closed and committed to the network. Ledgers are expected to close ~every 5 seconds",
+        "mode": "NULLABLE",
+        "name": "closed_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Ledger close time in milliseconds since the Unix epoch",
+        "mode": "NULLABLE",
+        "name": "closed_at_ms",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The sequence number of this ledger. It represents the order of the ledger within the Stellar blockchain. Each ledger has a unique sequence number that increments with every new ledger, ensuring that ledgers are processed in the correct order.",
+        "mode": "NULLABLE",
+        "name": "ledger_sequence",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Hash of the ledgerKey which is a subset of the ledgerEntry. The subset of ledgerEntry fields depends on ledgerEntryType.",
+        "mode": "NULLABLE",
+        "name": "ledger_key_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The encoded key used to identify a specific piece of contract data. The encoded key has two components (type and value) where type describes the data type and the value describes the encoded value of the data type for the contract data.",
+        "mode": "NULLABLE",
+        "name": "key",
+        "type": "JSON"
+      },
+      {
+        "description": "The human-readable or decoded version of the key. This provides an understandable format of the key, making it easier to interpret and use in analysis.",
+        "mode": "NULLABLE",
+        "name": "key_decoded",
+        "type": "JSON"
+      },
+      {
+        "description": "The encoded value associated with the key in the contract data. The encoded val has two components (type and value) where type describes the data type and the value describes the encoded value of the data type for the contract data.",
+        "mode": "NULLABLE",
+        "name": "val",
+        "type": "JSON"
+      },
+      {
+        "description": "The human-readable or decoded version of the value. This provides a clear and understandable representation of the value, making it easier to interpret and use in analysis.",
+        "mode": "NULLABLE",
+        "name": "val_decoded",
+        "type": "JSON"
+      },
+      {
+        "description": "The XDR (External Data Representation) encoding of the contract data. XDR is a standard format used to serialize and deserialize data, ensuring interoperability across different systems. This field contains the raw, serialized contract data in XDR format.",
+        "mode": "NULLABLE",
+        "name": "contract_data_xdr",
+        "type": "STRING"
+      },
+      {
+        "description": "The ledger key of the entry as base64-encoded XDR, the form Soroban RPC's `getLedgerEntries` accepts. `ledger_key_hash` is the hex hash of this same key.",
+        "mode": "NULLABLE",
+        "name": "ledger_key_hash_base_64",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar/tables/contract_data",
+  "tableReference": {
+    "datasetId": "crypto_stellar",
+    "projectId": "crypto-stellar",
+    "tableId": "contract_data"
+  },
+  "timePartitioning": {
+    "field": "closed_at",
+    "type": "MONTH"
+  },
+  "type": "TABLE"
+}

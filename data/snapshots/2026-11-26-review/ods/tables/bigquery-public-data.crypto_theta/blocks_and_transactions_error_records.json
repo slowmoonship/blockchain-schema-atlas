@@ -1,0 +1,72 @@
+{
+  "creationTime": "1662446546264",
+  "etag": "EruhBoR0BsipsGnE9k5H+A==",
+  "id": "bigquery-public-data:crypto_theta.blocks_and_transactions_error_records",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1662446546264",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "102991830",
+  "numCurrentPhysicalBytes": "12647052",
+  "numLongTermBytes": "102991830",
+  "numLongTermLogicalBytes": "102991830",
+  "numLongTermPhysicalBytes": "12647052",
+  "numRows": "5401",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "102991830",
+  "numTotalPhysicalBytes": "12647052",
+  "schema": {
+    "fields": [
+      {
+        "mode": "REQUIRED",
+        "name": "timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "payloadString",
+        "type": "STRING"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "payloadBytes",
+        "type": "BYTES"
+      },
+      {
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "key",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "value",
+            "type": "STRING"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "attributes",
+        "type": "RECORD"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "errorMessage",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "stacktrace",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_theta/tables/blocks_and_transactions_error_records",
+  "tableReference": {
+    "datasetId": "crypto_theta",
+    "projectId": "bigquery-public-data",
+    "tableId": "blocks_and_transactions_error_records"
+  },
+  "type": "TABLE"
+}

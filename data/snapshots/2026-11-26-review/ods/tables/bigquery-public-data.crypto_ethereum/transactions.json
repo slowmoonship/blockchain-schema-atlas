@@ -1,0 +1,151 @@
+{
+  "creationTime": "1788287567368",
+  "etag": "8IDo0/1aaP4tXMMElAHziw==",
+  "id": "bigquery-public-data:crypto_ethereum.transactions",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1788287567368",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numRows": "0",
+  "numTotalLogicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "description": "Hash of the transaction",
+        "name": "hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The number of transactions made by the sender prior to this one",
+        "name": "nonce",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Integer of the transactions index position in the block",
+        "name": "transaction_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Address of the sender",
+        "name": "from_address",
+        "type": "STRING"
+      },
+      {
+        "description": "Address of the receiver. null when its a contract creation transaction",
+        "name": "to_address",
+        "type": "STRING"
+      },
+      {
+        "description": "Value transferred in Wei",
+        "name": "value",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "Gas provided by the sender",
+        "name": "gas",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Gas price provided by the sender in Wei",
+        "name": "gas_price",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The data sent along with the transaction",
+        "name": "input",
+        "type": "STRING"
+      },
+      {
+        "description": "The total amount of gas used when this transaction was executed in the block",
+        "name": "receipt_cumulative_gas_used",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The amount of gas used by this specific transaction alone",
+        "name": "receipt_gas_used",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The contract address created, if the transaction was a contract creation, otherwise null",
+        "name": "receipt_contract_address",
+        "type": "STRING"
+      },
+      {
+        "description": "32 bytes of post-transaction stateroot (pre Byzantium)",
+        "name": "receipt_root",
+        "type": "STRING"
+      },
+      {
+        "description": "Either 1 (success) or 0 (failure) (post Byzantium)",
+        "name": "receipt_status",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Timestamp of the block where this transaction was in",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Block number where this transaction was in",
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Hash of the block where this transaction was in",
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Total fee that covers both base and priority fees",
+        "name": "max_fee_per_gas",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Fee given to miners to incentivize them to include the transaction",
+        "name": "max_priority_fee_per_gas",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Transaction type",
+        "name": "transaction_type",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The actual value per gas deducted from the senders account. Replacement of gas_price after EIP-1559",
+        "name": "receipt_effective_gas_price",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The maximum fee a user is willing to pay per blob gas",
+        "name": "max_fee_per_blob_gas",
+        "type": "INTEGER"
+      },
+      {
+        "description": "A list of hashed outputs from kzg_to_versioned_hash",
+        "mode": "REPEATED",
+        "name": "blob_versioned_hashes",
+        "type": "STRING"
+      },
+      {
+        "description": "Blob gas price",
+        "name": "receipt_blob_gas_price",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Blob gas used",
+        "name": "receipt_blob_gas_used",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_ethereum/tables/transactions",
+  "tableReference": {
+    "datasetId": "crypto_ethereum",
+    "projectId": "bigquery-public-data",
+    "tableId": "transactions"
+  },
+  "type": "VIEW"
+}

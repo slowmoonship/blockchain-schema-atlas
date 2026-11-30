@@ -1,0 +1,91 @@
+{
+  "clustering": {
+    "fields": [
+      "account_id"
+    ]
+  },
+  "creationTime": "1726610519008",
+  "description": "The `account_signers_current` table is a nightly snapshotted table that represents the current status of all account signers associated with an account. The table returns the latest account entry, which is defined as the highest `last_modified_ledger` per account signer on the Stellar Network. Deleted signers are included in the table. For full state history, please use the `account_signers` table.\n\n**The `account_signers_current` table is only updated nightly. Intraday ledger state changes are not captured in the table.**\n\nThe `account_signers_current` table may be joined to the `accounts` table in order to find out more information about the originating account. The signers table has a many-to-one relationship with the accounts table, so you should expect multiple records to be returned for each `account_id`.",
+  "etag": "3lOQTplHm5jDBr3yDGJ2QQ==",
+  "id": "crypto-stellar:crypto_stellar_dbt.account_signers_current",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795691131905",
+  "location": "US",
+  "numActiveLogicalBytes": "9742220116",
+  "numActivePhysicalBytes": "552701629840",
+  "numBytes": "9742220116",
+  "numCurrentPhysicalBytes": "3540433227",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "32280659",
+  "numTimeTravelPhysicalBytes": "549161196613",
+  "numTotalLogicalBytes": "9742220116",
+  "numTotalPhysicalBytes": "552701629840",
+  "schema": {
+    "fields": [
+      {
+        "description": "The unique identifier of the account.",
+        "name": "account_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The address of the account that is allowed to authorize (sign) transactions for another account. This process is called multi-sig.\n\n- Natural Key\n- Required Field\n\n#### Notes:\n\nFor more information on multi-sig, read these [documments](https://developers.stellar.org/docs/encyclopedia/signatures-and-multisig?q=encyclopedia+signatures+and+multisig)",
+        "name": "signer",
+        "type": "STRING"
+      },
+      {
+        "description": "The numeric weight of the signer. All weights on a transaction are added up and used to determine if a transaction meets the threshold requirements to complete the transaction.\n\n- Natural Key\n\n#### Notes:\n\nFor example, Account A has a master key weight of 1. If Account A is attempting to submit a payment, but their threshold to complete the transaction is 2, an extra signer with a weight of \"1\" is required in order to complete the transaction.",
+        "name": "weight",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The account address of the sponsor who is paying the reserves for this ledger entry.\n\nThe following ledger entry types can be sponsored:\n\n- accounts\n- account signers\n- claimable balances\n- trust lines\n\n#### Notes:\n\nSponsors of claimable balances are the accounts that created the balance.",
+        "name": "sponsor",
+        "type": "STRING"
+      },
+      {
+        "description": "The ledger sequence number when the ledger entry was last modified. Deletions do not count as a modification and will report the prior modification sequence number\n\n- Natural Key\n- Cluster Field\n- Required Field\n\n#### Notes:\n\nAs an example, if an account updates a signer's weight at sequence 1234 and then decides to delete the signer at 2345, the deleted record will still have a modified sequence of 1234. The `last_modified_ledger` **is not** a proxy for entry deletion time and should not be used in such a manner. Deletion times can be approximated with `batch_run_date`.",
+        "name": "last_modified_ledger",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Code that describes the ledger entry change type that was applied to the ledger entry.\n\n- Required Field\n\n#### Notes:\n\nNot every ledger entry can be updated, some are only created or deleted. Pay attention to types that are not valid for certain ledger entries.\n\n| Value | Description          | **Not** Valid For  |\n| ----- | -------------------- | ------------------ |\n| 0     | Ledger Entry Created |                    |\n| 1     | Ledger Entry Updated | claimable balances |\n| 2     | Ledger Entry Deleted |                    |",
+        "name": "ledger_entry_change",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Timestamp in UTC when this ledger closed and committed to the network. Ledgers are expected to close ~every 5 seconds",
+        "name": "closed_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Indicates whether the ledger entry (account, claimable balance, trust line, offer, liquidity pool) has been deleted or not. Once an entry is deleted, it cannot be recovered.\n\nAll state tables maintain history for deleted ledger entries.\n\n- Required Field",
+        "name": "deleted",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "Current snapshot tables (tables that end in `*_current`) require a singular, unique identifier so that only records that change are updated. This column is a concatenation of the natural keys to create a unique key.",
+        "name": "unique_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The start date for the batch interval. When taken with the date in the batch_id, the date represents the interval of ledgers processed. The batch run date can be seen as a proxy of closed_at for a ledger.",
+        "name": "batch_run_date",
+        "type": "DATETIME"
+      },
+      {
+        "description": "The timestamp when the airflow job starts. The airflow job writes data to the\nbigquery tables. This can be used to know if data was added as backfill. Example; When close_date is old, however airflow_start_ts is recent.",
+        "name": "airflow_start_ts",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar_dbt/tables/account_signers_current",
+  "tableReference": {
+    "datasetId": "crypto_stellar_dbt",
+    "projectId": "crypto-stellar",
+    "tableId": "account_signers_current"
+  },
+  "type": "TABLE"
+}

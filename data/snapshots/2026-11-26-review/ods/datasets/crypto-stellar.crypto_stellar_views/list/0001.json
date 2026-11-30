@@ -1,0 +1,301 @@
+{
+  "etag": "UI3YDyDkar9tCP9kKvRrDQ==",
+  "kind": "bigquery#tableList",
+  "tables": [
+    {
+      "creationTime": "1793204192859",
+      "id": "crypto-stellar:crypto_stellar_views.account_signers",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar_views",
+        "projectId": "crypto-stellar",
+        "tableId": "account_signers"
+      },
+      "type": "VIEW",
+      "view": {
+        "useLegacySql": false
+      }
+    },
+    {
+      "creationTime": "1793204193706",
+      "id": "crypto-stellar:crypto_stellar_views.accounts",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar_views",
+        "projectId": "crypto-stellar",
+        "tableId": "accounts"
+      },
+      "type": "VIEW",
+      "view": {
+        "useLegacySql": false
+      }
+    },
+    {
+      "creationTime": "1793204194478",
+      "id": "crypto-stellar:crypto_stellar_views.claimable_balances",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar_views",
+        "projectId": "crypto-stellar",
+        "tableId": "claimable_balances"
+      },
+      "type": "VIEW",
+      "view": {
+        "useLegacySql": false
+      }
+    },
+    {
+      "creationTime": "1793204194991",
+      "id": "crypto-stellar:crypto_stellar_views.config_settings",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar_views",
+        "projectId": "crypto-stellar",
+        "tableId": "config_settings"
+      },
+      "type": "VIEW",
+      "view": {
+        "useLegacySql": false
+      }
+    },
+    {
+      "creationTime": "1793204195501",
+      "id": "crypto-stellar:crypto_stellar_views.contract_code",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar_views",
+        "projectId": "crypto-stellar",
+        "tableId": "contract_code"
+      },
+      "type": "VIEW",
+      "view": {
+        "useLegacySql": false
+      }
+    },
+    {
+      "creationTime": "1793204196188",
+      "id": "crypto-stellar:crypto_stellar_views.contract_data",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar_views",
+        "projectId": "crypto-stellar",
+        "tableId": "contract_data"
+      },
+      "type": "VIEW",
+      "view": {
+        "useLegacySql": false
+      }
+    },
+    {
+      "creationTime": "1793322102463",
+      "id": "crypto-stellar:crypto_stellar_views.enriched_history_operations",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar_views",
+        "projectId": "crypto-stellar",
+        "tableId": "enriched_history_operations"
+      },
+      "type": "VIEW",
+      "view": {
+        "useLegacySql": false
+      }
+    },
+    {
+      "creationTime": "1793322098291",
+      "id": "crypto-stellar:crypto_stellar_views.history_assets",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar_views",
+        "projectId": "crypto-stellar",
+        "tableId": "history_assets"
+      },
+      "type": "VIEW",
+      "view": {
+        "useLegacySql": false
+      }
+    },
+    {
+      "creationTime": "1793204196792",
+      "id": "crypto-stellar:crypto_stellar_views.history_assets_staging",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar_views",
+        "projectId": "crypto-stellar",
+        "tableId": "history_assets_staging"
+      },
+      "type": "VIEW",
+      "view": {
+        "useLegacySql": false
+      }
+    },
+    {
+      "creationTime": "1793204197425",
+      "id": "crypto-stellar:crypto_stellar_views.history_contract_events",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar_views",
+        "projectId": "crypto-stellar",
+        "tableId": "history_contract_events"
+      },
+      "type": "VIEW",
+      "view": {
+        "useLegacySql": false
+      }
+    },
+    {
+      "creationTime": "1793204198095",
+      "id": "crypto-stellar:crypto_stellar_views.history_effects",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar_views",
+        "projectId": "crypto-stellar",
+        "tableId": "history_effects"
+      },
+      "type": "VIEW",
+      "view": {
+        "useLegacySql": false
+      }
+    },
+    {
+      "creationTime": "1793204198966",
+      "id": "crypto-stellar:crypto_stellar_views.history_ledgers",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar_views",
+        "projectId": "crypto-stellar",
+        "tableId": "history_ledgers"
+      },
+      "type": "VIEW",
+      "view": {
+        "useLegacySql": false
+      }
+    },
+    {
+      "creationTime": "1793204199642",
+      "id": "crypto-stellar:crypto_stellar_views.history_operations",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar_views",
+        "projectId": "crypto-stellar",
+        "tableId": "history_operations"
+      },
+      "type": "VIEW",
+      "view": {
+        "useLegacySql": false
+      }
+    },
+    {
+      "creationTime": "1793204200755",
+      "id": "crypto-stellar:crypto_stellar_views.history_trades",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar_views",
+        "projectId": "crypto-stellar",
+        "tableId": "history_trades"
+      },
+      "type": "VIEW",
+      "view": {
+        "useLegacySql": false
+      }
+    },
+    {
+      "creationTime": "1793204201638",
+      "id": "crypto-stellar:crypto_stellar_views.history_transactions",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar_views",
+        "projectId": "crypto-stellar",
+        "tableId": "history_transactions"
+      },
+      "type": "VIEW",
+      "view": {
+        "useLegacySql": false
+      }
+    },
+    {
+      "creationTime": "1793204202396",
+      "id": "crypto-stellar:crypto_stellar_views.liquidity_pools",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar_views",
+        "projectId": "crypto-stellar",
+        "tableId": "liquidity_pools"
+      },
+      "type": "VIEW",
+      "view": {
+        "useLegacySql": false
+      }
+    },
+    {
+      "creationTime": "1793204203183",
+      "id": "crypto-stellar:crypto_stellar_views.offers",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar_views",
+        "projectId": "crypto-stellar",
+        "tableId": "offers"
+      },
+      "type": "VIEW",
+      "view": {
+        "useLegacySql": false
+      }
+    },
+    {
+      "creationTime": "1793204204240",
+      "id": "crypto-stellar:crypto_stellar_views.restored_key",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar_views",
+        "projectId": "crypto-stellar",
+        "tableId": "restored_key"
+      },
+      "type": "VIEW",
+      "view": {
+        "useLegacySql": false
+      }
+    },
+    {
+      "creationTime": "1793204205297",
+      "id": "crypto-stellar:crypto_stellar_views.token_transfers_raw",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar_views",
+        "projectId": "crypto-stellar",
+        "tableId": "token_transfers_raw"
+      },
+      "type": "VIEW",
+      "view": {
+        "useLegacySql": false
+      }
+    },
+    {
+      "creationTime": "1793204206056",
+      "id": "crypto-stellar:crypto_stellar_views.trust_lines",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar_views",
+        "projectId": "crypto-stellar",
+        "tableId": "trust_lines"
+      },
+      "type": "VIEW",
+      "view": {
+        "useLegacySql": false
+      }
+    },
+    {
+      "creationTime": "1793204206875",
+      "id": "crypto-stellar:crypto_stellar_views.ttl",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar_views",
+        "projectId": "crypto-stellar",
+        "tableId": "ttl"
+      },
+      "type": "VIEW",
+      "view": {
+        "useLegacySql": false
+      }
+    }
+  ],
+  "totalItems": 21
+}

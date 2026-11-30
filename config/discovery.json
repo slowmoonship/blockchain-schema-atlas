@@ -1,0 +1,149 @@
+{
+  "sources": {
+    "supported": "https://docs.cloud.google.com/blockchain-analytics/docs/supported-datasets",
+    "schema": "https://docs.cloud.google.com/blockchain-analytics/docs/schema",
+    "locations": "https://docs.cloud.google.com/blockchain-analytics/docs/locations",
+    "public_data": "https://docs.cloud.google.com/bigquery/public-data",
+    "marketplace": "https://console.cloud.google.com/marketplace/browse?filter=solution-type:dataset",
+    "expansion": "https://cloud.google.com/blog/products/data-analytics/data-for-11-more-blockchains-in-bigquery-public-datasets",
+    "community": "https://raw.githubusercontent.com/blockchain-etl/public-datasets/master/README.md",
+    "legacy": "https://cloud.google.com/blog/products/data-analytics/introducing-six-new-cryptocurrencies-in-bigquery-public-datasets-and-how-to-analyze-them",
+    "bitcoin": "https://cloud.google.com/blog/topics/public-datasets/bitcoin-in-bigquery-blockchain-analytics-on-public-data",
+    "lakehouse": "https://docs.cloud.google.com/lakehouse/docs/public-datasets",
+    "examples": "https://docs.cloud.google.com/blockchain-analytics/docs/example-ethereum",
+    "subsquid": "https://cloud.google.com/blog/products/data-analytics/how-to-unlock-web3-data-with-bigquery-and-subsquid",
+    "nodely": "https://nodely.io/docs/public/bigquery/",
+    "aptos": "https://aptos.guide/build/apis/data-providers",
+    "digital_assets": "https://cloud.google.com/blog/topics/financial-services/google-cloud-launches-dedicated-digital-assets-team",
+    "mumbai_candidate": "https://pkg.go.dev/github.com/vocdoni/census3-bigquery/bigquery",
+    "stellar": "https://stellar.org/blog/developers/beyond-the-blockchain-unlocking-the-power-of-analytics-with-hubble",
+    "stellar_metadata": "https://developers.stellar.org/docs/data/analytics/hubble/analyst-guide/viewing-metadata",
+    "classix": "https://classix.dev/etc-in-bigquery",
+    "release_notes": "https://docs.cloud.google.com/blockchain-analytics/docs/release-notes",
+    "ens": "https://ens.domains/blog/post/google-bigquery-community-dataset",
+    "tektonic": "https://tektonic.company/blog/x402-analytics-solana-base",
+    "aleo_listing": "https://medium.com/google-cloud/aleo-blockchain-datasets-are-now-available-on-google-bigquery-5269b4d57da0",
+    "multiversx": "https://docs.multiversx.com/sdk-and-tools/google-bigquery/",
+    "ethereum_model": "https://docs.cloud.google.com/blockchain-analytics/docs/dataset-ethereum",
+    "solana_rpc": "https://solana.com/docs/rpc/http/gettransaction",
+    "stellar_history": "https://developers.stellar.org/docs/data/analytics/hubble/developer-guide/scheduling-and-orchestration/getting-started",
+    "tezos_octez": "https://octez.tezos.com/docs/active/blocks_ops.html",
+    "bitquery_bsc": "https://docs.bitquery.io/docs/cloud/bsc/",
+    "hyperliquid_archive": "https://hyperliquid.gitbook.io/hyperliquid-docs/historical-data",
+    "base_pubsub": "https://cloud.google.com/application/web3/discover/realtime-blockchain-events-with-pubsub",
+    "flashbots": "https://raw.githubusercontent.com/flashbots/mempool-dumpster/main/README.md"
+  },
+  "projects": [
+    "bigquery-public-data",
+    "goog-blockchain",
+    "base-data-pdp",
+    "public-data-finance",
+    "nansen-public-data",
+    "hedera-etl",
+    "solana-data-sandbox",
+    "xrpledgerdata",
+    "lakehouse-public-data",
+    "nodely-data-pub",
+    "crypto-stellar",
+    "classix-etc-data",
+    "web3-publicgoods"
+  ],
+  "historic": {
+    "arbitrum_one": "arbitrum",
+    "avalanche_contract_chain": "avalanche",
+    "cronos_mainnet": "cronos",
+    "ethereum_mainnet": "ethereum",
+    "ethereum_goerli": "ethereum",
+    "fantom_opera": "fantom",
+    "optimism_mainnet": "optimism",
+    "polygon_mainnet": "polygon",
+    "tron_mainnet": "tron"
+  },
+  "candidates": {
+    "bigquery-public-data.0g_mainnet": [
+      "supported",
+      "0g"
+    ],
+    "bigquery-public-data.aleo_blockchain": [
+      "supported",
+      "aleo"
+    ],
+    "bigquery-public-data.mantra_mainnet": [
+      "supported",
+      "mantra"
+    ],
+    "base-data-pdp.base_mainnet": [
+      "supported",
+      "base"
+    ],
+    "bigquery-public-data.bitcoin_blockchain": [
+      "bitcoin",
+      "bitcoin"
+    ],
+    "bigquery-public-data.ethereum_blockchain": [
+      "legacy",
+      "ethereum"
+    ],
+    "bigquery-public-data.goog_blockchain_ethereum_goerli_us": [
+      "schema",
+      "ethereum"
+    ],
+    "bigquery-public-data.goog_blockchain_fantom_opera_us": [
+      "locations",
+      "fantom"
+    ],
+    "lakehouse-public-data.crypto_ethereum": [
+      "lakehouse",
+      "ethereum"
+    ],
+    "nodely-data-pub.algorand_mainnet_daily": [
+      "nodely",
+      "algorand"
+    ],
+    "bigquery-public-data.crypto_polygon_mumbai": [
+      "mumbai_candidate",
+      "polygon"
+    ],
+    "crypto-stellar.crypto_stellar": [
+      "stellar",
+      "stellar"
+    ],
+    "classix-etc-data.crypto_ethereum_classic": [
+      "classix",
+      "ethereum_classic"
+    ],
+    "web3-publicgoods.ens": [
+      "ens",
+      "ethereum"
+    ],
+    "web3-publicgoods.tektonic_x402": [
+      "tektonic",
+      "base"
+    ],
+    "871317139806.crypto_aleo_mainnet": [
+      "aleo_listing",
+      "aleo"
+    ],
+    "web3-publicgoods.mempool_dumpster": [
+      "flashbots",
+      "ethereum"
+    ],
+    "1035301635708.tektonic_x402": [
+      "tektonic",
+      "base"
+    ]
+  },
+  "announcements": [
+    {
+      "blockchain": "polygon",
+      "network": "mumbai",
+      "network_type": "Testnet",
+      "source": "expansion",
+      "note": "官方历史公告列出网络。社区代码列举 crypto_polygon_mumbai 候选标识，具体可访问性见注册表。"
+    }
+  ],
+  "sharing_listings": {
+    "aleo_listing": "projects/871317139806/locations/us/dataExchanges/aleo_blockchain_google_cloud_web3_195272c82c2/listings/aleo_blockchain_19527903ae2",
+    "tektonic": "projects/web3-publicgoods/locations/us-central1/dataExchanges/x402_community_datasets_by_tektonic_solana_19d5084f5d6/listings/tektonic_x402_public_dataset_solana_19d50c1768b"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "creationTime": "1534264089197",
+  "description": "The most popular type of transaction on the Ethereum blockchain invokes a contract of type ERC20 to perform a transfer operation, moving some number of tokens from one 20-byte address to another 20-byte address. This table contains the subset of those transactions and has further processed and denormalized the data to make it easier to consume for analysis of token transfer events. \nData is exported using https://github.com/medvedev1088/ethereum-etl",
+  "etag": "NRdWPnQxwXa2bke5Lu/5Lw==",
+  "id": "bigquery-public-data:ethereum_blockchain.token_transfers",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1577882454414",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "102513804322",
+  "numCurrentPhysicalBytes": "17190031522",
+  "numLongTermBytes": "102513804322",
+  "numLongTermLogicalBytes": "102513804322",
+  "numLongTermPhysicalBytes": "17190031522",
+  "numPartitions": "1492",
+  "numRows": "330385211",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "102513804322",
+  "numTotalPhysicalBytes": "17190031522",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "ERC20 token address",
+        "mode": "REQUIRED",
+        "name": "token_address",
+        "type": "STRING"
+      },
+      {
+        "description": "Address of the sender",
+        "mode": "NULLABLE",
+        "name": "from_address",
+        "type": "STRING"
+      },
+      {
+        "description": "Address of the receiver",
+        "mode": "NULLABLE",
+        "name": "to_address",
+        "type": "STRING"
+      },
+      {
+        "description": "Amount of tokens transferred (ERC20) / id of the token transferred (ERC721). Use safe_cast for casting to NUMERIC or FLOAT64",
+        "mode": "NULLABLE",
+        "name": "value",
+        "type": "STRING"
+      },
+      {
+        "description": "Transaction hash",
+        "mode": "REQUIRED",
+        "name": "transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Log index in the transaction receipt",
+        "mode": "REQUIRED",
+        "name": "log_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Timestamp of the block where this transfer was in",
+        "mode": "REQUIRED",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Block number where this transfer was in",
+        "mode": "REQUIRED",
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Hash of the block where this transfer was in",
+        "mode": "REQUIRED",
+        "name": "block_hash",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/ethereum_blockchain/tables/token_transfers",
+  "tableReference": {
+    "datasetId": "ethereum_blockchain",
+    "projectId": "bigquery-public-data",
+    "tableId": "token_transfers"
+  },
+  "timePartitioning": {
+    "field": "block_timestamp",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

@@ -1,0 +1,114 @@
+{
+  "creationTime": "1764825395995",
+  "etag": "+/gBjtfJc4h8uJDMVyuEMg==",
+  "id": "bigquery-public-data:crypto_sui_mainnet_us.usdy_token_objects",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795692942775",
+  "location": "US",
+  "numActiveLogicalBytes": "551509763797",
+  "numActivePhysicalBytes": "200090295095",
+  "numBytes": "551509763797",
+  "numCurrentPhysicalBytes": "200090295095",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "2612173643",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "551509763797",
+  "numTotalPhysicalBytes": "200090295095",
+  "schema": {
+    "fields": [
+      {
+        "name": "object_id",
+        "type": "STRING"
+      },
+      {
+        "name": "version",
+        "type": "INTEGER"
+      },
+      {
+        "name": "digest",
+        "type": "STRING"
+      },
+      {
+        "name": "type_",
+        "type": "STRING"
+      },
+      {
+        "name": "checkpoint",
+        "type": "INTEGER"
+      },
+      {
+        "name": "epoch",
+        "type": "INTEGER"
+      },
+      {
+        "name": "timestamp_ms",
+        "type": "INTEGER"
+      },
+      {
+        "name": "owner_type",
+        "type": "STRING"
+      },
+      {
+        "name": "owner_address",
+        "type": "STRING"
+      },
+      {
+        "name": "object_status",
+        "type": "STRING"
+      },
+      {
+        "name": "initial_shared_version",
+        "type": "INTEGER"
+      },
+      {
+        "name": "previous_transaction",
+        "type": "STRING"
+      },
+      {
+        "name": "has_public_transfer",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "is_consensus",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "storage_rebate",
+        "type": "NUMERIC"
+      },
+      {
+        "name": "bcs",
+        "type": "STRING"
+      },
+      {
+        "name": "coin_type",
+        "type": "STRING"
+      },
+      {
+        "name": "coin_balance",
+        "type": "NUMERIC"
+      },
+      {
+        "name": "struct_tag",
+        "type": "STRING"
+      },
+      {
+        "name": "object_json",
+        "type": "STRING"
+      },
+      {
+        "name": "bcs_length",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_sui_mainnet_us/tables/usdy_token_objects",
+  "tableReference": {
+    "datasetId": "crypto_sui_mainnet_us",
+    "projectId": "bigquery-public-data",
+    "tableId": "usdy_token_objects"
+  },
+  "type": "MATERIALIZED_VIEW"
+}

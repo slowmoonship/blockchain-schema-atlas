@@ -1,0 +1,13 @@
+flowchart LR
+  nd5a3664db222["blocks · TABLE"]
+  ncea817fef02e["decoded_events · TABLE"]
+  n0745ba96a202["logs · TABLE"]
+  nde958c2e4d96["receipts · TABLE"]
+  n947aff101f32["transactions · TABLE"]
+  n0745ba96a202 -.->|"INFERRED · block_hash → block_hash"| nd5a3664db222
+  ncea817fef02e -.->|"INFERRED · transaction_hash → transaction_hash"| n947aff101f32
+  n947aff101f32 -.->|"INFERRED · block_hash → block_hash"| nd5a3664db222
+  nde958c2e4d96 -.->|"INFERRED · transaction_hash → transaction_hash"| n947aff101f32
+  n0745ba96a202 -.->|"INFERRED · transaction_hash → transaction_hash"| n947aff101f32
+  nde958c2e4d96 -.->|"INFERRED · block_hash → block_hash"| nd5a3664db222
+  ncea817fef02e -.->|"INFERRED · block_hash → block_hash"| nd5a3664db222

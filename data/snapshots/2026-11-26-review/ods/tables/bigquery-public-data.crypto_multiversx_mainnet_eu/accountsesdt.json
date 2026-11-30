@@ -1,0 +1,188 @@
+{
+  "creationTime": "1698650395178",
+  "description": "ESDTs of accounts.",
+  "etag": "yqw3J6WcYJXuIsLnKLHziw==",
+  "id": "bigquery-public-data:crypto_multiversx_mainnet_eu.accountsesdt",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1791797134975",
+  "location": "EU",
+  "numActiveLogicalBytes": "6081827006",
+  "numActivePhysicalBytes": "1109703119",
+  "numBytes": "6081827006",
+  "numCurrentPhysicalBytes": "1109703119",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "12328154",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "6081827006",
+  "numTotalPhysicalBytes": "1109703119",
+  "schema": {
+    "fields": [
+      {
+        "description": "A unique identifier (opaque).",
+        "mode": "NULLABLE",
+        "name": "_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The address in bech32 encoding.",
+        "mode": "NULLABLE",
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "description": "The ESDT balance, in atomic units.",
+        "mode": "NULLABLE",
+        "name": "balance",
+        "type": "STRING"
+      },
+      {
+        "description": "See `balance`.",
+        "mode": "NULLABLE",
+        "name": "balanceNum",
+        "type": "FLOAT"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "currentOwner",
+        "type": "STRING"
+      },
+      {
+        "description": "A structure that contains additional information about a token.",
+        "fields": [
+          {
+            "description": "The attributes of the token.",
+            "mode": "NULLABLE",
+            "name": "attributes",
+            "type": "STRING"
+          },
+          {
+            "description": "The creator of the token (address).",
+            "mode": "NULLABLE",
+            "name": "creator",
+            "type": "STRING"
+          },
+          {
+            "description": "Arbitrary field that should contain the hash of the NFT metadata.",
+            "mode": "NULLABLE",
+            "name": "hash",
+            "type": "STRING"
+          },
+          {
+            "description": "Token metadata.",
+            "mode": "NULLABLE",
+            "name": "metadata",
+            "type": "STRING"
+          },
+          {
+            "description": "Token name.",
+            "mode": "NULLABLE",
+            "name": "name",
+            "type": "STRING"
+          },
+          {
+            "description": "Whether the token has non empty uris.",
+            "mode": "NULLABLE",
+            "name": "nonEmptyURIs",
+            "type": "BOOLEAN"
+          },
+          {
+            "description": "Whether the token has whitelisted storage. An NFT/SFT has whitelisted storage if the URI belongs to one of the allowed decentralized storage services, such as IPFS or Pinata.",
+            "mode": "NULLABLE",
+            "name": "whiteListedStorage",
+            "type": "BOOLEAN"
+          },
+          {
+            "description": "NFT royalties. Numeric value between 0 and 10000 (0 meaning 0% and 10000 meaning 100%).",
+            "mode": "NULLABLE",
+            "name": "royalties",
+            "type": "NUMERIC"
+          },
+          {
+            "description": "",
+            "mode": "REPEATED",
+            "name": "tags",
+            "type": "STRING"
+          },
+          {
+            "description": "A list of URIs.",
+            "mode": "REPEATED",
+            "name": "uris",
+            "type": "STRING"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "data",
+        "type": "RECORD"
+      },
+      {
+        "description": "The extended identifier. E.g. `TOKEN-01abdc-01`.",
+        "mode": "NULLABLE",
+        "name": "identifier",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "properties",
+        "type": "STRING"
+      },
+      {
+        "description": "Shard of the account.",
+        "mode": "NULLABLE",
+        "name": "shardID",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "The timestamp when the address balance was changed.",
+        "mode": "NULLABLE",
+        "name": "timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The name of the token.",
+        "mode": "NULLABLE",
+        "name": "token",
+        "type": "STRING"
+      },
+      {
+        "description": "The sequence number of the token. This field is empty in the case of `FungibleESDT`.",
+        "mode": "NULLABLE",
+        "name": "tokenNonce",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The type of the ESDT token. It can be `FungibleESDT`, `NonFungibleESDT`, `SemiFungibleESDT`, or `MetaESDT`.",
+        "mode": "NULLABLE",
+        "name": "type",
+        "type": "STRING"
+      },
+      {
+        "description": "Whether the tokens in question are 'frozen' for this account.",
+        "mode": "NULLABLE",
+        "name": "frozen",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "Whether the token (collection) is 'paused'.",
+        "mode": "NULLABLE",
+        "name": "paused",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "The timestamp when the address balance was changed, in milliseconds.",
+        "name": "timestampMs",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_multiversx_mainnet_eu/tables/accountsesdt",
+  "tableReference": {
+    "datasetId": "crypto_multiversx_mainnet_eu",
+    "projectId": "bigquery-public-data",
+    "tableId": "accountsesdt"
+  },
+  "type": "TABLE"
+}

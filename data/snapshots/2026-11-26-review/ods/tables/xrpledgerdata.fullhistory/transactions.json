@@ -1,0 +1,620 @@
+{
+  "creationTime": "1538129796726",
+  "etag": "vEjQpiqPg88+3arxor6nmA==",
+  "id": "xrpledgerdata:fullhistory.transactions",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1709798210373",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "1506620215625",
+  "numCurrentPhysicalBytes": "536512043474",
+  "numLongTermBytes": "1506620215625",
+  "numLongTermLogicalBytes": "1506620215625",
+  "numLongTermPhysicalBytes": "536512043474",
+  "numRows": "3265343230",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "1506620215625",
+  "numTotalPhysicalBytes": "536512043474",
+  "schema": {
+    "fields": [
+      {
+        "description": "Sequence",
+        "mode": "NULLABLE",
+        "name": "Sequence",
+        "type": "INTEGER"
+      },
+      {
+        "description": "InvoiceID",
+        "mode": "NULLABLE",
+        "name": "InvoiceID",
+        "type": "STRING"
+      },
+      {
+        "description": "SourceTag",
+        "mode": "NULLABLE",
+        "name": "SourceTag",
+        "type": "INTEGER"
+      },
+      {
+        "description": "DestinationTag",
+        "mode": "NULLABLE",
+        "name": "DestinationTag",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Flags",
+        "mode": "NULLABLE",
+        "name": "Flags",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Fee",
+        "mode": "NULLABLE",
+        "name": "Fee",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Destination",
+        "mode": "NULLABLE",
+        "name": "Destination",
+        "type": "STRING"
+      },
+      {
+        "description": "hash",
+        "mode": "NULLABLE",
+        "name": "hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Account",
+        "mode": "NULLABLE",
+        "name": "Account",
+        "type": "STRING"
+      },
+      {
+        "description": "TransactionType",
+        "mode": "NULLABLE",
+        "name": "TransactionType",
+        "type": "STRING"
+      },
+      {
+        "description": "DeliverMin",
+        "mode": "NULLABLE",
+        "name": "DeliverMinXRP",
+        "type": "INTEGER"
+      },
+      {
+        "description": "SendMin",
+        "mode": "NULLABLE",
+        "name": "SendMinXRP",
+        "type": "INTEGER"
+      },
+      {
+        "description": "LimitAmount",
+        "mode": "NULLABLE",
+        "name": "LimitAmountXRP",
+        "type": "INTEGER"
+      },
+      {
+        "description": "SendMax",
+        "mode": "NULLABLE",
+        "name": "SendMaxXRP",
+        "type": "INTEGER"
+      },
+      {
+        "description": "TakerPays",
+        "mode": "NULLABLE",
+        "name": "TakerPaysXRP",
+        "type": "INTEGER"
+      },
+      {
+        "description": "TakerGets",
+        "mode": "NULLABLE",
+        "name": "TakerGetsXRP",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Amount",
+        "mode": "NULLABLE",
+        "name": "AmountXRP",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "LedgerIndex",
+        "type": "INTEGER"
+      },
+      {
+        "description": "metaData.TransactionResult",
+        "mode": "NULLABLE",
+        "name": "TransactionResult",
+        "type": "STRING"
+      },
+      {
+        "description": "metaData.TransactionIndex",
+        "mode": "NULLABLE",
+        "name": "TransactionIndex",
+        "type": "INTEGER"
+      },
+      {
+        "description": "metaData.DeliveredAmount",
+        "mode": "NULLABLE",
+        "name": "DeliveredAmount",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Memos",
+        "fields": [
+          {
+            "description": "Memos[].Memo",
+            "fields": [
+              {
+                "description": "Memos[].Memo.MemoData",
+                "mode": "NULLABLE",
+                "name": "MemoData",
+                "type": "STRING"
+              },
+              {
+                "description": "Memos[].Memo.MemoFormat",
+                "mode": "NULLABLE",
+                "name": "MemoFormat",
+                "type": "STRING"
+              },
+              {
+                "description": "Memos[].Memo.MemoType",
+                "mode": "NULLABLE",
+                "name": "MemoType",
+                "type": "STRING"
+              }
+            ],
+            "mode": "NULLABLE",
+            "name": "Memo",
+            "type": "RECORD"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "Memos",
+        "type": "RECORD"
+      },
+      {
+        "description": "SignerEntries",
+        "fields": [
+          {
+            "description": "SignerEntries[].SignerEntry",
+            "fields": [
+              {
+                "description": "SignerEntries[].SignerEntry.Account",
+                "mode": "NULLABLE",
+                "name": "Account",
+                "type": "STRING"
+              },
+              {
+                "description": "SignerEntries[].SignerEntry.SignerWeight",
+                "mode": "NULLABLE",
+                "name": "SignerWeight",
+                "type": "INTEGER"
+              }
+            ],
+            "mode": "NULLABLE",
+            "name": "SignerEntry",
+            "type": "RECORD"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "SignerEntries",
+        "type": "RECORD"
+      },
+      {
+        "description": "Signers",
+        "fields": [
+          {
+            "description": "Signers[].Signer",
+            "fields": [
+              {
+                "description": "Signers[].Signer.Account",
+                "mode": "NULLABLE",
+                "name": "Account",
+                "type": "STRING"
+              },
+              {
+                "description": "Signers[].Signer.SigningPubKey",
+                "mode": "NULLABLE",
+                "name": "SigningPubKey",
+                "type": "STRING"
+              },
+              {
+                "description": "Signers[].Signer.TxnSignature",
+                "mode": "NULLABLE",
+                "name": "TxnSignature",
+                "type": "STRING"
+              }
+            ],
+            "mode": "NULLABLE",
+            "name": "SignerEntry",
+            "type": "RECORD"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "Signers",
+        "type": "RECORD"
+      },
+      {
+        "description": "SigningPubKey",
+        "mode": "NULLABLE",
+        "name": "SigningPubKey",
+        "type": "STRING"
+      },
+      {
+        "description": "TxnSignature",
+        "mode": "NULLABLE",
+        "name": "TxnSignature",
+        "type": "STRING"
+      },
+      {
+        "description": "AccountTxnID",
+        "mode": "NULLABLE",
+        "name": "AccountTxnID",
+        "type": "STRING"
+      },
+      {
+        "description": "SignerQuorum",
+        "mode": "NULLABLE",
+        "name": "SignerQuorum",
+        "type": "INTEGER"
+      },
+      {
+        "description": "ClearFlag",
+        "mode": "NULLABLE",
+        "name": "ClearFlag",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Domain",
+        "mode": "NULLABLE",
+        "name": "Domain",
+        "type": "STRING"
+      },
+      {
+        "description": "EmailHash",
+        "mode": "NULLABLE",
+        "name": "EmailHash",
+        "type": "STRING"
+      },
+      {
+        "description": "MessageKey",
+        "mode": "NULLABLE",
+        "name": "MessageKey",
+        "type": "STRING"
+      },
+      {
+        "description": "SetFlag",
+        "mode": "NULLABLE",
+        "name": "SetFlag",
+        "type": "INTEGER"
+      },
+      {
+        "description": "TransferRate",
+        "mode": "NULLABLE",
+        "name": "TransferRate",
+        "type": "INTEGER"
+      },
+      {
+        "description": "TickSize",
+        "mode": "NULLABLE",
+        "name": "TickSize",
+        "type": "INTEGER"
+      },
+      {
+        "description": "CheckID",
+        "mode": "NULLABLE",
+        "name": "CheckID",
+        "type": "STRING"
+      },
+      {
+        "description": "Expiration",
+        "mode": "NULLABLE",
+        "name": "Expiration",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Authorize",
+        "mode": "NULLABLE",
+        "name": "Authorize",
+        "type": "STRING"
+      },
+      {
+        "description": "Owner",
+        "mode": "NULLABLE",
+        "name": "Owner",
+        "type": "STRING"
+      },
+      {
+        "description": "OfferSequence",
+        "mode": "NULLABLE",
+        "name": "OfferSequence",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Condition",
+        "mode": "NULLABLE",
+        "name": "Condition",
+        "type": "STRING"
+      },
+      {
+        "description": "FinishAfter",
+        "mode": "NULLABLE",
+        "name": "FinishAfter",
+        "type": "INTEGER"
+      },
+      {
+        "description": "CancelAfter",
+        "mode": "NULLABLE",
+        "name": "CancelAfter",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Fulfillment",
+        "mode": "NULLABLE",
+        "name": "Fulfillment",
+        "type": "STRING"
+      },
+      {
+        "description": "LastLedgerSequence",
+        "mode": "NULLABLE",
+        "name": "LastLedgerSequence",
+        "type": "INTEGER"
+      },
+      {
+        "description": "SettleDelay",
+        "mode": "NULLABLE",
+        "name": "SettleDelay",
+        "type": "INTEGER"
+      },
+      {
+        "description": "RegularKey",
+        "mode": "NULLABLE",
+        "name": "RegularKey",
+        "type": "STRING"
+      },
+      {
+        "description": "QualityIn",
+        "mode": "NULLABLE",
+        "name": "QualityIn",
+        "type": "INTEGER"
+      },
+      {
+        "description": "QualityOut",
+        "mode": "NULLABLE",
+        "name": "QualityOut",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Amendment",
+        "mode": "NULLABLE",
+        "name": "Amendment",
+        "type": "STRING"
+      },
+      {
+        "description": "LedgerSequence",
+        "mode": "NULLABLE",
+        "name": "LedgerSequence",
+        "type": "INTEGER"
+      },
+      {
+        "description": "BaseFee",
+        "mode": "NULLABLE",
+        "name": "BaseFee",
+        "type": "INTEGER"
+      },
+      {
+        "description": "ReferenceFeeUnits",
+        "mode": "NULLABLE",
+        "name": "ReferenceFeeUnits",
+        "type": "INTEGER"
+      },
+      {
+        "description": "ReserveBase",
+        "mode": "NULLABLE",
+        "name": "ReserveBase",
+        "type": "INTEGER"
+      },
+      {
+        "description": "ReserveIncrement",
+        "mode": "NULLABLE",
+        "name": "ReserveIncrement",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Amount",
+        "fields": [
+          {
+            "description": "LimitAmount.currency",
+            "mode": "NULLABLE",
+            "name": "currency",
+            "type": "STRING"
+          },
+          {
+            "description": "LimitAmount.issuer",
+            "mode": "NULLABLE",
+            "name": "issuer",
+            "type": "STRING"
+          },
+          {
+            "description": "LimitAmount.value",
+            "mode": "NULLABLE",
+            "name": "value",
+            "type": "FLOAT"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "AmountDEX",
+        "type": "RECORD"
+      },
+      {
+        "description": "TakerGets",
+        "fields": [
+          {
+            "description": "LimitAmount.currency",
+            "mode": "NULLABLE",
+            "name": "currency",
+            "type": "STRING"
+          },
+          {
+            "description": "LimitAmount.issuer",
+            "mode": "NULLABLE",
+            "name": "issuer",
+            "type": "STRING"
+          },
+          {
+            "description": "LimitAmount.value",
+            "mode": "NULLABLE",
+            "name": "value",
+            "type": "FLOAT"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "TakerGetsDEX",
+        "type": "RECORD"
+      },
+      {
+        "description": "TakerPays",
+        "fields": [
+          {
+            "description": "LimitAmount.currency",
+            "mode": "NULLABLE",
+            "name": "currency",
+            "type": "STRING"
+          },
+          {
+            "description": "LimitAmount.issuer",
+            "mode": "NULLABLE",
+            "name": "issuer",
+            "type": "STRING"
+          },
+          {
+            "description": "LimitAmount.value",
+            "mode": "NULLABLE",
+            "name": "value",
+            "type": "FLOAT"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "TakerPaysDEX",
+        "type": "RECORD"
+      },
+      {
+        "description": "SendMax",
+        "fields": [
+          {
+            "description": "LimitAmount.currency",
+            "mode": "NULLABLE",
+            "name": "currency",
+            "type": "STRING"
+          },
+          {
+            "description": "LimitAmount.issuer",
+            "mode": "NULLABLE",
+            "name": "issuer",
+            "type": "STRING"
+          },
+          {
+            "description": "LimitAmount.value",
+            "mode": "NULLABLE",
+            "name": "value",
+            "type": "FLOAT"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "SendMaxDEX",
+        "type": "RECORD"
+      },
+      {
+        "description": "LimitAmount",
+        "fields": [
+          {
+            "description": "LimitAmount.currency",
+            "mode": "NULLABLE",
+            "name": "currency",
+            "type": "STRING"
+          },
+          {
+            "description": "LimitAmount.issuer",
+            "mode": "NULLABLE",
+            "name": "issuer",
+            "type": "STRING"
+          },
+          {
+            "description": "LimitAmount.value",
+            "mode": "NULLABLE",
+            "name": "value",
+            "type": "FLOAT"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "LimitAmountDEX",
+        "type": "RECORD"
+      },
+      {
+        "description": "SendMin",
+        "fields": [
+          {
+            "description": "LimitAmount.currency",
+            "mode": "NULLABLE",
+            "name": "currency",
+            "type": "STRING"
+          },
+          {
+            "description": "LimitAmount.issuer",
+            "mode": "NULLABLE",
+            "name": "issuer",
+            "type": "STRING"
+          },
+          {
+            "description": "LimitAmount.value",
+            "mode": "NULLABLE",
+            "name": "value",
+            "type": "FLOAT"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "SendMinDEX",
+        "type": "RECORD"
+      },
+      {
+        "description": "DeliverMin",
+        "fields": [
+          {
+            "description": "LimitAmount.currency",
+            "mode": "NULLABLE",
+            "name": "currency",
+            "type": "STRING"
+          },
+          {
+            "description": "LimitAmount.issuer",
+            "mode": "NULLABLE",
+            "name": "issuer",
+            "type": "STRING"
+          },
+          {
+            "description": "LimitAmount.value",
+            "mode": "NULLABLE",
+            "name": "value",
+            "type": "FLOAT"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "DeliverMinDEX",
+        "type": "RECORD"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/xrpledgerdata/datasets/fullhistory/tables/transactions",
+  "tableReference": {
+    "datasetId": "fullhistory",
+    "projectId": "xrpledgerdata",
+    "tableId": "transactions"
+  },
+  "type": "TABLE"
+}

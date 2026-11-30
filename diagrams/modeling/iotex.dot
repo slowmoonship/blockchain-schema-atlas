@@ -1,0 +1,14 @@
+digraph model {
+  graph [rankdir=LR, bgcolor="#ffffff", pad=0.25, nodesep=0.33, ranksep=0.65, labelloc=t, labeljust=l, fontname="Noto Sans CJK SC", fontsize=16];
+  label="IoTeX · 数据仓库模型\nP 协议   D 声明   I 推测   W 仓库   L 文档";
+  node [shape=box, style="rounded,filled", color="#335a76", fillcolor="#eef4f8", fontcolor="#17324a", fontname="Noto Sans CJK SC", fontsize=12, margin="0.18,0.10"];
+  edge [fontname="Noto Sans CJK SC", fontsize=10, arrowsize=0.66];
+  n86353e9c60d2 [label="blocks\n区块与共识"];
+  na7d52f2bdd18 [label="actions\n交易操作"];
+  na05264829bc6 [label="logs\n事件与日志"];
+  n2d7dc37c4077 [label="initial_balances\n余额状态"];
+  n453b8324ee68 [label="candidate_register\nRECORD NULLABLE", fillcolor="#fff4dc", color="#9a651c"];
+  n3f7e0b09b33a [label="candidate_update\nRECORD NULLABLE", fillcolor="#fff4dc", color="#9a651c"];
+  na7d52f2bdd18 -> n453b8324ee68 [label="W · 同一对象中的字段结构", color="#6a4977", fontcolor="#6a4977", style=solid];
+  na7d52f2bdd18 -> n3f7e0b09b33a [label="W · 同一对象中的字段结构", color="#6a4977", fontcolor="#6a4977", style=solid];
+}

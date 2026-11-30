@@ -1,0 +1,141 @@
+{
+  "clustering": {
+    "fields": [
+      "contract_code_hash"
+    ]
+  },
+  "creationTime": "1733503089007",
+  "description": "This table maps a given contract code hash to its current status. This table does not contain the physical uploaded WASM. Block explorers and other data indexers should be used to view the current code.",
+  "etag": "HLrcS1XdS2vhpVpbyqFNSA==",
+  "id": "crypto-stellar:crypto_stellar_dbt.contract_code_current",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795691086663",
+  "location": "US",
+  "numActiveLogicalBytes": "1971810",
+  "numActivePhysicalBytes": "99072257",
+  "numBytes": "1971810",
+  "numCurrentPhysicalBytes": "590631",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "6030",
+  "numTimeTravelPhysicalBytes": "98481626",
+  "numTotalLogicalBytes": "1971810",
+  "numTotalPhysicalBytes": "99072257",
+  "schema": {
+    "fields": [
+      {
+        "description": "Either contract_id or contract_code_hash",
+        "name": "contract_code_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Contract code extention version",
+        "name": "contract_code_ext_v",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The ledger sequence number when the ledger entry was last modified. Deletions do not count as a modification and will report the prior modification sequence number\n\n- Natural Key\n- Cluster Field\n- Required Field\n\n#### Notes:\n\nAs an example, if an account updates a signer's weight at sequence 1234 and then decides to delete the signer at 2345, the deleted record will still have a modified sequence of 1234. The `last_modified_ledger` **is not** a proxy for entry deletion time and should not be used in such a manner. Deletion times can be approximated with `batch_run_date`.",
+        "name": "last_modified_ledger",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Code that describes the ledger entry change type that was applied to the ledger entry.\n\n- Required Field\n\n#### Notes:\n\nNot every ledger entry can be updated, some are only created or deleted. Pay attention to types that are not valid for certain ledger entries.\n\n| Value | Description          | **Not** Valid For  |\n| ----- | -------------------- | ------------------ |\n| 0     | Ledger Entry Created |                    |\n| 1     | Ledger Entry Updated | claimable balances |\n| 2     | Ledger Entry Deleted |                    |",
+        "name": "ledger_entry_change",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The sequence number of this ledger. It represents the order of the ledger within the Stellar blockchain. Each ledger has a unique sequence number that increments with every new ledger, ensuring that ledgers are processed in the correct order.\n\n- Cluster Field\n- Required Field",
+        "name": "ledger_sequence",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Hash of the ledgerKey which is a subset of the ledgerEntry. The subset of ledgerEntry fields depends on ledgerEntryType.",
+        "name": "ledger_key_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Timestamp in UTC when this ledger closed and committed to the network. Ledgers are expected to close ~every 5 seconds",
+        "name": "closed_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Indicates whether the ledger entry (account, claimable balance, trust line, offer, liquidity pool) has been deleted or not. Once an entry is deleted, it cannot be recovered.\n\nAll state tables maintain history for deleted ledger entries.\n\n- Required Field",
+        "name": "deleted",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "The total number of instructions in the contract code. Instructions are the individual operations that the WebAssembly module can execute.",
+        "name": "n_instructions",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The number of functions defined in the contract code. This includes all the functions that can be executed within the WebAssembly (WASM) module.",
+        "name": "n_functions",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The number of global variables in the contract code. Globals are variables that hold a single value and can be accessed and modified by the WebAssembly module.",
+        "name": "n_globals",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The number of entries in the tables defined by the contract code. Tables are used to store function references in WebAssembly (WASM) modules.",
+        "name": "n_table_entries",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The number of types defined in the contract code. Types define the signatures of functions, including the number and type of arguments and return values.",
+        "name": "n_types",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The number of data segments in the contract code. Data segments define the sections of memory that are initialized with specific values when the WebAssembly module is instantiated.",
+        "name": "n_data_segments",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The number of element segments in the contract code. Element segments are used to initialize the tables in a WebAssembly (WASM) module, typically used for functions.",
+        "name": "n_elem_segments",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The number of imports in the contract code. Imports are functions, memories, tables, or globals that the WebAssembly module requires from the host environment.",
+        "name": "n_imports",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The number of exports in the contract code. Exports are functions, memories, tables, or globals that are made available to the host environment by the WebAssembly module.",
+        "name": "n_exports",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The total number of bytes used by the data segments in the contract code. Data segments are used to initialize the linear memory of a WebAssembly (WASM) module.",
+        "name": "n_data_segment_bytes",
+        "type": "INTEGER"
+      },
+      {
+        "description": "String representation of the run id for a given DAG in Airflow. Takes the form of \"scheduled__<batch_end_date>-<dag_alias>\". Batch ids are unique to the batch and help with monitoring and rerun capabilities",
+        "name": "batch_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The start date for the batch interval. When taken with the date in the batch_id, the date represents the interval of ledgers processed. The batch run date can be seen as a proxy of closed_at for a ledger.",
+        "name": "batch_run_date",
+        "type": "DATETIME"
+      },
+      {
+        "description": "The timestamp when the airflow job starts. The airflow job writes data to the\nbigquery tables. This can be used to know if data was added as backfill. Example; When close_date is old, however airflow_start_ts is recent.",
+        "name": "airflow_start_ts",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar_dbt/tables/contract_code_current",
+  "tableReference": {
+    "datasetId": "crypto_stellar_dbt",
+    "projectId": "crypto-stellar",
+    "tableId": "contract_code_current"
+  },
+  "type": "TABLE"
+}

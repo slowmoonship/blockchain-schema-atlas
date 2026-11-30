@@ -1,0 +1,43 @@
+{
+  "creationTime": "1698650394558",
+  "description": "Validators.",
+  "etag": "q7QtrkhubhWJk55/zyjvww==",
+  "id": "bigquery-public-data:crypto_multiversx_mainnet_eu.validators",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1791797135038",
+  "location": "EU",
+  "numActiveLogicalBytes": "701902661",
+  "numActivePhysicalBytes": "7543796",
+  "numBytes": "701902661",
+  "numCurrentPhysicalBytes": "7543796",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "9044",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "701902661",
+  "numTotalPhysicalBytes": "7543796",
+  "schema": {
+    "fields": [
+      {
+        "description": "A unique identifier (somehow opaque). Composed as `{shard}_{epoch}`.",
+        "mode": "NULLABLE",
+        "name": "_id",
+        "type": "STRING"
+      },
+      {
+        "description": "A list of all validators' public keys from an epoch and a shard.",
+        "mode": "REPEATED",
+        "name": "publicKeys",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_multiversx_mainnet_eu/tables/validators",
+  "tableReference": {
+    "datasetId": "crypto_multiversx_mainnet_eu",
+    "projectId": "bigquery-public-data",
+    "tableId": "validators"
+  },
+  "type": "TABLE"
+}

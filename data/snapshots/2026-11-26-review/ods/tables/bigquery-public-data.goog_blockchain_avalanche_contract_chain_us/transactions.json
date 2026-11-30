@@ -1,0 +1,192 @@
+{
+  "creationTime": "1785550245705",
+  "etag": "YYou8erLHibLeRhycfFQ5A==",
+  "id": "bigquery-public-data:goog_blockchain_avalanche_contract_chain_us.transactions",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1785550255059",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numRows": "0",
+  "numTotalLogicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "description": "Hash of the block in which this transaction was located.",
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Unix timestamp when the transaction was added to the blockchain.",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Hash of the transaction.",
+        "name": "transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The transaction's index position in the block.",
+        "name": "transaction_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Number of transactions made by the sender prior to this one.",
+        "name": "nonce",
+        "type": "BIGNUMERIC"
+      },
+      {
+        "description": "Address of the sender.",
+        "name": "from_address",
+        "type": "STRING"
+      },
+      {
+        "description": "Address of the receiver.",
+        "name": "to_address",
+        "type": "STRING"
+      },
+      {
+        "description": "Value transferred in Wei.",
+        "fields": [
+          {
+            "description": "Decimal value stored as a string.",
+            "name": "string_value",
+            "type": "STRING"
+          },
+          {
+            "description": "Decimal value stored as a bignumeric.",
+            "name": "bignumeric_value",
+            "type": "BIGNUMERIC"
+          }
+        ],
+        "name": "value",
+        "type": "RECORD"
+      },
+      {
+        "description": "Data sent along with the transaction, with a maximum size of 32 bytes.",
+        "name": "input",
+        "type": "STRING"
+      },
+      {
+        "description": "Quantity of gas units provided by the sender.",
+        "name": "gas",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Price per gas unit provided by the sender in Wei.",
+        "fields": [
+          {
+            "description": "Decimal value stored as a string.",
+            "name": "string_value",
+            "type": "STRING"
+          },
+          {
+            "description": "Decimal value stored as a bignumeric.",
+            "name": "bignumeric_value",
+            "type": "BIGNUMERIC"
+          }
+        ],
+        "name": "gas_price",
+        "type": "RECORD"
+      },
+      {
+        "description": "Maximum fee per unit of gas for this transaction.",
+        "name": "max_fee_per_gas",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Maximum priority fee per unit of gas for this transaction.",
+        "name": "max_priority_fee_per_gas",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Type of the transaction.",
+        "name": "transaction_type",
+        "type": "INTEGER"
+      },
+      {
+        "description": "List of addresses and storage keys that the transaction plans to access and has pre-paid gas for.",
+        "fields": [
+          {
+            "description": "Address that a particular transaction will access.",
+            "name": "address",
+            "type": "STRING"
+          },
+          {
+            "description": "List of storage keys a particular transaction will access.",
+            "mode": "REPEATED",
+            "name": "storage_keys",
+            "type": "STRING"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "access_list",
+        "type": "RECORD"
+      },
+      {
+        "description": "ECDSA signature r.",
+        "fields": [
+          {
+            "description": "Decimal value stored as a string.",
+            "name": "string_value",
+            "type": "STRING"
+          },
+          {
+            "description": "Decimal value stored as a bignumeric.",
+            "name": "bignumeric_value",
+            "type": "BIGNUMERIC"
+          }
+        ],
+        "name": "r",
+        "type": "RECORD"
+      },
+      {
+        "description": "ECDSA signature s.",
+        "fields": [
+          {
+            "description": "Decimal value stored as a string.",
+            "name": "string_value",
+            "type": "STRING"
+          },
+          {
+            "description": "Decimal value stored as a bignumeric.",
+            "name": "bignumeric_value",
+            "type": "BIGNUMERIC"
+          }
+        ],
+        "name": "s",
+        "type": "RECORD"
+      },
+      {
+        "description": "ECDSA signature v.",
+        "fields": [
+          {
+            "description": "Decimal value stored as a string.",
+            "name": "string_value",
+            "type": "STRING"
+          },
+          {
+            "description": "Decimal value stored as a bignumeric.",
+            "name": "bignumeric_value",
+            "type": "BIGNUMERIC"
+          }
+        ],
+        "name": "v",
+        "type": "RECORD"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/goog_blockchain_avalanche_contract_chain_us/tables/transactions",
+  "tableReference": {
+    "datasetId": "goog_blockchain_avalanche_contract_chain_us",
+    "projectId": "bigquery-public-data",
+    "tableId": "transactions"
+  },
+  "type": "VIEW",
+  "view": {
+    "privacyPolicy": {}
+  }
+}

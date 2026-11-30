@@ -1,0 +1,42 @@
+{
+  "creationTime": "1662446540213",
+  "etag": "cVCufM6rUksnBa5uhm2k+w==",
+  "id": "bigquery-public-data:crypto_iotex.initial_balances",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1662446540213",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "1652",
+  "numCurrentPhysicalBytes": "2106",
+  "numLongTermBytes": "1652",
+  "numLongTermLogicalBytes": "1652",
+  "numLongTermPhysicalBytes": "2106",
+  "numRows": "28",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "1652",
+  "numTotalPhysicalBytes": "2106",
+  "schema": {
+    "fields": [
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "balance",
+        "type": "NUMERIC"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_iotex/tables/initial_balances",
+  "tableReference": {
+    "datasetId": "crypto_iotex",
+    "projectId": "bigquery-public-data",
+    "tableId": "initial_balances"
+  },
+  "type": "TABLE"
+}

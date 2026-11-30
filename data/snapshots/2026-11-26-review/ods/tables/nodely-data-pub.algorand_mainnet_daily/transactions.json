@@ -1,0 +1,358 @@
+{
+  "cloneDefinition": {
+    "baseTableReference": {
+      "datasetId": "algorand_mainnet",
+      "projectId": "nodely-data",
+      "tableId": "transactions"
+    },
+    "cloneTime": "2026-11-26T00:11:06.684Z"
+  },
+  "clustering": {
+    "fields": [
+      "block_number",
+      "transaction_offset"
+    ]
+  },
+  "creationTime": "1795651870354",
+  "description": "Algorand mainnet transactions. See: https://nodely.io/docs/public/bigquery",
+  "etag": "4wIMbIz8kbg7XLgmwmf0bA==",
+  "id": "nodely-data-pub:algorand_mainnet_daily.transactions",
+  "kind": "bigquery#table",
+  "labels": {
+    "status": "production"
+  },
+  "lastModifiedTime": "1795651937291",
+  "location": "US",
+  "numActiveLogicalBytes": "63106039404",
+  "numActivePhysicalBytes": "14244182100",
+  "numBytes": "1760046033622",
+  "numCurrentPhysicalBytes": "429579743604",
+  "numLongTermBytes": "1696939994218",
+  "numLongTermLogicalBytes": "1696939994218",
+  "numLongTermPhysicalBytes": "415335561504",
+  "numPartitions": "91",
+  "numRows": "3800512051",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "1760046033622",
+  "numTotalPhysicalBytes": "429579743604",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "Number of the block in which this transaction was located.",
+        "mode": "REQUIRED",
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Unix timestamp when the block was assembled",
+        "mode": "REQUIRED",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Hash of the transaction",
+        "mode": "REQUIRED",
+        "name": "transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Parent atomic group id (binary)",
+        "name": "transaction_group",
+        "type": "BYTES"
+      },
+      {
+        "description": "Transaction's index position in the block",
+        "mode": "REQUIRED",
+        "name": "transaction_offset",
+        "type": "INTEGER"
+      },
+      {
+        "description": "One of acc_close acc_payment acc_payment_create app_call app_clear app_close app_delete app_optin app_update asa_clawback asa_config asa_create asa_destroy asa_freeze asa_optin asa_optout asa_transfer asa_unfreeze key_reg key_unreg stpf",
+        "mode": "REQUIRED",
+        "name": "transaction_type",
+        "type": "STRING"
+      },
+      {
+        "description": "Sender address id",
+        "name": "from_addr_id",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Recipient address id",
+        "name": "to_addr_id",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Decimal adjusted amount of Algo or token",
+        "mode": "REQUIRED",
+        "name": "value_float",
+        "type": "FLOAT"
+      },
+      {
+        "description": "Integer amount of Algo or Token without decimal shift",
+        "mode": "REQUIRED",
+        "name": "value_int",
+        "precision": "20",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "Address id of recipient of the closing balance",
+        "name": "close_to_addr_id",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Closing balance amount, decimal adjusted",
+        "mode": "REQUIRED",
+        "name": "close_value_float",
+        "type": "FLOAT"
+      },
+      {
+        "description": "Closing balance amount without decimal shift",
+        "mode": "REQUIRED",
+        "name": "close_value_int",
+        "precision": "20",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "Transaction free in microAlgos",
+        "mode": "REQUIRED",
+        "name": "gas",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Optional note (up to 1KB)",
+        "name": "note",
+        "type": "STRING"
+      },
+      {
+        "description": "Account rekey to address id",
+        "name": "rekey_to_addr_id",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Transaction authorized by this address id (if sender is rekeyed)",
+        "name": "auth_by_addr_id",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Transaction has inner transactions ",
+        "mode": "REQUIRED",
+        "name": "has_inners",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "Transaction is an inner transaction issued by smart contract",
+        "mode": "REQUIRED",
+        "name": "is_inner",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "Address id of the account the token is clawed back from",
+        "name": "clawback_from_addr_id",
+        "type": "INTEGER"
+      },
+      {
+        "description": "new address ids for reserve/clawback/freezer/manger in random order",
+        "fields": [
+          {
+            "fields": [
+              {
+                "name": "element",
+                "type": "INTEGER"
+              }
+            ],
+            "mode": "REPEATED",
+            "name": "list",
+            "type": "RECORD"
+          }
+        ],
+        "mode": "REQUIRED",
+        "name": "token_cfg",
+        "type": "RECORD"
+      },
+      {
+        "description": "Asset id (token/nft)",
+        "name": "token_id",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Total number of assets minted",
+        "name": "token_total",
+        "precision": "20",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "Asset unit name",
+        "name": "token_unit_name",
+        "type": "STRING"
+      },
+      {
+        "description": "ID of the contract called",
+        "name": "contract_id",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Extra TX data / app call input",
+        "name": "input",
+        "type": "STRING"
+      },
+      {
+        "description": "transaction offset pointing to the root (outer) transation",
+        "name": "root_offset",
+        "type": "INTEGER"
+      },
+      {
+        "description": "transaction offset pointing to parent transaction",
+        "name": "parent_offset",
+        "type": "INTEGER"
+      },
+      {
+        "description": "the depth of the transaction in the tree",
+        "name": "depth",
+        "type": "INTEGER"
+      },
+      {
+        "description": "number of all inners spawned by this transaction (recursive) ",
+        "name": "inners_all",
+        "type": "INTEGER"
+      },
+      {
+        "description": "number of all direct (1st level) inners spawned by this transaction ",
+        "name": "inners_direct",
+        "type": "INTEGER"
+      },
+      {
+        "description": "JSON object with global and local state deltas for app calls",
+        "mode": "NULLABLE",
+        "name": "deltas",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/nodely-data-pub/datasets/algorand_mainnet_daily/tables/transactions",
+  "tableConstraints": {
+    "foreignKeys": [
+      {
+        "columnReferences": [
+          {
+            "referencedColumn": "addr_id",
+            "referencingColumn": "from_addr_id"
+          }
+        ],
+        "name": "fk$1",
+        "referencedTable": {
+          "datasetId": "algorand_mainnet_daily",
+          "projectId": "nodely-data-pub",
+          "tableId": "accounts"
+        }
+      },
+      {
+        "columnReferences": [
+          {
+            "referencedColumn": "addr_id",
+            "referencingColumn": "to_addr_id"
+          }
+        ],
+        "name": "fk$2",
+        "referencedTable": {
+          "datasetId": "algorand_mainnet_daily",
+          "projectId": "nodely-data-pub",
+          "tableId": "accounts"
+        }
+      },
+      {
+        "columnReferences": [
+          {
+            "referencedColumn": "addr_id",
+            "referencingColumn": "close_to_addr_id"
+          }
+        ],
+        "name": "fk$3",
+        "referencedTable": {
+          "datasetId": "algorand_mainnet_daily",
+          "projectId": "nodely-data-pub",
+          "tableId": "accounts"
+        }
+      },
+      {
+        "columnReferences": [
+          {
+            "referencedColumn": "addr_id",
+            "referencingColumn": "rekey_to_addr_id"
+          }
+        ],
+        "name": "fk$4",
+        "referencedTable": {
+          "datasetId": "algorand_mainnet_daily",
+          "projectId": "nodely-data-pub",
+          "tableId": "accounts"
+        }
+      },
+      {
+        "columnReferences": [
+          {
+            "referencedColumn": "addr_id",
+            "referencingColumn": "auth_by_addr_id"
+          }
+        ],
+        "name": "fk$5",
+        "referencedTable": {
+          "datasetId": "algorand_mainnet_daily",
+          "projectId": "nodely-data-pub",
+          "tableId": "accounts"
+        }
+      },
+      {
+        "columnReferences": [
+          {
+            "referencedColumn": "addr_id",
+            "referencingColumn": "clawback_from_addr_id"
+          }
+        ],
+        "name": "fk$6",
+        "referencedTable": {
+          "datasetId": "algorand_mainnet_daily",
+          "projectId": "nodely-data-pub",
+          "tableId": "accounts"
+        }
+      },
+      {
+        "columnReferences": [
+          {
+            "referencedColumn": "token_id",
+            "referencingColumn": "token_id"
+          }
+        ],
+        "name": "fk$7",
+        "referencedTable": {
+          "datasetId": "algorand_mainnet_daily",
+          "projectId": "nodely-data-pub",
+          "tableId": "tokens"
+        }
+      }
+    ],
+    "primaryKey": {
+      "columns": [
+        "block_number",
+        "transaction_offset"
+      ]
+    }
+  },
+  "tableReference": {
+    "datasetId": "algorand_mainnet_daily",
+    "projectId": "nodely-data-pub",
+    "tableId": "transactions"
+  },
+  "timePartitioning": {
+    "field": "block_timestamp",
+    "type": "MONTH"
+  },
+  "type": "TABLE"
+}

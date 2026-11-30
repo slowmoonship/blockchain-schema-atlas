@@ -1,0 +1,17 @@
+digraph model {
+  graph [rankdir=LR, bgcolor="#ffffff", pad=0.25, nodesep=0.33, ranksep=0.65, labelloc=t, labeljust=l, fontname="Noto Sans CJK SC", fontsize=16];
+  label="MultiversX · 数据仓库模型\nP 协议   D 声明   I 推测   W 仓库   L 文档";
+  node [shape=box, style="rounded,filled", color="#335a76", fillcolor="#eef4f8", fontcolor="#17324a", fontname="Noto Sans CJK SC", fontsize=12, margin="0.18,0.10"];
+  edge [fontname="Noto Sans CJK SC", fontsize=10, arrowsize=0.66];
+  n86353e9c60d2 [label="blocks\n区块与共识"];
+  na69aec75401f [label="miniblocks\n区块与共识"];
+  n13a80af960d2 [label="view_transactions\n交易"];
+  nc46a7cde61d5 [label="executionresults\n执行结果"];
+  n5482c9818e61 [label="events\n事件与日志"];
+  nb1c22367b405 [label="receipts\n执行结果"];
+  n86353e9c60d2 -> na69aec75401f [label="P · 区块组织 miniblock", color="#245f64", fontcolor="#245f64", style=solid];
+  na69aec75401f -> n13a80af960d2 [label="P · miniblock 包含交易", color="#245f64", fontcolor="#245f64", style=solid];
+  n86353e9c60d2 -> nc46a7cde61d5 [label="I · 候选执行结果哈希", color="#876320", fontcolor="#876320", style=dashed, constraint=false];
+  n13a80af960d2 -> nb1c22367b405 [label="I · 候选交易哈希", color="#876320", fontcolor="#876320", style=dashed, constraint=false];
+  n13a80af960d2 -> n5482c9818e61 [label="I · 候选原交易哈希", color="#876320", fontcolor="#876320", style=dashed, constraint=false];
+}

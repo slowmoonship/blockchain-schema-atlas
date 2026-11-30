@@ -1,0 +1,212 @@
+{
+  "creationTime": "1706654772265",
+  "description": "The fee stats table is used to predict what fee to set for a transaction before submitting it to the network. It contains an aggregation of all fees charged during the day, as well as the max fees, split into percentiles.",
+  "etag": "7wJxPSdvwa1e/lRGe1h20w==",
+  "id": "crypto-stellar:crypto_stellar_dbt.fee_stats_agg",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1778591037733",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "1022912",
+  "numCurrentPhysicalBytes": "825980",
+  "numLongTermBytes": "1022912",
+  "numLongTermLogicalBytes": "1022912",
+  "numLongTermPhysicalBytes": "825980",
+  "numPartitions": "130",
+  "numRows": "3824",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "1022912",
+  "numTotalPhysicalBytes": "825980",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "day_agg"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "Day when the fee stats were aggregated.",
+        "name": "day_agg",
+        "type": "DATE"
+      },
+      {
+        "description": "10th percentile fee charged over the day.",
+        "name": "fee_charged_p10",
+        "type": "FLOAT"
+      },
+      {
+        "description": "20th percentile fee charged over the day.",
+        "name": "fee_charged_p20",
+        "type": "FLOAT"
+      },
+      {
+        "description": "30th percentile fee charged over the day.",
+        "name": "fee_charged_p30",
+        "type": "FLOAT"
+      },
+      {
+        "description": "40th percentile fee charged over the day.",
+        "name": "fee_charged_p40",
+        "type": "FLOAT"
+      },
+      {
+        "description": "50th percentile fee charged over the day.",
+        "name": "fee_charged_p50",
+        "type": "FLOAT"
+      },
+      {
+        "description": "60th percentile fee charged over the day.",
+        "name": "fee_charged_p60",
+        "type": "FLOAT"
+      },
+      {
+        "description": "70th percentile fee charged over the day.",
+        "name": "fee_charged_p70",
+        "type": "FLOAT"
+      },
+      {
+        "description": "80th percentile fee charged over the day.",
+        "name": "fee_charged_p80",
+        "type": "FLOAT"
+      },
+      {
+        "description": "90th percentile fee charged over the day.",
+        "name": "fee_charged_p90",
+        "type": "FLOAT"
+      },
+      {
+        "description": "95th percentile fee charged over the day.",
+        "name": "fee_charged_p95",
+        "type": "FLOAT"
+      },
+      {
+        "description": "99th percentile fee charged over the day.",
+        "name": "fee_charged_p99",
+        "type": "FLOAT"
+      },
+      {
+        "description": "Maximum value for the fee charged over the day.",
+        "name": "fee_charged_max",
+        "type": "FLOAT"
+      },
+      {
+        "description": "Minimum value for the fee charged over the day.",
+        "name": "fee_charged_min",
+        "type": "FLOAT"
+      },
+      {
+        "description": "Mode of the fee charged over the day.",
+        "name": "fee_charged_mode",
+        "type": "FLOAT"
+      },
+      {
+        "description": "10th percentile of the maximum fee bid over the day.",
+        "name": "max_fee_p10",
+        "type": "FLOAT"
+      },
+      {
+        "description": "20th percentile of the maximum fee bid over the day.",
+        "name": "max_fee_p20",
+        "type": "FLOAT"
+      },
+      {
+        "description": "30th percentile of the maximum fee bid over the day.",
+        "name": "max_fee_p30",
+        "type": "FLOAT"
+      },
+      {
+        "description": "40th percentile of the maximum fee bid over the day.",
+        "name": "max_fee_p40",
+        "type": "FLOAT"
+      },
+      {
+        "description": "50th percentile of the maximum fee bid over the day.",
+        "name": "max_fee_p50",
+        "type": "FLOAT"
+      },
+      {
+        "description": "60th percentile of the maximum fee bid over the day.",
+        "name": "max_fee_p60",
+        "type": "FLOAT"
+      },
+      {
+        "description": "70th percentile of the maximum fee bid over the day.",
+        "name": "max_fee_p70",
+        "type": "FLOAT"
+      },
+      {
+        "description": "80th percentile of the maximum fee bid over the day.",
+        "name": "max_fee_p80",
+        "type": "FLOAT"
+      },
+      {
+        "description": "90th percentile of the maximum fee bid over the day.",
+        "name": "max_fee_p90",
+        "type": "FLOAT"
+      },
+      {
+        "description": "95th percentile of the maximum fee bid over the day.",
+        "name": "max_fee_p95",
+        "type": "FLOAT"
+      },
+      {
+        "description": "99th percentile of the maximum fee bid over the day.",
+        "name": "max_fee_p99",
+        "type": "FLOAT"
+      },
+      {
+        "description": "Maximum fee bid over the day.",
+        "name": "max_fee_max",
+        "type": "FLOAT"
+      },
+      {
+        "description": "Minimun value of the maximum fee bid over the day.",
+        "name": "max_fee_min",
+        "type": "FLOAT"
+      },
+      {
+        "description": "Mode of the maximum fee bid over the day.",
+        "name": "max_fee_mode",
+        "type": "FLOAT"
+      },
+      {
+        "description": "First processed ledger sequence for the day being aggregated.",
+        "name": "min_ledger_sequence",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Last processed ledger sequence for the day being aggregated.",
+        "name": "max_ledger_sequence",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The count of the total number of ledgers closed on the Stellar Network.",
+        "name": "total_ledgers",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The number of ledgers which experienced a surge price, when compared to the total number of ledgers which closed on that day, in percentage.",
+        "name": "surge_price_pct",
+        "type": "FLOAT"
+      },
+      {
+        "name": "airflow_start_ts",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar_dbt/tables/fee_stats_agg",
+  "tableReference": {
+    "datasetId": "crypto_stellar_dbt",
+    "projectId": "crypto-stellar",
+    "tableId": "fee_stats_agg"
+  },
+  "timePartitioning": {
+    "field": "day_agg",
+    "type": "MONTH"
+  },
+  "type": "TABLE"
+}

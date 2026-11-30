@@ -1,0 +1,91 @@
+{
+  "clustering": {
+    "fields": [
+      "transaction_digest",
+      "object_id",
+      "version"
+    ]
+  },
+  "creationTime": "1764785866071",
+  "description": "Partitioned by Integer range. Clustered by transaction_digest, object_id, and version.",
+  "etag": "X19vdj7ijPiaDI/vYSUwxg==",
+  "id": "bigquery-public-data:crypto_sui_mainnet_us.TRANSACTION_OBJECT",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795693516694",
+  "location": "US",
+  "numActiveLogicalBytes": "1861748533610",
+  "numActivePhysicalBytes": "253877080928",
+  "numBytes": "11678348462909",
+  "numCurrentPhysicalBytes": "1870618958703",
+  "numLongTermBytes": "9816599929299",
+  "numLongTermLogicalBytes": "9816599929299",
+  "numLongTermPhysicalBytes": "1616741877775",
+  "numPartitions": "134",
+  "numRows": "74168726415",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "11678348462909",
+  "numTotalPhysicalBytes": "1870618958703",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "epoch"
+      }
+    ]
+  },
+  "rangePartitioning": {
+    "field": "epoch",
+    "range": {
+      "end": "100000",
+      "interval": "10",
+      "start": "0"
+    }
+  },
+  "schema": {
+    "fields": [
+      {
+        "mode": "REQUIRED",
+        "name": "object_id",
+        "type": "STRING"
+      },
+      {
+        "name": "version",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "transaction_digest",
+        "type": "STRING"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "checkpoint",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "epoch",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "timestamp_ms",
+        "type": "INTEGER"
+      },
+      {
+        "name": "input_kind",
+        "type": "STRING"
+      },
+      {
+        "name": "object_status",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_sui_mainnet_us/tables/TRANSACTION_OBJECT",
+  "tableReference": {
+    "datasetId": "crypto_sui_mainnet_us",
+    "projectId": "bigquery-public-data",
+    "tableId": "TRANSACTION_OBJECT"
+  },
+  "type": "TABLE"
+}

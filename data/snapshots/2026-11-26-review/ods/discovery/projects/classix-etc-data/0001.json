@@ -1,0 +1,16 @@
+{
+  "datasets": [
+    {
+      "datasetReference": {
+        "datasetId": "crypto_ethereum_classic",
+        "projectId": "classix-etc-data"
+      },
+      "id": "classix-etc-data:crypto_ethereum_classic",
+      "kind": "bigquery#dataset",
+      "location": "US",
+      "type": "DEFAULT"
+    }
+  ],
+  "etag": "D4C/ttDw6wmUI0TRqIAXHQ==",
+  "kind": "bigquery#datasetList"
+}

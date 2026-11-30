@@ -1,0 +1,67 @@
+{
+  "creationTime": "1756826618659",
+  "etag": "yEdwLmYM03291vJDt0rYbg==",
+  "id": "web3-publicgoods:ens._raw_base_registrar_events",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795659065677",
+  "location": "US",
+  "numActiveLogicalBytes": "9064146844",
+  "numActivePhysicalBytes": "1996671112",
+  "numBytes": "9064146844",
+  "numCurrentPhysicalBytes": "1996671112",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "18863678",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "9064146844",
+  "numTotalPhysicalBytes": "1996671112",
+  "schema": {
+    "fields": [
+      {
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "name": "transaction_index",
+        "type": "INTEGER"
+      },
+      {
+        "name": "log_index",
+        "type": "INTEGER"
+      },
+      {
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "name": "data",
+        "type": "STRING"
+      },
+      {
+        "mode": "REPEATED",
+        "name": "topics",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/web3-publicgoods/datasets/ens/tables/_raw_base_registrar_events",
+  "tableReference": {
+    "datasetId": "ens",
+    "projectId": "web3-publicgoods",
+    "tableId": "_raw_base_registrar_events"
+  },
+  "type": "TABLE"
+}

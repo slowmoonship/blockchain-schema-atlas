@@ -1,0 +1,101 @@
+{
+  "clustering": {
+    "fields": [
+      "timestamp"
+    ]
+  },
+  "creationTime": "1698649702348",
+  "description": "ESDTs of accounts (with history).",
+  "etag": "dYgskukDzmziPon/oGdNLg==",
+  "id": "bigquery-public-data:crypto_multiversx_mainnet_eu.accountsesdthistory",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1790936696697",
+  "location": "EU",
+  "numActiveLogicalBytes": "103717635397",
+  "numActivePhysicalBytes": "11114667308",
+  "numBytes": "103717635397",
+  "numCurrentPhysicalBytes": "11114667308",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "459752515",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "103717635397",
+  "numTotalPhysicalBytes": "11114667308",
+  "schema": {
+    "fields": [
+      {
+        "description": "A unique identifier (opaque).",
+        "mode": "NULLABLE",
+        "name": "_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The address in bech32 encoding.",
+        "mode": "NULLABLE",
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "description": "The (historical) ESDT balance, in atomic units.",
+        "mode": "NULLABLE",
+        "name": "balance",
+        "type": "STRING"
+      },
+      {
+        "description": "The identifier field is composed of the `token` field and the `nonce` field, hex encoded.",
+        "mode": "NULLABLE",
+        "name": "identifier",
+        "type": "STRING"
+      },
+      {
+        "description": "Whether the account was the sender (of the ESDT) when the balance changed.",
+        "mode": "NULLABLE",
+        "name": "isSender",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "Whether the address is a smart contract address.",
+        "mode": "NULLABLE",
+        "name": "isSmartContract",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "The shard of the account.",
+        "mode": "NULLABLE",
+        "name": "shardID",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "The timestamp when the address balance was changed.",
+        "mode": "NULLABLE",
+        "name": "timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The token name of the token.",
+        "mode": "NULLABLE",
+        "name": "token",
+        "type": "STRING"
+      },
+      {
+        "description": "The sequence number of the token. This field can be empty in the case of `FungibleESDT`.",
+        "mode": "NULLABLE",
+        "name": "tokenNonce",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The timestamp when the address balance was changed, in milliseconds.",
+        "name": "timestampMs",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_multiversx_mainnet_eu/tables/accountsesdthistory",
+  "tableReference": {
+    "datasetId": "crypto_multiversx_mainnet_eu",
+    "projectId": "bigquery-public-data",
+    "tableId": "accountsesdthistory"
+  },
+  "type": "TABLE"
+}

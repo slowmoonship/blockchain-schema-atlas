@@ -1,0 +1,3094 @@
+{
+  "datasets": [
+    {
+      "datasetReference": {
+        "datasetId": "agent_analytic_sample_dataset",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:agent_analytic_sample_dataset",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dataplex-data-documentation-published-location": "us-central1",
+        "dataplex-data-documentation-published-project": "bigquery-public-data",
+        "dataplex-data-documentation-published-scan": "crs-6979059d-0000-2d5a-b323-f4f5e802fd9c",
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "america_health_rankings",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:america_health_rankings",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "austin_311",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:austin_311",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "austin_bikeshare",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:austin_bikeshare",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "austin_crime",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:austin_crime",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "austin_incidents",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:austin_incidents",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "austin_waste",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:austin_waste",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "baseball",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:baseball",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "bbc_news",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:bbc_news",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "catalogSource": "BIGLAKE",
+      "datasetReference": {
+        "datasetId": "biglake-public-nyc-taxi-iceberg.public_data",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:biglake-public-nyc-taxi-iceberg.public_data",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "iceberg_rest_catalog": "biglake-public-nyc-taxi-iceberg"
+      },
+      "location": "us-central1",
+      "type": "BIGLAKE_ICEBERG"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "bigqueryml_ncaa",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:bigqueryml_ncaa",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "bitcoin_blockchain",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:bitcoin_blockchain",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "blackhole_database",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:blackhole_database",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "blockchain_analytics_ethereum_mainnet_us",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:blockchain_analytics_ethereum_mainnet_us",
+      "kind": "bigquery#dataset",
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "bls",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:bls",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "bls_qcew",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:bls_qcew",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "breathe",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:breathe",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "broadstreet_adi",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:broadstreet_adi",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public",
+        "freebqcovid": "freebqcovid"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "catalonian_mobile_coverage",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:catalonian_mobile_coverage",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "catalonian_mobile_coverage_eu",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:catalonian_mobile_coverage_eu",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "EU",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "census_bureau_acs",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:census_bureau_acs",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public",
+        "freebqcovid": "freebqcovid"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "census_bureau_construction",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:census_bureau_construction",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "census_bureau_international",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:census_bureau_international",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public",
+        "freebqcovid": "freebqcovid"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "census_bureau_usa",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:census_bureau_usa",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public",
+        "freebqcovid": "freebqcovid"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "census_opportunity_atlas",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:census_opportunity_atlas",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "census_utility",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:census_utility",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "cfpb_complaints",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:cfpb_complaints",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "chicago_crime",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:chicago_crime",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "chicago_taxi_trips",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:chicago_taxi_trips",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "clemson_dice",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:clemson_dice",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "cloud_storage_geo_index",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:cloud_storage_geo_index",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "cms_codes",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:cms_codes",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "cms_medicare",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:cms_medicare",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public",
+        "freebqcovid": "freebqcovid"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "cms_synthetic_patient_data_omop",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:cms_synthetic_patient_data_omop",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "country_codes",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:country_codes",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "covid19_aha",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:covid19_aha",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public",
+        "freebqcovid": "freebqcovid"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "covid19_covidtracking",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:covid19_covidtracking",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "covid19_ecdc",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:covid19_ecdc",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public",
+        "freebqcovid": "freebqcovid"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "covid19_ecdc_eu",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:covid19_ecdc_eu",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public",
+        "freebqcovid": "freebqcovid"
+      },
+      "location": "EU",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "covid19_genome_sequence",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:covid19_genome_sequence",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "covid19_geotab_mobility_impact",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:covid19_geotab_mobility_impact",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public",
+        "freebqcovid": "freebqcovid"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "covid19_geotab_mobility_impact_eu",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:covid19_geotab_mobility_impact_eu",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public",
+        "freebqcovid": "freebqcovid"
+      },
+      "location": "EU",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "covid19_google_mobility",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:covid19_google_mobility",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "covid19_google_mobility_eu",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:covid19_google_mobility_eu",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public",
+        "freebqcovid": "freebqcovid"
+      },
+      "location": "EU",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "covid19_govt_response",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:covid19_govt_response",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public",
+        "freebqcovid": "freebqcovid"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "covid19_italy",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:covid19_italy",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "covid19_italy_eu",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:covid19_italy_eu",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "EU",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "covid19_jhu_csse",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:covid19_jhu_csse",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public",
+        "freebqcovid": "freebqcovid"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "covid19_jhu_csse_eu",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:covid19_jhu_csse_eu",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public",
+        "freebqcovid": "freebqcovid"
+      },
+      "location": "EU",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "covid19_nyt",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:covid19_nyt",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "covid19_open_data",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:covid19_open_data",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public",
+        "freebqcovid": "freebqcovid"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "covid19_open_data_eu",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:covid19_open_data_eu",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public",
+        "freebqcovid": "freebqcovid"
+      },
+      "location": "EU",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "covid19_public_forecasts",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:covid19_public_forecasts",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public",
+        "freebqcovid": "freebqcovid"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "covid19_public_forecasts_asia_ne1",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:covid19_public_forecasts_asia_ne1",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "asia-northeast1",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "covid19_rxrx19",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:covid19_rxrx19",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public",
+        "freebqcovid": "freebqcovid"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "covid19_symptom_search",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:covid19_symptom_search",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public",
+        "freebqcovid": "freebqcovid"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "covid19_tracking",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:covid19_tracking",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public",
+        "freebqcovid": "freebqcovid"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "covid19_usafacts",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:covid19_usafacts",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public",
+        "freebqcovid": "freebqcovid"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "covid19_vaccination_access",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:covid19_vaccination_access",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "covid19_vaccination_search_insights",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:covid19_vaccination_search_insights",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "covid19_weathersource_com",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:covid19_weathersource_com",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public",
+        "freebqcovid": "freebqcovid"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "crypto_aptos_mainnet_us",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:crypto_aptos_mainnet_us",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dataplex-data-documentation-published-location": "us-central1",
+        "dataplex-data-documentation-published-project": "bigquery-public-data",
+        "dataplex-data-documentation-published-scan": "a9727bc4e-e667-4192-a25f-c3f7abb3eaaf",
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "crypto_aptos_testnet_us",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:crypto_aptos_testnet_us",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dataplex-data-documentation-published-location": "us-central1",
+        "dataplex-data-documentation-published-project": "bigquery-public-data",
+        "dataplex-data-documentation-published-scan": "afd8ddfc9-6e38-45e9-8082-ea14d8a95378",
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "crypto_band",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:crypto_band",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "crypto_bitcoin",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:crypto_bitcoin",
+      "kind": "bigquery#dataset",
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "crypto_bitcoin_cash",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:crypto_bitcoin_cash",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "crypto_dash",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:crypto_dash",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "crypto_dogecoin",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:crypto_dogecoin",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "crypto_ethereum",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:crypto_ethereum",
+      "kind": "bigquery#dataset",
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "crypto_ethereum_classic",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:crypto_ethereum_classic",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "crypto_iotex",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:crypto_iotex",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "crypto_kusama",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:crypto_kusama",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "crypto_litecoin",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:crypto_litecoin",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "crypto_multiversx_mainnet_eu",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:crypto_multiversx_mainnet_eu",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "EU",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "crypto_near_mainnet_us",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:crypto_near_mainnet_us",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "us-east1",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "crypto_polkadot",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:crypto_polkadot",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "crypto_polygon",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:crypto_polygon",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "crypto_solana_mainnet_us",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:crypto_solana_mainnet_us",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "us-central1",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "crypto_sui_mainnet_us",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:crypto_sui_mainnet_us",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "crypto_tezos",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:crypto_tezos",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "crypto_theta",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:crypto_theta",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "crypto_zcash",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:crypto_zcash",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "crypto_zilliqa",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:crypto_zilliqa",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "cymbal_investments",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:cymbal_investments",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "cymbal_pets",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:cymbal_pets",
+      "kind": "bigquery#dataset",
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "dataflix_covid",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:dataflix_covid",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "dataflix_traffic_safety",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:dataflix_traffic_safety",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "deepmind_alphafold",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:deepmind_alphafold",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "deps_dev_v1",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:deps_dev_v1",
+      "kind": "bigquery#dataset",
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "dimensions_ai_covid19",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:dimensions_ai_covid19",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "ebi_chembl",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:ebi_chembl",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "ebi_mgnify",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:ebi_mgnify",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "EU",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "ebi_surechembl",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:ebi_surechembl",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "eclipse_megamovie",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:eclipse_megamovie",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "epa_historical_air_quality",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:epa_historical_air_quality",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "ethereum_blockchain",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:ethereum_blockchain",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "etsi_technical_standards",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:etsi_technical_standards",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "faa",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:faa",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "fcc_political_ads",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:fcc_political_ads",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "fda_drug",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:fda_drug",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "fda_food",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:fda_food",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "fdic_banks",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:fdic_banks",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "fec",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:fec",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "fhir_synthea",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:fhir_synthea",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "ga4_obfuscated_sample_ecommerce",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:ga4_obfuscated_sample_ecommerce",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dataplex-data-documentation-published-location": "us-central1",
+        "dataplex-data-documentation-published-project": "bigquery-public-data",
+        "dataplex-data-documentation-published-scan": "a9aa348c0-803b-4505-9873-c3046efde919",
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "gbif",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:gbif",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "gdelt_hathitrustbooks",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:gdelt_hathitrustbooks",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "gdelt_internetarchivebooks",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:gdelt_internetarchivebooks",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "genomics_cannabis",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:genomics_cannabis",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "genomics_rice",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:genomics_rice",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "geo_census_blockgroups",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:geo_census_blockgroups",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "geo_census_tracts",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:geo_census_tracts",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "geo_international_ports",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:geo_international_ports",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "geo_openstreetmap",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:geo_openstreetmap",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public",
+        "freebqcovid": "freebqcovid"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "geo_us_boundaries",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:geo_us_boundaries",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dataplex-data-documentation-published-location": "us-central1",
+        "dataplex-data-documentation-published-project": "bigquery-public-data",
+        "dataplex-data-documentation-published-scan": "a7cff3fb3-e4a0-4874-baaf-0d7ec94c280c",
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "geo_us_census_places",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:geo_us_census_places",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "geo_us_roads",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:geo_us_roads",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "census_bureau": "us_census_bureau",
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public",
+        "geography": "geography",
+        "geospatial": "geospatial",
+        "gis": "geographic_information_system",
+        "roads": "us_roads"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "geo_whos_on_first",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:geo_whos_on_first",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "ghcn_d",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:ghcn_d",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "ghcn_m",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:ghcn_m",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "github_repos",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:github_repos",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dataplex-data-documentation-published-location": "us-central1",
+        "dataplex-data-documentation-published-project": "bigquery-public-data",
+        "dataplex-data-documentation-published-scan": "a0156a680-bbd4-4fb9-929c-c7b5fc3fea5d",
+        "dataplex-knowledge-engine-published-location": "us-central1",
+        "dataplex-knowledge-engine-published-project": "bigquery-public-data",
+        "dataplex-knowledge-engine-published-scan": "ab57c27db-dae0-44a1-bd47-40f77e38490d",
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "gnomAD",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:gnomAD",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "gnomAD_asiane1",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:gnomAD_asiane1",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "asia-northeast1",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "gnomAD_eu",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:gnomAD_eu",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "EU",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "goog_blockchain_arbitrum_one_us",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:goog_blockchain_arbitrum_one_us",
+      "kind": "bigquery#dataset",
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "goog_blockchain_avalanche_contract_chain_us",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:goog_blockchain_avalanche_contract_chain_us",
+      "kind": "bigquery#dataset",
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "goog_blockchain_cronos_mainnet_us",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:goog_blockchain_cronos_mainnet_us",
+      "kind": "bigquery#dataset",
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "goog_blockchain_ethereum_goerli_us",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:goog_blockchain_ethereum_goerli_us",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "goog_blockchain_ethereum_mainnet_us",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:goog_blockchain_ethereum_mainnet_us",
+      "kind": "bigquery#dataset",
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "goog_blockchain_fantom_opera_us",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:goog_blockchain_fantom_opera_us",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "goog_blockchain_optimism_mainnet_us",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:goog_blockchain_optimism_mainnet_us",
+      "kind": "bigquery#dataset",
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "goog_blockchain_polygon_mainnet_us",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:goog_blockchain_polygon_mainnet_us",
+      "kind": "bigquery#dataset",
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "goog_blockchain_tron_mainnet_us",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:goog_blockchain_tron_mainnet_us",
+      "kind": "bigquery#dataset",
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_ads",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:google_ads",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_ads_geo_mapping_asia_east1",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:google_ads_geo_mapping_asia_east1",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "asia-east1",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_ads_geo_mapping_asia_east2",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:google_ads_geo_mapping_asia_east2",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "asia-east2",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_ads_geo_mapping_asia_northeast1",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:google_ads_geo_mapping_asia_northeast1",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "asia-northeast1",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_ads_geo_mapping_asia_northeast2",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:google_ads_geo_mapping_asia_northeast2",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "asia-northeast2",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_ads_geo_mapping_asia_northeast3",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:google_ads_geo_mapping_asia_northeast3",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "asia-northeast3",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_ads_geo_mapping_asia_south1",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:google_ads_geo_mapping_asia_south1",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "asia-south1",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_ads_geo_mapping_asia_south2",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:google_ads_geo_mapping_asia_south2",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "asia-south2",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_ads_geo_mapping_asia_southeast1",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:google_ads_geo_mapping_asia_southeast1",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "asia-southeast1",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_ads_geo_mapping_asia_southeast2",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:google_ads_geo_mapping_asia_southeast2",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "asia-southeast2",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_ads_geo_mapping_australia_southeast1",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:google_ads_geo_mapping_australia_southeast1",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "australia-southeast1",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_ads_geo_mapping_australia_southeast2",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:google_ads_geo_mapping_australia_southeast2",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "australia-southeast2",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_ads_geo_mapping_eu",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:google_ads_geo_mapping_eu",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "EU",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_ads_geo_mapping_europe_central2",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:google_ads_geo_mapping_europe_central2",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "europe-central2",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_ads_geo_mapping_europe_north1",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:google_ads_geo_mapping_europe_north1",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "europe-north1",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_ads_geo_mapping_europe_southwest1",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:google_ads_geo_mapping_europe_southwest1",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "europe-southwest1",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_ads_geo_mapping_europe_west1",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:google_ads_geo_mapping_europe_west1",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "europe-west1",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_ads_geo_mapping_europe_west12",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:google_ads_geo_mapping_europe_west12",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "europe-west12",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_ads_geo_mapping_europe_west2",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:google_ads_geo_mapping_europe_west2",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "europe-west2",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_ads_geo_mapping_europe_west3",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:google_ads_geo_mapping_europe_west3",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "europe-west3",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_ads_geo_mapping_europe_west4",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:google_ads_geo_mapping_europe_west4",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "europe-west4",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_ads_geo_mapping_europe_west6",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:google_ads_geo_mapping_europe_west6",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "europe-west6",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_ads_geo_mapping_europe_west8",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:google_ads_geo_mapping_europe_west8",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "europe-west8",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_ads_geo_mapping_europe_west9",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:google_ads_geo_mapping_europe_west9",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "europe-west9",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_ads_geo_mapping_me_central1",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:google_ads_geo_mapping_me_central1",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "me-central1",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_ads_geo_mapping_me_central2",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:google_ads_geo_mapping_me_central2",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "me-central2",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_ads_geo_mapping_me_west1",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:google_ads_geo_mapping_me_west1",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "me-west1",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_ads_geo_mapping_northamerica_northeast1",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:google_ads_geo_mapping_northamerica_northeast1",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "northamerica-northeast1",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_ads_geo_mapping_northamerica_northeast2",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:google_ads_geo_mapping_northamerica_northeast2",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "northamerica-northeast2",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_ads_geo_mapping_southamerica_east1",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:google_ads_geo_mapping_southamerica_east1",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "southamerica-east1",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_ads_geo_mapping_southamerica_west1",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:google_ads_geo_mapping_southamerica_west1",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "southamerica-west1",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_ads_geo_mapping_us",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:google_ads_geo_mapping_us",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dataplex-data-documentation-published-location": "us-central1",
+        "dataplex-data-documentation-published-project": "bigquery-public-data",
+        "dataplex-data-documentation-published-scan": "ae270ce52-0a98-4eab-b566-f8f7a541b6ec",
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_ads_geo_mapping_us_central1",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:google_ads_geo_mapping_us_central1",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "us-central1",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_ads_geo_mapping_us_central2",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:google_ads_geo_mapping_us_central2",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "us-central2",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_ads_geo_mapping_us_east1",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:google_ads_geo_mapping_us_east1",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "us-east1",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_ads_geo_mapping_us_east4",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:google_ads_geo_mapping_us_east4",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "us-east4",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_ads_geo_mapping_us_east5",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:google_ads_geo_mapping_us_east5",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "us-east5",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_ads_geo_mapping_us_south1",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:google_ads_geo_mapping_us_south1",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "us-south1",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_ads_geo_mapping_us_west1",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:google_ads_geo_mapping_us_west1",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "us-west1",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_ads_geo_mapping_us_west2",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:google_ads_geo_mapping_us_west2",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "us-west2",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_ads_geo_mapping_us_west3",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:google_ads_geo_mapping_us_west3",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "us-west3",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_ads_geo_mapping_us_west4",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:google_ads_geo_mapping_us_west4",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "us-west4",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_ads_transparency_center",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:google_ads_transparency_center",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dataplex-data-documentation-published-location": "us-central1",
+        "dataplex-data-documentation-published-project": "bigquery-public-data",
+        "dataplex-data-documentation-published-scan": "a0f6b8d72-ebcd-4405-955f-76aff3f403ef",
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_analytics_sample",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:google_analytics_sample",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_books_ngrams_2020",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:google_books_ngrams_2020",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dataplex-data-documentation-published-location": "us-central1",
+        "dataplex-data-documentation-published-project": "bigquery-public-data",
+        "dataplex-data-documentation-published-scan": "abc8a031c-7956-45ca-9f78-96220cfaaf02",
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_cfe",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:google_cfe",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_cloud_release_notes",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:google_cloud_release_notes",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_dei",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:google_dei",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_patents_research",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:google_patents_research",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dataplex-data-documentation-published-location": "us-central1",
+        "dataplex-data-documentation-published-project": "bigquery-public-data",
+        "dataplex-data-documentation-published-scan": "a73347d2f-5ee1-48a2-9064-b4a2373ab48a",
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_political_ads",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:google_political_ads",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_trends",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:google_trends",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dataplex-data-documentation-published-location": "us-central1",
+        "dataplex-data-documentation-published-project": "bigquery-public-data",
+        "dataplex-data-documentation-published-scan": "af1a9671a-bad5-4f95-b79f-4c61789d2b72",
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "google_trends_hourly",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:google_trends_hourly",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dataplex-data-documentation-published-location": "us-central1",
+        "dataplex-data-documentation-published-project": "bigquery-public-data",
+        "dataplex-data-documentation-published-scan": "a713a1310-d4a8-4cdc-b97d-8f0bf0b23a53"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "gretel_synthetic_text_to_sql",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:gretel_synthetic_text_to_sql",
+      "kind": "bigquery#dataset",
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "hacker_news",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:hacker_news",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "hud_zipcode_crosswalk",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:hud_zipcode_crosswalk",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "human_genome_variants",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:human_genome_variants",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "human_variant_annotation",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:human_variant_annotation",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "idc_current",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:idc_current",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dataplex-data-documentation-published-location": "us-central1",
+        "dataplex-data-documentation-published-project": "bigquery-public-data",
+        "dataplex-data-documentation-published-scan": "a7b0bc086-8459-40e5-837e-01e1c2a9b1d0",
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "idc_current_clinical",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:idc_current_clinical",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "idc_v1",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:idc_v1",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "idc_v10",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:idc_v10",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "idc_v11",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:idc_v11",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "idc_v11_clinical",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:idc_v11_clinical",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "idc_v12",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:idc_v12",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "idc_v12_clinical",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:idc_v12_clinical",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "idc_v13",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:idc_v13",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "idc_v13_clinical",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:idc_v13_clinical",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    }
+  ],
+  "etag": "B/Ej6b46EK1r71EzXJDZsg==",
+  "kind": "bigquery#datasetList",
+  "nextPageToken": "ChBpZGNfdjEzX2NsaW5pY2FsGg5tYWRlQnlCaWdxdWVyeSIMCJKhsNgGEIi3vqkC"
+}

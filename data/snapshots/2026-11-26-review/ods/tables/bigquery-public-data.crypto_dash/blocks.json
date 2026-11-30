@@ -1,0 +1,121 @@
+{
+  "creationTime": "1547202847271",
+  "description": "All blocks.\nData is exported using https://github.com/blockchain-etl/bitcoin-etl",
+  "etag": "SRkWn79JBk/0j0RcKu818w==",
+  "id": "bigquery-public-data:crypto_dash.blocks",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1685460684683",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "543061143",
+  "numCurrentPhysicalBytes": "207461514",
+  "numLongTermBytes": "543061143",
+  "numLongTermLogicalBytes": "543061143",
+  "numLongTermPhysicalBytes": "207461514",
+  "numPartitions": "113",
+  "numRows": "1878841",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "543061143",
+  "numTotalPhysicalBytes": "207461514",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "timestamp_month"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "Hash of this block",
+        "mode": "REQUIRED",
+        "name": "hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The size of block data in bytes",
+        "mode": "NULLABLE",
+        "name": "size",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The size of block data in bytes excluding witness data",
+        "mode": "NULLABLE",
+        "name": "stripped_size",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Three times the base size plus the total size. https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki",
+        "mode": "NULLABLE",
+        "name": "weight",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The number of the block",
+        "mode": "REQUIRED",
+        "name": "number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Protocol version specified in block header",
+        "mode": "NULLABLE",
+        "name": "version",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The root node of a Merkle tree, where leaves are transaction hashes",
+        "mode": "NULLABLE",
+        "name": "merkle_root",
+        "type": "STRING"
+      },
+      {
+        "description": "Block creation timestamp specified in block header",
+        "mode": "REQUIRED",
+        "name": "timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Month of the block creation timestamp specified in block header",
+        "mode": "REQUIRED",
+        "name": "timestamp_month",
+        "type": "DATE"
+      },
+      {
+        "description": "Difficulty solution specified in block header",
+        "mode": "NULLABLE",
+        "name": "nonce",
+        "type": "STRING"
+      },
+      {
+        "description": "Difficulty threshold specified in block header",
+        "mode": "NULLABLE",
+        "name": "bits",
+        "type": "STRING"
+      },
+      {
+        "description": "Data specified in the coinbase transaction of this block",
+        "mode": "NULLABLE",
+        "name": "coinbase_param",
+        "type": "STRING"
+      },
+      {
+        "description": "Number of transactions included in this block",
+        "mode": "NULLABLE",
+        "name": "transaction_count",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_dash/tables/blocks",
+  "tableReference": {
+    "datasetId": "crypto_dash",
+    "projectId": "bigquery-public-data",
+    "tableId": "blocks"
+  },
+  "timePartitioning": {
+    "field": "timestamp_month",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

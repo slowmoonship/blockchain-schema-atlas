@@ -1,0 +1,215 @@
+{
+  "clustering": {
+    "fields": [
+      "account_id",
+      "last_modified_ledger"
+    ]
+  },
+  "creationTime": "1725497212158",
+  "etag": "Hy0fT0LXYA3bmr3q9xy/eQ==",
+  "id": "crypto-stellar:crypto_stellar.accounts",
+  "kind": "bigquery#table",
+  "labels": {
+    "dataplex-data-documentation-published-location": "us-central1",
+    "dataplex-data-documentation-published-project": "hubble-261722",
+    "dataplex-data-documentation-published-scan": "a09b0f38d-7a84-4b7e-bbc3-d48806913dd2"
+  },
+  "lastModifiedTime": "1795693325699",
+  "location": "US",
+  "numActiveLogicalBytes": "3633584048177",
+  "numActivePhysicalBytes": "254466861368",
+  "numBytes": "3633584048177",
+  "numCurrentPhysicalBytes": "254466861368",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numPartitions": "136",
+  "numRows": "12928558736",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "3633584048177",
+  "numTotalPhysicalBytes": "254466861368",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "batch_run_date"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "The unique identifier of the account.",
+        "mode": "NULLABLE",
+        "name": "account_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The number of units of XLM held by the account",
+        "mode": "NULLABLE",
+        "name": "balance",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The sum of all buy offers owned by this account for XLM only",
+        "mode": "NULLABLE",
+        "name": "buying_liabilities",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The sum of all sell offers owned by this account for XLM only",
+        "mode": "NULLABLE",
+        "name": "selling_liabilities",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The account's current sequence number. The sequence number controls operations applied to an account. Operations must submit a unique sequence number that is incremented by 1 in order to apply the operation to the account so that account changes will not collide within a ledger.",
+        "mode": "NULLABLE",
+        "name": "sequence_number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The total number of ledger entries connected to this account. Ledger entries include: trustlines, offers, signers, and data entries. (Claimable balances are counted under sponsoring entries, not subentries). Any newly created trustline, offer, signer or data entry will increase the number of subentries by 1. Accounts may have up to 1,000 subentries",
+        "mode": "NULLABLE",
+        "name": "num_subentries",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Deprecated: The account address to receive an inflation payment when they are disbursed on the network.",
+        "mode": "NULLABLE",
+        "name": "inflation_destination",
+        "type": "STRING"
+      },
+      {
+        "description": "Denotes the enabling and disabling of certain asset issuer privileges.",
+        "mode": "NULLABLE",
+        "name": "flags",
+        "type": "INTEGER"
+      },
+      {
+        "description": "URL of home domain linked to wallet",
+        "mode": "NULLABLE",
+        "name": "home_domain",
+        "type": "STRING"
+      },
+      {
+        "description": "The weight of the master key, which is the private key for this account. If a master key is '0', the account is locked and cannot be used.",
+        "mode": "NULLABLE",
+        "name": "master_weight",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The sum of the weight of all signatures that sign a transaction for the low threshold operation. The weight must exceed the set threshold for the operation to succeed.",
+        "mode": "NULLABLE",
+        "name": "threshold_low",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The sum of the weight of all signatures that sign a transaction for the medium threshold operation. The weight must exceed the set threshold for the operation to succeed.",
+        "mode": "NULLABLE",
+        "name": "threshold_medium",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The sum of the weight of all signatures that sign a transaction for the high threshold operation. The weight must exceed the set threshold for the operation to succeed.",
+        "mode": "NULLABLE",
+        "name": "threshold_high",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The ledger sequence number when the ledger entry was last modified. Deletions do not count as a modification and will report the prior modification sequence number",
+        "mode": "NULLABLE",
+        "name": "last_modified_ledger",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Code that describes the ledger entry change type that was applied to the ledger entry.",
+        "mode": "NULLABLE",
+        "name": "ledger_entry_change",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Indicates whether the ledger entry (account, claimable balance, trust line, offer, liquidity pool) has been deleted or not. Once an entry is deleted, it cannot be recovered.",
+        "mode": "NULLABLE",
+        "name": "deleted",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "String representation of the run id for a given DAG in Airflow. Takes the form of \"scheduled__<batch_end_date>-<dag_alias>\". Batch ids are unique to the batch and help with monitoring and rerun capabilities",
+        "mode": "NULLABLE",
+        "name": "batch_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The start date for the batch interval. When taken with the date in the batch_id, the date represents the interval of ledgers processed. The batch run date can be seen as a proxy of closed_at for a ledger.",
+        "mode": "NULLABLE",
+        "name": "batch_run_date",
+        "type": "DATETIME"
+      },
+      {
+        "description": "The timestamp in UTC when a batch of records was inserted into the database. This field can help identify if a batch executed in real time or as part of a backfill. The timestamp should not be used during ad hoc analysis and is useful for data engineering purposes.",
+        "mode": "NULLABLE",
+        "name": "batch_insert_ts",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The account address of the sponsor who is paying the reserves for this ledger entry.",
+        "mode": "NULLABLE",
+        "name": "sponsor",
+        "type": "STRING"
+      },
+      {
+        "description": "The number of reserves sponsored for this account (meaning another account is paying for the minimum balance). Sponsored entries do not incur any reserve requirement on the account that owns the entry.",
+        "mode": "NULLABLE",
+        "name": "num_sponsored",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The number of reserves sponsored by this account. Entries sponsored by this account incur a reserve requirement.",
+        "mode": "NULLABLE",
+        "name": "num_sponsoring",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The unsigned 32-bit ledger number of the sequence number's age.",
+        "mode": "NULLABLE",
+        "name": "sequence_ledger",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The UNIX timestamp of the sequence number's age.",
+        "mode": "NULLABLE",
+        "name": "sequence_time",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Timestamp in UTC when this ledger closed and committed to the network. Ledgers are expected to close ~every 5 seconds",
+        "mode": "NULLABLE",
+        "name": "closed_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Ledger close time in milliseconds since the Unix epoch",
+        "mode": "NULLABLE",
+        "name": "closed_at_ms",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The sequence number of this ledger. It represents the order of the ledger within the Stellar blockchain. Each ledger has a unique sequence number that increments with every new ledger, ensuring that ledgers are processed in the correct order.",
+        "mode": "NULLABLE",
+        "name": "ledger_sequence",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar/tables/accounts",
+  "tableReference": {
+    "datasetId": "crypto_stellar",
+    "projectId": "crypto-stellar",
+    "tableId": "accounts"
+  },
+  "timePartitioning": {
+    "field": "batch_run_date",
+    "type": "MONTH"
+  },
+  "type": "TABLE"
+}

@@ -1,0 +1,109 @@
+{
+  "creationTime": "1698650394160",
+  "description": "Delegators.",
+  "etag": "UhX6sb/BZlridxISfyaprw==",
+  "id": "bigquery-public-data:crypto_multiversx_mainnet_eu.delegators",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1791797134705",
+  "location": "EU",
+  "numActiveLogicalBytes": "26703208",
+  "numActivePhysicalBytes": "10835373",
+  "numBytes": "26703208",
+  "numCurrentPhysicalBytes": "10835373",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "121911",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "26703208",
+  "numTotalPhysicalBytes": "10835373",
+  "schema": {
+    "fields": [
+      {
+        "description": "A unique identifier (opaque).",
+        "mode": "NULLABLE",
+        "name": "_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The EGLD amount of the active stake (not undelegated nor unbondable).",
+        "mode": "NULLABLE",
+        "name": "activeStake",
+        "type": "STRING"
+      },
+      {
+        "description": "The EGLD amount of the active stake (not undelegated nor unbondable), in a numeric format. Example: 1.5.",
+        "mode": "NULLABLE",
+        "name": "activeStakeNum",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The last moment of an interaction with the delegation contract.",
+        "mode": "NULLABLE",
+        "name": "timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The address in bech32 encoding of the delegator.",
+        "mode": "NULLABLE",
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "description": "The bech32 encoded address of the staking provider contract to whom it was delegated to.",
+        "mode": "NULLABLE",
+        "name": "contract",
+        "type": "STRING"
+      },
+      {
+        "description": "The unDelegateInfo contains a list with data about the unDelegated values.",
+        "fields": [
+          {
+            "description": "",
+            "mode": "NULLABLE",
+            "name": "id",
+            "type": "STRING"
+          },
+          {
+            "description": "The timestamp when the unDelegation operation was done.",
+            "mode": "NULLABLE",
+            "name": "timestamp",
+            "type": "TIMESTAMP"
+          },
+          {
+            "description": "The EGLD amount that was undelegated.",
+            "mode": "NULLABLE",
+            "name": "value",
+            "type": "STRING"
+          },
+          {
+            "description": "The EGLD amount that was undelegated, in a numeric format (example: 1.5).",
+            "mode": "NULLABLE",
+            "name": "valueNum",
+            "type": "FLOAT"
+          },
+          {
+            "description": "The timestamp when the unDelegation operation was done, in milliseconds.",
+            "name": "timestampMs",
+            "type": "INTEGER"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "unDelegateInfo",
+        "type": "RECORD"
+      },
+      {
+        "description": "The last moment of an interaction with the delegation contract, in milliseconds.",
+        "name": "timestampMs",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_multiversx_mainnet_eu/tables/delegators",
+  "tableReference": {
+    "datasetId": "crypto_multiversx_mainnet_eu",
+    "projectId": "bigquery-public-data",
+    "tableId": "delegators"
+  },
+  "type": "TABLE"
+}

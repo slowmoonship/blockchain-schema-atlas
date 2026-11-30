@@ -1,0 +1,57 @@
+{
+  "etag": "pcenAUZK6oBlSqrS8r0wxA==",
+  "kind": "bigquery#tableList",
+  "tables": [
+    {
+      "creationTime": "1786049584941",
+      "id": "bigquery-public-data:crypto_bitcoin.blocks",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_bitcoin",
+        "projectId": "bigquery-public-data",
+        "tableId": "blocks"
+      },
+      "type": "VIEW",
+      "view": {
+        "privacyPolicy": {}
+      }
+    },
+    {
+      "creationTime": "1786049592584",
+      "id": "bigquery-public-data:crypto_bitcoin.inputs",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_bitcoin",
+        "projectId": "bigquery-public-data",
+        "tableId": "inputs"
+      },
+      "type": "VIEW"
+    },
+    {
+      "creationTime": "1786049600155",
+      "id": "bigquery-public-data:crypto_bitcoin.outputs",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_bitcoin",
+        "projectId": "bigquery-public-data",
+        "tableId": "outputs"
+      },
+      "type": "VIEW"
+    },
+    {
+      "creationTime": "1786049607772",
+      "id": "bigquery-public-data:crypto_bitcoin.transactions",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_bitcoin",
+        "projectId": "bigquery-public-data",
+        "tableId": "transactions"
+      },
+      "type": "VIEW",
+      "view": {
+        "privacyPolicy": {}
+      }
+    }
+  ],
+  "totalItems": 4
+}

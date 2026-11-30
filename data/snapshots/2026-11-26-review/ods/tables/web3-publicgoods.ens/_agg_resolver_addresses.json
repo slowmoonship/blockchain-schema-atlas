@@ -1,0 +1,69 @@
+{
+  "creationTime": "1795663212289",
+  "etag": "U/Q0Q+hs1aoqJZrOMGorSw==",
+  "id": "web3-publicgoods:ens._agg_resolver_addresses",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795663212290",
+  "location": "US",
+  "numActiveLogicalBytes": "1197663240",
+  "numActivePhysicalBytes": "1818493797",
+  "numBytes": "1197663240",
+  "numCurrentPhysicalBytes": "227527198",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "2863010",
+  "numTimeTravelPhysicalBytes": "1590966599",
+  "numTotalLogicalBytes": "1197663240",
+  "numTotalPhysicalBytes": "1818493797",
+  "schema": {
+    "fields": [
+      {
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "name": "node",
+        "type": "STRING"
+      },
+      {
+        "fields": [
+          {
+            "name": "coinType",
+            "type": "INTEGER"
+          },
+          {
+            "name": "newAddress",
+            "type": "STRING"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "addresses_array",
+        "type": "RECORD"
+      },
+      {
+        "name": "addresses_json",
+        "type": "STRING"
+      },
+      {
+        "name": "supported_cointypes",
+        "type": "STRING"
+      },
+      {
+        "name": "address_count",
+        "type": "INTEGER"
+      },
+      {
+        "name": "last_updated_timestamp",
+        "type": "TIMESTAMP"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/web3-publicgoods/datasets/ens/tables/_agg_resolver_addresses",
+  "tableReference": {
+    "datasetId": "ens",
+    "projectId": "web3-publicgoods",
+    "tableId": "_agg_resolver_addresses"
+  },
+  "type": "TABLE"
+}

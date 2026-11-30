@@ -1,0 +1,177 @@
+{
+  "clustering": {
+    "fields": [
+      "block_timestamp",
+      "tx_version",
+      "change_type",
+      "address"
+    ]
+  },
+  "creationTime": "1713443562308",
+  "etag": "UV+8LQ7qF0VBLhHwAauxBA==",
+  "id": "bigquery-public-data:crypto_aptos_testnet_us.resources",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795654826521",
+  "location": "US",
+  "numActiveLogicalBytes": "4930114726544",
+  "numActivePhysicalBytes": "207413213301",
+  "numBytes": "27781598463275",
+  "numCurrentPhysicalBytes": "1598712645734",
+  "numLongTermBytes": "22851483736731",
+  "numLongTermLogicalBytes": "22851483736731",
+  "numLongTermPhysicalBytes": "1391299432433",
+  "numPartitions": "667",
+  "numRows": "41228154371",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "27781598463275",
+  "numTotalPhysicalBytes": "1598712645734",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_height"
+      }
+    ]
+  },
+  "rangePartitioning": {
+    "field": "block_height",
+    "range": {
+      "end": "4000000000",
+      "interval": "1000000",
+      "start": "0"
+    }
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "The block height this resource write/delete occurred during.",
+        "mode": "REQUIRED",
+        "name": "block_height",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The timestamp of the block this change occurred during.",
+        "mode": "REQUIRED",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The unix timestamp of when the block was finalized.",
+        "fields": [
+          {
+            "description": "The number of seconds since the unix epoch.",
+            "mode": "REQUIRED",
+            "name": "seconds",
+            "type": "INTEGER"
+          },
+          {
+            "description": "The number of nanoseconds that have elapsed since the beginning of the second specified in the seconds field.",
+            "mode": "REQUIRED",
+            "name": "nanos",
+            "type": "INTEGER"
+          }
+        ],
+        "mode": "REQUIRED",
+        "name": "block_unixtimestamp",
+        "type": "RECORD"
+      },
+      {
+        "description": "The version of the transaction containing the change.",
+        "mode": "REQUIRED",
+        "name": "tx_version",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The hash of the transaction containing the change.",
+        "mode": "REQUIRED",
+        "name": "tx_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Only applicable with changes occuring during a `user` transactions, represents the `n` transaction committed by the account, and is incremented each time an account commits a transaction.  Can be used as an unique identifier for a transaction among a singular user. ",
+        "mode": "NULLABLE",
+        "name": "tx_sequence_number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The index of the change within the transaction.",
+        "mode": "REQUIRED",
+        "name": "change_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "A hex encoded 32 byte Aptos account address.  This is represented in a string as a 64 character hex string, left padded with zeros.",
+        "mode": "NULLABLE",
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "description": "The state key hash",
+        "mode": "REQUIRED",
+        "name": "state_key_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The type of change, either `delete_resource` or `write_resource`.",
+        "mode": "REQUIRED",
+        "name": "change_type",
+        "type": "STRING"
+      },
+      {
+        "description": "A struct tag representing the resource written.",
+        "fields": [
+          {
+            "description": "A hex encoded 32 byte Aptos account address represented as a 64 character string, left-padded with zeros.",
+            "mode": "REQUIRED",
+            "name": "address",
+            "type": "STRING"
+          },
+          {
+            "description": "Module of the struct tag",
+            "mode": "REQUIRED",
+            "name": "module",
+            "type": "STRING"
+          },
+          {
+            "description": "The name of the struct tag",
+            "mode": "REQUIRED",
+            "name": "name",
+            "type": "STRING"
+          },
+          {
+            "description": "List of the generic type parameters",
+            "mode": "REPEATED",
+            "name": "generic_type_params",
+            "type": "STRING"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "struct_tag",
+        "type": "RECORD"
+      },
+      {
+        "description": "String representing the type of the resource.",
+        "mode": "NULLABLE",
+        "name": "type_str",
+        "type": "STRING"
+      },
+      {
+        "description": "Applicable when type is `write_resource`, the data representing the resource.",
+        "mode": "NULLABLE",
+        "name": "resource",
+        "type": "JSON"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "tx_sequence_number_big",
+        "type": "NUMERIC"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_aptos_testnet_us/tables/resources",
+  "tableReference": {
+    "datasetId": "crypto_aptos_testnet_us",
+    "projectId": "bigquery-public-data",
+    "tableId": "resources"
+  },
+  "type": "TABLE"
+}

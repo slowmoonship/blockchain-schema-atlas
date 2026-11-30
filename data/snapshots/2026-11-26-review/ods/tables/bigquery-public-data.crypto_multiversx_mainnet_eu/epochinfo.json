@@ -1,0 +1,49 @@
+{
+  "creationTime": "1698650394655",
+  "description": "Epoch info.",
+  "etag": "ZEINeQd+pOuB7Jm8DOlG2A==",
+  "id": "bigquery-public-data:crypto_multiversx_mainnet_eu.epochinfo",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1791797134899",
+  "location": "EU",
+  "numActiveLogicalBytes": "107704",
+  "numActivePhysicalBytes": "48882",
+  "numBytes": "107704",
+  "numCurrentPhysicalBytes": "48882",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "2261",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "107704",
+  "numTotalPhysicalBytes": "48882",
+  "schema": {
+    "fields": [
+      {
+        "description": "The epoch number.",
+        "mode": "NULLABLE",
+        "name": "_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The accumulated fees that were payed in the epoch.",
+        "mode": "NULLABLE",
+        "name": "accumulatedFees",
+        "type": "STRING"
+      },
+      {
+        "description": "The developer fees that were accumulated in the epoch.",
+        "mode": "NULLABLE",
+        "name": "developerFees",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_multiversx_mainnet_eu/tables/epochinfo",
+  "tableReference": {
+    "datasetId": "crypto_multiversx_mainnet_eu",
+    "projectId": "bigquery-public-data",
+    "tableId": "epochinfo"
+  },
+  "type": "TABLE"
+}

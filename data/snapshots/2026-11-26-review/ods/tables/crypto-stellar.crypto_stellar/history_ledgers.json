@@ -1,0 +1,216 @@
+{
+  "clustering": {
+    "fields": [
+      "sequence",
+      "closed_at"
+    ]
+  },
+  "creationTime": "1721164783499",
+  "etag": "1wL37RdIUZpcFK7uzoZSHA==",
+  "id": "crypto-stellar:crypto_stellar.history_ledgers",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795693289536",
+  "location": "US",
+  "numActiveLogicalBytes": "130048410434",
+  "numActivePhysicalBytes": "35810840536",
+  "numBytes": "130048410434",
+  "numCurrentPhysicalBytes": "35810840536",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numPartitions": "136",
+  "numRows": "65681305",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "130048410434",
+  "numTotalPhysicalBytes": "35810840536",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "closed_at"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "The sequence number that corresponds to the individual ledgers. As ledgers are written to the network, the sequence is incremented by 1",
+        "mode": "NULLABLE",
+        "name": "sequence",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The hex-encoded SHA-256 hash that represents the ledger's XDR-encoded form",
+        "mode": "NULLABLE",
+        "name": "ledger_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The hex-encoded SHA-256 hash of the ledger that immediately precedes this ledger",
+        "mode": "NULLABLE",
+        "name": "previous_ledger_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The number of successful transactions submitted and completed by the network in this ledger",
+        "mode": "NULLABLE",
+        "name": "transaction_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The total number of successful operations applied to this ledger",
+        "mode": "NULLABLE",
+        "name": "operation_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Timestamp in UTC when this ledger closed and committed to the network. Ledgers are expected to close ~every 5 seconds",
+        "mode": "NULLABLE",
+        "name": "closed_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Ledger close time in milliseconds since the Unix epoch",
+        "mode": "NULLABLE",
+        "name": "closed_at_ms",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Unique identifier for the ledger",
+        "mode": "NULLABLE",
+        "name": "id",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Total number of lumens in circulation",
+        "mode": "NULLABLE",
+        "name": "total_coins",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The cumulative sum of all transaction fees (in stroops) ever collected by the network as of this ledger's close. This is a running balance stored in the ledger header, not the fees for a single ledger.",
+        "mode": "NULLABLE",
+        "name": "fee_pool",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The fee (in stroops) the network charges per operation in a transaction for the given ledger. The minimum base fee is 100, with the ability to increase if transaction demand exceeds ledger capacity. When this occurs, the ledger enters surge pricing.",
+        "mode": "NULLABLE",
+        "name": "base_fee",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The reserve (in stroops) the network requires an account to retain as a minimum balance in order to be a valid account on the network. The current minimum reserve is 10 XLM.",
+        "mode": "NULLABLE",
+        "name": "base_reserve",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The maximum number of operations that Stellar validator nodes have agreed to process in a given ledger. Since Protocol 11, ledger capacity has been measured in operations rather than transactions.",
+        "mode": "NULLABLE",
+        "name": "max_tx_set_size",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The protocol verstion that the Stellar network was running when this ledger was committed. Protocol versions are released ~every 6 months.",
+        "mode": "NULLABLE",
+        "name": "protocol_version",
+        "type": "INTEGER"
+      },
+      {
+        "description": "A base64-encoded string of the raw LedgerHeader xdr struct for this ledger",
+        "mode": "NULLABLE",
+        "name": "ledger_header",
+        "type": "BYTES"
+      },
+      {
+        "description": "The number of successful transactions submitted and completed by the network in this ledger",
+        "mode": "NULLABLE",
+        "name": "successful_transaction_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The number of failed transactions submitted to the network in this ledger. The transaction was still paid for but contained an error that prevented it from executing",
+        "mode": "NULLABLE",
+        "name": "failed_transaction_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The total number of operations in the transaction set for this ledger, including failed transactions.",
+        "mode": "NULLABLE",
+        "name": "tx_set_operation_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "String representation of the run id for a given DAG in Airflow. Takes the form of \"scheduled__<batch_end_date>-<dag_alias>\". Batch ids are unique to the batch and help with monitoring and rerun capabilities",
+        "mode": "NULLABLE",
+        "name": "batch_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The start date for the batch interval. When taken with the date in the batch_id, the date represents the interval of ledgers processed. The batch run date can be seen as a proxy of closed_at for a ledger.",
+        "mode": "NULLABLE",
+        "name": "batch_run_date",
+        "type": "DATETIME"
+      },
+      {
+        "description": "The timestamp in UTC when a batch of records was inserted into the database. This field can help identify if a batch executed in real time or as part of a backfill. The timestamp should not be used during ad hoc analysis and is useful for data engineering purposes.",
+        "mode": "NULLABLE",
+        "name": "batch_insert_ts",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The fee associated with writing 1KB of data to the Soroban ledger.The write fee is dynamic fee that grows linearly with the size of the ledger. The write fee for a given ledger is recorded in the ledger header and has a direct relationship to the bucketlist size of the ledger db.",
+        "mode": "NULLABLE",
+        "name": "soroban_fee_write_1kb",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The id of winning validator node which is allowed to write transaction set to the network. The winning validator is decided by the network.",
+        "mode": "NULLABLE",
+        "name": "node_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The signing hash of the validator node which writes the transaction set to the network.This signature ensures the integrity and authenticity of the ledger, confirming that it has not been tampered with.",
+        "mode": "NULLABLE",
+        "name": "signature",
+        "type": "STRING"
+      },
+      {
+        "description": "Size of BucketListDB DB, which is used to store flat XDR files.",
+        "mode": "NULLABLE",
+        "name": "total_byte_size_of_bucket_list",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The total size, in bytes, of the live Soroban state: the in-memory ledger state introduced in Protocol 23 that replaced the bucket list as the input to Soroban rent fees. Reported by Stellar Core at each ledger close.",
+        "mode": "NULLABLE",
+        "name": "total_byte_size_of_live_soroban_state",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The list of type of keys which have been evicted in a given ledger entry.",
+        "mode": "REPEATED",
+        "name": "evicted_ledger_keys_type",
+        "type": "STRING"
+      },
+      {
+        "description": "The list of keys hash which have been evicted in a given ledger entry.",
+        "mode": "REPEATED",
+        "name": "evicted_ledger_keys_hash",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar/tables/history_ledgers",
+  "tableReference": {
+    "datasetId": "crypto_stellar",
+    "projectId": "crypto-stellar",
+    "tableId": "history_ledgers"
+  },
+  "timePartitioning": {
+    "field": "closed_at",
+    "type": "MONTH"
+  },
+  "type": "TABLE"
+}

@@ -1,0 +1,805 @@
+{
+  "bitcoin": {
+    "dataset": "bigquery-public-data.crypto_bitcoin",
+    "protocol": [
+      "UTXO"
+    ],
+    "sources": [
+      "bitcoin_protocol",
+      "bitcoin_etl"
+    ],
+    "summary": "输入引用先前输出。在公开数据入口中，交易保留嵌套项，输入和输出也作为独立视图可读。",
+    "nodes": [
+      "blocks",
+      "transactions",
+      "transactions#inputs",
+      "transactions#outputs",
+      "inputs",
+      "outputs"
+    ],
+    "edges": [
+      [
+        "blocks",
+        "transactions",
+        "P",
+        "区块包含交易",
+        "bitcoin_protocol"
+      ],
+      [
+        "transactions",
+        "transactions#inputs",
+        "W",
+        "保留重复输入项"
+      ],
+      [
+        "transactions",
+        "transactions#outputs",
+        "W",
+        "保留重复输出项"
+      ],
+      [
+        "transactions#inputs",
+        "inputs",
+        "W",
+        "同时暴露输入粒度"
+      ],
+      [
+        "transactions#outputs",
+        "outputs",
+        "W",
+        "同时暴露输出粒度"
+      ],
+      [
+        "inputs",
+        "outputs",
+        "P",
+        "输入引用先前输出",
+        "bitcoin_protocol"
+      ]
+    ]
+  },
+  "zcash": {
+    "dataset": "bigquery-public-data.crypto_zcash",
+    "protocol": [
+      "UTXO",
+      "PRIVACY_TRANSACTION"
+    ],
+    "sources": [
+      "zcash_protocol",
+      "bitcoin_etl"
+    ],
+    "summary": "透明输入输出沿用 UTXO。ETL 也会把部分 shielded 数据映射到输入输出结构。其粒度无法据此追溯屏蔽收款人。",
+    "nodes": [
+      "blocks",
+      "transactions",
+      "transactions#inputs",
+      "transactions#outputs",
+      "inputs",
+      "outputs"
+    ],
+    "edges": [
+      [
+        "blocks",
+        "transactions",
+        "P",
+        "区块包含交易",
+        "zcash_protocol"
+      ],
+      [
+        "transactions",
+        "transactions#inputs",
+        "W",
+        "包含映射的输入项"
+      ],
+      [
+        "transactions",
+        "transactions#outputs",
+        "W",
+        "包含映射的输出项"
+      ],
+      [
+        "transactions#inputs",
+        "inputs",
+        "W",
+        "独立输入入口"
+      ],
+      [
+        "transactions#outputs",
+        "outputs",
+        "W",
+        "独立输出入口"
+      ]
+    ]
+  },
+  "ethereum": {
+    "dataset": "bigquery-public-data.goog_blockchain_ethereum_mainnet_us",
+    "protocol": [
+      "EVM",
+      "ACCOUNT_BASED"
+    ],
+    "sources": [
+      "ethereum_protocol",
+      "google_schema"
+    ],
+    "summary": "执行请求、回执和日志表达不同粒度。Analytics 同时暴露 trace、解码事件、状态与按地址查询的入口。",
+    "nodes": [
+      "blocks",
+      "transactions",
+      "receipts",
+      "logs",
+      "decoded_events",
+      "traces",
+      "accounts_state",
+      "transactions_by_to_address"
+    ],
+    "edges": [
+      [
+        "blocks",
+        "transactions",
+        "P",
+        "区块包含交易",
+        "ethereum_protocol"
+      ],
+      [
+        "transactions",
+        "receipts",
+        "P",
+        "交易产生回执",
+        "ethereum_protocol"
+      ],
+      [
+        "receipts",
+        "logs",
+        "P",
+        "回执记录日志",
+        "ethereum_protocol"
+      ],
+      [
+        "logs",
+        "decoded_events",
+        "W",
+        "解码事件另行发布",
+        "google_schema"
+      ],
+      [
+        "transactions",
+        "traces",
+        "W",
+        "另行发布调用轨迹",
+        "google_schema"
+      ],
+      [
+        "transactions",
+        "transactions_by_to_address",
+        "W",
+        "另有地址查询入口",
+        "google_schema"
+      ],
+      [
+        "accounts_state",
+        "blocks",
+        "I",
+        "候选区块哈希",
+        [
+          "block_hash"
+        ],
+        [
+          "block_hash"
+        ]
+      ]
+    ]
+  },
+  "avalanche": {
+    "dataset": "bigquery-public-data.goog_blockchain_avalanche_contract_chain_us",
+    "protocol": [
+      "EVM",
+      "ACCOUNT_BASED"
+    ],
+    "sources": [
+      "avalanche_protocol",
+      "google_schema"
+    ],
+    "summary": "仅限 C-Chain 的 EVM 兼容切片。P-Chain 与 X-Chain 的实体不在此图范围。",
+    "nodes": [
+      "blocks",
+      "transactions",
+      "receipts",
+      "logs",
+      "decoded_events"
+    ],
+    "edges": [
+      [
+        "blocks",
+        "transactions",
+        "P",
+        "C-Chain 区块包含交易",
+        "avalanche_protocol"
+      ],
+      [
+        "transactions",
+        "receipts",
+        "P",
+        "执行产生回执",
+        "ethereum_protocol"
+      ],
+      [
+        "receipts",
+        "logs",
+        "P",
+        "回执可包含日志",
+        "ethereum_protocol"
+      ],
+      [
+        "logs",
+        "decoded_events",
+        "W",
+        "并列发布解码事件",
+        "google_schema"
+      ]
+    ]
+  },
+  "tron": {
+    "dataset": "bigquery-public-data.goog_blockchain_tron_mainnet_us",
+    "protocol": [
+      "TVM",
+      "EVM_COMPATIBLE",
+      "ACCOUNT_BASED"
+    ],
+    "sources": [
+      "tron_protocol",
+      "google_schema"
+    ],
+    "summary": "TRON 内部执行记录包含调用和转移，粒度不同于用户提交的链上交易。",
+    "nodes": [
+      "blocks",
+      "transactions",
+      "receipts",
+      "logs",
+      "decoded_events",
+      "tron_internal_transactions"
+    ],
+    "edges": [
+      [
+        "blocks",
+        "transactions",
+        "P",
+        "在区块执行交易",
+        "tron_protocol"
+      ],
+      [
+        "transactions",
+        "receipts",
+        "P",
+        "执行产生结果",
+        "tron_protocol"
+      ],
+      [
+        "receipts",
+        "logs",
+        "P",
+        "智能合约执行可含日志",
+        "tron_protocol"
+      ],
+      [
+        "receipts",
+        "tron_internal_transactions",
+        "P",
+        "合约执行可记录内部操作",
+        "tron_protocol"
+      ],
+      [
+        "logs",
+        "decoded_events",
+        "W",
+        "原始日志和解码事件分开发布",
+        "google_schema"
+      ]
+    ]
+  },
+  "solana": {
+    "dataset": "bigquery-public-data.crypto_solana_mainnet_us",
+    "protocol": [
+      "INSTRUCTION_BASED",
+      "ACCOUNT_BASED"
+    ],
+    "sources": [
+      "solana_protocol"
+    ],
+    "summary": "带签名的交易按序执行指令；仓库拆出指令及账户入口，并在交易表保留账户、日志和余额变化子结构。",
+    "nodes": [
+      "Blocks",
+      "Transactions",
+      "Instructions",
+      "Transactions#accounts",
+      "Transactions#balance_changes",
+      "Accounts",
+      "Token Transfers"
+    ],
+    "edges": [
+      [
+        "Blocks",
+        "Transactions",
+        "P",
+        "区块内交易",
+        "solana_protocol"
+      ],
+      [
+        "Transactions",
+        "Instructions",
+        "P",
+        "一笔交易包含有序指令",
+        "solana_protocol"
+      ],
+      [
+        "Transactions",
+        "Transactions#accounts",
+        "W",
+        "嵌套账户引用"
+      ],
+      [
+        "Transactions",
+        "Transactions#balance_changes",
+        "W",
+        "嵌套余额变化"
+      ]
+    ]
+  },
+  "sui": {
+    "dataset": "bigquery-public-data.crypto_sui_mainnet_us",
+    "protocol": [
+      "MOVE_BASED",
+      "OBJECT_BASED"
+    ],
+    "sources": [
+      "sui_protocol",
+      "sui_lifecycle"
+    ],
+    "summary": "交易的执行效果可改变带版本的对象并产生事件。仓库保留交易到对象版本的关联对象，checkpoint 是历史批次。",
+    "nodes": [
+      "CHECKPOINT",
+      "TRANSACTION",
+      "TRANSACTION#effects_json",
+      "TRANSACTION_OBJECT",
+      "OBJECT",
+      "EVENT",
+      "MOVE_CALL"
+    ],
+    "edges": [
+      [
+        "CHECKPOINT",
+        "TRANSACTION",
+        "P",
+        "checkpoint 记录执行后的交易",
+        "sui_lifecycle"
+      ],
+      [
+        "TRANSACTION",
+        "TRANSACTION#effects_json",
+        "W",
+        "保留效果 JSON"
+      ],
+      [
+        "TRANSACTION",
+        "TRANSACTION_OBJECT",
+        "W",
+        "另存交易和对象版本关联"
+      ],
+      [
+        "TRANSACTION",
+        "EVENT",
+        "P",
+        "执行可产生事件",
+        "sui_lifecycle"
+      ],
+      [
+        "TRANSACTION_OBJECT",
+        "OBJECT",
+        "I",
+        "候选复合键",
+        [
+          "object_id",
+          "version"
+        ],
+        [
+          "object_id",
+          "version"
+        ]
+      ],
+      [
+        "TRANSACTION",
+        "MOVE_CALL",
+        "I",
+        "候选交易摘要",
+        [
+          "transaction_digest"
+        ],
+        [
+          "transaction_digest"
+        ]
+      ]
+    ]
+  },
+  "aptos": {
+    "dataset": "bigquery-public-data.crypto_aptos_mainnet_us",
+    "protocol": [
+      "MOVE_BASED",
+      "RESOURCE_BASED",
+      "ACCOUNT_BASED"
+    ],
+    "sources": [
+      "aptos_protocol"
+    ],
+    "summary": "资源与模块存在于地址下。公开表用 tx_version 和 change_index 披露交易及变更粒度。资源表与事件、模块、表项分别发布。",
+    "nodes": [
+      "blocks",
+      "transactions",
+      "changes",
+      "resources",
+      "modules",
+      "table_items",
+      "events"
+    ],
+    "edges": [
+      [
+        "blocks",
+        "transactions",
+        "I",
+        "候选区块高度",
+        [
+          "block_height"
+        ],
+        [
+          "block_height"
+        ]
+      ],
+      [
+        "transactions",
+        "changes",
+        "I",
+        "候选交易版本",
+        [
+          "tx_version"
+        ],
+        [
+          "tx_version"
+        ]
+      ],
+      [
+        "changes",
+        "resources",
+        "I",
+        "候选版本及项序号",
+        [
+          "tx_version",
+          "change_index"
+        ],
+        [
+          "tx_version",
+          "change_index"
+        ]
+      ],
+      [
+        "transactions",
+        "events",
+        "I",
+        "候选交易版本",
+        [
+          "tx_version"
+        ],
+        [
+          "tx_version"
+        ]
+      ],
+      [
+        "transactions",
+        "modules",
+        "I",
+        "候选交易版本",
+        [
+          "tx_version"
+        ],
+        [
+          "tx_version"
+        ]
+      ],
+      [
+        "transactions",
+        "table_items",
+        "I",
+        "候选交易版本",
+        [
+          "tx_version"
+        ],
+        [
+          "tx_version"
+        ]
+      ]
+    ]
+  },
+  "near": {
+    "dataset": "bigquery-public-data.crypto_near_mainnet_us",
+    "protocol": [
+      "ACCOUNT_BASED",
+      "ASYNCHRONOUS_RECEIPTS"
+    ],
+    "sources": [
+      "near_protocol"
+    ],
+    "summary": "原始交易可转换成回执，执行回执能继续产生回执。数据仓库提供来源映射和独立执行结果，不能将 NEAR 回执套用单一 EVM 回执粒度。",
+    "nodes": [
+      "transactions",
+      "transaction_actions",
+      "receipt_origin_transaction",
+      "receipt_details",
+      "execution_outcomes",
+      "account_changes"
+    ],
+    "edges": [
+      [
+        "transactions",
+        "receipt_details",
+        "P",
+        "交易和执行可产生回执",
+        "near_protocol"
+      ],
+      [
+        "receipt_details",
+        "execution_outcomes",
+        "P",
+        "以回执为执行单位",
+        "near_protocol"
+      ],
+      [
+        "transaction_actions",
+        "receipt_details",
+        "I",
+        "候选转换回执",
+        [
+          "converted_into_receipt_id"
+        ],
+        [
+          "receipt_id"
+        ]
+      ],
+      [
+        "receipt_origin_transaction",
+        "receipt_details",
+        "I",
+        "候选回执标识",
+        [
+          "receipt_id"
+        ],
+        [
+          "receipt_id"
+        ]
+      ],
+      [
+        "account_changes",
+        "receipt_details",
+        "I",
+        "候选触发回执",
+        [
+          "caused_by_receipt_id"
+        ],
+        [
+          "receipt_id"
+        ]
+      ]
+    ]
+  },
+  "stellar": {
+    "dataset": "crypto-stellar.crypto_stellar",
+    "protocol": [
+      "ACCOUNT_BASED",
+      "OPERATION_BASED"
+    ],
+    "sources": [
+      "stellar_publisher",
+      "stellar_model"
+    ],
+    "summary": "账本、交易、操作和操作效果有独立入口。账户状态和操作历史服务不同查询，v2 改用 closed_at 分区。",
+    "nodes": [
+      "history_ledgers",
+      "history_transactions",
+      "history_operations",
+      "history_operations_v2",
+      "history_effects",
+      "accounts"
+    ],
+    "edges": [
+      [
+        "history_ledgers",
+        "history_transactions",
+        "L",
+        "发布方描述账本和交易",
+        "stellar_publisher"
+      ],
+      [
+        "history_transactions",
+        "history_operations",
+        "L",
+        "交易拥有操作",
+        "stellar_publisher"
+      ],
+      [
+        "history_operations",
+        "history_effects",
+        "L",
+        "操作效果的数据关系",
+        "stellar_publisher"
+      ],
+      [
+        "history_operations",
+        "history_operations_v2",
+        "W",
+        "并行版本；物理设计变化"
+      ]
+    ]
+  },
+  "tezos": {
+    "dataset": "bigquery-public-data.crypto_tezos",
+    "protocol": [
+      "ACCOUNT_BASED",
+      "OPERATION_BASED"
+    ],
+    "sources": [
+      "tezos_protocol"
+    ],
+    "summary": "Tezos 的操作组和操作项比单一交易更通用。发布方按交易、委托、背书等类型组织表，操作序号字段属于发布契约。",
+    "nodes": [
+      "blocks",
+      "transaction_operations",
+      "delegation_operations",
+      "endorsement_operations",
+      "balance_updates",
+      "origination_operations"
+    ],
+    "edges": [
+      [
+        "blocks",
+        "transaction_operations",
+        "P",
+        "块包含操作",
+        "tezos_protocol"
+      ],
+      [
+        "blocks",
+        "delegation_operations",
+        "P",
+        "委托是操作类型",
+        "tezos_protocol"
+      ],
+      [
+        "blocks",
+        "endorsement_operations",
+        "P",
+        "区块记录共识操作",
+        "tezos_protocol"
+      ],
+      [
+        "blocks",
+        "origination_operations",
+        "P",
+        "合约起源是操作类型",
+        "tezos_protocol"
+      ]
+    ]
+  },
+  "zilliqa": {
+    "dataset": "bigquery-public-data.crypto_zilliqa",
+    "protocol": [
+      "ACCOUNT_BASED",
+      "SCILLA_TRANSITIONS"
+    ],
+    "sources": [
+      "zilliqa_protocol"
+    ],
+    "summary": "Zilliqa RPC 中回执可暴露 Scilla 日志和 transitions。数据仓库以独立表暴露它们；不把该快照推及新版 EVM 日志。",
+    "nodes": [
+      "tx_blocks",
+      "transactions",
+      "event_logs",
+      "transitions"
+    ],
+    "edges": [
+      [
+        "tx_blocks",
+        "transactions",
+        "I",
+        "候选区块序号",
+        [
+          "number"
+        ],
+        [
+          "block_number"
+        ]
+      ],
+      [
+        "transactions",
+        "event_logs",
+        "P",
+        "执行可产生 Scilla 日志",
+        "zilliqa_protocol"
+      ],
+      [
+        "transactions",
+        "transitions",
+        "P",
+        "回执可记录 transitions",
+        "zilliqa_protocol"
+      ]
+    ]
+  },
+  "multiversx": {
+    "dataset": "bigquery-public-data.crypto_multiversx_mainnet_eu",
+    "protocol": [
+      "ACCOUNT_BASED",
+      "SHARDED_ASYNC"
+    ],
+    "sources": [
+      "multiversx_protocol",
+      "multiversx_publisher"
+    ],
+    "summary": "协议有块、miniblock 和异步执行。公开仓库有交易视图、executionresults、回执和事件入口。字段候选需数据验证。",
+    "nodes": [
+      "blocks",
+      "miniblocks",
+      "view_transactions",
+      "executionresults",
+      "events",
+      "receipts"
+    ],
+    "edges": [
+      [
+        "blocks",
+        "miniblocks",
+        "P",
+        "区块组织 miniblock",
+        "multiversx_protocol"
+      ],
+      [
+        "miniblocks",
+        "view_transactions",
+        "P",
+        "miniblock 包含交易",
+        "multiversx_protocol"
+      ],
+      [
+        "blocks",
+        "executionresults",
+        "I",
+        "候选执行结果哈希",
+        [
+          "lastExecutionResultHash"
+        ],
+        [
+          "_id"
+        ]
+      ],
+      [
+        "view_transactions",
+        "receipts",
+        "I",
+        "候选交易哈希",
+        [
+          "_id"
+        ],
+        [
+          "txHash"
+        ]
+      ],
+      [
+        "view_transactions",
+        "events",
+        "I",
+        "候选原交易哈希",
+        [
+          "_id"
+        ],
+        [
+          "originalTxHash"
+        ]
+      ]
+    ]
+  }
+}

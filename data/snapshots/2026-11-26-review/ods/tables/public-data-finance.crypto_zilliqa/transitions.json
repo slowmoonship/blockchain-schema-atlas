@@ -1,0 +1,108 @@
+{
+  "creationTime": "1599462360539",
+  "etag": "2lqt7xMa2wsuyC+qcTde0Q==",
+  "id": "public-data-finance:crypto_zilliqa.transitions",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1662602651014",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "9727793998",
+  "numCurrentPhysicalBytes": "911919462",
+  "numLongTermBytes": "9727793998",
+  "numLongTermLogicalBytes": "9727793998",
+  "numLongTermPhysicalBytes": "911919462",
+  "numPartitions": "948",
+  "numRows": "22516096",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "9727793998",
+  "numTotalPhysicalBytes": "911919462",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "transaction_id",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "accepted",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "addr",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "depth",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "amount",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "recipient",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "tag",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REPEATED",
+        "name": "params",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/public-data-finance/datasets/crypto_zilliqa/tables/transitions",
+  "tableReference": {
+    "datasetId": "crypto_zilliqa",
+    "projectId": "public-data-finance",
+    "tableId": "transitions"
+  },
+  "timePartitioning": {
+    "field": "block_timestamp",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

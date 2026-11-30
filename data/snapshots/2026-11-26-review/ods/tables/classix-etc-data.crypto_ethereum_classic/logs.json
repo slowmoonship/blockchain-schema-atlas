@@ -1,0 +1,94 @@
+{
+  "creationTime": "1790241724618",
+  "etag": "Pi1gKWBMyEhF7eNlIlrFaA==",
+  "id": "classix-etc-data:crypto_ethereum_classic.logs",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795693376331",
+  "location": "US",
+  "numActiveLogicalBytes": "9364559884",
+  "numActivePhysicalBytes": "968562148",
+  "numBytes": "9364559884",
+  "numCurrentPhysicalBytes": "968562148",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numPartitions": "137",
+  "numRows": "20683826",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "9364559884",
+  "numTotalPhysicalBytes": "968562148",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "Integer of the log index position in the block",
+        "mode": "REQUIRED",
+        "name": "log_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Hash of the transactions this log was created from",
+        "mode": "REQUIRED",
+        "name": "transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Integer of the transactions index position log was created from",
+        "mode": "REQUIRED",
+        "name": "transaction_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Address from which this log originated",
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "description": "Contains one or more 32 Bytes non-indexed arguments of the log",
+        "name": "data",
+        "type": "STRING"
+      },
+      {
+        "description": "Indexed log arguments (0 to 4 32-byte hex strings). (In solidity: The first topic is the hash of the signature of the event (e.g. Deposit(address,bytes32,uint256)), except you declared the event with the anonymous specifier.)",
+        "mode": "REPEATED",
+        "name": "topics",
+        "type": "STRING"
+      },
+      {
+        "description": "Timestamp of the block where this log was in",
+        "mode": "REQUIRED",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The block number where this log was in",
+        "mode": "REQUIRED",
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Hash of the block where this log was in",
+        "mode": "REQUIRED",
+        "name": "block_hash",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/classix-etc-data/datasets/crypto_ethereum_classic/tables/logs",
+  "tableReference": {
+    "datasetId": "crypto_ethereum_classic",
+    "projectId": "classix-etc-data",
+    "tableId": "logs"
+  },
+  "timePartitioning": {
+    "field": "block_timestamp",
+    "type": "MONTH"
+  },
+  "type": "TABLE"
+}

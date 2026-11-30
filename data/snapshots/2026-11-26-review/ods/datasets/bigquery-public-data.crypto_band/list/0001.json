@@ -1,0 +1,108 @@
+{
+  "etag": "Ho9odhf4dlmhPAkUtba5ug==",
+  "kind": "bigquery#tableList",
+  "tables": [
+    {
+      "creationTime": "1662446550776",
+      "id": "bigquery-public-data:crypto_band.block_events",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_band",
+        "projectId": "bigquery-public-data",
+        "tableId": "block_events"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp_truncated",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1662446553267",
+      "id": "bigquery-public-data:crypto_band.blocks",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_band",
+        "projectId": "bigquery-public-data",
+        "tableId": "blocks"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp_truncated",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1662446537909",
+      "id": "bigquery-public-data:crypto_band.errors",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_band",
+        "projectId": "bigquery-public-data",
+        "tableId": "errors"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1662446550994",
+      "id": "bigquery-public-data:crypto_band.logs",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_band",
+        "projectId": "bigquery-public-data",
+        "tableId": "logs"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp_truncated",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1662446550969",
+      "id": "bigquery-public-data:crypto_band.messages",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_band",
+        "projectId": "bigquery-public-data",
+        "tableId": "messages"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp_truncated",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1662446555032",
+      "id": "bigquery-public-data:crypto_band.oracle_requests",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_band",
+        "projectId": "bigquery-public-data",
+        "tableId": "oracle_requests"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp_truncated",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1662446553643",
+      "id": "bigquery-public-data:crypto_band.transactions",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_band",
+        "projectId": "bigquery-public-data",
+        "tableId": "transactions"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp_truncated",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    }
+  ],
+  "totalItems": 7
+}

@@ -1,0 +1,156 @@
+{
+  "clustering": {
+    "fields": [
+      "contract_account_id"
+    ]
+  },
+  "creationTime": "1739964254321",
+  "description": "NEAR Non Fungible Tokens event logs.",
+  "etag": "qk7ZuwbyccXEmNCvEo+wHg==",
+  "id": "bigquery-public-data:crypto_near_mainnet_us.nft_events",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795691154167",
+  "location": "us-east1",
+  "numActiveLogicalBytes": "408313440",
+  "numActivePhysicalBytes": "132541900",
+  "numBytes": "26099529895",
+  "numCurrentPhysicalBytes": "6103138461",
+  "numLongTermBytes": "25691216455",
+  "numLongTermLogicalBytes": "25691216455",
+  "numLongTermPhysicalBytes": "5970596561",
+  "numPartitions": "1831",
+  "numRows": "60674961",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "26099529895",
+  "numTotalPhysicalBytes": "6103138461",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_date"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "The date of the Block. Used to partition the table",
+        "mode": "NULLABLE",
+        "name": "block_date",
+        "type": "DATE"
+      },
+      {
+        "description": "The height of the Block",
+        "mode": "NULLABLE",
+        "name": "block_height",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The timestamp of the Block",
+        "mode": "NULLABLE",
+        "name": "block_timestamp",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The timestamp of the Block in UTC",
+        "mode": "NULLABLE",
+        "name": "block_timestamp_utc",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The hash of the Block",
+        "mode": "NULLABLE",
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The hash of the Chunk",
+        "mode": "NULLABLE",
+        "name": "chunk_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The shard ID of the Chunk",
+        "mode": "NULLABLE",
+        "name": "shard_id",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The fungible tokens standard. e.g. nep141. ",
+        "mode": "NULLABLE",
+        "name": "standard",
+        "type": "STRING"
+      },
+      {
+        "description": "An unique id for the receipt",
+        "mode": "NULLABLE",
+        "name": "receipt_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The contract account ID",
+        "mode": "NULLABLE",
+        "name": "contract_account_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The token ID",
+        "mode": "NULLABLE",
+        "name": "token_id",
+        "type": "STRING"
+      },
+      {
+        "description": "Old Owner Account ID",
+        "mode": "NULLABLE",
+        "name": "old_owner_account_id",
+        "type": "STRING"
+      },
+      {
+        "description": "New Owner Account ID",
+        "mode": "NULLABLE",
+        "name": "new_owner_account_id",
+        "type": "STRING"
+      },
+      {
+        "description": "Authorized Account ID",
+        "mode": "NULLABLE",
+        "name": "authorized_account_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The cause of the change",
+        "mode": "NULLABLE",
+        "name": "cause",
+        "type": "STRING"
+      },
+      {
+        "description": "Execution status. Contains the result in case of successful execution",
+        "mode": "NULLABLE",
+        "name": "status",
+        "type": "STRING"
+      },
+      {
+        "description": "The event log memo",
+        "mode": "NULLABLE",
+        "name": "event_memo",
+        "type": "STRING"
+      },
+      {
+        "description": "The event log index",
+        "mode": "NULLABLE",
+        "name": "event_index",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_near_mainnet_us/tables/nft_events",
+  "tableReference": {
+    "datasetId": "crypto_near_mainnet_us",
+    "projectId": "bigquery-public-data",
+    "tableId": "nft_events"
+  },
+  "timePartitioning": {
+    "field": "block_date",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

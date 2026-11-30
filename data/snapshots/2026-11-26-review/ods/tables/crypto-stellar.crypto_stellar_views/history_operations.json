@@ -1,0 +1,1033 @@
+{
+  "creationTime": "1793204199642",
+  "description": "history_operations partitioned by closed_at (day). Reads crypto_stellar.history_operations_v2.",
+  "etag": "wXgOhJqdL5PpqivI39MdoA==",
+  "id": "crypto-stellar:crypto_stellar_views.history_operations",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1793204199642",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numRows": "0",
+  "numTotalLogicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "fields": [
+          {
+            "name": "account",
+            "type": "STRING"
+          },
+          {
+            "name": "account_muxed",
+            "type": "STRING"
+          },
+          {
+            "name": "account_muxed_id",
+            "type": "STRING"
+          },
+          {
+            "name": "account_id",
+            "type": "STRING"
+          },
+          {
+            "name": "amount",
+            "type": "FLOAT"
+          },
+          {
+            "name": "asset",
+            "type": "STRING"
+          },
+          {
+            "name": "asset_code",
+            "type": "STRING"
+          },
+          {
+            "name": "asset_issuer",
+            "type": "STRING"
+          },
+          {
+            "name": "asset_id",
+            "type": "INTEGER"
+          },
+          {
+            "name": "asset_type",
+            "type": "STRING"
+          },
+          {
+            "name": "authorize",
+            "type": "BOOLEAN"
+          },
+          {
+            "name": "balance_id",
+            "type": "STRING"
+          },
+          {
+            "name": "balance_id_strkey",
+            "type": "STRING"
+          },
+          {
+            "name": "buying_asset_code",
+            "type": "STRING"
+          },
+          {
+            "name": "buying_asset_issuer",
+            "type": "STRING"
+          },
+          {
+            "name": "buying_asset_id",
+            "type": "INTEGER"
+          },
+          {
+            "name": "buying_asset_type",
+            "type": "STRING"
+          },
+          {
+            "name": "claimable_balance_id",
+            "type": "STRING"
+          },
+          {
+            "name": "claimable_balance_id_strkey",
+            "type": "STRING"
+          },
+          {
+            "name": "claimant",
+            "type": "STRING"
+          },
+          {
+            "name": "claimant_muxed",
+            "type": "STRING"
+          },
+          {
+            "name": "claimant_muxed_id",
+            "type": "STRING"
+          },
+          {
+            "fields": [
+              {
+                "name": "destination",
+                "type": "STRING"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "unconditional",
+                    "type": "BOOLEAN"
+                  },
+                  {
+                    "name": "abs_before",
+                    "type": "STRING"
+                  },
+                  {
+                    "name": "rel_before",
+                    "type": "INTEGER"
+                  },
+                  {
+                    "name": "abs_before_epoch",
+                    "type": "INTEGER"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "abs_before",
+                        "type": "STRING"
+                      },
+                      {
+                        "name": "rel_before",
+                        "type": "INTEGER"
+                      },
+                      {
+                        "name": "unconditional",
+                        "type": "BOOLEAN"
+                      },
+                      {
+                        "name": "abs_before_epoch",
+                        "type": "INTEGER"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "abs_before",
+                            "type": "STRING"
+                          },
+                          {
+                            "name": "rel_before",
+                            "type": "INTEGER"
+                          },
+                          {
+                            "name": "unconditional",
+                            "type": "BOOLEAN"
+                          },
+                          {
+                            "name": "abs_before_epoch",
+                            "type": "INTEGER"
+                          }
+                        ],
+                        "mode": "REPEATED",
+                        "name": "not",
+                        "type": "RECORD"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "abs_before",
+                            "type": "STRING"
+                          },
+                          {
+                            "name": "rel_before",
+                            "type": "INTEGER"
+                          },
+                          {
+                            "name": "unconditional",
+                            "type": "BOOLEAN"
+                          },
+                          {
+                            "name": "abs_before_epoch",
+                            "type": "INTEGER"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "abs_before",
+                                "type": "STRING"
+                              },
+                              {
+                                "name": "rel_before",
+                                "type": "INTEGER"
+                              },
+                              {
+                                "name": "unconditional",
+                                "type": "BOOLEAN"
+                              },
+                              {
+                                "name": "abs_before_epoch",
+                                "type": "INTEGER"
+                              }
+                            ],
+                            "mode": "REPEATED",
+                            "name": "or",
+                            "type": "RECORD"
+                          }
+                        ],
+                        "mode": "REPEATED",
+                        "name": "or",
+                        "type": "RECORD"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "abs_before",
+                            "type": "STRING"
+                          },
+                          {
+                            "name": "rel_before",
+                            "type": "INTEGER"
+                          },
+                          {
+                            "name": "unconditional",
+                            "type": "BOOLEAN"
+                          },
+                          {
+                            "name": "abs_before_epoch",
+                            "type": "INTEGER"
+                          }
+                        ],
+                        "mode": "REPEATED",
+                        "name": "and",
+                        "type": "RECORD"
+                      }
+                    ],
+                    "mode": "REPEATED",
+                    "name": "and",
+                    "type": "RECORD"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "abs_before",
+                        "type": "STRING"
+                      },
+                      {
+                        "name": "rel_before",
+                        "type": "INTEGER"
+                      },
+                      {
+                        "name": "unconditional",
+                        "type": "BOOLEAN"
+                      },
+                      {
+                        "name": "abs_before_epoch",
+                        "type": "INTEGER"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "abs_before",
+                            "type": "STRING"
+                          },
+                          {
+                            "name": "rel_before",
+                            "type": "INTEGER"
+                          },
+                          {
+                            "name": "unconditional",
+                            "type": "BOOLEAN"
+                          },
+                          {
+                            "name": "abs_before_epoch",
+                            "type": "INTEGER"
+                          }
+                        ],
+                        "mode": "REPEATED",
+                        "name": "and",
+                        "type": "RECORD"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "abs_before",
+                            "type": "STRING"
+                          },
+                          {
+                            "name": "rel_before",
+                            "type": "INTEGER"
+                          },
+                          {
+                            "name": "unconditional",
+                            "type": "BOOLEAN"
+                          },
+                          {
+                            "name": "abs_before_epoch",
+                            "type": "INTEGER"
+                          }
+                        ],
+                        "mode": "REPEATED",
+                        "name": "or",
+                        "type": "RECORD"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "abs_before",
+                            "type": "STRING"
+                          },
+                          {
+                            "name": "rel_before",
+                            "type": "INTEGER"
+                          },
+                          {
+                            "name": "unconditional",
+                            "type": "BOOLEAN"
+                          },
+                          {
+                            "name": "abs_before_epoch",
+                            "type": "INTEGER"
+                          }
+                        ],
+                        "mode": "REPEATED",
+                        "name": "not",
+                        "type": "RECORD"
+                      }
+                    ],
+                    "mode": "REPEATED",
+                    "name": "not",
+                    "type": "RECORD"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "abs_before",
+                        "type": "STRING"
+                      },
+                      {
+                        "name": "rel_before",
+                        "type": "INTEGER"
+                      },
+                      {
+                        "name": "abs_before_epoch",
+                        "type": "INTEGER"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "abs_before",
+                            "type": "STRING"
+                          },
+                          {
+                            "name": "rel_before",
+                            "type": "INTEGER"
+                          },
+                          {
+                            "name": "unconditional",
+                            "type": "BOOLEAN"
+                          },
+                          {
+                            "name": "abs_before_epoch",
+                            "type": "INTEGER"
+                          }
+                        ],
+                        "mode": "REPEATED",
+                        "name": "not",
+                        "type": "RECORD"
+                      },
+                      {
+                        "name": "unconditional",
+                        "type": "BOOLEAN"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "abs_before",
+                            "type": "STRING"
+                          },
+                          {
+                            "name": "rel_before",
+                            "type": "INTEGER"
+                          },
+                          {
+                            "name": "unconditional",
+                            "type": "BOOLEAN"
+                          },
+                          {
+                            "name": "abs_before_epoch",
+                            "type": "INTEGER"
+                          }
+                        ],
+                        "mode": "REPEATED",
+                        "name": "or",
+                        "type": "RECORD"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "abs_before",
+                            "type": "STRING"
+                          },
+                          {
+                            "name": "rel_before",
+                            "type": "INTEGER"
+                          },
+                          {
+                            "name": "unconditional",
+                            "type": "BOOLEAN"
+                          },
+                          {
+                            "name": "abs_before_epoch",
+                            "type": "INTEGER"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "abs_before",
+                                "type": "STRING"
+                              },
+                              {
+                                "name": "rel_before",
+                                "type": "INTEGER"
+                              },
+                              {
+                                "name": "unconditional",
+                                "type": "BOOLEAN"
+                              },
+                              {
+                                "name": "abs_before_epoch",
+                                "type": "INTEGER"
+                              }
+                            ],
+                            "mode": "REPEATED",
+                            "name": "not",
+                            "type": "RECORD"
+                          }
+                        ],
+                        "mode": "REPEATED",
+                        "name": "and",
+                        "type": "RECORD"
+                      }
+                    ],
+                    "mode": "REPEATED",
+                    "name": "or",
+                    "type": "RECORD"
+                  }
+                ],
+                "mode": "REPEATED",
+                "name": "predicate",
+                "type": "RECORD"
+              }
+            ],
+            "mode": "REPEATED",
+            "name": "claimants",
+            "type": "RECORD"
+          },
+          {
+            "name": "data_account_id",
+            "type": "STRING"
+          },
+          {
+            "name": "data_name",
+            "type": "STRING"
+          },
+          {
+            "name": "from",
+            "type": "STRING"
+          },
+          {
+            "name": "from_muxed",
+            "type": "STRING"
+          },
+          {
+            "name": "from_muxed_id",
+            "type": "STRING"
+          },
+          {
+            "name": "funder",
+            "type": "STRING"
+          },
+          {
+            "name": "funder_muxed",
+            "type": "STRING"
+          },
+          {
+            "name": "funder_muxed_id",
+            "type": "STRING"
+          },
+          {
+            "name": "high_threshold",
+            "type": "INTEGER"
+          },
+          {
+            "name": "home_domain",
+            "type": "STRING"
+          },
+          {
+            "name": "inflation_dest",
+            "type": "STRING"
+          },
+          {
+            "name": "into",
+            "type": "STRING"
+          },
+          {
+            "name": "into_muxed",
+            "type": "STRING"
+          },
+          {
+            "name": "into_muxed_id",
+            "type": "STRING"
+          },
+          {
+            "name": "limit",
+            "type": "FLOAT"
+          },
+          {
+            "name": "low_threshold",
+            "type": "INTEGER"
+          },
+          {
+            "name": "master_key_weight",
+            "type": "INTEGER"
+          },
+          {
+            "name": "med_threshold",
+            "type": "INTEGER"
+          },
+          {
+            "name": "name",
+            "type": "STRING"
+          },
+          {
+            "name": "offer_id",
+            "type": "INTEGER"
+          },
+          {
+            "fields": [
+              {
+                "name": "asset_code",
+                "type": "STRING"
+              },
+              {
+                "name": "asset_issuer",
+                "type": "STRING"
+              },
+              {
+                "name": "asset_type",
+                "type": "STRING"
+              }
+            ],
+            "mode": "REPEATED",
+            "name": "path",
+            "type": "RECORD"
+          },
+          {
+            "name": "price",
+            "type": "FLOAT"
+          },
+          {
+            "fields": [
+              {
+                "name": "d",
+                "type": "INTEGER"
+              },
+              {
+                "name": "n",
+                "type": "INTEGER"
+              }
+            ],
+            "name": "price_r",
+            "type": "RECORD"
+          },
+          {
+            "name": "selling_asset_code",
+            "type": "STRING"
+          },
+          {
+            "name": "selling_asset_issuer",
+            "type": "STRING"
+          },
+          {
+            "name": "selling_asset_id",
+            "type": "INTEGER"
+          },
+          {
+            "name": "selling_asset_type",
+            "type": "STRING"
+          },
+          {
+            "mode": "REPEATED",
+            "name": "set_flags",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "REPEATED",
+            "name": "set_flags_s",
+            "type": "STRING"
+          },
+          {
+            "name": "signer_account_id",
+            "type": "STRING"
+          },
+          {
+            "name": "signer_key",
+            "type": "STRING"
+          },
+          {
+            "name": "signer_weight",
+            "type": "INTEGER"
+          },
+          {
+            "name": "source_amount",
+            "type": "FLOAT"
+          },
+          {
+            "name": "source_asset_code",
+            "type": "STRING"
+          },
+          {
+            "name": "source_asset_issuer",
+            "type": "STRING"
+          },
+          {
+            "name": "source_asset_id",
+            "type": "INTEGER"
+          },
+          {
+            "name": "source_asset_type",
+            "type": "STRING"
+          },
+          {
+            "name": "source_max",
+            "type": "FLOAT"
+          },
+          {
+            "name": "starting_balance",
+            "type": "FLOAT"
+          },
+          {
+            "name": "to",
+            "type": "STRING"
+          },
+          {
+            "name": "to_muxed",
+            "type": "STRING"
+          },
+          {
+            "name": "to_muxed_id",
+            "type": "STRING"
+          },
+          {
+            "name": "trustee",
+            "type": "STRING"
+          },
+          {
+            "name": "trustee_muxed",
+            "type": "STRING"
+          },
+          {
+            "name": "trustee_muxed_id",
+            "type": "STRING"
+          },
+          {
+            "name": "trustline_account_id",
+            "type": "STRING"
+          },
+          {
+            "name": "trustline_asset",
+            "type": "STRING"
+          },
+          {
+            "name": "trustor",
+            "type": "STRING"
+          },
+          {
+            "name": "trustor_muxed",
+            "type": "STRING"
+          },
+          {
+            "name": "trustor_muxed_id",
+            "type": "STRING"
+          },
+          {
+            "name": "value",
+            "type": "STRING"
+          },
+          {
+            "mode": "REPEATED",
+            "name": "clear_flags",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "REPEATED",
+            "name": "clear_flags_s",
+            "type": "STRING"
+          },
+          {
+            "name": "destination_min",
+            "type": "STRING"
+          },
+          {
+            "name": "bump_to",
+            "type": "STRING"
+          },
+          {
+            "name": "authorize_to_maintain_liabilities",
+            "type": "BOOLEAN"
+          },
+          {
+            "name": "clawback_enabled",
+            "type": "BOOLEAN"
+          },
+          {
+            "name": "sponsor",
+            "type": "STRING"
+          },
+          {
+            "name": "sponsored_id",
+            "type": "STRING"
+          },
+          {
+            "name": "begin_sponsor",
+            "type": "STRING"
+          },
+          {
+            "name": "begin_sponsor_muxed",
+            "type": "STRING"
+          },
+          {
+            "name": "begin_sponsor_muxed_id",
+            "type": "STRING"
+          },
+          {
+            "name": "liquidity_pool_id",
+            "type": "STRING"
+          },
+          {
+            "name": "liquidity_pool_id_strkey",
+            "type": "STRING"
+          },
+          {
+            "name": "reserve_a_asset_type",
+            "type": "STRING"
+          },
+          {
+            "name": "reserve_a_asset_code",
+            "type": "STRING"
+          },
+          {
+            "name": "reserve_a_asset_issuer",
+            "type": "STRING"
+          },
+          {
+            "name": "reserve_a_asset_id",
+            "type": "INTEGER"
+          },
+          {
+            "name": "reserve_a_max_amount",
+            "type": "FLOAT"
+          },
+          {
+            "name": "reserve_a_deposit_amount",
+            "type": "FLOAT"
+          },
+          {
+            "name": "reserve_b_asset_type",
+            "type": "STRING"
+          },
+          {
+            "name": "reserve_b_asset_code",
+            "type": "STRING"
+          },
+          {
+            "name": "reserve_b_asset_issuer",
+            "type": "STRING"
+          },
+          {
+            "name": "reserve_b_asset_id",
+            "type": "INTEGER"
+          },
+          {
+            "name": "reserve_b_max_amount",
+            "type": "FLOAT"
+          },
+          {
+            "name": "reserve_b_deposit_amount",
+            "type": "FLOAT"
+          },
+          {
+            "name": "min_price",
+            "type": "FLOAT"
+          },
+          {
+            "fields": [
+              {
+                "name": "d",
+                "type": "INTEGER"
+              },
+              {
+                "name": "n",
+                "type": "INTEGER"
+              }
+            ],
+            "mode": "REPEATED",
+            "name": "min_price_r",
+            "type": "RECORD"
+          },
+          {
+            "name": "max_price",
+            "type": "FLOAT"
+          },
+          {
+            "fields": [
+              {
+                "name": "d",
+                "type": "INTEGER"
+              },
+              {
+                "name": "n",
+                "type": "INTEGER"
+              }
+            ],
+            "mode": "REPEATED",
+            "name": "max_price_r",
+            "type": "RECORD"
+          },
+          {
+            "name": "shares_received",
+            "type": "FLOAT"
+          },
+          {
+            "name": "reserve_a_min_amount",
+            "type": "FLOAT"
+          },
+          {
+            "name": "reserve_a_withdraw_amount",
+            "type": "FLOAT"
+          },
+          {
+            "name": "reserve_b_min_amount",
+            "type": "FLOAT"
+          },
+          {
+            "name": "reserve_b_withdraw_amount",
+            "type": "FLOAT"
+          },
+          {
+            "name": "shares",
+            "type": "FLOAT"
+          },
+          {
+            "fields": [
+              {
+                "name": "amount",
+                "type": "FLOAT"
+              },
+              {
+                "name": "asset_code",
+                "type": "STRING"
+              },
+              {
+                "name": "asset_issuer",
+                "type": "STRING"
+              },
+              {
+                "name": "asset_type",
+                "type": "STRING"
+              },
+              {
+                "name": "from",
+                "type": "STRING"
+              },
+              {
+                "name": "to",
+                "type": "STRING"
+              },
+              {
+                "name": "type",
+                "type": "STRING"
+              }
+            ],
+            "mode": "REPEATED",
+            "name": "asset_balance_changes",
+            "type": "RECORD"
+          },
+          {
+            "fields": [
+              {
+                "name": "type",
+                "type": "STRING"
+              },
+              {
+                "name": "value",
+                "type": "STRING"
+              }
+            ],
+            "mode": "REPEATED",
+            "name": "parameters",
+            "type": "RECORD"
+          },
+          {
+            "fields": [
+              {
+                "name": "type",
+                "type": "STRING"
+              },
+              {
+                "name": "value",
+                "type": "STRING"
+              }
+            ],
+            "mode": "REPEATED",
+            "name": "parameters_decoded",
+            "type": "RECORD"
+          },
+          {
+            "name": "function",
+            "type": "STRING"
+          },
+          {
+            "name": "address",
+            "type": "STRING"
+          },
+          {
+            "name": "type",
+            "type": "STRING"
+          },
+          {
+            "name": "extend_to",
+            "type": "INTEGER"
+          },
+          {
+            "name": "contract_id",
+            "type": "STRING"
+          },
+          {
+            "name": "contract_code_hash",
+            "type": "STRING"
+          },
+          {
+            "mode": "REPEATED",
+            "name": "ledger_key_hash",
+            "type": "STRING"
+          },
+          {
+            "name": "parameters_json",
+            "type": "JSON"
+          },
+          {
+            "name": "parameters_json_decoded",
+            "type": "JSON"
+          }
+        ],
+        "name": "details",
+        "type": "RECORD"
+      },
+      {
+        "name": "id",
+        "type": "INTEGER"
+      },
+      {
+        "name": "source_account",
+        "type": "STRING"
+      },
+      {
+        "name": "source_account_muxed",
+        "type": "STRING"
+      },
+      {
+        "name": "transaction_id",
+        "type": "INTEGER"
+      },
+      {
+        "name": "type",
+        "type": "INTEGER"
+      },
+      {
+        "name": "type_string",
+        "type": "STRING"
+      },
+      {
+        "name": "batch_id",
+        "type": "STRING"
+      },
+      {
+        "name": "batch_run_date",
+        "type": "DATETIME"
+      },
+      {
+        "name": "batch_insert_ts",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "closed_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "operation_result_code",
+        "type": "STRING"
+      },
+      {
+        "name": "operation_trace_code",
+        "type": "STRING"
+      },
+      {
+        "name": "ledger_sequence",
+        "type": "INTEGER"
+      },
+      {
+        "name": "details_json",
+        "type": "JSON"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar_views/tables/history_operations",
+  "tableReference": {
+    "datasetId": "crypto_stellar_views",
+    "projectId": "crypto-stellar",
+    "tableId": "history_operations"
+  },
+  "type": "VIEW",
+  "view": {
+    "query": "SELECT * FROM `crypto-stellar.crypto_stellar.history_operations_v2`",
+    "useLegacySql": false
+  }
+}

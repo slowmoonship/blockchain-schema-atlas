@@ -1,0 +1,33 @@
+flowchart LR
+  n398596004989["accounts · TABLE"]
+  n2a2cd49d8eec["accounts_by_addr · MATERIALIZED_VIEW"]
+  n6206165d0880["blocks · CLONE"]
+  n3103da316afa["contracts · TABLE"]
+  n797d6112e2b8["token_holdings · TABLE"]
+  na79cfc230362["tokens · TABLE"]
+  nbe5fc030ea08["transactions · CLONE"]
+  nbaa5eaefc12c["transactions_by_addr · VIEW"]
+  nbf4a9c6ecdee["v_flows_simple · VIEW"]
+  n2059d3a743e3["v_sample_queries_inside · VIEW"]
+  n3103da316afa -.->|"INFERRED · block_number → block_number"| n6206165d0880
+  nbe5fc030ea08 -.->|"INFERRED · block_number → block_number"| n6206165d0880
+  na79cfc230362 -->|"DECLARED · manager_addr_id → addr_id"| n398596004989
+  nbe5fc030ea08 -->|"DECLARED · clawback_from_addr_id → addr_id"| n398596004989
+  n3103da316afa -->|"DECLARED · creator_addr_id → addr_id"| n398596004989
+  nbe5fc030ea08 -->|"DECLARED · token_id → token_id"| na79cfc230362
+  n797d6112e2b8 -->|"DECLARED · addr_id → addr_id"| n398596004989
+  n3103da316afa -->|"DECLARED · addr_id → addr_id"| n398596004989
+  nbe5fc030ea08 -->|"DECLARED · close_to_addr_id → addr_id"| n398596004989
+  nbe5fc030ea08 -->|"DECLARED · from_addr_id → addr_id"| n398596004989
+  n797d6112e2b8 -.->|"INFERRED · block_number → block_number"| n6206165d0880
+  nbe5fc030ea08 -->|"DECLARED · rekey_to_addr_id → addr_id"| n398596004989
+  nbaa5eaefc12c -.->|"INFERRED · block_number → block_number"| n6206165d0880
+  na79cfc230362 -.->|"INFERRED · block_number → block_number"| n6206165d0880
+  nbe5fc030ea08 -->|"DECLARED · to_addr_id → addr_id"| n398596004989
+  n797d6112e2b8 -->|"DECLARED · token_id → token_id"| na79cfc230362
+  n398596004989 -.->|"INFERRED · block_number → block_number"| n6206165d0880
+  nbe5fc030ea08 -->|"DECLARED · auth_by_addr_id → addr_id"| n398596004989
+  n2a2cd49d8eec -.->|"INFERRED · block_number → block_number"| n6206165d0880
+  na79cfc230362 -->|"DECLARED · reserve_addr_id → addr_id"| n398596004989
+  na79cfc230362 -->|"DECLARED · creator_addr_id → addr_id"| n398596004989
+  nbaa5eaefc12c -.->|"INFERRED · transaction_hash → transaction_hash"| nbe5fc030ea08

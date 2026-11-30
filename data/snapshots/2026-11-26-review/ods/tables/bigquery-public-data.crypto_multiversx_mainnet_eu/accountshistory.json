@@ -1,0 +1,83 @@
+{
+  "clustering": {
+    "fields": [
+      "timestamp"
+    ]
+  },
+  "creationTime": "1698649702307",
+  "description": "Accounts data (with history).",
+  "etag": "8OT1wo7H/t5LjQbbGm5OrQ==",
+  "id": "bigquery-public-data:crypto_multiversx_mainnet_eu.accountshistory",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1790936694690",
+  "location": "EU",
+  "numActiveLogicalBytes": "70971864250",
+  "numActivePhysicalBytes": "13129384388",
+  "numBytes": "70971864250",
+  "numCurrentPhysicalBytes": "13129384388",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "392629340",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "70971864250",
+  "numTotalPhysicalBytes": "13129384388",
+  "schema": {
+    "fields": [
+      {
+        "description": "A unique identifier (opaque).",
+        "mode": "NULLABLE",
+        "name": "_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The address in bech32 encoding.",
+        "mode": "NULLABLE",
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "description": "The (historical) EGLD balance, in atomic units. E.g. '1500000000000000000' means 1.5 EGLD.",
+        "mode": "NULLABLE",
+        "name": "balance",
+        "type": "STRING"
+      },
+      {
+        "description": "Whether the account was the sender (of the EGLD) when the balance changed.",
+        "mode": "NULLABLE",
+        "name": "isSender",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "Whether the account is a smart contract.",
+        "mode": "NULLABLE",
+        "name": "isSmartContract",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "The shard of the account.",
+        "mode": "NULLABLE",
+        "name": "shardID",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "The timestamp when the address balance was changed.",
+        "mode": "NULLABLE",
+        "name": "timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The timestamp when the address balance was changed, in milliseconds.",
+        "name": "timestampMs",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_multiversx_mainnet_eu/tables/accountshistory",
+  "tableReference": {
+    "datasetId": "crypto_multiversx_mainnet_eu",
+    "projectId": "bigquery-public-data",
+    "tableId": "accountshistory"
+  },
+  "type": "TABLE"
+}

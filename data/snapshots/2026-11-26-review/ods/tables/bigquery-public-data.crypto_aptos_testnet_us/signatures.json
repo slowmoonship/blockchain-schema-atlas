@@ -1,0 +1,186 @@
+{
+  "clustering": {
+    "fields": [
+      "block_timestamp",
+      "tx_version",
+      "build_type",
+      "signer"
+    ]
+  },
+  "creationTime": "1713443572761",
+  "etag": "vTAS5MprbBs3Lyl9wlPXLA==",
+  "id": "bigquery-public-data:crypto_aptos_testnet_us.signatures",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795654819623",
+  "location": "US",
+  "numActiveLogicalBytes": "470629056372",
+  "numActivePhysicalBytes": "126089979701",
+  "numBytes": "3849894273047",
+  "numCurrentPhysicalBytes": "1002544253921",
+  "numLongTermBytes": "3379265216675",
+  "numLongTermLogicalBytes": "3379265216675",
+  "numLongTermPhysicalBytes": "876454274220",
+  "numPartitions": "696",
+  "numRows": "9517250742",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "3849894273047",
+  "numTotalPhysicalBytes": "1002544253921",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_height"
+      }
+    ]
+  },
+  "rangePartitioning": {
+    "field": "block_height",
+    "range": {
+      "end": "4000000000",
+      "interval": "1000000",
+      "start": "0"
+    }
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "The height of the block.",
+        "mode": "REQUIRED",
+        "name": "block_height",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Timestamp of when the block was finalized.",
+        "mode": "REQUIRED",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The unix timestamp of when the block was finalized.",
+        "fields": [
+          {
+            "description": "The number of seconds since the unix epoch.",
+            "mode": "REQUIRED",
+            "name": "seconds",
+            "type": "INTEGER"
+          },
+          {
+            "description": "The number of nanoseconds that have elapsed since the beginning of the second specified in the seconds field.",
+            "mode": "REQUIRED",
+            "name": "nanos",
+            "type": "INTEGER"
+          }
+        ],
+        "mode": "REQUIRED",
+        "name": "block_unixtimestamp",
+        "type": "RECORD"
+      },
+      {
+        "description": "An unique identifier for a transaction.",
+        "mode": "NULLABLE",
+        "name": "tx_version",
+        "type": "INTEGER"
+      },
+      {
+        "description": "A hash representing this transaction.",
+        "mode": "REQUIRED",
+        "name": "tx_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The number of required signatures, applicable with Multi-Ed25519 signatures",
+        "mode": "NULLABLE",
+        "name": "threshold",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Describes how the signature was built: `ed25519`, `multi_ed25519`, `multi_agent`, `fee_payer`, `single_sender`",
+        "mode": "REQUIRED",
+        "name": "build_type",
+        "type": "STRING"
+      },
+      {
+        "description": "The public key attached to the signature.",
+        "fields": [
+          {
+            "description": "The public key type: `unspecified`, `ed25519`, `secp256k1_ecdsa`, `secp256r1_ecdsa`.",
+            "mode": "REQUIRED",
+            "name": "type",
+            "type": "STRING"
+          },
+          {
+            "description": "The hex value represents the public key.",
+            "mode": "REQUIRED",
+            "name": "value",
+            "type": "STRING"
+          },
+          {
+            "description": "Applicable when part of a Multi-Ed25519",
+            "mode": "NULLABLE",
+            "name": "index",
+            "type": "INTEGER"
+          }
+        ],
+        "mode": "REQUIRED",
+        "name": "public_key",
+        "type": "RECORD"
+      },
+      {
+        "description": "The signature value attached to this signature.  If Null, the public key was a part of the transaction but did not sign.",
+        "fields": [
+          {
+            "description": "The public key type: `unspecified`, `ed25519`, `secp256k1_ecdsa`, `webauthn`, `ZkId`.",
+            "mode": "REQUIRED",
+            "name": "type",
+            "type": "STRING"
+          },
+          {
+            "description": "The hex value representing the signature bytes.",
+            "mode": "REQUIRED",
+            "name": "value",
+            "type": "STRING"
+          },
+          {
+            "description": "Applicable when signature was part of a multi key signature",
+            "mode": "NULLABLE",
+            "name": "index",
+            "type": "INTEGER"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "signature",
+        "type": "RECORD"
+      },
+      {
+        "description": "Whether this signature was a secondary signature.  Null if not applicable.",
+        "mode": "NULLABLE",
+        "name": "is_secondary",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "Whether this signature was a fee payer signature. Null if not applicable.",
+        "mode": "NULLABLE",
+        "name": "is_fee_payer",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "Whether this signature was the sender signature. Null if not applicable.",
+        "mode": "NULLABLE",
+        "name": "is_sender",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "Address of the signer's account",
+        "mode": "REQUIRED",
+        "name": "signer",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_aptos_testnet_us/tables/signatures",
+  "tableReference": {
+    "datasetId": "crypto_aptos_testnet_us",
+    "projectId": "bigquery-public-data",
+    "tableId": "signatures"
+  },
+  "type": "TABLE"
+}

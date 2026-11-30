@@ -1,0 +1,45 @@
+{
+  "creationTime": "1788287474125",
+  "etag": "coI+LmyAwGp0amrjQEVXFA==",
+  "id": "bigquery-public-data:crypto_ethereum.amended_tokens",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1788287474125",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numRows": "0",
+  "numTotalLogicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "description": "Lowercase token contract address.",
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "description": "Amended symbol: the hand-written amendment when one exists, else the probed value.",
+        "name": "symbol",
+        "type": "STRING"
+      },
+      {
+        "description": "Amended name: the hand-written amendment when one exists, else the probed value.",
+        "name": "name",
+        "type": "STRING"
+      },
+      {
+        "description": "Amended decimals: the hand-written amendment when one exists, else the probed value.",
+        "name": "decimals",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_ethereum/tables/amended_tokens",
+  "tableReference": {
+    "datasetId": "crypto_ethereum",
+    "projectId": "bigquery-public-data",
+    "tableId": "amended_tokens"
+  },
+  "type": "VIEW"
+}

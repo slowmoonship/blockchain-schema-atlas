@@ -1,0 +1,167 @@
+{
+  "creationTime": "1518487558852",
+  "description": "****NOTE: This dataset has been migrated to `bigquery-public-data.crypto_bitcoin`. Updates to the data are being sent to the new version of this dataset, whose schema is better aligned with our other cryptocurrency offerings. \n\nThis version of the data is no longer being updated and will be removed within the next 15 days.",
+  "etag": "/Yp8ljVjqg8npFO/J72ZMQ==",
+  "id": "bigquery-public-data:bitcoin_blockchain.blocks",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1565630729915",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "552302035460",
+  "numCurrentPhysicalBytes": "375737391202",
+  "numLongTermBytes": "552302035460",
+  "numLongTermLogicalBytes": "552302035460",
+  "numLongTermPhysicalBytes": "375737391202",
+  "numRows": "540584",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "552302035460",
+  "numTotalPhysicalBytes": "375737391202",
+  "schema": {
+    "fields": [
+      {
+        "mode": "NULLABLE",
+        "name": "block_id",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "previous_block",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "merkle_root",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "timestamp",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "difficultyTarget",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "nonce",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "version",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "work_terahash",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "work_error",
+        "type": "STRING"
+      },
+      {
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "transaction_id",
+            "type": "STRING"
+          },
+          {
+            "fields": [
+              {
+                "mode": "NULLABLE",
+                "name": "input_script_bytes",
+                "type": "BYTES"
+              },
+              {
+                "mode": "NULLABLE",
+                "name": "input_script_string",
+                "type": "STRING"
+              },
+              {
+                "mode": "NULLABLE",
+                "name": "input_script_string_error",
+                "type": "STRING"
+              },
+              {
+                "mode": "NULLABLE",
+                "name": "input_sequence_number",
+                "type": "INTEGER"
+              },
+              {
+                "mode": "NULLABLE",
+                "name": "input_pubkey_base58",
+                "type": "STRING"
+              },
+              {
+                "mode": "NULLABLE",
+                "name": "input_pubkey_base58_error",
+                "type": "STRING"
+              }
+            ],
+            "mode": "REPEATED",
+            "name": "inputs",
+            "type": "RECORD"
+          },
+          {
+            "fields": [
+              {
+                "mode": "NULLABLE",
+                "name": "output_satoshis",
+                "type": "INTEGER"
+              },
+              {
+                "mode": "NULLABLE",
+                "name": "output_script_bytes",
+                "type": "BYTES"
+              },
+              {
+                "mode": "NULLABLE",
+                "name": "output_script_string",
+                "type": "STRING"
+              },
+              {
+                "mode": "NULLABLE",
+                "name": "output_script_string_error",
+                "type": "STRING"
+              },
+              {
+                "mode": "NULLABLE",
+                "name": "output_pubkey_base58",
+                "type": "STRING"
+              },
+              {
+                "mode": "NULLABLE",
+                "name": "output_pubkey_base58_error",
+                "type": "STRING"
+              }
+            ],
+            "mode": "REPEATED",
+            "name": "outputs",
+            "type": "RECORD"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "transactions",
+        "type": "RECORD"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "row_number",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/bitcoin_blockchain/tables/blocks",
+  "tableReference": {
+    "datasetId": "bitcoin_blockchain",
+    "projectId": "bigquery-public-data",
+    "tableId": "blocks"
+  },
+  "type": "TABLE"
+}

@@ -1,0 +1,81 @@
+{
+  "creationTime": "1791478976279",
+  "etag": "sFf6a8k7Xh9VKPZV9rRMXA==",
+  "id": "bigquery-public-data:blockchain_analytics_ethereum_mainnet_us.accounts_state",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1791478976279",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numRows": "0",
+  "numTotalLogicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "description": "Hash of the block this account state was indexed from.",
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Number of the block this account state was indexed from.",
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Unix timestamp when the block was added to the blockchain.",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Address identifying the account.",
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "description": "Nonce (transaction count) associated with this account at this block.",
+        "name": "nonce",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Native Ether balance of the account in Wei. A decimal number represented as a BIGNUMERIC to preserve up to 128-bit numeric precision.",
+        "name": "balance",
+        "type": "BIGNUMERIC"
+      },
+      {
+        "description": "Native Ether balance of the account in Wei. A decimal number represented in STRING format to preserve full 256-bit numeric precision.",
+        "name": "balance_lossless",
+        "type": "STRING"
+      },
+      {
+        "description": "Hash of the code of the account. For all externally-owned accounts this will be \"0xc5d2460186f7233c927e7db2dcc703c0e500b653ca82273b7bfad8045d85a470\". This is the hash when there is no code present.",
+        "name": "code_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Compiled bytecode of this account in hexadecimal format, given the account is a smart contract.",
+        "name": "code",
+        "type": "STRING"
+      },
+      {
+        "description": "Merkle proof for verifying the account balance at the given block. An array of RLP-serialized Merkle tree nodes, starting with the state root node.",
+        "mode": "REPEATED",
+        "name": "account_proof",
+        "type": "STRING"
+      },
+      {
+        "description": "Hash of the storage root representing a Merkle proof. For all non-smart contract accounts this will be \"0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421\". This is the hash of an empty Merkle tree.",
+        "name": "storage_hash",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/blockchain_analytics_ethereum_mainnet_us/tables/accounts_state",
+  "tableReference": {
+    "datasetId": "blockchain_analytics_ethereum_mainnet_us",
+    "projectId": "bigquery-public-data",
+    "tableId": "accounts_state"
+  },
+  "type": "VIEW"
+}

@@ -1,0 +1,21 @@
+flowchart LR
+  n031db0a57e9f["Accounts · TABLE"]
+  n59fecfd8506f["Block Rewards · TABLE"]
+  n4a35cb2adb2a["Blocks · TABLE"]
+  n27451225109a["Instructions · TABLE"]
+  n2d2e1f53f161["Token Transfers · TABLE"]
+  n6746afc95fef["Tokens · TABLE"]
+  n3eea32881509["Transactions · TABLE"]
+  n575c1cfb1b2e["tmp_weekly_usage · TABLE"]
+  n031db0a57e9f -.->|"INFERRED · mint → mint"| n6746afc95fef
+  n031db0a57e9f -.->|"INFERRED · tx_signature → signature"| n3eea32881509
+  n2d2e1f53f161 -.->|"INFERRED · mint → mint"| n6746afc95fef
+  n27451225109a -.->|"INFERRED · block_hash → block_hash"| n4a35cb2adb2a
+  n27451225109a -.->|"INFERRED · tx_signature → signature"| n3eea32881509
+  n6746afc95fef -.->|"INFERRED · block_hash → block_hash"| n4a35cb2adb2a
+  n6746afc95fef -.->|"INFERRED · tx_signature → signature"| n3eea32881509
+  n2d2e1f53f161 -.->|"INFERRED · tx_signature → signature"| n3eea32881509
+  n2d2e1f53f161 -.->|"INFERRED · block_hash → block_hash"| n4a35cb2adb2a
+  n031db0a57e9f -.->|"INFERRED · block_hash → block_hash"| n4a35cb2adb2a
+  n59fecfd8506f -.->|"INFERRED · block_hash → block_hash"| n4a35cb2adb2a
+  n3eea32881509 -.->|"INFERRED · block_hash → block_hash"| n4a35cb2adb2a

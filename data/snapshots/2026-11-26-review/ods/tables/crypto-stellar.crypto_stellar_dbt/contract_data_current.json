@@ -1,0 +1,151 @@
+{
+  "clustering": {
+    "fields": [
+      "contract_id"
+    ]
+  },
+  "creationTime": "1757093335657",
+  "description": "This table maps a given contract data entry (contract_id and ledgerKey hash) to its current status. In the case of SAC contracts, it will also return the current balance when a contract is the balance holder. Wallet balances are reported in the trustlines table. The Contract data table does not contain custom data saved in a Soroban contract.",
+  "etag": "GEskPTJS8n2lj31QchbgfQ==",
+  "id": "crypto-stellar:crypto_stellar_dbt.contract_data_current",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795691891177",
+  "location": "US",
+  "numActiveLogicalBytes": "605149701284",
+  "numActivePhysicalBytes": "15390482624926",
+  "numBytes": "605149701284",
+  "numCurrentPhysicalBytes": "95414018240",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "537844821",
+  "numTimeTravelPhysicalBytes": "15295068606686",
+  "numTotalLogicalBytes": "605149701284",
+  "numTotalPhysicalBytes": "15390482624926",
+  "schema": {
+    "fields": [
+      {
+        "description": "Either contract_id or contract_code_hash",
+        "name": "contract_id",
+        "type": "STRING"
+      },
+      {
+        "description": "Contract key type which is an ScVal that can have the following values\n\n| Type                                  |\n| ------------------------------------- |\n| ScValTypeScvContractInstance          |\n| ScValTypeScvLedgerKeyContractInstance |\n| ScValTypeScvLedgerKeyNonce            |",
+        "name": "contract_key_type",
+        "type": "STRING"
+      },
+      {
+        "description": "Contract can either be temporary or persistent",
+        "name": "contract_durability",
+        "type": "STRING"
+      },
+      {
+        "description": "The 4 or 12 character code representation of the asset on the network.\n\n#### Notes:\n\nAsset codes have no guarantees of uniqueness. The combination of asset code, issuer and type represents a distinct asset.\n\nFor contract tokens, `asset_code` is resolved via `int_asset_metadata` (defined in `stellar-dbt-public`), which coalesces the asset_code from SAC transfer events with the SEP-41 `symbol` from contract storage metadata. The value is null when a contract publishes neither a SAC asset_code nor a SEP-41 `symbol`; recognized assets are enriched upstream in the `recognized_assets` seed, so a null `asset_code` on a contract-token row means the contract publishes no on-chain identifying metadata.",
+        "name": "asset_code",
+        "type": "STRING"
+      },
+      {
+        "description": "The account address of the original asset issuer that created the asset.",
+        "name": "asset_issuer",
+        "type": "STRING"
+      },
+      {
+        "description": "The identifier for type of asset code, can be an alphanumeric with 4 characters, 12 characters or the native asset to the network, XLM.\n\n- Required Field\n\n#### Notes:\n\nXLM is the native asset to the network. XLM has no asset code or issuer representation and will instead be displayed with an asset type of 'native'",
+        "name": "asset_type",
+        "type": "STRING"
+      },
+      {
+        "description": "The address/account that holds the balance of the asset in contract data",
+        "name": "balance_holder",
+        "type": "STRING"
+      },
+      {
+        "description": "The number of units of XLM held by the account\n\n- Required Field\n\n#### Notes:\n\nThe `accounts` table only reports monetary balances for XLM. Any other asset class is reported in the `trust_lines` table.",
+        "name": "balance",
+        "type": "STRING"
+      },
+      {
+        "description": "The ledger sequence number when the ledger entry was last modified. Deletions do not count as a modification and will report the prior modification sequence number\n\n- Natural Key\n- Cluster Field\n- Required Field\n\n#### Notes:\n\nAs an example, if an account updates a signer's weight at sequence 1234 and then decides to delete the signer at 2345, the deleted record will still have a modified sequence of 1234. The `last_modified_ledger` **is not** a proxy for entry deletion time and should not be used in such a manner. Deletion times can be approximated with `batch_run_date`.",
+        "name": "last_modified_ledger",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Code that describes the ledger entry change type that was applied to the ledger entry.\n\n- Required Field\n\n#### Notes:\n\nNot every ledger entry can be updated, some are only created or deleted. Pay attention to types that are not valid for certain ledger entries.\n\n| Value | Description          | **Not** Valid For  |\n| ----- | -------------------- | ------------------ |\n| 0     | Ledger Entry Created |                    |\n| 1     | Ledger Entry Updated | claimable balances |\n| 2     | Ledger Entry Deleted |                    |",
+        "name": "ledger_entry_change",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The sequence number of this ledger. It represents the order of the ledger within the Stellar blockchain. Each ledger has a unique sequence number that increments with every new ledger, ensuring that ledgers are processed in the correct order.\n\n- Cluster Field\n- Required Field",
+        "name": "ledger_sequence",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Hash of the ledgerKey which is a subset of the ledgerEntry. The subset of ledgerEntry fields depends on ledgerEntryType.",
+        "name": "ledger_key_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The encoded key used to identify a specific piece of contract data. The encoded key has two components (type and value) where type describes the data type and the value describes the encoded value of the data type for the contract data.",
+        "name": "key",
+        "type": "JSON"
+      },
+      {
+        "description": "The human-readable or decoded version of the key. This provides an understandable format of the key, making it easier to interpret and use in analysis.",
+        "name": "key_decoded",
+        "type": "JSON"
+      },
+      {
+        "description": "The encoded value associated with the key in the contract data. The encoded val has two components (type and value) where type describes the data type and the value describes the encoded value of the data type for the contract data.",
+        "name": "val",
+        "type": "JSON"
+      },
+      {
+        "description": "The human-readable or decoded version of the value. This provides a clear and understandable representation of the value, making it easier to interpret and use in analysis.",
+        "name": "val_decoded",
+        "type": "JSON"
+      },
+      {
+        "description": "The XDR (External Data Representation) encoding of the contract data. XDR is a standard format used to serialize and deserialize data, ensuring interoperability across different systems. This field contains the raw, serialized contract data in XDR format.",
+        "name": "contract_data_xdr",
+        "type": "STRING"
+      },
+      {
+        "description": "Timestamp in UTC when this ledger closed and committed to the network. Ledgers are expected to close ~every 5 seconds",
+        "name": "closed_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Indicates whether the ledger entry (account, claimable balance, trust line, offer, liquidity pool) has been deleted or not. Once an entry is deleted, it cannot be recovered.\n\nAll state tables maintain history for deleted ledger entries.\n\n- Required Field",
+        "name": "deleted",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "The start date for the batch interval. When taken with the date in the batch_id, the date represents the interval of ledgers processed. The batch run date can be seen as a proxy of closed_at for a ledger.",
+        "name": "batch_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The start date for the batch interval. When taken with the date in the batch_id, the date represents the interval of ledgers processed. The batch run date can be seen as a proxy of closed_at for a ledger.",
+        "name": "batch_run_date",
+        "type": "DATETIME"
+      },
+      {
+        "description": "Current snapshot tables (tables that end in `*_current`) require a singular, unique identifier so that only records that change are updated. This column is a concatenation of the natural keys to create a unique key.",
+        "name": "unique_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The timestamp when the airflow job starts. The airflow job writes data to the\nbigquery tables. This can be used to know if data was added as backfill. Example; When close_date is old, however airflow_start_ts is recent.",
+        "name": "airflow_start_ts",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar_dbt/tables/contract_data_current",
+  "tableReference": {
+    "datasetId": "crypto_stellar_dbt",
+    "projectId": "crypto-stellar",
+    "tableId": "contract_data_current"
+  },
+  "type": "TABLE"
+}

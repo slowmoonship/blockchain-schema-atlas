@@ -1,0 +1,119 @@
+{
+  "clustering": {
+    "fields": [
+      "block_timestamp"
+    ]
+  },
+  "creationTime": "1670837005741",
+  "etag": "sYRSnEDUgSbvKYhwPtgCpg==",
+  "id": "public-data-finance:crypto_klaytn.token_transfers",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1727858617662",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "310778839073",
+  "numCurrentPhysicalBytes": "30308061129",
+  "numLongTermBytes": "310778839073",
+  "numLongTermLogicalBytes": "310778839073",
+  "numLongTermPhysicalBytes": "30308061129",
+  "numPartitions": "1928",
+  "numRows": "939992323",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "310778839073",
+  "numTotalPhysicalBytes": "30308061129",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "Token address",
+        "mode": "NULLABLE",
+        "name": "token_address",
+        "type": "STRING"
+      },
+      {
+        "description": "Address of the sender",
+        "mode": "NULLABLE",
+        "name": "from_address",
+        "type": "STRING"
+      },
+      {
+        "description": "Address of the receiver",
+        "mode": "NULLABLE",
+        "name": "to_address",
+        "type": "STRING"
+      },
+      {
+        "description": "Amount of tokens transferred (ERC20) / id of the token transferred (ERC721). Use safe_cast for casting to NUMERIC or FLOAT64",
+        "mode": "NULLABLE",
+        "name": "value",
+        "type": "STRING"
+      },
+      {
+        "description": "Hash of the block",
+        "mode": "NULLABLE",
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Block number corresponding",
+        "mode": "NULLABLE",
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The UTC timestamp for when the block was collated",
+        "mode": "NULLABLE",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The unix timestamp for when the block was collated",
+        "mode": "NULLABLE",
+        "name": "block_unix_timestamp",
+        "type": "FLOAT"
+      },
+      {
+        "description": "Hash of the transactions",
+        "mode": "NULLABLE",
+        "name": "transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Integer of the transactions index position in the block",
+        "mode": "NULLABLE",
+        "name": "transaction_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Either 1 (success) or 0 (failure) (post Byzantium)",
+        "mode": "NULLABLE",
+        "name": "transaction_receipt_status",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Integer of the log index position in the block",
+        "mode": "NULLABLE",
+        "name": "log_index",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/public-data-finance/datasets/crypto_klaytn/tables/token_transfers",
+  "tableReference": {
+    "datasetId": "crypto_klaytn",
+    "projectId": "public-data-finance",
+    "tableId": "token_transfers"
+  },
+  "timePartitioning": {
+    "field": "block_timestamp",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

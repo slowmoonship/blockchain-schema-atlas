@@ -1,0 +1,17 @@
+digraph model {
+  graph [rankdir=LR, bgcolor="#ffffff", pad=0.25, nodesep=0.33, ranksep=0.65, labelloc=t, labeljust=l, fontname="Noto Sans CJK SC", fontsize=16];
+  label="Solana · 数据仓库模型\nP 协议   D 声明   I 推测   W 仓库   L 文档";
+  node [shape=box, style="rounded,filled", color="#335a76", fillcolor="#eef4f8", fontcolor="#17324a", fontname="Noto Sans CJK SC", fontsize=12, margin="0.18,0.10"];
+  edge [fontname="Noto Sans CJK SC", fontsize=10, arrowsize=0.66];
+  nfeab7cde6a12 [label="Blocks\n区块与共识"];
+  ne3ec8651eaff [label="Transactions\n交易 · 余额变化"];
+  n297031ec84e4 [label="Instructions\n内部调用与指令"];
+  n80593af745d8 [label="accounts\nRECORD REPEATED", fillcolor="#fff4dc", color="#9a651c"];
+  nb7c3a4ba44da [label="balance_changes\nRECORD REPEATED", fillcolor="#fff4dc", color="#9a651c"];
+  nd681c392fdb3 [label="Accounts\n账户状态"];
+  nf28b7df100de [label="Token Transfers\n资产转移"];
+  nfeab7cde6a12 -> ne3ec8651eaff [label="P · 区块内交易", color="#245f64", fontcolor="#245f64", style=solid];
+  ne3ec8651eaff -> n297031ec84e4 [label="P · 一笔交易包含有序指令", color="#245f64", fontcolor="#245f64", style=solid];
+  ne3ec8651eaff -> n80593af745d8 [label="W · 嵌套账户引用", color="#6a4977", fontcolor="#6a4977", style=solid];
+  ne3ec8651eaff -> nb7c3a4ba44da [label="W · 嵌套余额变化", color="#6a4977", fontcolor="#6a4977", style=solid];
+}

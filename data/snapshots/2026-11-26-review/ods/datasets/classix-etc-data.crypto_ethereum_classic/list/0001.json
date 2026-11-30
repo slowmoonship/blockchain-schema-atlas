@@ -1,0 +1,123 @@
+{
+  "etag": "I61BkkgMWcd/SXNE/exLnQ==",
+  "kind": "bigquery#tableList",
+  "tables": [
+    {
+      "creationTime": "1795316411987",
+      "id": "classix-etc-data:crypto_ethereum_classic.balances",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_ethereum_classic",
+        "projectId": "classix-etc-data",
+        "tableId": "balances"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1790241723585",
+      "id": "classix-etc-data:crypto_ethereum_classic.blocks",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_ethereum_classic",
+        "projectId": "classix-etc-data",
+        "tableId": "blocks"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1790241726140",
+      "id": "classix-etc-data:crypto_ethereum_classic.contracts",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_ethereum_classic",
+        "projectId": "classix-etc-data",
+        "tableId": "contracts"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1790241724618",
+      "id": "classix-etc-data:crypto_ethereum_classic.logs",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_ethereum_classic",
+        "projectId": "classix-etc-data",
+        "tableId": "logs"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1790241725109",
+      "id": "classix-etc-data:crypto_ethereum_classic.token_transfers",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_ethereum_classic",
+        "projectId": "classix-etc-data",
+        "tableId": "token_transfers"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1790241726655",
+      "id": "classix-etc-data:crypto_ethereum_classic.tokens",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_ethereum_classic",
+        "projectId": "classix-etc-data",
+        "tableId": "tokens"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1790241725601",
+      "id": "classix-etc-data:crypto_ethereum_classic.traces",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_ethereum_classic",
+        "projectId": "classix-etc-data",
+        "tableId": "traces"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1790241724114",
+      "id": "classix-etc-data:crypto_ethereum_classic.transactions",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_ethereum_classic",
+        "projectId": "classix-etc-data",
+        "tableId": "transactions"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    }
+  ],
+  "totalItems": 8
+}

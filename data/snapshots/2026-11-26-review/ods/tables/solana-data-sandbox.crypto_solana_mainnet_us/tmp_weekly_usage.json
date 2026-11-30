@@ -1,0 +1,42 @@
+{
+  "creationTime": "1745616980224",
+  "etag": "Rxy8ABxuH4IHhzBp+FLIIA==",
+  "id": "solana-data-sandbox:crypto_solana_mainnet_us.tmp_weekly_usage",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1745616980225",
+  "location": "us-central1",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "624",
+  "numCurrentPhysicalBytes": "1902",
+  "numLongTermBytes": "624",
+  "numLongTermLogicalBytes": "624",
+  "numLongTermPhysicalBytes": "1902",
+  "numRows": "26",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "624",
+  "numTotalPhysicalBytes": "1902",
+  "schema": {
+    "fields": [
+      {
+        "name": "week",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "num_jobs",
+        "type": "INTEGER"
+      },
+      {
+        "name": "terabytes_processed",
+        "type": "FLOAT"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/solana-data-sandbox/datasets/crypto_solana_mainnet_us/tables/tmp_weekly_usage",
+  "tableReference": {
+    "datasetId": "crypto_solana_mainnet_us",
+    "projectId": "solana-data-sandbox",
+    "tableId": "tmp_weekly_usage"
+  },
+  "type": "TABLE"
+}

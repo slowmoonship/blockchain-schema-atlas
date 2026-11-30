@@ -1,0 +1,17 @@
+flowchart LR
+  n4ea5949c05dc["history_assets_staging · TABLE"]
+  n3ecd411fcc03["history_assets_staging_v2 · TABLE"]
+  ne82493c26eb6["history_contract_events · TABLE"]
+  ne0792eb633da["history_contract_events_v2 · TABLE"]
+  n51e4106d118f["history_effects · TABLE"]
+  n182d5dfcbf7e["history_effects_v2 · TABLE"]
+  na4e5c1b8d72c["history_ledgers · TABLE"]
+  nd7857a12e619["history_ledgers_v2 · TABLE"]
+  nb0d9813631f7["history_operations · TABLE"]
+  n1babe6ae6ace["history_operations_v2 · TABLE"]
+  n07f2e1dcec06["history_trades · TABLE"]
+  n0ef2c347746b["history_trades_v2 · TABLE"]
+  nffc9a75e976f["history_transactions · TABLE"]
+  ncf78a187e6e2["history_transactions_v2 · TABLE"]
+  ne82493c26eb6 -.->|"INFERRED · transaction_hash → transaction_hash"| nffc9a75e976f
+  ne0792eb633da -.->|"INFERRED · transaction_hash → transaction_hash"| nffc9a75e976f

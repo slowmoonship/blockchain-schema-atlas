@@ -1,0 +1,138 @@
+{
+  "creationTime": "1598858445499",
+  "etag": "X8yTCPRBUL5WoIia6xURlg==",
+  "id": "public-data-finance:crypto_tezos.balance_updates",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1671588228390",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "128967315557",
+  "numCurrentPhysicalBytes": "13109104970",
+  "numLongTermBytes": "128967315557",
+  "numLongTermLogicalBytes": "128967315557",
+  "numLongTermPhysicalBytes": "13109104970",
+  "numPartitions": "1608",
+  "numRows": "551906797",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "128967315557",
+  "numTotalPhysicalBytes": "13109104970",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "Block level where balance update is found",
+        "mode": "REQUIRED",
+        "name": "level",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Block timestamp where balance update is found",
+        "mode": "REQUIRED",
+        "name": "timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Block hash where balance update is found",
+        "mode": "REQUIRED",
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The type of balance update: block if balance update is found in a block, operation_metadata if balance update is found in operation metadata, operation_result if balance update is found in operation results, internal_operation_result if balance update is found in internal operation result",
+        "mode": "REQUIRED",
+        "name": "type",
+        "type": "STRING"
+      },
+      {
+        "description": "If type is operation, this field contains hash of the operation where the balance update is found",
+        "mode": "NULLABLE",
+        "name": "operation_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "If type is operation, this field contains group index of the operation where the balance update is found",
+        "mode": "NULLABLE",
+        "name": "operation_group_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "If type is operation, this field contains index of the operation where the balance update is found",
+        "mode": "NULLABLE",
+        "name": "operation_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "If type is operation, this field contains content index of the operation where the balance update is found",
+        "mode": "NULLABLE",
+        "name": "content_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "If type is operation and balance update is found in an internal operation results, this field contains internal operation index of the operation where the balance update is found",
+        "mode": "NULLABLE",
+        "name": "internal_operation_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Balance update index",
+        "mode": "NULLABLE",
+        "name": "balance_update_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Status of the operation if balance update is associated with an operation",
+        "mode": "NULLABLE",
+        "name": "status",
+        "type": "STRING"
+      },
+      {
+        "description": "The kind of balance update. One of: contract, freezer",
+        "mode": "REQUIRED",
+        "name": "kind",
+        "type": "STRING"
+      },
+      {
+        "description": "If kind is contract, this field contains contract address",
+        "mode": "NULLABLE",
+        "name": "contract",
+        "type": "STRING"
+      },
+      {
+        "description": "If kind is freezer, this field contains delegate address",
+        "mode": "NULLABLE",
+        "name": "delegate",
+        "type": "STRING"
+      },
+      {
+        "description": "Balance change",
+        "mode": "REQUIRED",
+        "name": "change",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Balance update category if kind is freezer. One of: rewards, fees, deposits",
+        "mode": "NULLABLE",
+        "name": "category",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/public-data-finance/datasets/crypto_tezos/tables/balance_updates",
+  "tableReference": {
+    "datasetId": "crypto_tezos",
+    "projectId": "public-data-finance",
+    "tableId": "balance_updates"
+  },
+  "timePartitioning": {
+    "field": "timestamp",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

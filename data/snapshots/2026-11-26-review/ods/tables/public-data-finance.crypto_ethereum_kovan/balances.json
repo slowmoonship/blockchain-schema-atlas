@@ -1,0 +1,43 @@
+{
+  "creationTime": "1616767654262",
+  "description": "This table contains Ether balances of all addresses, updated daily.\nData is exported using https://github.com/medvedev1088/ethereum-etl",
+  "etag": "lx9AArSOK1AFAzaqThISTQ==",
+  "id": "public-data-finance:crypto_ethereum_kovan.balances",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1629376600371",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "273333556",
+  "numCurrentPhysicalBytes": "108970439",
+  "numLongTermBytes": "273333556",
+  "numLongTermLogicalBytes": "273333556",
+  "numLongTermPhysicalBytes": "108970439",
+  "numRows": "4555591",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "273333556",
+  "numTotalPhysicalBytes": "108970439",
+  "schema": {
+    "fields": [
+      {
+        "description": "Address",
+        "mode": "REQUIRED",
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "description": "Ether balance",
+        "mode": "NULLABLE",
+        "name": "eth_balance",
+        "type": "NUMERIC"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/public-data-finance/datasets/crypto_ethereum_kovan/tables/balances",
+  "tableReference": {
+    "datasetId": "crypto_ethereum_kovan",
+    "projectId": "public-data-finance",
+    "tableId": "balances"
+  },
+  "type": "TABLE"
+}

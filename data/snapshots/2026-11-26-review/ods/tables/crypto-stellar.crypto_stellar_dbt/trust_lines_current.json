@@ -1,0 +1,132 @@
+{
+  "clustering": {
+    "fields": [
+      "asset_code",
+      "asset_issuer"
+    ]
+  },
+  "creationTime": "1726693156730",
+  "description": "The `trust_lines_current` table is a nightly snapshotted table that represents the current state of account trustlines. The table returns the latest trustline entry, per account, which is defined as the highest `last_modified_ledger` per trustline/account on the Stellar Network. Deleted trust lines are included in the table. For full state history, please use the `trust_lines` table.\n\n**The `trust_lines_current` table is only updated nightly. Intraday ledger state changes are not captured in the table.**\n\nAs a reminder, trustline ledger entries store detailed information for assets trusted by a given account. The balance reported in the trustlines table reflects the account’s trusted asset balances, `XLM` balance is reported in the `accounts` table.",
+  "etag": "fdGbTZ27RgySAXSDApjw9Q==",
+  "id": "crypto-stellar:crypto_stellar_dbt.trust_lines_current",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795691239004",
+  "location": "US",
+  "numActiveLogicalBytes": "26275372495",
+  "numActivePhysicalBytes": "792832269609",
+  "numBytes": "26275372495",
+  "numCurrentPhysicalBytes": "5008463574",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "71512022",
+  "numTimeTravelPhysicalBytes": "787823806035",
+  "numTotalLogicalBytes": "26275372495",
+  "numTotalPhysicalBytes": "792832269609",
+  "schema": {
+    "fields": [
+      {
+        "description": "The unique identifier of the account.",
+        "name": "account_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The 4 or 12 character code representation of the asset on the network.\n\n#### Notes:\n\nAsset codes have no guarantees of uniqueness. The combination of asset code, issuer and type represents a distinct asset.\n\nFor contract tokens, `asset_code` is resolved via `int_asset_metadata` (defined in `stellar-dbt-public`), which coalesces the asset_code from SAC transfer events with the SEP-41 `symbol` from contract storage metadata. The value is null when a contract publishes neither a SAC asset_code nor a SEP-41 `symbol`; recognized assets are enriched upstream in the `recognized_assets` seed, so a null `asset_code` on a contract-token row means the contract publishes no on-chain identifying metadata.",
+        "name": "asset_code",
+        "type": "STRING"
+      },
+      {
+        "description": "The account address of the original asset issuer that created the asset.",
+        "name": "asset_issuer",
+        "type": "STRING"
+      },
+      {
+        "description": "The identifier for type of asset code, can be an alphanumeric with 4 characters, 12 characters or the native asset to the network, XLM.\n\n- Required Field\n\n#### Notes:\n\nXLM is the native asset to the network. XLM has no asset code or issuer representation and will instead be displayed with an asset type of 'native'",
+        "name": "asset_type",
+        "type": "STRING"
+      },
+      {
+        "description": "Unique identifier for a liquidity pool. There cannot be duplicate pools for the same asset pair. Once a pool has been created for the asset pair, another cannot be created.\n\n- Natural Key\n- Cluster Field\n- Required Field\n\n#### Notes:\n\nThere is a good primer on AMMs [here](https://developers.stellar.org/docs/glossary/liquidity-pool?q=glossary+liquidity+pool).",
+        "name": "liquidity_pool_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The number of units of XLM held by the account\n\n- Required Field\n\n#### Notes:\n\nThe `accounts` table only reports monetary balances for XLM. Any other asset class is reported in the `trust_lines` table.",
+        "name": "balance",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The sum of all buy offers owned by this account for XLM only\n\n- Required Field\n\n#### Notes:\n\nThe `accounts` table only reports monetary balances for XLM. Any other asset class is reported in the `trust_lines` table. For buy offers, the account must hold the amount of asset to complete the transaction",
+        "name": "buying_liabilities",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The sum of all sell offers owned by this account for XLM only\n\n- Required Field\n\n#### Notes:\n\nThe `accounts` table only reports monetary balances for XLM. Any other asset class is reported in the `trust_lines` table.",
+        "name": "selling_liabilities",
+        "type": "FLOAT"
+      },
+      {
+        "description": "Denotes the enabling and disabling of certain asset issuer privileges.\n\n- Required Field\n\n#### Notes:\n\nFlags are set on the issuer accounts for an asset. When user accounts trust an asset, the flags applied to the asset originate from this account. Depending on the state table, flags can have various meanings.\n\n#### `trust_lines`:\n\n| Flag    | Meaning                      |\n|---------|------------------------------|\n| 0       | None, Default                      |\n| 1       | Authorized (issuer has authorized account to perform transaction with its credit)        |\n| 2       | Authorized to Maintain Liabilities (issuer has authorized account to maintain and reduce liabilities for its credit)        |\n| 4       | Clawback Enabled (issuer has specified that it may clawback its credit, including claimable balances)     |",
+        "name": "flags",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The account address of the sponsor who is paying the reserves for this ledger entry.\n\nThe following ledger entry types can be sponsored:\n\n- accounts\n- account signers\n- claimable balances\n- trust lines\n\n#### Notes:\n\nSponsors of claimable balances are the accounts that created the balance.",
+        "name": "sponsor",
+        "type": "STRING"
+      },
+      {
+        "description": "The maximum amount of this asset that this account is willing to accept. The limit is specified when opening a trust line.\n\n- Required Field",
+        "name": "trust_line_limit",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The ledger sequence number when the ledger entry was last modified. Deletions do not count as a modification and will report the prior modification sequence number\n\n- Natural Key\n- Cluster Field\n- Required Field\n\n#### Notes:\n\nAs an example, if an account updates a signer's weight at sequence 1234 and then decides to delete the signer at 2345, the deleted record will still have a modified sequence of 1234. The `last_modified_ledger` **is not** a proxy for entry deletion time and should not be used in such a manner. Deletion times can be approximated with `batch_run_date`.",
+        "name": "last_modified_ledger",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Code that describes the ledger entry change type that was applied to the ledger entry.\n\n- Required Field\n\n#### Notes:\n\nNot every ledger entry can be updated, some are only created or deleted. Pay attention to types that are not valid for certain ledger entries.\n\n| Value | Description          | **Not** Valid For  |\n| ----- | -------------------- | ------------------ |\n| 0     | Ledger Entry Created |                    |\n| 1     | Ledger Entry Updated | claimable balances |\n| 2     | Ledger Entry Deleted |                    |",
+        "name": "ledger_entry_change",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Timestamp in UTC when this ledger closed and committed to the network. Ledgers are expected to close ~every 5 seconds",
+        "name": "closed_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Indicates whether the ledger entry (account, claimable balance, trust line, offer, liquidity pool) has been deleted or not. Once an entry is deleted, it cannot be recovered.\n\nAll state tables maintain history for deleted ledger entries.\n\n- Required Field",
+        "name": "deleted",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "Current snapshot tables (tables that end in `*_current`) require a singular, unique identifier so that only records that change are updated. This column is a concatenation of the natural keys to create a unique key.",
+        "name": "unique_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The start date for the batch interval. When taken with the date in the batch_id, the date represents the interval of ledgers processed. The batch run date can be seen as a proxy of closed_at for a ledger.",
+        "name": "batch_run_date",
+        "type": "DATETIME"
+      },
+      {
+        "description": "The timestamp when the airflow job starts. The airflow job writes data to the\nbigquery tables. This can be used to know if data was added as backfill. Example; When close_date is old, however airflow_start_ts is recent.",
+        "name": "airflow_start_ts",
+        "type": "STRING"
+      },
+      {
+        "description": "The liquidity pool identifier encoded as a strkey, a base32 string starting with `L`. This is the form Horizon and the SDKs use; `liquidity_pool_id` holds the same identifier as hex.",
+        "name": "liquidity_pool_id_strkey",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar_dbt/tables/trust_lines_current",
+  "tableReference": {
+    "datasetId": "crypto_stellar_dbt",
+    "projectId": "crypto-stellar",
+    "tableId": "trust_lines_current"
+  },
+  "type": "TABLE"
+}

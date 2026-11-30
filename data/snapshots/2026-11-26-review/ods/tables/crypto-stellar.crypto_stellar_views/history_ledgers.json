@@ -1,0 +1,140 @@
+{
+  "creationTime": "1793204198966",
+  "description": "history_ledgers partitioned by closed_at (day). Reads crypto_stellar.history_ledgers_v2.",
+  "etag": "vGAN6jkIQfbO5uWXbEZX+w==",
+  "id": "crypto-stellar:crypto_stellar_views.history_ledgers",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1793204198966",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numRows": "0",
+  "numTotalLogicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "name": "sequence",
+        "type": "INTEGER"
+      },
+      {
+        "name": "ledger_hash",
+        "type": "STRING"
+      },
+      {
+        "name": "previous_ledger_hash",
+        "type": "STRING"
+      },
+      {
+        "name": "transaction_count",
+        "type": "INTEGER"
+      },
+      {
+        "name": "operation_count",
+        "type": "INTEGER"
+      },
+      {
+        "name": "closed_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "id",
+        "type": "INTEGER"
+      },
+      {
+        "name": "total_coins",
+        "type": "INTEGER"
+      },
+      {
+        "name": "fee_pool",
+        "type": "INTEGER"
+      },
+      {
+        "name": "base_fee",
+        "type": "INTEGER"
+      },
+      {
+        "name": "base_reserve",
+        "type": "INTEGER"
+      },
+      {
+        "name": "max_tx_set_size",
+        "type": "INTEGER"
+      },
+      {
+        "name": "protocol_version",
+        "type": "INTEGER"
+      },
+      {
+        "name": "ledger_header",
+        "type": "BYTES"
+      },
+      {
+        "name": "successful_transaction_count",
+        "type": "INTEGER"
+      },
+      {
+        "name": "failed_transaction_count",
+        "type": "INTEGER"
+      },
+      {
+        "name": "tx_set_operation_count",
+        "type": "INTEGER"
+      },
+      {
+        "name": "batch_id",
+        "type": "STRING"
+      },
+      {
+        "name": "batch_run_date",
+        "type": "DATETIME"
+      },
+      {
+        "name": "batch_insert_ts",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "soroban_fee_write_1kb",
+        "type": "INTEGER"
+      },
+      {
+        "name": "node_id",
+        "type": "STRING"
+      },
+      {
+        "name": "signature",
+        "type": "STRING"
+      },
+      {
+        "name": "total_byte_size_of_bucket_list",
+        "type": "INTEGER"
+      },
+      {
+        "name": "total_byte_size_of_live_soroban_state",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "REPEATED",
+        "name": "evicted_ledger_keys_type",
+        "type": "STRING"
+      },
+      {
+        "mode": "REPEATED",
+        "name": "evicted_ledger_keys_hash",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar_views/tables/history_ledgers",
+  "tableReference": {
+    "datasetId": "crypto_stellar_views",
+    "projectId": "crypto-stellar",
+    "tableId": "history_ledgers"
+  },
+  "type": "VIEW",
+  "view": {
+    "query": "SELECT * FROM `crypto-stellar.crypto_stellar.history_ledgers_v2`",
+    "useLegacySql": false
+  }
+}

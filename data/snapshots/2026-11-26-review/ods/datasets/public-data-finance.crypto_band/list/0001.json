@@ -1,0 +1,108 @@
+{
+  "etag": "NFz7r7meT+4lVQ++dnbe9g==",
+  "kind": "bigquery#tableList",
+  "tables": [
+    {
+      "creationTime": "1614840654867",
+      "id": "public-data-finance:crypto_band.block_events",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_band",
+        "projectId": "public-data-finance",
+        "tableId": "block_events"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp_truncated",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1614840660802",
+      "id": "public-data-finance:crypto_band.blocks",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_band",
+        "projectId": "public-data-finance",
+        "tableId": "blocks"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp_truncated",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1600962643258",
+      "id": "public-data-finance:crypto_band.errors",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_band",
+        "projectId": "public-data-finance",
+        "tableId": "errors"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1614840632407",
+      "id": "public-data-finance:crypto_band.logs",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_band",
+        "projectId": "public-data-finance",
+        "tableId": "logs"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp_truncated",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1614840591207",
+      "id": "public-data-finance:crypto_band.messages",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_band",
+        "projectId": "public-data-finance",
+        "tableId": "messages"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp_truncated",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1614840597170",
+      "id": "public-data-finance:crypto_band.oracle_requests",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_band",
+        "projectId": "public-data-finance",
+        "tableId": "oracle_requests"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp_truncated",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1614840612958",
+      "id": "public-data-finance:crypto_band.transactions",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_band",
+        "projectId": "public-data-finance",
+        "tableId": "transactions"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp_truncated",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    }
+  ],
+  "totalItems": 7
+}

@@ -1,0 +1,41 @@
+{
+  "creationTime": "1791478981610",
+  "etag": "3Xtc4izAXdWiFGz0vEoWJg==",
+  "id": "bigquery-public-data:blockchain_analytics_ethereum_mainnet_us.accounts",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1791478981610",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numRows": "0",
+  "numTotalLogicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "name": "code_hash",
+        "type": "STRING"
+      },
+      {
+        "name": "code",
+        "type": "STRING"
+      },
+      {
+        "name": "is_contract",
+        "type": "BOOLEAN"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/blockchain_analytics_ethereum_mainnet_us/tables/accounts",
+  "tableReference": {
+    "datasetId": "blockchain_analytics_ethereum_mainnet_us",
+    "projectId": "bigquery-public-data",
+    "tableId": "accounts"
+  },
+  "type": "VIEW"
+}

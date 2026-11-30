@@ -1,0 +1,584 @@
+{
+  "clustering": {
+    "fields": [
+      "timestamp"
+    ]
+  },
+  "creationTime": "1698649701193",
+  "description": "Blocks.",
+  "etag": "ARcdiHYwEn0cA03tqcixNA==",
+  "id": "bigquery-public-data:crypto_multiversx_mainnet_eu.blocks",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1790936695513",
+  "location": "EU",
+  "numActiveLogicalBytes": "421662839775",
+  "numActivePhysicalBytes": "79662175672",
+  "numBytes": "421662839775",
+  "numCurrentPhysicalBytes": "79662175672",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "137880051",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "421662839775",
+  "numTotalPhysicalBytes": "79662175672",
+  "schema": {
+    "fields": [
+      {
+        "description": "The block hash.",
+        "mode": "NULLABLE",
+        "name": "_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The accumulated fees that were payed in the block.",
+        "mode": "NULLABLE",
+        "name": "accumulatedFees",
+        "type": "STRING"
+      },
+      {
+        "description": "The developer fees that were accumulated in the block.",
+        "mode": "NULLABLE",
+        "name": "developerFees",
+        "type": "STRING"
+      },
+      {
+        "description": "The epoch when the block was proposed and executed.",
+        "mode": "NULLABLE",
+        "name": "epoch",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "Whether the current block is an epoch-start block.",
+        "mode": "NULLABLE",
+        "name": "epochStartBlock",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "A structure with information about the new epoch.",
+        "fields": [
+          {
+            "description": "EGLD amount required to run a validator.",
+            "mode": "NULLABLE",
+            "name": "nodePrice",
+            "type": "STRING"
+          },
+          {
+            "description": "The hash of the previous epoch start block.",
+            "mode": "NULLABLE",
+            "name": "prevEpochStartHash",
+            "type": "STRING"
+          },
+          {
+            "description": "The round of the previous epoch start block.",
+            "mode": "NULLABLE",
+            "name": "prevEpochStartRound",
+            "type": "NUMERIC"
+          },
+          {
+            "description": "The amount of rewards for the protocol sustainability address.",
+            "mode": "NULLABLE",
+            "name": "rewardsForProtocolSustainability",
+            "type": "STRING"
+          },
+          {
+            "description": "The amount of EGLD rewards per block.",
+            "mode": "NULLABLE",
+            "name": "rewardsPerBlock",
+            "type": "STRING"
+          },
+          {
+            "description": "The amount of the newly minted EGLD.",
+            "mode": "NULLABLE",
+            "name": "totalNewlyMinted",
+            "type": "STRING"
+          },
+          {
+            "description": "The EGLD supply.",
+            "mode": "NULLABLE",
+            "name": "totalSupply",
+            "type": "STRING"
+          },
+          {
+            "description": "The amount of EGLD that will be distributed to validators/delegators.",
+            "mode": "NULLABLE",
+            "name": "totalToDistribute",
+            "type": "STRING"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "epochStartInfo",
+        "type": "RECORD"
+      },
+      {
+        "description": "The total gas that was penalized in the block.",
+        "mode": "NULLABLE",
+        "name": "gasPenalized",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The total gas that was provided in the block.",
+        "mode": "NULLABLE",
+        "name": "gasProvided",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The total gas that was refunded in the block.",
+        "mode": "NULLABLE",
+        "name": "gasRefunded",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The total gas that can be provided in the block.",
+        "mode": "NULLABLE",
+        "name": "maxGasLimit",
+        "type": "FLOAT"
+      },
+      {
+        "description": "An array of structures with information about the miniblocks within the block.",
+        "fields": [
+          {
+            "description": "The index of the first transaction that was processed in the miniblock.",
+            "mode": "NULLABLE",
+            "name": "firstProcessedTx",
+            "type": "NUMERIC"
+          },
+          {
+            "description": "The index of the last transaction that was processed in the miniblock.",
+            "mode": "NULLABLE",
+            "name": "lastProcessedTx",
+            "type": "NUMERIC"
+          },
+          {
+            "description": "The sender shard.",
+            "mode": "NULLABLE",
+            "name": "senderShard",
+            "type": "NUMERIC"
+          },
+          {
+            "description": "The receiver shard.",
+            "mode": "NULLABLE",
+            "name": "receiverShard",
+            "type": "NUMERIC"
+          },
+          {
+            "description": "The index of the miniblock.",
+            "mode": "NULLABLE",
+            "name": "mbIndex",
+            "type": "NUMERIC"
+          },
+          {
+            "description": "The type of the miniblock.",
+            "mode": "NULLABLE",
+            "name": "type",
+            "type": "STRING"
+          },
+          {
+            "description": "The processing type of the miniblock.",
+            "mode": "NULLABLE",
+            "name": "procType",
+            "type": "STRING"
+          },
+          {
+            "description": "The hashes of the transactions that were included in the miniblock.",
+            "mode": "REPEATED",
+            "name": "txsHashes",
+            "type": "STRING"
+          },
+          {
+            "description": "",
+            "mode": "REPEATED",
+            "name": "executionOrderTxsIndices",
+            "type": "NUMERIC"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "miniBlocksDetails",
+        "type": "RECORD"
+      },
+      {
+        "description": "An array of the miniblock hashes (hexadecimal encoded) that were included in the block.",
+        "mode": "REPEATED",
+        "name": "miniBlocksHashes",
+        "type": "STRING"
+      },
+      {
+        "description": "The sequence number of the block (block height).",
+        "mode": "NULLABLE",
+        "name": "nonce",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "The hashes of the blocks that were notarized in the current block.",
+        "mode": "REPEATED",
+        "name": "notarizedBlocksHashes",
+        "type": "STRING"
+      },
+      {
+        "description": "The number of transactions that were notarized in the block.",
+        "mode": "NULLABLE",
+        "name": "notarizedTxsCount",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "The hash of the previous block.",
+        "mode": "NULLABLE",
+        "name": "prevHash",
+        "type": "STRING"
+      },
+      {
+        "description": "The index of the validator that proposed the block.",
+        "mode": "NULLABLE",
+        "name": "proposer",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "The pub key bitmap.",
+        "mode": "NULLABLE",
+        "name": "pubKeyBitmap",
+        "type": "STRING"
+      },
+      {
+        "description": "The round when the block was proposed and executed.",
+        "mode": "NULLABLE",
+        "name": "round",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "A structure that contains data about the scheduled execution.",
+        "fields": [
+          {
+            "description": "",
+            "mode": "NULLABLE",
+            "name": "accumulatedFees",
+            "type": "STRING"
+          },
+          {
+            "description": "",
+            "mode": "NULLABLE",
+            "name": "developerFees",
+            "type": "STRING"
+          },
+          {
+            "description": "",
+            "mode": "NULLABLE",
+            "name": "gasProvided",
+            "type": "FLOAT"
+          },
+          {
+            "description": "",
+            "mode": "NULLABLE",
+            "name": "gasRefunded",
+            "type": "FLOAT"
+          },
+          {
+            "description": "",
+            "mode": "NULLABLE",
+            "name": "penalized",
+            "type": "FLOAT"
+          },
+          {
+            "description": "",
+            "mode": "NULLABLE",
+            "name": "rootHash",
+            "type": "STRING"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "scheduledData",
+        "type": "RECORD"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "searchOrder",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "The shard this block belongs to.",
+        "mode": "NULLABLE",
+        "name": "shardId",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "The size of the block in bytes.",
+        "mode": "NULLABLE",
+        "name": "size",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "The size of the block's transactions in bytes.",
+        "mode": "NULLABLE",
+        "name": "sizeTxs",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "The trie's state root hash when the block was proposed and executed.",
+        "mode": "NULLABLE",
+        "name": "stateRootHash",
+        "type": "STRING"
+      },
+      {
+        "description": "The timestamp when the block was proposed and executed.",
+        "mode": "NULLABLE",
+        "name": "timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The number of transactions that were executed in the block.",
+        "mode": "NULLABLE",
+        "name": "txCount",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "An array that contains the indices of the validators that signed the block.",
+        "mode": "REPEATED",
+        "name": "validators",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "The block signature.",
+        "mode": "NULLABLE",
+        "name": "signature",
+        "type": "STRING"
+      },
+      {
+        "description": "The leader signature.",
+        "mode": "NULLABLE",
+        "name": "leaderSignature",
+        "type": "STRING"
+      },
+      {
+        "description": "The random seed.",
+        "mode": "NULLABLE",
+        "name": "randSeed",
+        "type": "STRING"
+      },
+      {
+        "description": "The random seed of the previous block.",
+        "mode": "NULLABLE",
+        "name": "prevRandSeed",
+        "type": "STRING"
+      },
+      {
+        "description": "The receipts hash.",
+        "mode": "NULLABLE",
+        "name": "receiptsHash",
+        "type": "STRING"
+      },
+      {
+        "description": "The software version.",
+        "mode": "NULLABLE",
+        "name": "softwareVersion",
+        "type": "STRING"
+      },
+      {
+        "description": "The chain ID.",
+        "mode": "NULLABLE",
+        "name": "chainID",
+        "type": "STRING"
+      },
+      {
+        "description": "Unique identifier used for ES queries.",
+        "mode": "NULLABLE",
+        "name": "uuid",
+        "type": "STRING"
+      },
+      {
+        "description": "The BlsKey of the proposer.",
+        "mode": "NULLABLE",
+        "name": "proposerBlsKey",
+        "type": "STRING"
+      },
+      {
+        "description": "A structure containing the header proof.",
+        "fields": [
+          {
+            "description": "Bitmap of public keys that signed the header.",
+            "mode": "NULLABLE",
+            "name": "pubKeysBitmap",
+            "type": "STRING"
+          },
+          {
+            "description": "Aggregated signature of the header.",
+            "mode": "NULLABLE",
+            "name": "aggregatedSignature",
+            "type": "STRING"
+          },
+          {
+            "description": "Hash of the header.",
+            "mode": "NULLABLE",
+            "name": "headerHash",
+            "type": "STRING"
+          },
+          {
+            "description": "Epoch number of the header.",
+            "mode": "NULLABLE",
+            "name": "headerEpoch",
+            "type": "NUMERIC"
+          },
+          {
+            "description": "Nonce (block height) of the header.",
+            "mode": "NULLABLE",
+            "name": "headerNonce",
+            "type": "NUMERIC"
+          },
+          {
+            "description": "Shard ID of the header.",
+            "mode": "NULLABLE",
+            "name": "headerShardId",
+            "type": "NUMERIC"
+          },
+          {
+            "description": "Round of the header.",
+            "mode": "NULLABLE",
+            "name": "headerRound",
+            "type": "NUMERIC"
+          },
+          {
+            "description": "Indicates if the header is the start of an epoch.",
+            "mode": "NULLABLE",
+            "name": "isStartOfEpoch",
+            "type": "BOOLEAN"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "proof",
+        "type": "RECORD"
+      },
+      {
+        "description": "An array of structures with information about the epoch start.",
+        "fields": [
+          {
+            "description": "The epoch number.",
+            "mode": "NULLABLE",
+            "name": "epoch",
+            "type": "NUMERIC"
+          },
+          {
+            "description": "The first pending metablock hash.",
+            "mode": "NULLABLE",
+            "name": "firstPendingMetaBlock",
+            "type": "STRING"
+          },
+          {
+            "description": "The hash of the epoch start block.",
+            "mode": "NULLABLE",
+            "name": "headerHash",
+            "type": "STRING"
+          },
+          {
+            "description": "The last finished metablock hash.",
+            "mode": "NULLABLE",
+            "name": "lastFinishedMetaBlock",
+            "type": "STRING"
+          },
+          {
+            "description": "The sequence number (block height) of the epoch start block.",
+            "mode": "NULLABLE",
+            "name": "nonce",
+            "type": "NUMERIC"
+          },
+          {
+            "description": "An array of structures with information about the pending miniblocks.",
+            "fields": [
+              {
+                "description": "The miniblock hash.",
+                "mode": "NULLABLE",
+                "name": "hash",
+                "type": "STRING"
+              },
+              {
+                "description": "The receiver shard.",
+                "mode": "NULLABLE",
+                "name": "receiverShard",
+                "type": "NUMERIC"
+              },
+              {
+                "description": "The sender shard.",
+                "mode": "NULLABLE",
+                "name": "senderShard",
+                "type": "NUMERIC"
+              },
+              {
+                "description": "The timestamp of the miniblock.",
+                "mode": "NULLABLE",
+                "name": "timestamp",
+                "type": "TIMESTAMP"
+              },
+              {
+                "description": "The type of the miniblock.",
+                "mode": "NULLABLE",
+                "name": "type",
+                "type": "STRING"
+              },
+              {
+                "description": "The timestamp of the miniblock, in milliseconds.",
+                "name": "timestampMs",
+                "type": "INTEGER"
+              }
+            ],
+            "mode": "REPEATED",
+            "name": "pendingMiniBlockHeaders",
+            "type": "RECORD"
+          },
+          {
+            "description": "The root hash of the epoch start block.",
+            "mode": "NULLABLE",
+            "name": "rootHash",
+            "type": "STRING"
+          },
+          {
+            "description": "The first round of the epoch.",
+            "mode": "NULLABLE",
+            "name": "round",
+            "type": "NUMERIC"
+          },
+          {
+            "description": "The 'scheduled' root hash of the epoch start block.",
+            "mode": "NULLABLE",
+            "name": "scheduledRootHash",
+            "type": "STRING"
+          },
+          {
+            "description": "The shard ID.",
+            "mode": "NULLABLE",
+            "name": "shardID",
+            "type": "NUMERIC"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "epochStartShardsData",
+        "type": "RECORD"
+      },
+      {
+        "description": "The timestamp when the block was proposed and executed, in milliseconds.",
+        "name": "timestampMs",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The hashes (hexadecimal encoded) of the execution result headers carried by the block.",
+        "mode": "REPEATED",
+        "name": "executionResultBlockHashes",
+        "type": "STRING"
+      },
+      {
+        "description": "The hash (hexadecimal encoded) of the last execution result header referenced by the block.",
+        "name": "lastExecutionResultHash",
+        "type": "STRING"
+      },
+      {
+        "description": "The nonce (block height) of the last execution result header referenced by the block.",
+        "name": "lastExecutionResultNonce",
+        "type": "NUMERIC"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_multiversx_mainnet_eu/tables/blocks",
+  "tableReference": {
+    "datasetId": "crypto_multiversx_mainnet_eu",
+    "projectId": "bigquery-public-data",
+    "tableId": "blocks"
+  },
+  "type": "TABLE"
+}

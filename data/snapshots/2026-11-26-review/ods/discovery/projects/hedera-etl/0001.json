@@ -1,0 +1,16 @@
+{
+  "datasets": [
+    {
+      "datasetReference": {
+        "datasetId": "mainnet",
+        "projectId": "hedera-etl"
+      },
+      "id": "hedera-etl:mainnet",
+      "kind": "bigquery#dataset",
+      "location": "US",
+      "type": "DEFAULT"
+    }
+  ],
+  "etag": "nnnX9dZamm0R61ycUO5ebw==",
+  "kind": "bigquery#datasetList"
+}

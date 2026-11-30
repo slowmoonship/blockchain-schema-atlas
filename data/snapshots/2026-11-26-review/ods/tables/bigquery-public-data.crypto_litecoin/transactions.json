@@ -1,0 +1,251 @@
+{
+  "creationTime": "1547203038383",
+  "description": "All transactions.\nData is exported using https://github.com/blockchain-etl/bitcoin-etl\n",
+  "etag": "MitTxrlq3ov8G7vqBUSf9A==",
+  "id": "bigquery-public-data:crypto_litecoin.transactions",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1782139135911",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "679304188807",
+  "numCurrentPhysicalBytes": "240629435986",
+  "numLongTermBytes": "679304188807",
+  "numLongTermLogicalBytes": "679304188807",
+  "numLongTermPhysicalBytes": "240629435986",
+  "numPartitions": "177",
+  "numRows": "400212444",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "679304188807",
+  "numTotalPhysicalBytes": "240629435986",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_timestamp_month"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "The hash of this transaction",
+        "mode": "REQUIRED",
+        "name": "hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The size of this transaction in bytes",
+        "mode": "NULLABLE",
+        "name": "size",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The virtual transaction size (differs from size for witness transactions)",
+        "mode": "NULLABLE",
+        "name": "virtual_size",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Protocol version specified in block which contained this transaction",
+        "mode": "NULLABLE",
+        "name": "version",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Earliest time that miners can include the transaction in their hashing of the Merkle root to attach it in the latest block of the blockchain",
+        "mode": "NULLABLE",
+        "name": "lock_time",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Hash of the block which contains this transaction",
+        "mode": "REQUIRED",
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Number of the block which contains this transaction",
+        "mode": "REQUIRED",
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Timestamp of the block which contains this transaction",
+        "mode": "REQUIRED",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Month of the block which contains this transaction",
+        "mode": "REQUIRED",
+        "name": "block_timestamp_month",
+        "type": "DATE"
+      },
+      {
+        "description": "The number of inputs in the transaction",
+        "mode": "NULLABLE",
+        "name": "input_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The number of outputs in the transaction",
+        "mode": "NULLABLE",
+        "name": "output_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Total value of inputs in the transaction",
+        "mode": "NULLABLE",
+        "name": "input_value",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "Total value of outputs in the transaction",
+        "mode": "NULLABLE",
+        "name": "output_value",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "true if this transaction is a coinbase transaction",
+        "mode": "NULLABLE",
+        "name": "is_coinbase",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "The fee paid by this transaction",
+        "mode": "NULLABLE",
+        "name": "fee",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "Transaction inputs",
+        "fields": [
+          {
+            "description": "0-indexed number of an input within a transaction",
+            "mode": "REQUIRED",
+            "name": "index",
+            "type": "INTEGER"
+          },
+          {
+            "description": "The hash of the transaction which contains the output that this input spends",
+            "mode": "NULLABLE",
+            "name": "spent_transaction_hash",
+            "type": "STRING"
+          },
+          {
+            "description": "The index of the output this input spends",
+            "mode": "NULLABLE",
+            "name": "spent_output_index",
+            "type": "INTEGER"
+          },
+          {
+            "description": "Symbolic representation of the bitcoin's script language op-codes",
+            "mode": "NULLABLE",
+            "name": "script_asm",
+            "type": "STRING"
+          },
+          {
+            "description": "Hexadecimal representation of the bitcoin's script language op-codes",
+            "mode": "NULLABLE",
+            "name": "script_hex",
+            "type": "STRING"
+          },
+          {
+            "description": "A number intended to allow unconfirmed time-locked transactions to be updated before being finalized; not currently used except to disable locktime in a transaction",
+            "mode": "NULLABLE",
+            "name": "sequence",
+            "type": "INTEGER"
+          },
+          {
+            "description": "The number of signatures required to authorize the spent output",
+            "mode": "NULLABLE",
+            "name": "required_signatures",
+            "type": "INTEGER"
+          },
+          {
+            "description": "The address type of the spent output",
+            "mode": "NULLABLE",
+            "name": "type",
+            "type": "STRING"
+          },
+          {
+            "description": "Addresses which own the spent output",
+            "mode": "REPEATED",
+            "name": "addresses",
+            "type": "STRING"
+          },
+          {
+            "description": "The value in base currency attached to the spent output",
+            "mode": "NULLABLE",
+            "name": "value",
+            "type": "NUMERIC"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "inputs",
+        "type": "RECORD"
+      },
+      {
+        "description": "Transaction outputs",
+        "fields": [
+          {
+            "description": "0-indexed number of an output within a transaction used by a later transaction to refer to that specific output",
+            "mode": "REQUIRED",
+            "name": "index",
+            "type": "INTEGER"
+          },
+          {
+            "description": "Symbolic representation of the bitcoin's script language op-codes",
+            "mode": "NULLABLE",
+            "name": "script_asm",
+            "type": "STRING"
+          },
+          {
+            "description": "Hexadecimal representation of the bitcoin's script language op-codes",
+            "mode": "NULLABLE",
+            "name": "script_hex",
+            "type": "STRING"
+          },
+          {
+            "description": "The number of signatures required to authorize spending of this output",
+            "mode": "NULLABLE",
+            "name": "required_signatures",
+            "type": "INTEGER"
+          },
+          {
+            "description": "The address type of the output",
+            "mode": "NULLABLE",
+            "name": "type",
+            "type": "STRING"
+          },
+          {
+            "description": "Addresses which own this output",
+            "mode": "REPEATED",
+            "name": "addresses",
+            "type": "STRING"
+          },
+          {
+            "description": "The value in base currency attached to this output",
+            "mode": "NULLABLE",
+            "name": "value",
+            "type": "NUMERIC"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "outputs",
+        "type": "RECORD"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_litecoin/tables/transactions",
+  "tableReference": {
+    "datasetId": "crypto_litecoin",
+    "projectId": "bigquery-public-data",
+    "tableId": "transactions"
+  },
+  "timePartitioning": {
+    "field": "block_timestamp_month",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

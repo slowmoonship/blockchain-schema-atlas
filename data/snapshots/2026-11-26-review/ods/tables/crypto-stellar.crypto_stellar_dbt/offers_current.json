@@ -1,0 +1,139 @@
+{
+  "clustering": {
+    "fields": [
+      "selling_asset_code",
+      "selling_asset_issuer",
+      "buying_asset_code",
+      "buying_asset_issuer"
+    ]
+  },
+  "creationTime": "1726692885275",
+  "description": "The `offers_current` table is a nightly snapshotted table that represents the current orderbook of the Stellar Decentralized Exchange. The table returns the latest offer, which is defined as the highest `last_modified_ledger` per offer on the Stellar Network. Deleted offers are included in the table. An offer is deleted when the seller either updates their offer price to zero or an order is completely filled. For full orderbook history, please use the `offers` table.\n\n**The `offers_current` table is only updated nightly. Intraday ledger state changes are not captured in the table.**\n\nFor more information on how the Stellar Decentralized Exchange works, please read [these docs](https://developers.stellar.org/docs/encyclopedia/liquidity-on-stellar-sdex-liquidity-pools#order-books).",
+  "etag": "nLM+Gghm+vwxwMs0ghdE5A==",
+  "id": "crypto-stellar:crypto_stellar_dbt.offers_current",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795691683457",
+  "location": "US",
+  "numActiveLogicalBytes": "480294176490",
+  "numActivePhysicalBytes": "3552352103061",
+  "numBytes": "480294176490",
+  "numCurrentPhysicalBytes": "38454252209",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "1803915958",
+  "numTimeTravelPhysicalBytes": "3513897850852",
+  "numTotalLogicalBytes": "480294176490",
+  "numTotalPhysicalBytes": "3552352103061",
+  "schema": {
+    "fields": [
+      {
+        "description": "The account address that is making this offer.\n\n- Cluster Field\n- Required Field",
+        "name": "seller_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The unique identifier for this offer.\n\n- Required Field",
+        "name": "offer_id",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The identifier for type of asset code, can be an alphanumeric with 4 characters, 12 characters or the native asset to the network, XLM.\n\n- Required Field\n\n#### Notes:\n\nXLM is the native asset to the network. XLM has no asset code or issuer representation and will instead be displayed with an asset type of 'native'",
+        "name": "selling_asset_type",
+        "type": "STRING"
+      },
+      {
+        "description": "The 4 or 12 character code representation of the asset on the network.\n\n#### Notes:\n\nAsset codes have no guarantees of uniqueness. The combination of asset code, issuer and type represents a distinct asset.\n\nFor contract tokens, `asset_code` is resolved via `int_asset_metadata` (defined in `stellar-dbt-public`), which coalesces the asset_code from SAC transfer events with the SEP-41 `symbol` from contract storage metadata. The value is null when a contract publishes neither a SAC asset_code nor a SEP-41 `symbol`; recognized assets are enriched upstream in the `recognized_assets` seed, so a null `asset_code` on a contract-token row means the contract publishes no on-chain identifying metadata.",
+        "name": "selling_asset_code",
+        "type": "STRING"
+      },
+      {
+        "description": "The account address of the original asset issuer that created the asset.",
+        "name": "selling_asset_issuer",
+        "type": "STRING"
+      },
+      {
+        "description": "The identifier for type of asset code, can be an alphanumeric with 4 characters, 12 characters or the native asset to the network, XLM.\n\n- Required Field\n\n#### Notes:\n\nXLM is the native asset to the network. XLM has no asset code or issuer representation and will instead be displayed with an asset type of 'native'",
+        "name": "buying_asset_type",
+        "type": "STRING"
+      },
+      {
+        "description": "The 4 or 12 character code representation of the asset on the network.\n\n#### Notes:\n\nAsset codes have no guarantees of uniqueness. The combination of asset code, issuer and type represents a distinct asset.\n\nFor contract tokens, `asset_code` is resolved via `int_asset_metadata` (defined in `stellar-dbt-public`), which coalesces the asset_code from SAC transfer events with the SEP-41 `symbol` from contract storage metadata. The value is null when a contract publishes neither a SAC asset_code nor a SEP-41 `symbol`; recognized assets are enriched upstream in the `recognized_assets` seed, so a null `asset_code` on a contract-token row means the contract publishes no on-chain identifying metadata.",
+        "name": "buying_asset_code",
+        "type": "STRING"
+      },
+      {
+        "description": "The account address of the original asset issuer that created the asset.",
+        "name": "buying_asset_issuer",
+        "type": "STRING"
+      },
+      {
+        "description": "The raw number of units of an asset. Precision for an amount is 10^-7 of the asset token. For example, XLM is scaled down to a denomination of a **stroop,** where 10,000,000 stroops = 1 XLM. More information about amount precision can be found [here](https://developers.stellar.org/docs/fundamentals-and-concepts/stellar-data-structures/assets#amount-precision).\n\n- Required Field",
+        "name": "amount",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The numerator of the precise representation of the buy and sell price of assets on offer (The buy amount desired).\n\n- Required Field\n\n#### Notes:\n\nIf an offer wants to sell 10 XLM in exchange for 1 USD, the numerator will be 1.",
+        "name": "pricen",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The denominator of the precise represenation of the buy and sell price of assets on offer (The sell amount offered).\n\n- Required Field\n\n#### Notes:\n\nIf an offer wants to sell 10 XLM in exchange for 1 USD, the numerator will be 1.",
+        "name": "priced",
+        "type": "INTEGER"
+      },
+      {
+        "description": "How many units of buying it takes to get 1 unit of selling. This number is the decimal form of pricen / priced.\n\n- Required Field\n\n#### Notes:\n\nIf an offer wants to sell 10 XLM for 1 USD, the price will be 0.10 USD.",
+        "name": "price",
+        "type": "FLOAT"
+      },
+      {
+        "description": "Denotes the enabling and disabling of certain asset issuer privileges.\n\n- Required Field\n\n#### Notes:\n\nFlags are set on the issuer accounts for an asset. When user accounts trust an asset, the flags applied to the asset originate from this account. Depending on the state table, flags can have various meanings.\n\n#### `offers`:\n\n| Flag | Meaning                                                                                |\n| ---- | -------------------------------------------------------------------------------------- |\n| 0    | Default                                                                                |\n| 1    | Passive (offer with this flag will not act on and take a reverse offer of equal price) |",
+        "name": "flags",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The ledger sequence number when the ledger entry was last modified. Deletions do not count as a modification and will report the prior modification sequence number\n\n- Natural Key\n- Cluster Field\n- Required Field\n\n#### Notes:\n\nAs an example, if an account updates a signer's weight at sequence 1234 and then decides to delete the signer at 2345, the deleted record will still have a modified sequence of 1234. The `last_modified_ledger` **is not** a proxy for entry deletion time and should not be used in such a manner. Deletion times can be approximated with `batch_run_date`.",
+        "name": "last_modified_ledger",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Timestamp in UTC when this ledger closed and committed to the network. Ledgers are expected to close ~every 5 seconds",
+        "name": "closed_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Code that describes the ledger entry change type that was applied to the ledger entry.\n\n- Required Field\n\n#### Notes:\n\nNot every ledger entry can be updated, some are only created or deleted. Pay attention to types that are not valid for certain ledger entries.\n\n| Value | Description          | **Not** Valid For  |\n| ----- | -------------------- | ------------------ |\n| 0     | Ledger Entry Created |                    |\n| 1     | Ledger Entry Updated | claimable balances |\n| 2     | Ledger Entry Deleted |                    |",
+        "name": "ledger_entry_change",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Indicates whether the ledger entry (account, claimable balance, trust line, offer, liquidity pool) has been deleted or not. Once an entry is deleted, it cannot be recovered.\n\nAll state tables maintain history for deleted ledger entries.\n\n- Required Field",
+        "name": "deleted",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "The account address of the sponsor who is paying the reserves for this ledger entry.\n\nThe following ledger entry types can be sponsored:\n\n- accounts\n- account signers\n- claimable balances\n- trust lines\n\n#### Notes:\n\nSponsors of claimable balances are the accounts that created the balance.",
+        "name": "sponsor",
+        "type": "STRING"
+      },
+      {
+        "description": "The start date for the batch interval. When taken with the date in the batch_id, the date represents the interval of ledgers processed. The batch run date can be seen as a proxy of closed_at for a ledger.",
+        "name": "batch_run_date",
+        "type": "DATETIME"
+      },
+      {
+        "description": "The timestamp when the airflow job starts. The airflow job writes data to the\nbigquery tables. This can be used to know if data was added as backfill. Example; When close_date is old, however airflow_start_ts is recent.",
+        "name": "airflow_start_ts",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar_dbt/tables/offers_current",
+  "tableReference": {
+    "datasetId": "crypto_stellar_dbt",
+    "projectId": "crypto-stellar",
+    "tableId": "offers_current"
+  },
+  "type": "TABLE"
+}

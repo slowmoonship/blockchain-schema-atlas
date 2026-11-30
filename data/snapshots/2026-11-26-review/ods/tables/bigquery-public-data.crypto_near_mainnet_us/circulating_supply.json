@@ -1,0 +1,67 @@
+{
+  "creationTime": "1739964252525",
+  "description": "Circulating supply",
+  "etag": "xvfNpIg19RfdOtMs1Rp7Cw==",
+  "id": "bigquery-public-data:crypto_near_mainnet_us.circulating_supply",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795651338277",
+  "location": "us-east1",
+  "numActiveLogicalBytes": "122559",
+  "numActivePhysicalBytes": "89658",
+  "numBytes": "122559",
+  "numCurrentPhysicalBytes": "89658",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "1426",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "122559",
+  "numTotalPhysicalBytes": "89658",
+  "schema": {
+    "fields": [
+      {
+        "description": "Block Date",
+        "mode": "NULLABLE",
+        "name": "block_date",
+        "type": "DATE"
+      },
+      {
+        "description": "Computed at the timestamp of the Block",
+        "mode": "NULLABLE",
+        "name": "computed_at_block_timestamp",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Computed at the hash of the Block",
+        "mode": "NULLABLE",
+        "name": "computed_at_block_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Computed at the height of the Block",
+        "mode": "NULLABLE",
+        "name": "computed_at_block_height",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Circulating supply",
+        "mode": "NULLABLE",
+        "name": "circulating_tokens_supply",
+        "type": "FLOAT"
+      },
+      {
+        "description": "Total supply",
+        "mode": "NULLABLE",
+        "name": "total_tokens_supply",
+        "type": "FLOAT"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_near_mainnet_us/tables/circulating_supply",
+  "tableReference": {
+    "datasetId": "crypto_near_mainnet_us",
+    "projectId": "bigquery-public-data",
+    "tableId": "circulating_supply"
+  },
+  "type": "TABLE"
+}

@@ -1,0 +1,392 @@
+[
+  {
+    "collected_at": "2026-11-26T11:47:21+00:00",
+    "column_paths": [
+      "addr_id"
+    ],
+    "constraint_id": "PRIMARY_KEY",
+    "constraint_type": "PRIMARY_KEY",
+    "dataset_id": "algorand_mainnet_daily",
+    "enforced": false,
+    "evidence": "tables.get.tableConstraints.primaryKey",
+    "evidence_class": "DECLARED",
+    "project_id": "nodely-data-pub",
+    "referenced_column_paths": null,
+    "referenced_dataset_id": null,
+    "referenced_project_id": null,
+    "referenced_table_id": null,
+    "table_id": "accounts"
+  },
+  {
+    "collected_at": "2026-11-26T11:47:21+00:00",
+    "column_paths": [
+      "block_number"
+    ],
+    "constraint_id": "PRIMARY_KEY",
+    "constraint_type": "PRIMARY_KEY",
+    "dataset_id": "algorand_mainnet_daily",
+    "enforced": false,
+    "evidence": "tables.get.tableConstraints.primaryKey",
+    "evidence_class": "DECLARED",
+    "project_id": "nodely-data-pub",
+    "referenced_column_paths": null,
+    "referenced_dataset_id": null,
+    "referenced_project_id": null,
+    "referenced_table_id": null,
+    "table_id": "blocks"
+  },
+  {
+    "collected_at": "2026-11-26T11:47:21+00:00",
+    "column_paths": [
+      "contract_id"
+    ],
+    "constraint_id": "PRIMARY_KEY",
+    "constraint_type": "PRIMARY_KEY",
+    "dataset_id": "algorand_mainnet_daily",
+    "enforced": false,
+    "evidence": "tables.get.tableConstraints.primaryKey",
+    "evidence_class": "DECLARED",
+    "project_id": "nodely-data-pub",
+    "referenced_column_paths": null,
+    "referenced_dataset_id": null,
+    "referenced_project_id": null,
+    "referenced_table_id": null,
+    "table_id": "contracts"
+  },
+  {
+    "collected_at": "2026-11-26T11:47:21+00:00",
+    "column_paths": [
+      "addr_id"
+    ],
+    "constraint_id": "fk$1",
+    "constraint_type": "FOREIGN_KEY",
+    "dataset_id": "algorand_mainnet_daily",
+    "enforced": false,
+    "evidence": "tables.get.tableConstraints.foreignKeys",
+    "evidence_class": "DECLARED",
+    "project_id": "nodely-data-pub",
+    "referenced_column_paths": [
+      "addr_id"
+    ],
+    "referenced_dataset_id": "algorand_mainnet_daily",
+    "referenced_project_id": "nodely-data-pub",
+    "referenced_table_id": "accounts",
+    "table_id": "contracts"
+  },
+  {
+    "collected_at": "2026-11-26T11:47:21+00:00",
+    "column_paths": [
+      "creator_addr_id"
+    ],
+    "constraint_id": "fk$2",
+    "constraint_type": "FOREIGN_KEY",
+    "dataset_id": "algorand_mainnet_daily",
+    "enforced": false,
+    "evidence": "tables.get.tableConstraints.foreignKeys",
+    "evidence_class": "DECLARED",
+    "project_id": "nodely-data-pub",
+    "referenced_column_paths": [
+      "addr_id"
+    ],
+    "referenced_dataset_id": "algorand_mainnet_daily",
+    "referenced_project_id": "nodely-data-pub",
+    "referenced_table_id": "accounts",
+    "table_id": "contracts"
+  },
+  {
+    "collected_at": "2026-11-26T11:47:21+00:00",
+    "column_paths": [
+      "token_id",
+      "addr_id"
+    ],
+    "constraint_id": "PRIMARY_KEY",
+    "constraint_type": "PRIMARY_KEY",
+    "dataset_id": "algorand_mainnet_daily",
+    "enforced": false,
+    "evidence": "tables.get.tableConstraints.primaryKey",
+    "evidence_class": "DECLARED",
+    "project_id": "nodely-data-pub",
+    "referenced_column_paths": null,
+    "referenced_dataset_id": null,
+    "referenced_project_id": null,
+    "referenced_table_id": null,
+    "table_id": "token_holdings"
+  },
+  {
+    "collected_at": "2026-11-26T11:47:21+00:00",
+    "column_paths": [
+      "addr_id"
+    ],
+    "constraint_id": "fk$1",
+    "constraint_type": "FOREIGN_KEY",
+    "dataset_id": "algorand_mainnet_daily",
+    "enforced": false,
+    "evidence": "tables.get.tableConstraints.foreignKeys",
+    "evidence_class": "DECLARED",
+    "project_id": "nodely-data-pub",
+    "referenced_column_paths": [
+      "addr_id"
+    ],
+    "referenced_dataset_id": "algorand_mainnet_daily",
+    "referenced_project_id": "nodely-data-pub",
+    "referenced_table_id": "accounts",
+    "table_id": "token_holdings"
+  },
+  {
+    "collected_at": "2026-11-26T11:47:21+00:00",
+    "column_paths": [
+      "token_id"
+    ],
+    "constraint_id": "fk$2",
+    "constraint_type": "FOREIGN_KEY",
+    "dataset_id": "algorand_mainnet_daily",
+    "enforced": false,
+    "evidence": "tables.get.tableConstraints.foreignKeys",
+    "evidence_class": "DECLARED",
+    "project_id": "nodely-data-pub",
+    "referenced_column_paths": [
+      "token_id"
+    ],
+    "referenced_dataset_id": "algorand_mainnet_daily",
+    "referenced_project_id": "nodely-data-pub",
+    "referenced_table_id": "tokens",
+    "table_id": "token_holdings"
+  },
+  {
+    "collected_at": "2026-11-26T11:47:21+00:00",
+    "column_paths": [
+      "token_id"
+    ],
+    "constraint_id": "PRIMARY_KEY",
+    "constraint_type": "PRIMARY_KEY",
+    "dataset_id": "algorand_mainnet_daily",
+    "enforced": false,
+    "evidence": "tables.get.tableConstraints.primaryKey",
+    "evidence_class": "DECLARED",
+    "project_id": "nodely-data-pub",
+    "referenced_column_paths": null,
+    "referenced_dataset_id": null,
+    "referenced_project_id": null,
+    "referenced_table_id": null,
+    "table_id": "tokens"
+  },
+  {
+    "collected_at": "2026-11-26T11:47:21+00:00",
+    "column_paths": [
+      "creator_addr_id"
+    ],
+    "constraint_id": "fk$1",
+    "constraint_type": "FOREIGN_KEY",
+    "dataset_id": "algorand_mainnet_daily",
+    "enforced": false,
+    "evidence": "tables.get.tableConstraints.foreignKeys",
+    "evidence_class": "DECLARED",
+    "project_id": "nodely-data-pub",
+    "referenced_column_paths": [
+      "addr_id"
+    ],
+    "referenced_dataset_id": "algorand_mainnet_daily",
+    "referenced_project_id": "nodely-data-pub",
+    "referenced_table_id": "accounts",
+    "table_id": "tokens"
+  },
+  {
+    "collected_at": "2026-11-26T11:47:21+00:00",
+    "column_paths": [
+      "manager_addr_id"
+    ],
+    "constraint_id": "fk$2",
+    "constraint_type": "FOREIGN_KEY",
+    "dataset_id": "algorand_mainnet_daily",
+    "enforced": false,
+    "evidence": "tables.get.tableConstraints.foreignKeys",
+    "evidence_class": "DECLARED",
+    "project_id": "nodely-data-pub",
+    "referenced_column_paths": [
+      "addr_id"
+    ],
+    "referenced_dataset_id": "algorand_mainnet_daily",
+    "referenced_project_id": "nodely-data-pub",
+    "referenced_table_id": "accounts",
+    "table_id": "tokens"
+  },
+  {
+    "collected_at": "2026-11-26T11:47:21+00:00",
+    "column_paths": [
+      "reserve_addr_id"
+    ],
+    "constraint_id": "fk$3",
+    "constraint_type": "FOREIGN_KEY",
+    "dataset_id": "algorand_mainnet_daily",
+    "enforced": false,
+    "evidence": "tables.get.tableConstraints.foreignKeys",
+    "evidence_class": "DECLARED",
+    "project_id": "nodely-data-pub",
+    "referenced_column_paths": [
+      "addr_id"
+    ],
+    "referenced_dataset_id": "algorand_mainnet_daily",
+    "referenced_project_id": "nodely-data-pub",
+    "referenced_table_id": "accounts",
+    "table_id": "tokens"
+  },
+  {
+    "collected_at": "2026-11-26T11:47:21+00:00",
+    "column_paths": [
+      "block_number",
+      "transaction_offset"
+    ],
+    "constraint_id": "PRIMARY_KEY",
+    "constraint_type": "PRIMARY_KEY",
+    "dataset_id": "algorand_mainnet_daily",
+    "enforced": false,
+    "evidence": "tables.get.tableConstraints.primaryKey",
+    "evidence_class": "DECLARED",
+    "project_id": "nodely-data-pub",
+    "referenced_column_paths": null,
+    "referenced_dataset_id": null,
+    "referenced_project_id": null,
+    "referenced_table_id": null,
+    "table_id": "transactions"
+  },
+  {
+    "collected_at": "2026-11-26T11:47:21+00:00",
+    "column_paths": [
+      "from_addr_id"
+    ],
+    "constraint_id": "fk$1",
+    "constraint_type": "FOREIGN_KEY",
+    "dataset_id": "algorand_mainnet_daily",
+    "enforced": false,
+    "evidence": "tables.get.tableConstraints.foreignKeys",
+    "evidence_class": "DECLARED",
+    "project_id": "nodely-data-pub",
+    "referenced_column_paths": [
+      "addr_id"
+    ],
+    "referenced_dataset_id": "algorand_mainnet_daily",
+    "referenced_project_id": "nodely-data-pub",
+    "referenced_table_id": "accounts",
+    "table_id": "transactions"
+  },
+  {
+    "collected_at": "2026-11-26T11:47:21+00:00",
+    "column_paths": [
+      "to_addr_id"
+    ],
+    "constraint_id": "fk$2",
+    "constraint_type": "FOREIGN_KEY",
+    "dataset_id": "algorand_mainnet_daily",
+    "enforced": false,
+    "evidence": "tables.get.tableConstraints.foreignKeys",
+    "evidence_class": "DECLARED",
+    "project_id": "nodely-data-pub",
+    "referenced_column_paths": [
+      "addr_id"
+    ],
+    "referenced_dataset_id": "algorand_mainnet_daily",
+    "referenced_project_id": "nodely-data-pub",
+    "referenced_table_id": "accounts",
+    "table_id": "transactions"
+  },
+  {
+    "collected_at": "2026-11-26T11:47:21+00:00",
+    "column_paths": [
+      "close_to_addr_id"
+    ],
+    "constraint_id": "fk$3",
+    "constraint_type": "FOREIGN_KEY",
+    "dataset_id": "algorand_mainnet_daily",
+    "enforced": false,
+    "evidence": "tables.get.tableConstraints.foreignKeys",
+    "evidence_class": "DECLARED",
+    "project_id": "nodely-data-pub",
+    "referenced_column_paths": [
+      "addr_id"
+    ],
+    "referenced_dataset_id": "algorand_mainnet_daily",
+    "referenced_project_id": "nodely-data-pub",
+    "referenced_table_id": "accounts",
+    "table_id": "transactions"
+  },
+  {
+    "collected_at": "2026-11-26T11:47:21+00:00",
+    "column_paths": [
+      "rekey_to_addr_id"
+    ],
+    "constraint_id": "fk$4",
+    "constraint_type": "FOREIGN_KEY",
+    "dataset_id": "algorand_mainnet_daily",
+    "enforced": false,
+    "evidence": "tables.get.tableConstraints.foreignKeys",
+    "evidence_class": "DECLARED",
+    "project_id": "nodely-data-pub",
+    "referenced_column_paths": [
+      "addr_id"
+    ],
+    "referenced_dataset_id": "algorand_mainnet_daily",
+    "referenced_project_id": "nodely-data-pub",
+    "referenced_table_id": "accounts",
+    "table_id": "transactions"
+  },
+  {
+    "collected_at": "2026-11-26T11:47:21+00:00",
+    "column_paths": [
+      "auth_by_addr_id"
+    ],
+    "constraint_id": "fk$5",
+    "constraint_type": "FOREIGN_KEY",
+    "dataset_id": "algorand_mainnet_daily",
+    "enforced": false,
+    "evidence": "tables.get.tableConstraints.foreignKeys",
+    "evidence_class": "DECLARED",
+    "project_id": "nodely-data-pub",
+    "referenced_column_paths": [
+      "addr_id"
+    ],
+    "referenced_dataset_id": "algorand_mainnet_daily",
+    "referenced_project_id": "nodely-data-pub",
+    "referenced_table_id": "accounts",
+    "table_id": "transactions"
+  },
+  {
+    "collected_at": "2026-11-26T11:47:21+00:00",
+    "column_paths": [
+      "clawback_from_addr_id"
+    ],
+    "constraint_id": "fk$6",
+    "constraint_type": "FOREIGN_KEY",
+    "dataset_id": "algorand_mainnet_daily",
+    "enforced": false,
+    "evidence": "tables.get.tableConstraints.foreignKeys",
+    "evidence_class": "DECLARED",
+    "project_id": "nodely-data-pub",
+    "referenced_column_paths": [
+      "addr_id"
+    ],
+    "referenced_dataset_id": "algorand_mainnet_daily",
+    "referenced_project_id": "nodely-data-pub",
+    "referenced_table_id": "accounts",
+    "table_id": "transactions"
+  },
+  {
+    "collected_at": "2026-11-26T11:47:21+00:00",
+    "column_paths": [
+      "token_id"
+    ],
+    "constraint_id": "fk$7",
+    "constraint_type": "FOREIGN_KEY",
+    "dataset_id": "algorand_mainnet_daily",
+    "enforced": false,
+    "evidence": "tables.get.tableConstraints.foreignKeys",
+    "evidence_class": "DECLARED",
+    "project_id": "nodely-data-pub",
+    "referenced_column_paths": [
+      "token_id"
+    ],
+    "referenced_dataset_id": "algorand_mainnet_daily",
+    "referenced_project_id": "nodely-data-pub",
+    "referenced_table_id": "tokens",
+    "table_id": "transactions"
+  }
+]

@@ -1,0 +1,85 @@
+{
+  "creationTime": "1602700121918",
+  "etag": "cz4EnCSpOAXn4Yovd6p9sA==",
+  "id": "public-data-finance:crypto_ethereum2_medalla.beacon_validators",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1607089808978",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "29382254",
+  "numCurrentPhysicalBytes": "14905917",
+  "numLongTermBytes": "29382254",
+  "numLongTermLogicalBytes": "29382254",
+  "numLongTermPhysicalBytes": "14905917",
+  "numRows": "110574",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "29382254",
+  "numTotalPhysicalBytes": "14905917",
+  "schema": {
+    "fields": [
+      {
+        "mode": "NULLABLE",
+        "name": "pubkey",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "validator_index",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "balance",
+        "type": "NUMERIC"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "withdrawal_credentials",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "effective_balance",
+        "type": "NUMERIC"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "slashed",
+        "type": "BOOLEAN"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "activation_eligibility_epoch",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "activation_epoch",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "exit_epoch",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "withdrawable_epoch",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "status",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/public-data-finance/datasets/crypto_ethereum2_medalla/tables/beacon_validators",
+  "tableReference": {
+    "datasetId": "crypto_ethereum2_medalla",
+    "projectId": "public-data-finance",
+    "tableId": "beacon_validators"
+  },
+  "type": "TABLE"
+}

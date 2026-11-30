@@ -1,0 +1,39 @@
+{
+  "creationTime": "1795316411987",
+  "description": "ETC balance per address in wei, rebuilt weekly by etc-bq balances. eth_balance keeps the crypto_ethereum column name.",
+  "etag": "eU3d5mvlr5fe8recbsNgHw==",
+  "id": "classix-etc-data:crypto_ethereum_classic.balances",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795316411988",
+  "location": "US",
+  "numActiveLogicalBytes": "6171801000",
+  "numActivePhysicalBytes": "4608933446",
+  "numBytes": "6171801000",
+  "numCurrentPhysicalBytes": "2304496596",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "102863350",
+  "numTimeTravelPhysicalBytes": "2304436850",
+  "numTotalLogicalBytes": "6171801000",
+  "numTotalPhysicalBytes": "4608933446",
+  "schema": {
+    "fields": [
+      {
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "name": "eth_balance",
+        "type": "NUMERIC"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/classix-etc-data/datasets/crypto_ethereum_classic/tables/balances",
+  "tableReference": {
+    "datasetId": "crypto_ethereum_classic",
+    "projectId": "classix-etc-data",
+    "tableId": "balances"
+  },
+  "type": "TABLE"
+}

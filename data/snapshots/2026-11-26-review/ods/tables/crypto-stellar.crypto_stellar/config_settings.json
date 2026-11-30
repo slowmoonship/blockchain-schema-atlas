@@ -1,0 +1,548 @@
+{
+  "clustering": {
+    "fields": [
+      "last_modified_ledger"
+    ]
+  },
+  "creationTime": "1725497208572",
+  "etag": "L1AUjtc3g7lyFFhOrX3RBw==",
+  "id": "crypto-stellar:crypto_stellar.config_settings",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795693304829",
+  "location": "US",
+  "numActiveLogicalBytes": "64183",
+  "numActivePhysicalBytes": "169538",
+  "numBytes": "64183",
+  "numCurrentPhysicalBytes": "169538",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numPartitions": "21",
+  "numRows": "97",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "64183",
+  "numTotalPhysicalBytes": "169538",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "closed_at"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "Config setting id types",
+        "mode": "NULLABLE",
+        "name": "config_setting_id",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Max size of contract",
+        "mode": "NULLABLE",
+        "name": "contract_max_size_bytes",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Max instructions per ledger",
+        "mode": "NULLABLE",
+        "name": "ledger_max_instructions",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Max instructions per transaction",
+        "mode": "NULLABLE",
+        "name": "tx_max_instructions",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Fee for instructions increment",
+        "mode": "NULLABLE",
+        "name": "fee_rate_per_instructions_increment",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Transaction memory limit",
+        "mode": "NULLABLE",
+        "name": "tx_memory_limit",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Max read ledger entries per ledger",
+        "mode": "NULLABLE",
+        "name": "ledger_max_read_ledger_entries",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Max read bytes per ledger",
+        "mode": "NULLABLE",
+        "name": "ledger_max_read_bytes",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Max write ledger entries per ledger",
+        "mode": "NULLABLE",
+        "name": "ledger_max_write_ledger_entries",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Max write bytes per ledger",
+        "mode": "NULLABLE",
+        "name": "ledger_max_write_bytes",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Max read ledger entries per transaction",
+        "mode": "NULLABLE",
+        "name": "tx_max_read_ledger_entries",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Max read bytes per transaction",
+        "mode": "NULLABLE",
+        "name": "tx_max_read_bytes",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Max write ledger entries per transaction",
+        "mode": "NULLABLE",
+        "name": "tx_max_write_ledger_entries",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Max write bytes per transaction",
+        "mode": "NULLABLE",
+        "name": "tx_max_write_bytes",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Fee for read ledger entry",
+        "mode": "NULLABLE",
+        "name": "fee_read_ledger_entry",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Fee for write ledger entry",
+        "mode": "NULLABLE",
+        "name": "fee_write_ledger_entry",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Fee per 1kb read",
+        "mode": "NULLABLE",
+        "name": "fee_read_1kb",
+        "type": "INTEGER"
+      },
+      {
+        "description": "bucket list target size",
+        "mode": "NULLABLE",
+        "name": "bucket_list_target_size_bytes",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Write fee for bucket list per 1kb",
+        "mode": "NULLABLE",
+        "name": "write_fee_1kb_bucket_list_low",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Write fee for bucket list per 1kb",
+        "mode": "NULLABLE",
+        "name": "write_fee_1kb_bucket_list_high",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Write growth fee for bucket list",
+        "mode": "NULLABLE",
+        "name": "bucket_list_write_fee_growth_factor",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Fee for historical storage per 1kb",
+        "mode": "NULLABLE",
+        "name": "fee_historical_1kb",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Max transaction contract event size",
+        "mode": "NULLABLE",
+        "name": "tx_max_contract_events_size_bytes",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Fee for contract event size per 1kb",
+        "mode": "NULLABLE",
+        "name": "fee_contract_events_1kb",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Max ledger transaction size",
+        "mode": "NULLABLE",
+        "name": "ledger_max_txs_size_bytes",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Max transaction size",
+        "mode": "NULLABLE",
+        "name": "tx_max_size_bytes",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Fee for transaction size per 1kb",
+        "mode": "NULLABLE",
+        "name": "fee_tx_size_1kb",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Constant and linear model parameters for cost parameters for cpu",
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "ExtV",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "ConstTerm",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "LinearTerm",
+            "type": "STRING"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "contract_cost_params_cpu_insns",
+        "type": "RECORD"
+      },
+      {
+        "description": "Constant and linear model parameters for cost parameters for memory",
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "ExtV",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "ConstTerm",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "LinearTerm",
+            "type": "STRING"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "contract_cost_params_mem_bytes",
+        "type": "RECORD"
+      },
+      {
+        "description": "Max size of contract data keys",
+        "mode": "NULLABLE",
+        "name": "contract_data_key_size_bytes",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Max size of contract data entries",
+        "mode": "NULLABLE",
+        "name": "contract_data_entry_size_bytes",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Max ttl that can be set for an entry (sequence created at + this)",
+        "mode": "NULLABLE",
+        "name": "max_entry_ttl",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The minimum number of entries for which a temporary entry can live on the ledger.",
+        "mode": "NULLABLE",
+        "name": "min_temporary_ttl",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The minimum number of entries for which a persisted entry can live on the ledger.",
+        "mode": "NULLABLE",
+        "name": "min_persistent_ttl",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Automatic bump ledgers amount",
+        "mode": "NULLABLE",
+        "name": "auto_bump_ledgers",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Persistent entry rent rate denominator",
+        "mode": "NULLABLE",
+        "name": "persistent_rent_rate_denominator",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Temporary entry rent rate denominator",
+        "mode": "NULLABLE",
+        "name": "temp_rent_rate_denominator",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Maximum number of entries that emit archival meta in a single ledger",
+        "mode": "NULLABLE",
+        "name": "max_entries_to_archive",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Bucket list size window sample size",
+        "mode": "NULLABLE",
+        "name": "bucket_list_size_window_sample_size",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Eviction scan size",
+        "mode": "NULLABLE",
+        "name": "eviction_scan_size",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Starting eviction scan level",
+        "mode": "NULLABLE",
+        "name": "starting_eviction_scan_level",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Max transactions in a ledger",
+        "mode": "NULLABLE",
+        "name": "ledger_max_tx_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Bucket list size window",
+        "mode": "REPEATED",
+        "name": "bucket_list_size_window",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The ledger sequence number when the ledger entry was last modified. Deletions do not count as a modification and will report the prior modification sequence number",
+        "mode": "NULLABLE",
+        "name": "last_modified_ledger",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Code that describes the ledger entry change type that was applied to the ledger entry.",
+        "mode": "NULLABLE",
+        "name": "ledger_entry_change",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Indicates whether the ledger entry (account, claimable balance, trust line, offer, liquidity pool) has been deleted or not. Once an entry is deleted, it cannot be recovered.",
+        "mode": "NULLABLE",
+        "name": "deleted",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "String representation of the run id for a given DAG in Airflow. Takes the form of \"scheduled__<batch_end_date>-<dag_alias>\". Batch ids are unique to the batch and help with monitoring and rerun capabilities",
+        "mode": "NULLABLE",
+        "name": "batch_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The start date for the batch interval. When taken with the date in the batch_id, the date represents the interval of ledgers processed. The batch run date can be seen as a proxy of closed_at for a ledger.",
+        "mode": "NULLABLE",
+        "name": "batch_run_date",
+        "type": "DATETIME"
+      },
+      {
+        "description": "The timestamp in UTC when a batch of records was inserted into the database. This field can help identify if a batch executed in real time or as part of a backfill. The timestamp should not be used during ad hoc analysis and is useful for data engineering purposes.",
+        "mode": "NULLABLE",
+        "name": "batch_insert_ts",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Timestamp in UTC when this ledger closed and committed to the network. Ledgers are expected to close ~every 5 seconds",
+        "mode": "NULLABLE",
+        "name": "closed_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Ledger close time in milliseconds since the Unix epoch",
+        "mode": "NULLABLE",
+        "name": "closed_at_ms",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The sequence number of this ledger. It represents the order of the ledger within the Stellar blockchain. Each ledger has a unique sequence number that increments with every new ledger, ensuring that ledgers are processed in the correct order.",
+        "mode": "NULLABLE",
+        "name": "ledger_sequence",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Max ledger entries read from disk per ledger (Protocol 23 successor of `ledger_max_read_ledger_entries`).",
+        "mode": "NULLABLE",
+        "name": "ledger_max_disk_read_entries",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Max bytes read from disk per ledger (Protocol 23 successor of `ledger_max_read_bytes`).",
+        "mode": "NULLABLE",
+        "name": "ledger_max_disk_read_bytes",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Max ledger entries read from disk per transaction (Protocol 23 successor of `tx_max_read_ledger_entries`).",
+        "mode": "NULLABLE",
+        "name": "tx_max_disk_read_entries",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Max bytes read from disk per transaction (Protocol 23 successor of `tx_max_read_bytes`).",
+        "mode": "NULLABLE",
+        "name": "tx_max_disk_read_bytes",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Fee per ledger entry read from disk (Protocol 23 successor of `fee_read_ledger_entry`).",
+        "mode": "NULLABLE",
+        "name": "fee_disk_read_ledger_entry",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Fee per 1kb written to the ledger (Protocol 23 state-archival setting).",
+        "mode": "NULLABLE",
+        "name": "fee_write_1kb",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Fee per 1kb read from disk. Protocol 23 successor of `fee_read_1kb`: reads of live in-memory Soroban state are free, only disk reads are charged.",
+        "mode": "NULLABLE",
+        "name": "fee_disk_read_1kb",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Target size in bytes of live Soroban state used in rent fee computation (Protocol 23 successor of `bucket_list_target_size_bytes`).",
+        "mode": "NULLABLE",
+        "name": "soroban_state_target_size_bytes",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Rent fee per 1kb when live Soroban state is at or below the target size (Protocol 23 successor of `write_fee_1kb_bucket_list_low`).",
+        "mode": "NULLABLE",
+        "name": "rent_fee_1kb_soroban_state_size_low",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Rent fee per 1kb when live Soroban state is at the high size threshold (Protocol 23 successor of `write_fee_1kb_bucket_list_high`).",
+        "mode": "NULLABLE",
+        "name": "rent_fee_1kb_soroban_state_size_high",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Growth factor applied to the rent fee as live Soroban state grows past the target size (Protocol 23 successor of `bucket_list_write_fee_growth_factor`).",
+        "mode": "NULLABLE",
+        "name": "soroban_state_rent_fee_growth_factor",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Number of samples kept in the live Soroban state size window (Protocol 23 successor of `bucket_list_size_window_sample_size`).",
+        "mode": "NULLABLE",
+        "name": "live_soroban_state_size_window_sample_size",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Number of ledgers between samples of the live Soroban state size window.",
+        "mode": "NULLABLE",
+        "name": "live_soroban_state_size_window_sample_period",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Sliding window of live Soroban state size samples used to compute rent fees (Protocol 23 successor of `bucket_list_size_window`).",
+        "mode": "REPEATED",
+        "name": "live_soroban_state_size_window",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Maximum number of dependent transaction clusters per ledger (P23 parallel compute setting)",
+        "name": "ledger_max_dependent_tx_clusters",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Maximum number of footprint entries per transaction (P23 ledger cost extension)",
+        "name": "tx_max_footprint_entries",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Target ledger close time in milliseconds (P23 SCP timing setting)",
+        "name": "ledger_target_close_time_milliseconds",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Initial SCP nomination timeout in milliseconds (P23 SCP timing setting)",
+        "name": "nomination_timeout_initial_milliseconds",
+        "type": "INTEGER"
+      },
+      {
+        "description": "SCP nomination timeout increment in milliseconds (P23 SCP timing setting)",
+        "name": "nomination_timeout_increment_milliseconds",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Initial SCP ballot timeout in milliseconds (P23 SCP timing setting)",
+        "name": "ballot_timeout_initial_milliseconds",
+        "type": "INTEGER"
+      },
+      {
+        "description": "SCP ballot timeout increment in milliseconds (P23 SCP timing setting)",
+        "name": "ballot_timeout_increment_milliseconds",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Array of base64-encoded ledger keys frozen by validator governance (P26 CAP-77)",
+        "mode": "REPEATED",
+        "name": "frozen_ledger_keys",
+        "type": "STRING"
+      },
+      {
+        "description": "Array of base64-encoded ledger keys to freeze in this delta update (P26 CAP-77)",
+        "mode": "REPEATED",
+        "name": "frozen_ledger_keys_to_freeze",
+        "type": "STRING"
+      },
+      {
+        "description": "Array of base64-encoded ledger keys to unfreeze in this delta update (P26 CAP-77)",
+        "mode": "REPEATED",
+        "name": "frozen_ledger_keys_to_unfreeze",
+        "type": "STRING"
+      },
+      {
+        "description": "Array of hex-encoded transaction hashes that bypass frozen key restrictions (P26 CAP-77)",
+        "mode": "REPEATED",
+        "name": "freeze_bypass_txs",
+        "type": "STRING"
+      },
+      {
+        "description": "Array of hex-encoded transaction hashes to add to the freeze bypass list (P26 CAP-77)",
+        "mode": "REPEATED",
+        "name": "freeze_bypass_txs_to_add",
+        "type": "STRING"
+      },
+      {
+        "description": "Array of hex-encoded transaction hashes to remove from the freeze bypass list (P26 CAP-77)",
+        "mode": "REPEATED",
+        "name": "freeze_bypass_txs_to_remove",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar/tables/config_settings",
+  "tableReference": {
+    "datasetId": "crypto_stellar",
+    "projectId": "crypto-stellar",
+    "tableId": "config_settings"
+  },
+  "timePartitioning": {
+    "field": "closed_at",
+    "type": "MONTH"
+  },
+  "type": "TABLE"
+}

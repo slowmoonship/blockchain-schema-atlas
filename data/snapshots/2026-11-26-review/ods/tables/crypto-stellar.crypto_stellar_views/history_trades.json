@@ -1,0 +1,146 @@
+{
+  "creationTime": "1793204200755",
+  "description": "history_trades partitioned by closed_at (day). Reads crypto_stellar.history_trades_v2.",
+  "etag": "Ayok3SJMiBYuESHqpQqwDA==",
+  "id": "crypto-stellar:crypto_stellar_views.history_trades",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1793204200755",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numRows": "0",
+  "numTotalLogicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "name": "history_operation_id",
+        "type": "INTEGER"
+      },
+      {
+        "name": "order",
+        "type": "INTEGER"
+      },
+      {
+        "name": "ledger_closed_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "selling_account_address",
+        "type": "STRING"
+      },
+      {
+        "name": "selling_asset_code",
+        "type": "STRING"
+      },
+      {
+        "name": "selling_asset_issuer",
+        "type": "STRING"
+      },
+      {
+        "name": "selling_asset_type",
+        "type": "STRING"
+      },
+      {
+        "name": "selling_asset_id",
+        "type": "INTEGER"
+      },
+      {
+        "name": "selling_amount",
+        "type": "FLOAT"
+      },
+      {
+        "name": "buying_account_address",
+        "type": "STRING"
+      },
+      {
+        "name": "buying_asset_code",
+        "type": "STRING"
+      },
+      {
+        "name": "buying_asset_issuer",
+        "type": "STRING"
+      },
+      {
+        "name": "buying_asset_type",
+        "type": "STRING"
+      },
+      {
+        "name": "buying_asset_id",
+        "type": "INTEGER"
+      },
+      {
+        "name": "buying_amount",
+        "type": "FLOAT"
+      },
+      {
+        "name": "price_n",
+        "type": "INTEGER"
+      },
+      {
+        "name": "price_d",
+        "type": "INTEGER"
+      },
+      {
+        "name": "selling_offer_id",
+        "type": "INTEGER"
+      },
+      {
+        "name": "buying_offer_id",
+        "type": "INTEGER"
+      },
+      {
+        "name": "batch_id",
+        "type": "STRING"
+      },
+      {
+        "name": "batch_run_date",
+        "type": "DATETIME"
+      },
+      {
+        "name": "batch_insert_ts",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "selling_liquidity_pool_id",
+        "type": "STRING"
+      },
+      {
+        "name": "liquidity_pool_fee",
+        "type": "INTEGER"
+      },
+      {
+        "name": "trade_type",
+        "type": "INTEGER"
+      },
+      {
+        "name": "rounding_slippage",
+        "type": "INTEGER"
+      },
+      {
+        "name": "seller_is_exact",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "selling_liquidity_pool_id_strkey",
+        "type": "STRING"
+      },
+      {
+        "name": "closed_at",
+        "type": "TIMESTAMP"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar_views/tables/history_trades",
+  "tableReference": {
+    "datasetId": "crypto_stellar_views",
+    "projectId": "crypto-stellar",
+    "tableId": "history_trades"
+  },
+  "type": "VIEW",
+  "view": {
+    "query": "SELECT * FROM `crypto-stellar.crypto_stellar.history_trades_v2`",
+    "useLegacySql": false
+  }
+}

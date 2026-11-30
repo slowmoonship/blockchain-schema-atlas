@@ -1,0 +1,125 @@
+{
+  "creationTime": "1662446553643",
+  "etag": "q5kDSI2mbfgzgqVbtUlFdQ==",
+  "id": "bigquery-public-data:crypto_band.transactions",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1662446553643",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "76245941157",
+  "numCurrentPhysicalBytes": "13110325709",
+  "numLongTermBytes": "76245941157",
+  "numLongTermLogicalBytes": "76245941157",
+  "numLongTermPhysicalBytes": "13110325709",
+  "numPartitions": "344",
+  "numRows": "306454229",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "76245941157",
+  "numTotalPhysicalBytes": "13110325709",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_timestamp_truncated"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "block_height",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "block_timestamp",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "block_timestamp_truncated",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "txhash",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "transaction_type",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "gas_wanted",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "gas_used",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "sender",
+        "type": "STRING"
+      },
+      {
+        "fields": [
+          {
+            "fields": [
+              {
+                "mode": "NULLABLE",
+                "name": "amount",
+                "type": "INTEGER"
+              },
+              {
+                "mode": "NULLABLE",
+                "name": "denom",
+                "type": "STRING"
+              }
+            ],
+            "mode": "REPEATED",
+            "name": "amount",
+            "type": "RECORD"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "gas",
+            "type": "INTEGER"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "fee",
+        "type": "RECORD"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "memo",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_band/tables/transactions",
+  "tableReference": {
+    "datasetId": "crypto_band",
+    "projectId": "bigquery-public-data",
+    "tableId": "transactions"
+  },
+  "timePartitioning": {
+    "field": "block_timestamp_truncated",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

@@ -1,0 +1,317 @@
+{
+  "etag": "FGaYhzfnVGpuGz71E3NbPg==",
+  "kind": "bigquery#tableList",
+  "tables": [
+    {
+      "creationTime": "1598858456355",
+      "id": "public-data-finance:crypto_tezos.activate_account_operations",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_tezos",
+        "projectId": "public-data-finance",
+        "tableId": "activate_account_operations"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1598858445499",
+      "id": "public-data-finance:crypto_tezos.balance_updates",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_tezos",
+        "projectId": "public-data-finance",
+        "tableId": "balance_updates"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1598858504870",
+      "id": "public-data-finance:crypto_tezos.ballot_operations",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_tezos",
+        "projectId": "public-data-finance",
+        "tableId": "ballot_operations"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1598858559992",
+      "id": "public-data-finance:crypto_tezos.blocks",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_tezos",
+        "projectId": "public-data-finance",
+        "tableId": "blocks"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1598858465932",
+      "id": "public-data-finance:crypto_tezos.delegation_operations",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_tezos",
+        "projectId": "public-data-finance",
+        "tableId": "delegation_operations"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1598858443315",
+      "id": "public-data-finance:crypto_tezos.double_baking_evidence_operations",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_tezos",
+        "projectId": "public-data-finance",
+        "tableId": "double_baking_evidence_operations"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1598858525184",
+      "id": "public-data-finance:crypto_tezos.double_endorsement_evidence_operations",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_tezos",
+        "projectId": "public-data-finance",
+        "tableId": "double_endorsement_evidence_operations"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1650022816272",
+      "id": "public-data-finance:crypto_tezos.double_preendorsement_evidence_operations",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_tezos",
+        "projectId": "public-data-finance",
+        "tableId": "double_preendorsement_evidence_operations"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1598858476455",
+      "id": "public-data-finance:crypto_tezos.endorsement_operations",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_tezos",
+        "projectId": "public-data-finance",
+        "tableId": "endorsement_operations"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1621783226916",
+      "id": "public-data-finance:crypto_tezos.endorsement_with_slot_operations",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_tezos",
+        "projectId": "public-data-finance",
+        "tableId": "endorsement_with_slot_operations"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1664353213843",
+      "id": "public-data-finance:crypto_tezos.increase_paid_storage_operations",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_tezos",
+        "projectId": "public-data-finance",
+        "tableId": "increase_paid_storage_operations"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1598858415546",
+      "id": "public-data-finance:crypto_tezos.migrations",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_tezos",
+        "projectId": "public-data-finance",
+        "tableId": "migrations"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1598858586137",
+      "id": "public-data-finance:crypto_tezos.operations",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_tezos",
+        "projectId": "public-data-finance",
+        "tableId": "operations"
+      },
+      "type": "VIEW",
+      "view": {
+        "useLegacySql": false
+      }
+    },
+    {
+      "creationTime": "1598858521534",
+      "id": "public-data-finance:crypto_tezos.origination_operations",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_tezos",
+        "projectId": "public-data-finance",
+        "tableId": "origination_operations"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1650022882837",
+      "id": "public-data-finance:crypto_tezos.preendorsement_operations",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_tezos",
+        "projectId": "public-data-finance",
+        "tableId": "preendorsement_operations"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1598858514834",
+      "id": "public-data-finance:crypto_tezos.proposals_operations",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_tezos",
+        "projectId": "public-data-finance",
+        "tableId": "proposals_operations"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1650268157113",
+      "id": "public-data-finance:crypto_tezos.register_global_constant_operations",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_tezos",
+        "projectId": "public-data-finance",
+        "tableId": "register_global_constant_operations"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1598858469818",
+      "id": "public-data-finance:crypto_tezos.reveal_operations",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_tezos",
+        "projectId": "public-data-finance",
+        "tableId": "reveal_operations"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1598858441994",
+      "id": "public-data-finance:crypto_tezos.seed_nonce_revelation_operations",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_tezos",
+        "projectId": "public-data-finance",
+        "tableId": "seed_nonce_revelation_operations"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1650022843901",
+      "id": "public-data-finance:crypto_tezos.set_deposits_limit_operations",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_tezos",
+        "projectId": "public-data-finance",
+        "tableId": "set_deposits_limit_operations"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1598858559305",
+      "id": "public-data-finance:crypto_tezos.transaction_operations",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_tezos",
+        "projectId": "public-data-finance",
+        "tableId": "transaction_operations"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    }
+  ],
+  "totalItems": 21
+}

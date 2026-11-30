@@ -1,0 +1,146 @@
+{
+  "clustering": {
+    "fields": [
+      "object_id",
+      "version"
+    ]
+  },
+  "creationTime": "1764785813757",
+  "etag": "pf9WlWqs/HzHYzaZmhu/Tw==",
+  "id": "bigquery-public-data:crypto_sui_mainnet_us.OBJECT",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795693541428",
+  "location": "US",
+  "numActiveLogicalBytes": "11423524215784",
+  "numActivePhysicalBytes": "562415991460",
+  "numBytes": "65220711042070",
+  "numCurrentPhysicalBytes": "4538477642447",
+  "numLongTermBytes": "53797186826286",
+  "numLongTermLogicalBytes": "53797186826286",
+  "numLongTermPhysicalBytes": "3976061650987",
+  "numPartitions": "134",
+  "numRows": "36794229633",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "65220711042070",
+  "numTotalPhysicalBytes": "4538477642447",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "epoch"
+      }
+    ]
+  },
+  "rangePartitioning": {
+    "field": "epoch",
+    "range": {
+      "end": "100000",
+      "interval": "10",
+      "start": "0"
+    }
+  },
+  "schema": {
+    "fields": [
+      {
+        "mode": "REQUIRED",
+        "name": "object_id",
+        "type": "STRING"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "version",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "digest",
+        "type": "STRING"
+      },
+      {
+        "name": "type_",
+        "type": "STRING"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "checkpoint",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "epoch",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "timestamp_ms",
+        "type": "INTEGER"
+      },
+      {
+        "name": "owner_type",
+        "type": "STRING"
+      },
+      {
+        "name": "owner_address",
+        "type": "STRING"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "object_status",
+        "type": "STRING"
+      },
+      {
+        "name": "initial_shared_version",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "previous_transaction",
+        "type": "STRING"
+      },
+      {
+        "mode": "REQUIRED",
+        "name": "has_public_transfer",
+        "type": "BOOLEAN"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "is_consensus",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "storage_rebate",
+        "type": "NUMERIC"
+      },
+      {
+        "name": "bcs",
+        "type": "STRING"
+      },
+      {
+        "name": "coin_type",
+        "type": "STRING"
+      },
+      {
+        "name": "coin_balance",
+        "type": "NUMERIC"
+      },
+      {
+        "name": "struct_tag",
+        "type": "STRING"
+      },
+      {
+        "name": "object_json",
+        "type": "STRING"
+      },
+      {
+        "name": "bcs_length",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_sui_mainnet_us/tables/OBJECT",
+  "tableReference": {
+    "datasetId": "crypto_sui_mainnet_us",
+    "projectId": "bigquery-public-data",
+    "tableId": "OBJECT"
+  },
+  "type": "TABLE"
+}

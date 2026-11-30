@@ -1,0 +1,11 @@
+flowchart LR
+  ne82b0a26f24e["blocks · TABLE"]
+  nc883e7fd8e55["inputs · VIEW"]
+  n31709d14f704["outputs · VIEW"]
+  n60a059ac2863["transactions · TABLE"]
+  nc883e7fd8e55 -.->|"INFERRED · spent_transaction_hash, spent_output_index → transaction_hash, index"| n31709d14f704
+  n60a059ac2863 -.->|"INFERRED · block_hash → hash"| ne82b0a26f24e
+  n31709d14f704 -.->|"INFERRED · block_hash → hash"| ne82b0a26f24e
+  nc883e7fd8e55 -.->|"INFERRED · transaction_hash → hash"| n60a059ac2863
+  n31709d14f704 -.->|"INFERRED · transaction_hash → hash"| n60a059ac2863
+  nc883e7fd8e55 -.->|"INFERRED · block_hash → hash"| ne82b0a26f24e

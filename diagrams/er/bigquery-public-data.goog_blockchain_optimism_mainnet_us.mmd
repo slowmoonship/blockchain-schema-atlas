@@ -1,0 +1,13 @@
+flowchart LR
+  n8a443a27c9b4["blocks · VIEW"]
+  n3f0505162297["decoded_events · VIEW"]
+  n43889172bce0["logs · VIEW"]
+  nb2c5c5f083b6["receipts · VIEW"]
+  n98dc6b47bc77["transactions · VIEW"]
+  n3f0505162297 -.->|"INFERRED · block_hash → block_hash"| n8a443a27c9b4
+  nb2c5c5f083b6 -.->|"INFERRED · transaction_hash → transaction_hash"| n98dc6b47bc77
+  n98dc6b47bc77 -.->|"INFERRED · block_hash → block_hash"| n8a443a27c9b4
+  n43889172bce0 -.->|"INFERRED · block_hash → block_hash"| n8a443a27c9b4
+  nb2c5c5f083b6 -.->|"INFERRED · block_hash → block_hash"| n8a443a27c9b4
+  n43889172bce0 -.->|"INFERRED · transaction_hash → transaction_hash"| n98dc6b47bc77
+  n3f0505162297 -.->|"INFERRED · transaction_hash → transaction_hash"| n98dc6b47bc77

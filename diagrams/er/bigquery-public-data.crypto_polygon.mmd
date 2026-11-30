@@ -1,0 +1,19 @@
+flowchart LR
+  n1833f238bcbf["blocks · TABLE"]
+  n0b9abc3064b9["contracts · TABLE"]
+  n49bc9bf1bb98["load_metadata · TABLE"]
+  na2c5b9a7a749["logs · TABLE"]
+  nafec706eba53["token_transfers · TABLE"]
+  nbd26572bc703["tokens · TABLE"]
+  nd87e63727104["traces · TABLE"]
+  n3d8eebc0331d["transactions · TABLE"]
+  nafec706eba53 -.->|"INFERRED · transaction_hash → hash"| n3d8eebc0331d
+  nafec706eba53 -.->|"INFERRED · block_hash → hash"| n1833f238bcbf
+  nd87e63727104 -.->|"INFERRED · transaction_hash → hash"| n3d8eebc0331d
+  nafec706eba53 -.->|"INFERRED · token_address → address"| nbd26572bc703
+  n3d8eebc0331d -.->|"INFERRED · block_hash → hash"| n1833f238bcbf
+  nd87e63727104 -.->|"INFERRED · block_hash → hash"| n1833f238bcbf
+  na2c5b9a7a749 -.->|"INFERRED · block_hash → hash"| n1833f238bcbf
+  na2c5b9a7a749 -.->|"INFERRED · transaction_hash → hash"| n3d8eebc0331d
+  n0b9abc3064b9 -.->|"INFERRED · block_hash → hash"| n1833f238bcbf
+  nbd26572bc703 -.->|"INFERRED · block_hash → hash"| n1833f238bcbf

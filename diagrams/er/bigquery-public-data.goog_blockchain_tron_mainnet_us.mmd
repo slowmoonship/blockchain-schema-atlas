@@ -1,0 +1,16 @@
+flowchart LR
+  n4dfc7cea4036["blocks · VIEW"]
+  n905f266c0612["decoded_events · VIEW"]
+  nb8739b0f36df["logs · VIEW"]
+  n4ebabcd30931["receipts · VIEW"]
+  n2e92265696b5["transactions · VIEW"]
+  nbf467ce1536c["tron_internal_transactions · VIEW"]
+  nb8739b0f36df -.->|"INFERRED · transaction_hash → transaction_hash"| n2e92265696b5
+  n905f266c0612 -.->|"INFERRED · block_hash → block_hash"| n4dfc7cea4036
+  nbf467ce1536c -.->|"INFERRED · block_hash → block_hash"| n4dfc7cea4036
+  n4ebabcd30931 -.->|"INFERRED · block_hash → block_hash"| n4dfc7cea4036
+  nb8739b0f36df -.->|"INFERRED · block_hash → block_hash"| n4dfc7cea4036
+  n4ebabcd30931 -.->|"INFERRED · transaction_hash → transaction_hash"| n2e92265696b5
+  nbf467ce1536c -.->|"INFERRED · transaction_hash → transaction_hash"| n2e92265696b5
+  n905f266c0612 -.->|"INFERRED · transaction_hash → transaction_hash"| n2e92265696b5
+  n2e92265696b5 -.->|"INFERRED · block_hash → block_hash"| n4dfc7cea4036

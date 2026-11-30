@@ -1,0 +1,187 @@
+{
+  "clustering": {
+    "fields": [
+      "account_id",
+      "asset_id",
+      "liquidity_pool_id",
+      "last_modified_ledger"
+    ]
+  },
+  "creationTime": "1725497293948",
+  "etag": "9dkf0kus5toBdlArzmYDuw==",
+  "id": "crypto-stellar:crypto_stellar.trust_lines",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795693286699",
+  "location": "US",
+  "numActiveLogicalBytes": "5140088428450",
+  "numActivePhysicalBytes": "189904711110",
+  "numBytes": "5140088428450",
+  "numCurrentPhysicalBytes": "189904711110",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numPartitions": "136",
+  "numRows": "12462217607",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "5140088428450",
+  "numTotalPhysicalBytes": "189904711110",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "batch_run_date"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "The unique ledger key when the trust line state last changed.",
+        "mode": "NULLABLE",
+        "name": "ledger_key",
+        "type": "STRING"
+      },
+      {
+        "description": "The unique identifier of the account.",
+        "mode": "NULLABLE",
+        "name": "account_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The identifier for type of asset code, can be an alphanumeric with 4 characters, 12 characters or the native asset to the network, XLM.",
+        "name": "asset_type",
+        "type": "STRING"
+      },
+      {
+        "description": "The account address of the original asset issuer that created the asset.",
+        "mode": "NULLABLE",
+        "name": "asset_issuer",
+        "type": "STRING"
+      },
+      {
+        "description": "The 4 or 12 character code representation of the asset on the network.",
+        "mode": "NULLABLE",
+        "name": "asset_code",
+        "type": "STRING"
+      },
+      {
+        "description": "asset id",
+        "mode": "NULLABLE",
+        "name": "asset_id",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Unique identifier for a liquidity pool. There cannot be duplicate pools for the same asset pair. Once a pool has been created for the asset pair, another cannot be created.",
+        "mode": "NULLABLE",
+        "name": "liquidity_pool_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The number of units of an asset held by this account.",
+        "mode": "NULLABLE",
+        "name": "balance",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The maximum amount of this asset that this account is willing to accept. The limit is specified when opening a trust line.",
+        "mode": "NULLABLE",
+        "name": "trust_line_limit",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The sum of all buy offers owned by this account for XLM only",
+        "mode": "NULLABLE",
+        "name": "buying_liabilities",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The sum of all sell offers owned by this account for XLM only",
+        "mode": "NULLABLE",
+        "name": "selling_liabilities",
+        "type": "FLOAT"
+      },
+      {
+        "description": "Denotes the enabling and disabling of certain asset issuer privileges.",
+        "mode": "NULLABLE",
+        "name": "flags",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The ledger sequence number when the ledger entry was last modified. Deletions do not count as a modification and will report the prior modification sequence number",
+        "mode": "NULLABLE",
+        "name": "last_modified_ledger",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Code that describes the ledger entry change type that was applied to the ledger entry.",
+        "mode": "NULLABLE",
+        "name": "ledger_entry_change",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Indicates whether the ledger entry (account, claimable balance, trust line, offer, liquidity pool) has been deleted or not. Once an entry is deleted, it cannot be recovered.",
+        "mode": "NULLABLE",
+        "name": "deleted",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "String representation of the run id for a given DAG in Airflow. Takes the form of \"scheduled__<batch_end_date>-<dag_alias>\". Batch ids are unique to the batch and help with monitoring and rerun capabilities",
+        "mode": "NULLABLE",
+        "name": "batch_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The start date for the batch interval. When taken with the date in the batch_id, the date represents the interval of ledgers processed. The batch run date can be seen as a proxy of closed_at for a ledger.",
+        "mode": "NULLABLE",
+        "name": "batch_run_date",
+        "type": "DATETIME"
+      },
+      {
+        "description": "The timestamp in UTC when a batch of records was inserted into the database. This field can help identify if a batch executed in real time or as part of a backfill. The timestamp should not be used during ad hoc analysis and is useful for data engineering purposes.",
+        "mode": "NULLABLE",
+        "name": "batch_insert_ts",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The account address of the sponsor who is paying the reserves for this ledger entry.",
+        "mode": "NULLABLE",
+        "name": "sponsor",
+        "type": "STRING"
+      },
+      {
+        "description": "Timestamp in UTC when this ledger closed and committed to the network. Ledgers are expected to close ~every 5 seconds",
+        "mode": "NULLABLE",
+        "name": "closed_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Ledger close time in milliseconds since the Unix epoch",
+        "mode": "NULLABLE",
+        "name": "closed_at_ms",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The sequence number of this ledger. It represents the order of the ledger within the Stellar blockchain. Each ledger has a unique sequence number that increments with every new ledger, ensuring that ledgers are processed in the correct order.",
+        "mode": "NULLABLE",
+        "name": "ledger_sequence",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The liquidity pool identifier encoded as a strkey, a base32 string starting with `L`. This is the form Horizon and the SDKs use; `liquidity_pool_id` holds the same identifier as hex.",
+        "mode": "NULLABLE",
+        "name": "liquidity_pool_id_strkey",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar/tables/trust_lines",
+  "tableReference": {
+    "datasetId": "crypto_stellar",
+    "projectId": "crypto-stellar",
+    "tableId": "trust_lines"
+  },
+  "timePartitioning": {
+    "field": "batch_run_date",
+    "type": "MONTH"
+  },
+  "type": "TABLE"
+}

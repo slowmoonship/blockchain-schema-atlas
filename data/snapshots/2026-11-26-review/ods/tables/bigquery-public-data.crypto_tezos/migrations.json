@@ -1,0 +1,66 @@
+{
+  "creationTime": "1662446545132",
+  "etag": "Lhtp9iobK4SMG6io2MXY5g==",
+  "id": "bigquery-public-data:crypto_tezos.migrations",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1662446545132",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "1024540",
+  "numCurrentPhysicalBytes": "221813",
+  "numLongTermBytes": "1024540",
+  "numLongTermLogicalBytes": "1024540",
+  "numLongTermPhysicalBytes": "221813",
+  "numRows": "8196",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "1024540",
+  "numTotalPhysicalBytes": "221813",
+  "schema": {
+    "fields": [
+      {
+        "description": "Block level where migration happened",
+        "mode": "NULLABLE",
+        "name": "level",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Block timestamp where migration happened",
+        "mode": "NULLABLE",
+        "name": "timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Block hash where migration happened",
+        "mode": "NULLABLE",
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The kind of migration",
+        "mode": "NULLABLE",
+        "name": "kind",
+        "type": "STRING"
+      },
+      {
+        "description": "The address that was changed in the migration",
+        "mode": "NULLABLE",
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "description": "Balance change",
+        "mode": "NULLABLE",
+        "name": "balance_change",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_tezos/tables/migrations",
+  "tableReference": {
+    "datasetId": "crypto_tezos",
+    "projectId": "bigquery-public-data",
+    "tableId": "migrations"
+  },
+  "type": "TABLE"
+}

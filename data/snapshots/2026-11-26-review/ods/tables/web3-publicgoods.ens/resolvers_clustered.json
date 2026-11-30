@@ -1,0 +1,101 @@
+{
+  "clustering": {
+    "fields": [
+      "address",
+      "node"
+    ]
+  },
+  "creationTime": "1795664116783",
+  "etag": "l3HxX+jqkqO6siWB/4FAlw==",
+  "id": "web3-publicgoods:ens.resolvers_clustered",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795664116783",
+  "location": "US",
+  "numActiveLogicalBytes": "1033366409",
+  "numActivePhysicalBytes": "243456574",
+  "numBytes": "1033366409",
+  "numCurrentPhysicalBytes": "243456574",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "3898301",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "1033366409",
+  "numTotalPhysicalBytes": "243456574",
+  "schema": {
+    "fields": [
+      {
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "name": "node",
+        "type": "STRING"
+      },
+      {
+        "name": "addr",
+        "type": "STRING"
+      },
+      {
+        "fields": [
+          {
+            "name": "key",
+            "type": "STRING"
+          },
+          {
+            "name": "value",
+            "type": "STRING"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "text_records",
+        "type": "RECORD"
+      },
+      {
+        "name": "texts",
+        "type": "STRING"
+      },
+      {
+        "name": "addresses",
+        "type": "STRING"
+      },
+      {
+        "name": "contenthash",
+        "type": "STRING"
+      },
+      {
+        "name": "raw_contenthash",
+        "type": "STRING"
+      },
+      {
+        "fields": [
+          {
+            "name": "decoded",
+            "type": "STRING"
+          },
+          {
+            "name": "content_type",
+            "type": "STRING"
+          }
+        ],
+        "name": "decoded_contenthash",
+        "type": "RECORD"
+      },
+      {
+        "name": "content_type",
+        "type": "STRING"
+      },
+      {
+        "name": "reverseName",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/web3-publicgoods/datasets/ens/tables/resolvers_clustered",
+  "tableReference": {
+    "datasetId": "ens",
+    "projectId": "web3-publicgoods",
+    "tableId": "resolvers_clustered"
+  },
+  "type": "TABLE"
+}

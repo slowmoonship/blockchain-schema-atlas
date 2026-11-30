@@ -1,0 +1,19 @@
+flowchart LR
+  nea67ef083424["balances · TABLE"]
+  n1da491fa2d1b["blocks · TABLE"]
+  n3230db2d09f9["contracts · TABLE"]
+  n652f9eaa50cc["logs · TABLE"]
+  n517a30c28997["token_transfers · TABLE"]
+  nc79fc2b433c3["tokens · TABLE"]
+  nc0a16940305f["traces · TABLE"]
+  n2a22eb880b4c["transactions · TABLE"]
+  n517a30c28997 -.->|"INFERRED · token_address → address"| nc79fc2b433c3
+  nc0a16940305f -.->|"INFERRED · transaction_hash → hash"| n2a22eb880b4c
+  nc79fc2b433c3 -.->|"INFERRED · block_hash → hash"| n1da491fa2d1b
+  n652f9eaa50cc -.->|"INFERRED · transaction_hash → hash"| n2a22eb880b4c
+  n517a30c28997 -.->|"INFERRED · block_hash → hash"| n1da491fa2d1b
+  nc0a16940305f -.->|"INFERRED · block_hash → hash"| n1da491fa2d1b
+  n3230db2d09f9 -.->|"INFERRED · block_hash → hash"| n1da491fa2d1b
+  n652f9eaa50cc -.->|"INFERRED · block_hash → hash"| n1da491fa2d1b
+  n2a22eb880b4c -.->|"INFERRED · block_hash → hash"| n1da491fa2d1b
+  n517a30c28997 -.->|"INFERRED · transaction_hash → hash"| n2a22eb880b4c

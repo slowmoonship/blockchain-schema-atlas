@@ -1,0 +1,156 @@
+{
+  "datasets": [
+    {
+      "datasetReference": {
+        "datasetId": "crypto_band",
+        "projectId": "public-data-finance"
+      },
+      "id": "public-data-finance:crypto_band",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "crypto_ethereum2",
+        "projectId": "public-data-finance"
+      },
+      "id": "public-data-finance:crypto_ethereum2",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "crypto_ethereum2_medalla",
+        "projectId": "public-data-finance"
+      },
+      "id": "public-data-finance:crypto_ethereum2_medalla",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "crypto_ethereum_kovan",
+        "projectId": "public-data-finance"
+      },
+      "id": "public-data-finance:crypto_ethereum_kovan",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "crypto_iotex",
+        "projectId": "public-data-finance"
+      },
+      "id": "public-data-finance:crypto_iotex",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "crypto_klaytn",
+        "projectId": "public-data-finance"
+      },
+      "id": "public-data-finance:crypto_klaytn",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "crypto_polygon",
+        "projectId": "public-data-finance"
+      },
+      "id": "public-data-finance:crypto_polygon",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "crypto_tezos",
+        "projectId": "public-data-finance"
+      },
+      "id": "public-data-finance:crypto_tezos",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "crypto_theta",
+        "projectId": "public-data-finance"
+      },
+      "id": "public-data-finance:crypto_theta",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "crypto_zilliqa",
+        "projectId": "public-data-finance"
+      },
+      "id": "public-data-finance:crypto_zilliqa",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    }
+  ],
+  "etag": "OI77D2csJ83PGGSzqaGUew==",
+  "kind": "bigquery#datasetList"
+}

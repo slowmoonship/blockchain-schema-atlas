@@ -1,0 +1,8 @@
+flowchart LR
+  n0307fb888824["transaction_values_view · MATERIALIZED_VIEW"]
+  neffc466d5046["treasury_cap_objects · MATERIALIZED_VIEW"]
+  nab20ff36deb0["usdc_token_objects · MATERIALIZED_VIEW"]
+  nc08706ded6dd["usdt_token_objects · MATERIALIZED_VIEW"]
+  n8eb5a1af04d9["usdy_token_objects · MATERIALIZED_VIEW"]
+  n7061eb452382["bigquery-public-data.crypto_sui_mainnet_us.TRANSACTION"]
+  n0307fb888824 -.->|"INFERRED · transaction_digest → transaction_digest"| n7061eb452382

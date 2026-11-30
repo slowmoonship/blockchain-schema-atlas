@@ -1,0 +1,70 @@
+{
+  "creationTime": "1606805198515",
+  "etag": "JWDD26ftq1247TQFYVJMRA==",
+  "id": "public-data-finance:crypto_ethereum2.beacon_committees",
+  "kind": "bigquery#table",
+  "labels": {
+    "chain": "ethereum2"
+  },
+  "lastModifiedTime": "1780538699195",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "2465400848568",
+  "numCurrentPhysicalBytes": "877918179823",
+  "numLongTermBytes": "2465400848568",
+  "numLongTermLogicalBytes": "2465400848568",
+  "numLongTermPhysicalBytes": "877918179823",
+  "numPartitions": "2011",
+  "numRows": "853930112",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "2465400848568",
+  "numTotalPhysicalBytes": "877918179823",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "epoch_timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "mode": "NULLABLE",
+        "name": "epoch",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "epoch_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "slot",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "index",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "REPEATED",
+        "name": "committee",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/public-data-finance/datasets/crypto_ethereum2/tables/beacon_committees",
+  "tableReference": {
+    "datasetId": "crypto_ethereum2",
+    "projectId": "public-data-finance",
+    "tableId": "beacon_committees"
+  },
+  "timePartitioning": {
+    "field": "epoch_timestamp",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

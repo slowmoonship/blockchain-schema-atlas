@@ -1,0 +1,462 @@
+{
+  "creationTime": "1726712608497",
+  "description": "The `claimable_balances_current` table is a nightly snapshotted table that represents the current state of claimable balances ledger entries.",
+  "etag": "cBtu7SM2eIk2RZJD6O4eEA==",
+  "id": "crypto-stellar:crypto_stellar_dbt.claimable_balances_current",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1784161474613",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "546899342328",
+  "numCurrentPhysicalBytes": "102885730173",
+  "numLongTermBytes": "546899342328",
+  "numLongTermLogicalBytes": "546899342328",
+  "numLongTermPhysicalBytes": "102885730173",
+  "numRows": "1182943660",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "546899342328",
+  "numTotalPhysicalBytes": "102885730173",
+  "schema": {
+    "fields": [
+      {
+        "description": "A unique identifier for this claimable balance. The Balance id is a compilation of `Balance Type` + `SHA-256 hash history_operation_id`\n\n- Natural Key\n- Cluster Field\n- Required Field\n\n#### Notes:\n\nThe Balance Type is fixed at V0, `00000000`. If there is a protocol change that materially impacts the mechanics of claimable balances, the balance type would update to V1.",
+        "name": "balance_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The list of entries which are eligible to claim the balance and preconditions that must be fulfilled to claim.\n\n- Required Field\n\n#### Notes:\n\nMultiple accounts can be specified in the claimants record, including the account of the balance creator.",
+        "fields": [
+          {
+            "name": "destination",
+            "type": "STRING"
+          },
+          {
+            "fields": [
+              {
+                "name": "unconditional",
+                "type": "BOOLEAN"
+              },
+              {
+                "name": "abs_before",
+                "type": "STRING"
+              },
+              {
+                "name": "rel_before",
+                "type": "INTEGER"
+              },
+              {
+                "name": "abs_before_epoch",
+                "type": "INTEGER"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "abs_before",
+                    "type": "STRING"
+                  },
+                  {
+                    "name": "rel_before",
+                    "type": "INTEGER"
+                  },
+                  {
+                    "name": "unconditional",
+                    "type": "BOOLEAN"
+                  },
+                  {
+                    "name": "abs_before_epoch",
+                    "type": "INTEGER"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "abs_before",
+                        "type": "STRING"
+                      },
+                      {
+                        "name": "rel_before",
+                        "type": "INTEGER"
+                      },
+                      {
+                        "name": "unconditional",
+                        "type": "BOOLEAN"
+                      },
+                      {
+                        "name": "abs_before_epoch",
+                        "type": "INTEGER"
+                      }
+                    ],
+                    "mode": "REPEATED",
+                    "name": "not",
+                    "type": "RECORD"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "abs_before",
+                        "type": "STRING"
+                      },
+                      {
+                        "name": "rel_before",
+                        "type": "INTEGER"
+                      },
+                      {
+                        "name": "unconditional",
+                        "type": "BOOLEAN"
+                      },
+                      {
+                        "name": "abs_before_epoch",
+                        "type": "INTEGER"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "abs_before",
+                            "type": "STRING"
+                          },
+                          {
+                            "name": "rel_before",
+                            "type": "INTEGER"
+                          },
+                          {
+                            "name": "unconditional",
+                            "type": "BOOLEAN"
+                          },
+                          {
+                            "name": "abs_before_epoch",
+                            "type": "INTEGER"
+                          }
+                        ],
+                        "mode": "REPEATED",
+                        "name": "or",
+                        "type": "RECORD"
+                      }
+                    ],
+                    "mode": "REPEATED",
+                    "name": "or",
+                    "type": "RECORD"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "abs_before",
+                        "type": "STRING"
+                      },
+                      {
+                        "name": "rel_before",
+                        "type": "INTEGER"
+                      },
+                      {
+                        "name": "unconditional",
+                        "type": "BOOLEAN"
+                      },
+                      {
+                        "name": "abs_before_epoch",
+                        "type": "INTEGER"
+                      }
+                    ],
+                    "mode": "REPEATED",
+                    "name": "and",
+                    "type": "RECORD"
+                  }
+                ],
+                "mode": "REPEATED",
+                "name": "and",
+                "type": "RECORD"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "abs_before",
+                    "type": "STRING"
+                  },
+                  {
+                    "name": "rel_before",
+                    "type": "INTEGER"
+                  },
+                  {
+                    "name": "unconditional",
+                    "type": "BOOLEAN"
+                  },
+                  {
+                    "name": "abs_before_epoch",
+                    "type": "INTEGER"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "abs_before",
+                        "type": "STRING"
+                      },
+                      {
+                        "name": "rel_before",
+                        "type": "INTEGER"
+                      },
+                      {
+                        "name": "unconditional",
+                        "type": "BOOLEAN"
+                      },
+                      {
+                        "name": "abs_before_epoch",
+                        "type": "INTEGER"
+                      }
+                    ],
+                    "mode": "REPEATED",
+                    "name": "and",
+                    "type": "RECORD"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "abs_before",
+                        "type": "STRING"
+                      },
+                      {
+                        "name": "rel_before",
+                        "type": "INTEGER"
+                      },
+                      {
+                        "name": "unconditional",
+                        "type": "BOOLEAN"
+                      },
+                      {
+                        "name": "abs_before_epoch",
+                        "type": "INTEGER"
+                      }
+                    ],
+                    "mode": "REPEATED",
+                    "name": "or",
+                    "type": "RECORD"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "abs_before",
+                        "type": "STRING"
+                      },
+                      {
+                        "name": "rel_before",
+                        "type": "INTEGER"
+                      },
+                      {
+                        "name": "unconditional",
+                        "type": "BOOLEAN"
+                      },
+                      {
+                        "name": "abs_before_epoch",
+                        "type": "INTEGER"
+                      }
+                    ],
+                    "mode": "REPEATED",
+                    "name": "not",
+                    "type": "RECORD"
+                  }
+                ],
+                "mode": "REPEATED",
+                "name": "not",
+                "type": "RECORD"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "abs_before",
+                    "type": "STRING"
+                  },
+                  {
+                    "name": "rel_before",
+                    "type": "INTEGER"
+                  },
+                  {
+                    "name": "abs_before_epoch",
+                    "type": "INTEGER"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "abs_before",
+                        "type": "STRING"
+                      },
+                      {
+                        "name": "rel_before",
+                        "type": "INTEGER"
+                      },
+                      {
+                        "name": "unconditional",
+                        "type": "BOOLEAN"
+                      },
+                      {
+                        "name": "abs_before_epoch",
+                        "type": "INTEGER"
+                      }
+                    ],
+                    "mode": "REPEATED",
+                    "name": "not",
+                    "type": "RECORD"
+                  },
+                  {
+                    "name": "unconditional",
+                    "type": "BOOLEAN"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "abs_before",
+                        "type": "STRING"
+                      },
+                      {
+                        "name": "rel_before",
+                        "type": "INTEGER"
+                      },
+                      {
+                        "name": "unconditional",
+                        "type": "BOOLEAN"
+                      },
+                      {
+                        "name": "abs_before_epoch",
+                        "type": "INTEGER"
+                      }
+                    ],
+                    "mode": "REPEATED",
+                    "name": "or",
+                    "type": "RECORD"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "abs_before",
+                        "type": "STRING"
+                      },
+                      {
+                        "name": "rel_before",
+                        "type": "INTEGER"
+                      },
+                      {
+                        "name": "unconditional",
+                        "type": "BOOLEAN"
+                      },
+                      {
+                        "name": "abs_before_epoch",
+                        "type": "INTEGER"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "abs_before",
+                            "type": "STRING"
+                          },
+                          {
+                            "name": "rel_before",
+                            "type": "INTEGER"
+                          },
+                          {
+                            "name": "unconditional",
+                            "type": "BOOLEAN"
+                          },
+                          {
+                            "name": "abs_before_epoch",
+                            "type": "INTEGER"
+                          }
+                        ],
+                        "mode": "REPEATED",
+                        "name": "not",
+                        "type": "RECORD"
+                      }
+                    ],
+                    "mode": "REPEATED",
+                    "name": "and",
+                    "type": "RECORD"
+                  }
+                ],
+                "mode": "REPEATED",
+                "name": "or",
+                "type": "RECORD"
+              }
+            ],
+            "mode": "REPEATED",
+            "name": "predicate",
+            "type": "RECORD"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "claimants",
+        "type": "RECORD"
+      },
+      {
+        "description": "The identifier for type of asset code, can be an alphanumeric with 4 characters, 12 characters or the native asset to the network, XLM.\n\n- Required Field\n\n#### Notes:\n\nXLM is the native asset to the network. XLM has no asset code or issuer representation and will instead be displayed with an asset type of 'native'",
+        "name": "asset_type",
+        "type": "STRING"
+      },
+      {
+        "description": "The 4 or 12 character code representation of the asset on the network.\n\n#### Notes:\n\nAsset codes have no guarantees of uniqueness. The combination of asset code, issuer and type represents a distinct asset.\n\nFor contract tokens, `asset_code` is resolved via `int_asset_metadata` (defined in `stellar-dbt-public`), which coalesces the asset_code from SAC transfer events with the SEP-41 `symbol` from contract storage metadata. The value is null when a contract publishes neither a SAC asset_code nor a SEP-41 `symbol`; recognized assets are enriched upstream in the `recognized_assets` seed, so a null `asset_code` on a contract-token row means the contract publishes no on-chain identifying metadata.",
+        "name": "asset_code",
+        "type": "STRING"
+      },
+      {
+        "description": "The account address of the original asset issuer that created the asset.",
+        "name": "asset_issuer",
+        "type": "STRING"
+      },
+      {
+        "description": "The amount of the asset that can be claimed.\n\n- Required Field",
+        "name": "asset_amount",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The account address of the sponsor who is paying the reserves for this ledger entry.\n\nThe following ledger entry types can be sponsored:\n\n- accounts\n- account signers\n- claimable balances\n- trust lines\n\n#### Notes:\n\nSponsors of claimable balances are the accounts that created the balance.",
+        "name": "sponsor",
+        "type": "STRING"
+      },
+      {
+        "description": "Denotes the enabling and disabling of certain asset issuer privileges.\n\n- Required Field\n\n#### Notes:\n\nFlags are set on the issuer accounts for an asset. When user accounts trust an asset, the flags applied to the asset originate from this account. Depending on the state table, flags can have various meanings.\n\n#### `accounts` and `claimable_balances`:\n\n| Flag    | Meaning                |\n|----------|----------------------------|\n| 0        | None - Default             |\n| 1        | Auth Required (all trustlines by default are untrusted and require manual trust established)            |\n| 2        | Auth Revocable (allows trustlines to be revoked if account no longer trusts asset) |\n| 4        | Auth Immutable (all auth flags are read only when set)         |\n| 8        | Auth Clawback Enabled (asset can be clawed back from the user) |",
+        "name": "flags",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The ledger sequence number when the ledger entry was last modified. Deletions do not count as a modification and will report the prior modification sequence number\n\n- Natural Key\n- Cluster Field\n- Required Field\n\n#### Notes:\n\nAs an example, if an account updates a signer's weight at sequence 1234 and then decides to delete the signer at 2345, the deleted record will still have a modified sequence of 1234. The `last_modified_ledger` **is not** a proxy for entry deletion time and should not be used in such a manner. Deletion times can be approximated with `batch_run_date`.",
+        "name": "last_modified_ledger",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Code that describes the ledger entry change type that was applied to the ledger entry.\n\n- Required Field\n\n#### Notes:\n\nNot every ledger entry can be updated, some are only created or deleted. Pay attention to types that are not valid for certain ledger entries.\n\n| Value | Description          | **Not** Valid For  |\n| ----- | -------------------- | ------------------ |\n| 0     | Ledger Entry Created |                    |\n| 1     | Ledger Entry Updated | claimable balances |\n| 2     | Ledger Entry Deleted |                    |",
+        "name": "ledger_entry_change",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Indicates whether the ledger entry (account, claimable balance, trust line, offer, liquidity pool) has been deleted or not. Once an entry is deleted, it cannot be recovered.\n\nAll state tables maintain history for deleted ledger entries.\n\n- Required Field",
+        "name": "deleted",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "String representation of the run id for a given DAG in Airflow. Takes the form of \"scheduled__<batch_end_date>-<dag_alias>\". Batch ids are unique to the batch and help with monitoring and rerun capabilities",
+        "name": "batch_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The start date for the batch interval. When taken with the date in the batch_id, the date represents the interval of ledgers processed. The batch run date can be seen as a proxy of closed_at for a ledger.",
+        "name": "batch_run_date",
+        "type": "DATETIME"
+      },
+      {
+        "description": "Timestamp in UTC when this ledger closed and committed to the network. Ledgers are expected to close ~every 5 seconds",
+        "name": "closed_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The sequence number of this ledger. It represents the order of the ledger within the Stellar blockchain. Each ledger has a unique sequence number that increments with every new ledger, ensuring that ledgers are processed in the correct order.\n\n- Cluster Field\n- Required Field",
+        "name": "ledger_sequence",
+        "type": "INTEGER"
+      },
+      {
+        "name": "airflow_start_ts",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar_dbt/tables/claimable_balances_current",
+  "tableReference": {
+    "datasetId": "crypto_stellar_dbt",
+    "projectId": "crypto-stellar",
+    "tableId": "claimable_balances_current"
+  },
+  "type": "TABLE"
+}

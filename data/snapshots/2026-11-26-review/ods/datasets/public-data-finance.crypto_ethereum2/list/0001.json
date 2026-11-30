@@ -1,0 +1,86 @@
+{
+  "etag": "nnl0d4eBQTp5jw5XSwol5Q==",
+  "kind": "bigquery#tableList",
+  "tables": [
+    {
+      "creationTime": "1606805193465",
+      "id": "public-data-finance:crypto_ethereum2.beacon_blocks",
+      "kind": "bigquery#table",
+      "labels": {
+        "chain": "ethereum2"
+      },
+      "tableReference": {
+        "datasetId": "crypto_ethereum2",
+        "projectId": "public-data-finance",
+        "tableId": "beacon_blocks"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1606805198515",
+      "id": "public-data-finance:crypto_ethereum2.beacon_committees",
+      "kind": "bigquery#table",
+      "labels": {
+        "chain": "ethereum2"
+      },
+      "tableReference": {
+        "datasetId": "crypto_ethereum2",
+        "projectId": "public-data-finance",
+        "tableId": "beacon_committees"
+      },
+      "timePartitioning": {
+        "field": "epoch_timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1735878028166",
+      "id": "public-data-finance:crypto_ethereum2.beacon_validators_hourly",
+      "kind": "bigquery#table",
+      "labels": {
+        "chain": "ethereum2"
+      },
+      "tableReference": {
+        "datasetId": "crypto_ethereum2",
+        "projectId": "public-data-finance",
+        "tableId": "beacon_validators_hourly"
+      },
+      "timePartitioning": {
+        "field": "load_timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1681227095637",
+      "id": "public-data-finance:crypto_ethereum2.beacon_validators_latest",
+      "kind": "bigquery#table",
+      "labels": {
+        "chain": "ethereum2"
+      },
+      "tableReference": {
+        "datasetId": "crypto_ethereum2",
+        "projectId": "public-data-finance",
+        "tableId": "beacon_validators_latest"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1671203714471",
+      "id": "public-data-finance:crypto_ethereum2.load_metadata",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_ethereum2",
+        "projectId": "public-data-finance",
+        "tableId": "load_metadata"
+      },
+      "type": "TABLE"
+    }
+  ],
+  "totalItems": 5
+}

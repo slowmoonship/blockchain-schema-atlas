@@ -1,0 +1,87 @@
+{
+  "creationTime": "1790241726140",
+  "etag": "woAfnhamTLboO5P96HPEMg==",
+  "id": "classix-etc-data:crypto_ethereum_classic.contracts",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795693612164",
+  "location": "US",
+  "numActiveLogicalBytes": "15150171894",
+  "numActivePhysicalBytes": "1796770741",
+  "numBytes": "15150171894",
+  "numCurrentPhysicalBytes": "1796770741",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numPartitions": "137",
+  "numRows": "76842591",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "15150171894",
+  "numTotalPhysicalBytes": "1796770741",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "Address of the contract",
+        "mode": "REQUIRED",
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "description": "Bytecode of the contract",
+        "name": "bytecode",
+        "type": "STRING"
+      },
+      {
+        "description": "4-byte function signature hashes",
+        "mode": "REPEATED",
+        "name": "function_sighashes",
+        "type": "STRING"
+      },
+      {
+        "description": "Whether this contract is an ERC20 contract",
+        "name": "is_erc20",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "Whether this contract is an ERC721 contract",
+        "name": "is_erc721",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "Timestamp of the block where this contract was created",
+        "mode": "REQUIRED",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Block number where this contract was created",
+        "mode": "REQUIRED",
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Hash of the block where this contract was created",
+        "mode": "REQUIRED",
+        "name": "block_hash",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/classix-etc-data/datasets/crypto_ethereum_classic/tables/contracts",
+  "tableReference": {
+    "datasetId": "crypto_ethereum_classic",
+    "projectId": "classix-etc-data",
+    "tableId": "contracts"
+  },
+  "timePartitioning": {
+    "field": "block_timestamp",
+    "type": "MONTH"
+  },
+  "type": "TABLE"
+}

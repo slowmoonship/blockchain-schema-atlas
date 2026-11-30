@@ -1,0 +1,86 @@
+{
+  "creationTime": "1785544916310",
+  "etag": "6AErA/ffExmZneTif+dBfg==",
+  "id": "bigquery-public-data:goog_blockchain_avalanche_contract_chain_us.decoded_events",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1785544916310",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numRows": "0",
+  "numTotalLogicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "description": "Block hash",
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Block height",
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Block timestamp (UTC, millisecond precision)",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Hash of the originating transaction",
+        "name": "transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Transaction index within the block",
+        "name": "transaction_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Log index within the block",
+        "name": "log_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Contract address that emitted the event",
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "description": "Topic-0 hash of the event",
+        "name": "event_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Human-readable event signature",
+        "name": "event_signature",
+        "type": "STRING"
+      },
+      {
+        "description": "Raw log topics (including topic-0)",
+        "mode": "REPEATED",
+        "name": "topics",
+        "type": "STRING"
+      },
+      {
+        "description": "Decoded positional arguments as a JSON string; null for un-decoded events",
+        "name": "args",
+        "type": "JSON"
+      },
+      {
+        "description": "Whether the originating log was removed in a reorg",
+        "name": "removed",
+        "type": "BOOLEAN"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/goog_blockchain_avalanche_contract_chain_us/tables/decoded_events",
+  "tableReference": {
+    "datasetId": "goog_blockchain_avalanche_contract_chain_us",
+    "projectId": "bigquery-public-data",
+    "tableId": "decoded_events"
+  },
+  "type": "VIEW"
+}

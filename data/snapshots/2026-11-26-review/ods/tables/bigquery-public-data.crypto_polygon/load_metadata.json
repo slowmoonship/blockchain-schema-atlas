@@ -1,0 +1,55 @@
+{
+  "creationTime": "1688637306574",
+  "etag": "fFDbJLO67OhhuqwLtCX4PQ==",
+  "id": "bigquery-public-data:crypto_polygon.load_metadata",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1725260532646",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "27706",
+  "numCurrentPhysicalBytes": "6649",
+  "numLongTermBytes": "27706",
+  "numLongTermLogicalBytes": "27706",
+  "numLongTermPhysicalBytes": "6649",
+  "numRows": "433",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "27706",
+  "numTotalPhysicalBytes": "6649",
+  "schema": {
+    "fields": [
+      {
+        "mode": "NULLABLE",
+        "name": "chain",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "load_all_partitions",
+        "type": "BOOLEAN"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "ds",
+        "type": "DATE"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "run_id",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "complete_at",
+        "type": "TIMESTAMP"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_polygon/tables/load_metadata",
+  "tableReference": {
+    "datasetId": "crypto_polygon",
+    "projectId": "bigquery-public-data",
+    "tableId": "load_metadata"
+  },
+  "type": "TABLE"
+}

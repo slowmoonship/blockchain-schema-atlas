@@ -1,0 +1,62 @@
+{
+  "creationTime": "1793204204240",
+  "description": "restored_key partitioned by closed_at (day). Reads crypto_stellar.restored_key_v2.",
+  "etag": "oreX587YarCswvwn887XNw==",
+  "id": "crypto-stellar:crypto_stellar_views.restored_key",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1793204204240",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numRows": "0",
+  "numTotalLogicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "name": "batch_id",
+        "type": "STRING"
+      },
+      {
+        "name": "batch_insert_ts",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "batch_run_date",
+        "type": "DATETIME"
+      },
+      {
+        "name": "closed_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "last_modified_ledger",
+        "type": "INTEGER"
+      },
+      {
+        "name": "ledger_entry_type",
+        "type": "STRING"
+      },
+      {
+        "name": "ledger_key_hash",
+        "type": "STRING"
+      },
+      {
+        "name": "ledger_sequence",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar_views/tables/restored_key",
+  "tableReference": {
+    "datasetId": "crypto_stellar_views",
+    "projectId": "crypto-stellar",
+    "tableId": "restored_key"
+  },
+  "type": "VIEW",
+  "view": {
+    "query": "SELECT * FROM `crypto-stellar.crypto_stellar.restored_key_v2`",
+    "useLegacySql": false
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "etag": "uGiLv9ueG0eOGShe4FNPkQ==",
+  "kind": "bigquery#tableList",
+  "tables": [
+    {
+      "clustering": {
+        "fields": [
+          "addr_id"
+        ]
+      },
+      "creationTime": "1795651886329",
+      "id": "nodely-data-pub:algorand_mainnet_daily.accounts",
+      "kind": "bigquery#table",
+      "labels": {
+        "status": "production"
+      },
+      "tableReference": {
+        "datasetId": "algorand_mainnet_daily",
+        "projectId": "nodely-data-pub",
+        "tableId": "accounts"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "address"
+        ]
+      },
+      "creationTime": "1795651919681",
+      "id": "nodely-data-pub:algorand_mainnet_daily.accounts_by_addr",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "algorand_mainnet_daily",
+        "projectId": "nodely-data-pub",
+        "tableId": "accounts_by_addr"
+      },
+      "type": "MATERIALIZED_VIEW"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "block_number"
+        ]
+      },
+      "creationTime": "1795651876158",
+      "id": "nodely-data-pub:algorand_mainnet_daily.blocks",
+      "kind": "bigquery#table",
+      "labels": {
+        "status": "production"
+      },
+      "tableReference": {
+        "datasetId": "algorand_mainnet_daily",
+        "projectId": "nodely-data-pub",
+        "tableId": "blocks"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "contract_id"
+        ]
+      },
+      "creationTime": "1795651895133",
+      "id": "nodely-data-pub:algorand_mainnet_daily.contracts",
+      "kind": "bigquery#table",
+      "labels": {
+        "status": "production"
+      },
+      "tableReference": {
+        "datasetId": "algorand_mainnet_daily",
+        "projectId": "nodely-data-pub",
+        "tableId": "contracts"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "token_id",
+          "addr_id"
+        ]
+      },
+      "creationTime": "1795651918619",
+      "id": "nodely-data-pub:algorand_mainnet_daily.token_holdings",
+      "kind": "bigquery#table",
+      "labels": {
+        "status": "production"
+      },
+      "tableReference": {
+        "datasetId": "algorand_mainnet_daily",
+        "projectId": "nodely-data-pub",
+        "tableId": "token_holdings"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "token_id"
+        ]
+      },
+      "creationTime": "1795651905360",
+      "id": "nodely-data-pub:algorand_mainnet_daily.tokens",
+      "kind": "bigquery#table",
+      "labels": {
+        "status": "production"
+      },
+      "tableReference": {
+        "datasetId": "algorand_mainnet_daily",
+        "projectId": "nodely-data-pub",
+        "tableId": "tokens"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "block_number",
+          "transaction_offset"
+        ]
+      },
+      "creationTime": "1795651870354",
+      "id": "nodely-data-pub:algorand_mainnet_daily.transactions",
+      "kind": "bigquery#table",
+      "labels": {
+        "status": "production"
+      },
+      "tableReference": {
+        "datasetId": "algorand_mainnet_daily",
+        "projectId": "nodely-data-pub",
+        "tableId": "transactions"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1718874374782",
+      "id": "nodely-data-pub:algorand_mainnet_daily.transactions_by_addr",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "algorand_mainnet_daily",
+        "projectId": "nodely-data-pub",
+        "tableId": "transactions_by_addr"
+      },
+      "type": "VIEW",
+      "view": {
+        "useLegacySql": false
+      }
+    },
+    {
+      "creationTime": "1718881878012",
+      "id": "nodely-data-pub:algorand_mainnet_daily.v_flows_simple",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "algorand_mainnet_daily",
+        "projectId": "nodely-data-pub",
+        "tableId": "v_flows_simple"
+      },
+      "type": "VIEW",
+      "view": {
+        "useLegacySql": false
+      }
+    },
+    {
+      "creationTime": "1719920549929",
+      "id": "nodely-data-pub:algorand_mainnet_daily.v_sample_queries_inside",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "algorand_mainnet_daily",
+        "projectId": "nodely-data-pub",
+        "tableId": "v_sample_queries_inside"
+      },
+      "type": "VIEW",
+      "view": {
+        "privacyPolicy": {},
+        "useLegacySql": false
+      }
+    }
+  ],
+  "totalItems": 10
+}

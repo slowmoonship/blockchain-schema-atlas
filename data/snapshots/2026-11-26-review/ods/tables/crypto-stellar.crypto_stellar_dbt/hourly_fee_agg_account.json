@@ -1,0 +1,189 @@
+{
+  "clustering": {
+    "fields": [
+      "hour_agg",
+      "fee_source_account"
+    ]
+  },
+  "creationTime": "1778021318667",
+  "description": "Hourly fee aggregation by fee account, sourced from `stg_history_transactions`. Provides attribution of fee activity to individual accounts across both Classic and Soroban transaction lanes. Designed to support incident investigation (e.g. identifying which accounts are driving surge pricing) at sub-daily granularity.\n\nOne row per (hour, fee_source_account).",
+  "etag": "Tl1uZZ/aUjm8IfiQugiBNA==",
+  "id": "crypto-stellar:crypto_stellar_dbt.hourly_fee_agg_account",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795692083945",
+  "location": "US",
+  "numActiveLogicalBytes": "6431952696",
+  "numActivePhysicalBytes": "2001040065",
+  "numBytes": "211400643720",
+  "numCurrentPhysicalBytes": "15077106754",
+  "numLongTermBytes": "204968691024",
+  "numLongTermLogicalBytes": "204968691024",
+  "numLongTermPhysicalBytes": "14616318784",
+  "numPartitions": "4053",
+  "numRows": "977389991",
+  "numTimeTravelPhysicalBytes": "1540252095",
+  "numTotalLogicalBytes": "211400643720",
+  "numTotalPhysicalBytes": "16617358849",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "hour_agg"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "Hour-truncated UTC timestamp of the aggregation window. Derived from `timestamp_trunc(closed_at, hour)`.",
+        "name": "hour_agg",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The account that paid the transaction fee. Derived as `coalesce(fee_account, txn_account)`. For fee-bump transactions, this is the fee sponsor (fee_account). For non-fee-bump transactions, this is the transaction originator (txn_account).",
+        "name": "fee_source_account",
+        "type": "STRING"
+      },
+      {
+        "description": "Total number of transactions (Classic + Soroban) submitted by this fee_source_account in the hour.",
+        "name": "txn_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Number of failed transactions (Classic + Soroban) for this fee_source_account in the hour. Failed transactions are still charged fees and included in all fee aggregates.",
+        "name": "failed_txn_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Sum of fee_charged across all transactions (Classic + Soroban) for this fee_source_account in the hour. This is the total fees actually paid.",
+        "name": "total_fee_charged",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Sum of the effective fee ceiling — `coalesce(new_max_fee, max_fee)` — across all transactions for this fee_source_account in the hour. For fee-bump transactions, `new_max_fee` is the actual ceiling used by the network; `max_fee` is the inner transaction's original max and is not the binding constraint. Represents total willingness-to-pay.",
+        "name": "total_max_fee",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Ratio of total_fee_charged to total_max_fee (where total_max_fee uses the effective ceiling via `coalesce(new_max_fee, max_fee)`). Bounded (0, 1]. Values closer to 1.0 indicate the account is bidding close to what it actually pays; lower values indicate overbidding.",
+        "name": "fee_efficiency",
+        "type": "FLOAT"
+      },
+      {
+        "description": "Total effective operations across all transactions for this fee_source_account. Adds 1 to the operation count for fee-bump transactions (where new_max_fee is not null).",
+        "name": "total_effective_operation_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Total raw operations (txn_operation_count) across all transactions for this fee_source_account. Does NOT include fee-bump adjustment.",
+        "name": "total_raw_operation_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Number of Classic transactions for this fee_source_account in the hour. Classic transactions have resource_fee = 0.",
+        "name": "classic_txn_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Number of failed Classic transactions for this fee_source_account in the hour.",
+        "name": "classic_failed_txn_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Sum of fee_charged across Classic transactions for this fee_source_account. For Classic txns, fee_charged is the inclusion fee (no resource_fee component). NULL if the account had no Classic transactions in this hour; downstream consumers should handle NULLs when summing.",
+        "name": "classic_total_fee_charged",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Sum of the effective fee ceiling — `coalesce(new_max_fee, max_fee)` — across Classic transactions for this fee_source_account. For fee-bump transactions, `new_max_fee` is the actual ceiling. Represents Classic willingness-to-pay. NULL if the account had no Classic transactions in this hour.",
+        "name": "classic_total_max_fee",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Total effective operations across Classic transactions for this fee_source_account. Adds 1 for fee-bump transactions. NULL if the account had no Classic transactions in this hour.",
+        "name": "classic_total_effective_operation_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Number of Classic transactions for this fee_source_account where fee_charged exceeded the base fee (effective_operation_count * 100 stroops). During normal conditions the network charges exactly the base fee regardless of bid, so a higher charge indicates the transaction was included in a surge-priced ledger.",
+        "name": "classic_surge_txn_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Number of Soroban transactions for this fee_source_account in the hour. Soroban transactions have resource_fee > 0.",
+        "name": "soroban_txn_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Number of failed Soroban transactions for this fee_source_account in the hour. Even failed Soroban transactions are charged inclusion_fee_charged and non_refundable_resource_fee_charged.",
+        "name": "soroban_failed_txn_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Sum of fee_charged across Soroban transactions for this fee_source_account. fee_charged = inclusion_fee_charged + non_refundable_resource_fee_charged + refundable_resource_fee_charged - resource_fee_refund. NULL if the account had no Soroban transactions in this hour; downstream consumers should handle NULLs when summing.",
+        "name": "soroban_total_fee_charged",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Sum of inclusion_fee_charged across Soroban transactions for this fee_source_account. NULL if the account had no Soroban transactions in this hour.",
+        "name": "soroban_total_inclusion_fee_charged",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Sum of inclusion_fee_bid across Soroban transactions for this fee_source_account. Represents total willingness-to-pay for inclusion. NULL if the account had no Soroban transactions in this hour.",
+        "name": "soroban_total_inclusion_fee_bid",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Sum of resource_fee (pre-execution budget) across Soroban transactions for this fee_source_account. NULL if the account had no Soroban transactions in this hour.",
+        "name": "soroban_total_resource_fee",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Sum of non_refundable_resource_fee_charged across Soroban transactions. Covers CPU instructions, read bytes, write bytes, and bandwidth. Charged regardless of tx success/failure. NULL if the account had no Soroban transactions in this hour.",
+        "name": "soroban_total_non_refundable_resource_fee",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Sum of refundable_resource_fee_charged across Soroban transactions. Covers rent, events, and return value. Based on actual usage; 0 for failed transactions. NULL if the account had no Soroban transactions in this hour.",
+        "name": "soroban_total_refundable_resource_fee",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Sum of rent_fee_charged across Soroban transactions. The portion of refundable_resource_fee_charged that went to ledger entry TTL extensions. NULL if the account had no Soroban transactions in this hour.",
+        "name": "soroban_total_rent_fee",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Sum of resource_fee_refund across Soroban transactions. Represents the unused portion of resource_fee returned to the account after execution. NULL if the account had no Soroban transactions in this hour.",
+        "name": "soroban_total_resource_fee_refund",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Total effective operations across Soroban transactions for this fee_source_account. Adds 1 for fee-bump transactions. NULL if the account had no Soroban transactions in this hour.",
+        "name": "soroban_total_effective_operation_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Number of Soroban transactions for this fee_source_account where inclusion_fee_charged exceeded the base fee (effective_operation_count * 100 stroops). During normal conditions the network charges exactly the base fee regardless of bid, so a higher charge indicates the transaction was included in a surge-priced ledger.",
+        "name": "soroban_surge_txn_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Timestamp when the Airflow DAG run started. Used for pipeline metadata and debugging.",
+        "name": "airflow_start_ts",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar_dbt/tables/hourly_fee_agg_account",
+  "tableReference": {
+    "datasetId": "crypto_stellar_dbt",
+    "projectId": "crypto-stellar",
+    "tableId": "hourly_fee_agg_account"
+  },
+  "timePartitioning": {
+    "field": "hour_agg",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

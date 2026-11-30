@@ -1,0 +1,360 @@
+[
+  {
+    "blockchain": "0g",
+    "blockchain_family": [
+      "EVM",
+      "Account-based"
+    ],
+    "classification_basis": "Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets",
+    "collected_at": "2026-11-26T11:47:30+00:00",
+    "display_name": "0G"
+  },
+  {
+    "blockchain": "aleo",
+    "blockchain_family": [
+      "Privacy-oriented"
+    ],
+    "classification_basis": "Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets",
+    "collected_at": "2026-11-26T11:47:30+00:00",
+    "display_name": "Aleo"
+  },
+  {
+    "blockchain": "algorand",
+    "blockchain_family": [
+      "Account-based"
+    ],
+    "classification_basis": "Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets",
+    "collected_at": "2026-11-26T11:47:30+00:00",
+    "display_name": "Algorand"
+  },
+  {
+    "blockchain": "aptos",
+    "blockchain_family": [
+      "Move-based",
+      "Account-based"
+    ],
+    "classification_basis": "Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets",
+    "collected_at": "2026-11-26T11:47:30+00:00",
+    "display_name": "Aptos"
+  },
+  {
+    "blockchain": "arbitrum",
+    "blockchain_family": [
+      "EVM",
+      "Account-based"
+    ],
+    "classification_basis": "Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets",
+    "collected_at": "2026-11-26T11:47:30+00:00",
+    "display_name": "Arbitrum"
+  },
+  {
+    "blockchain": "avalanche",
+    "blockchain_family": [
+      "EVM",
+      "Account-based"
+    ],
+    "classification_basis": "Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets",
+    "collected_at": "2026-11-26T11:47:30+00:00",
+    "display_name": "Avalanche"
+  },
+  {
+    "blockchain": "band",
+    "blockchain_family": [
+      "Account-based"
+    ],
+    "classification_basis": "Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets",
+    "collected_at": "2026-11-26T11:47:30+00:00",
+    "display_name": "Band Protocol"
+  },
+  {
+    "blockchain": "base",
+    "blockchain_family": [
+      "EVM",
+      "Account-based"
+    ],
+    "classification_basis": "Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets",
+    "collected_at": "2026-11-26T11:47:30+00:00",
+    "display_name": "Base"
+  },
+  {
+    "blockchain": "bitcoin",
+    "blockchain_family": [
+      "Bitcoin-like",
+      "UTXO"
+    ],
+    "classification_basis": "Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets",
+    "collected_at": "2026-11-26T11:47:30+00:00",
+    "display_name": "Bitcoin"
+  },
+  {
+    "blockchain": "bitcoin_cash",
+    "blockchain_family": [
+      "Bitcoin-like",
+      "UTXO"
+    ],
+    "classification_basis": "Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets",
+    "collected_at": "2026-11-26T11:47:30+00:00",
+    "display_name": "Bitcoin Cash"
+  },
+  {
+    "blockchain": "celo",
+    "blockchain_family": [
+      "EVM",
+      "Account-based"
+    ],
+    "classification_basis": "Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets",
+    "collected_at": "2026-11-26T11:47:30+00:00",
+    "display_name": "Celo"
+  },
+  {
+    "blockchain": "cronos",
+    "blockchain_family": [
+      "EVM",
+      "Account-based"
+    ],
+    "classification_basis": "Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets",
+    "collected_at": "2026-11-26T11:47:30+00:00",
+    "display_name": "Cronos"
+  },
+  {
+    "blockchain": "dash",
+    "blockchain_family": [
+      "Bitcoin-like",
+      "UTXO"
+    ],
+    "classification_basis": "Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets",
+    "collected_at": "2026-11-26T11:47:30+00:00",
+    "display_name": "Dash"
+  },
+  {
+    "blockchain": "dogecoin",
+    "blockchain_family": [
+      "Bitcoin-like",
+      "UTXO"
+    ],
+    "classification_basis": "Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets",
+    "collected_at": "2026-11-26T11:47:30+00:00",
+    "display_name": "Dogecoin"
+  },
+  {
+    "blockchain": "ethereum",
+    "blockchain_family": [
+      "EVM",
+      "Account-based"
+    ],
+    "classification_basis": "Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets",
+    "collected_at": "2026-11-26T11:47:30+00:00",
+    "display_name": "Ethereum"
+  },
+  {
+    "blockchain": "ethereum_classic",
+    "blockchain_family": [
+      "EVM",
+      "Account-based"
+    ],
+    "classification_basis": "Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets",
+    "collected_at": "2026-11-26T11:47:30+00:00",
+    "display_name": "Ethereum Classic"
+  },
+  {
+    "blockchain": "fantom",
+    "blockchain_family": [
+      "EVM",
+      "Account-based"
+    ],
+    "classification_basis": "Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets",
+    "collected_at": "2026-11-26T11:47:30+00:00",
+    "display_name": "Fantom"
+  },
+  {
+    "blockchain": "hedera",
+    "blockchain_family": [
+      "Account-based"
+    ],
+    "classification_basis": "Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets",
+    "collected_at": "2026-11-26T11:47:30+00:00",
+    "display_name": "Hedera"
+  },
+  {
+    "blockchain": "iotex",
+    "blockchain_family": [
+      "EVM",
+      "Account-based"
+    ],
+    "classification_basis": "Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets",
+    "collected_at": "2026-11-26T11:47:30+00:00",
+    "display_name": "IoTeX"
+  },
+  {
+    "blockchain": "klaytn",
+    "blockchain_family": [
+      "EVM",
+      "Account-based"
+    ],
+    "classification_basis": "Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets",
+    "collected_at": "2026-11-26T11:47:30+00:00",
+    "display_name": "Klaytn / Kaia"
+  },
+  {
+    "blockchain": "kusama",
+    "blockchain_family": [
+      "Account-based"
+    ],
+    "classification_basis": "Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets",
+    "collected_at": "2026-11-26T11:47:30+00:00",
+    "display_name": "Kusama"
+  },
+  {
+    "blockchain": "litecoin",
+    "blockchain_family": [
+      "Bitcoin-like",
+      "UTXO"
+    ],
+    "classification_basis": "Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets",
+    "collected_at": "2026-11-26T11:47:30+00:00",
+    "display_name": "Litecoin"
+  },
+  {
+    "blockchain": "mantra",
+    "blockchain_family": [
+      "Account-based"
+    ],
+    "classification_basis": "Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets",
+    "collected_at": "2026-11-26T11:47:30+00:00",
+    "display_name": "MANTRA"
+  },
+  {
+    "blockchain": "multiversx",
+    "blockchain_family": [
+      "Account-based"
+    ],
+    "classification_basis": "Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets",
+    "collected_at": "2026-11-26T11:47:30+00:00",
+    "display_name": "MultiversX"
+  },
+  {
+    "blockchain": "near",
+    "blockchain_family": [
+      "Account-based"
+    ],
+    "classification_basis": "Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets",
+    "collected_at": "2026-11-26T11:47:30+00:00",
+    "display_name": "NEAR"
+  },
+  {
+    "blockchain": "optimism",
+    "blockchain_family": [
+      "EVM",
+      "Account-based"
+    ],
+    "classification_basis": "Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets",
+    "collected_at": "2026-11-26T11:47:30+00:00",
+    "display_name": "Optimism"
+  },
+  {
+    "blockchain": "polkadot",
+    "blockchain_family": [
+      "Account-based"
+    ],
+    "classification_basis": "Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets",
+    "collected_at": "2026-11-26T11:47:30+00:00",
+    "display_name": "Polkadot"
+  },
+  {
+    "blockchain": "polygon",
+    "blockchain_family": [
+      "EVM",
+      "Account-based"
+    ],
+    "classification_basis": "Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets",
+    "collected_at": "2026-11-26T11:47:30+00:00",
+    "display_name": "Polygon"
+  },
+  {
+    "blockchain": "solana",
+    "blockchain_family": [
+      "Instruction-based",
+      "Account-based"
+    ],
+    "classification_basis": "Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets",
+    "collected_at": "2026-11-26T11:47:30+00:00",
+    "display_name": "Solana"
+  },
+  {
+    "blockchain": "stellar",
+    "blockchain_family": [
+      "Account-based"
+    ],
+    "classification_basis": "Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets",
+    "collected_at": "2026-11-26T11:47:30+00:00",
+    "display_name": "Stellar"
+  },
+  {
+    "blockchain": "sui",
+    "blockchain_family": [
+      "Move-based",
+      "Object-based"
+    ],
+    "classification_basis": "Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets",
+    "collected_at": "2026-11-26T11:47:30+00:00",
+    "display_name": "Sui"
+  },
+  {
+    "blockchain": "tezos",
+    "blockchain_family": [
+      "Account-based"
+    ],
+    "classification_basis": "Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets",
+    "collected_at": "2026-11-26T11:47:30+00:00",
+    "display_name": "Tezos"
+  },
+  {
+    "blockchain": "theta",
+    "blockchain_family": [
+      "EVM",
+      "Account-based"
+    ],
+    "classification_basis": "Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets",
+    "collected_at": "2026-11-26T11:47:30+00:00",
+    "display_name": "Theta"
+  },
+  {
+    "blockchain": "tron",
+    "blockchain_family": [
+      "EVM-compatible",
+      "Account-based"
+    ],
+    "classification_basis": "Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets",
+    "collected_at": "2026-11-26T11:47:30+00:00",
+    "display_name": "TRON"
+  },
+  {
+    "blockchain": "xrp",
+    "blockchain_family": [
+      "Account-based"
+    ],
+    "classification_basis": "Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets",
+    "collected_at": "2026-11-26T11:47:30+00:00",
+    "display_name": "XRP Ledger"
+  },
+  {
+    "blockchain": "zcash",
+    "blockchain_family": [
+      "Bitcoin-like",
+      "UTXO",
+      "Privacy-oriented"
+    ],
+    "classification_basis": "Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets",
+    "collected_at": "2026-11-26T11:47:30+00:00",
+    "display_name": "Zcash"
+  },
+  {
+    "blockchain": "zilliqa",
+    "blockchain_family": [
+      "Account-based"
+    ],
+    "classification_basis": "Atlas 研究分类；支持重叠；所覆盖网络与数据范围见 dwd_datasets",
+    "collected_at": "2026-11-26T11:47:30+00:00",
+    "display_name": "Zilliqa"
+  }
+]

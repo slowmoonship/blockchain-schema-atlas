@@ -1,0 +1,41 @@
+{
+  "creationTime": "1599044345326",
+  "description": "IoTeX ETL Streaming Errors",
+  "etag": "wo+Y597TjsSb4RKL36JGqg==",
+  "id": "public-data-finance:crypto_iotex.errors",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1599044345436",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "0",
+  "numCurrentPhysicalBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "0",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "0",
+  "numTotalPhysicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "description": "Failed TableRow serialized to json string",
+        "name": "tableRow",
+        "type": "STRING"
+      },
+      {
+        "description": "Insert errors serialized to json string",
+        "name": "errors",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/public-data-finance/datasets/crypto_iotex/tables/errors",
+  "tableReference": {
+    "datasetId": "crypto_iotex",
+    "projectId": "public-data-finance",
+    "tableId": "errors"
+  },
+  "type": "TABLE"
+}

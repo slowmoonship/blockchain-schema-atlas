@@ -1,0 +1,84 @@
+{
+  "creationTime": "1538413815143",
+  "etag": "VX5kpYOuufyx4GN9vxzJwg==",
+  "id": "xrpledgerdata:fullhistory.ledgers",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1709800934226",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "28190302032",
+  "numCurrentPhysicalBytes": "18967811028",
+  "numLongTermBytes": "28190302032",
+  "numLongTermLogicalBytes": "28190302032",
+  "numLongTermPhysicalBytes": "18967811028",
+  "numRows": "86427713",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "28190302032",
+  "numTotalPhysicalBytes": "18967811028",
+  "schema": {
+    "fields": [
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "LedgerIndex",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "hash",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "CloseTime",
+        "type": "DATETIME"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "CloseTimeTimestamp",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "CloseTimeHuman",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "TotalCoins",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "ParentHash",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "AccountHash",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "TransactionHash",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/xrpledgerdata/datasets/fullhistory/tables/ledgers",
+  "tableReference": {
+    "datasetId": "fullhistory",
+    "projectId": "xrpledgerdata",
+    "tableId": "ledgers"
+  },
+  "type": "TABLE"
+}

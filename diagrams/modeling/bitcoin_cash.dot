@@ -1,0 +1,20 @@
+digraph model {
+  graph [rankdir=LR, bgcolor="#ffffff", pad=0.25, nodesep=0.33, ranksep=0.65, labelloc=t, labeljust=l, fontname="Noto Sans CJK SC", fontsize=16];
+  label="Bitcoin Cash · 数据仓库模型\nP 协议   D 声明   I 推测   W 仓库   L 文档";
+  node [shape=box, style="rounded,filled", color="#335a76", fillcolor="#eef4f8", fontcolor="#17324a", fontname="Noto Sans CJK SC", fontsize=12, margin="0.18,0.10"];
+  edge [fontname="Noto Sans CJK SC", fontsize=10, arrowsize=0.66];
+  n86353e9c60d2 [label="blocks\n区块与共识"];
+  n200e0224a26e [label="transactions\n交易 · 嵌套输入输出"];
+  nbcef88df4ab5 [label="inputs\nUTXO 输入"];
+  nd46be4f7927a [label="outputs\nUTXO 输出"];
+  n8e271fe83da4 [label="inputs\nRECORD REPEATED", fillcolor="#fff4dc", color="#9a651c"];
+  nca1e5e2cd0e5 [label="outputs\nRECORD REPEATED", fillcolor="#fff4dc", color="#9a651c"];
+  n200e0224a26e -> n8e271fe83da4 [label="W · 同一对象中的字段结构", color="#6a4977", fontcolor="#6a4977", style=solid];
+  n200e0224a26e -> nca1e5e2cd0e5 [label="W · 同一对象中的字段结构", color="#6a4977", fontcolor="#6a4977", style=solid];
+  nbcef88df4ab5 -> n86353e9c60d2 [label="I · 候选键 block_hash", color="#876320", fontcolor="#876320", style=dashed, constraint=false];
+  nd46be4f7927a -> n86353e9c60d2 [label="I · 候选键 block_hash", color="#876320", fontcolor="#876320", style=dashed, constraint=false];
+  nd46be4f7927a -> n200e0224a26e [label="I · 候选键 transaction_hash", color="#876320", fontcolor="#876320", style=dashed, constraint=false];
+  nbcef88df4ab5 -> nd46be4f7927a [label="I · 候选键 spent_transaction_hash + spent_output_index", color="#876320", fontcolor="#876320", style=dashed, constraint=false];
+  nbcef88df4ab5 -> n200e0224a26e [label="I · 候选键 transaction_hash", color="#876320", fontcolor="#876320", style=dashed, constraint=false];
+  n200e0224a26e -> n86353e9c60d2 [label="I · 候选键 block_hash", color="#876320", fontcolor="#876320", style=dashed, constraint=false];
+}

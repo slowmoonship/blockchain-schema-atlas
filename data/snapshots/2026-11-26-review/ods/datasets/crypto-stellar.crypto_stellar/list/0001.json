@@ -1,0 +1,847 @@
+{
+  "etag": "n+EkxuVUHX4gSo1V1WKcyA==",
+  "kind": "bigquery#tableList",
+  "tables": [
+    {
+      "clustering": {
+        "fields": [
+          "account_id",
+          "signer",
+          "last_modified_ledger"
+        ]
+      },
+      "creationTime": "1725497212051",
+      "id": "crypto-stellar:crypto_stellar.account_signers",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar",
+        "projectId": "crypto-stellar",
+        "tableId": "account_signers"
+      },
+      "timePartitioning": {
+        "field": "batch_run_date",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "account_id",
+          "signer"
+        ]
+      },
+      "creationTime": "1793134234744",
+      "id": "crypto-stellar:crypto_stellar.account_signers_v2",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar",
+        "projectId": "crypto-stellar",
+        "tableId": "account_signers_v2"
+      },
+      "timePartitioning": {
+        "field": "closed_at",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "account_id",
+          "last_modified_ledger"
+        ]
+      },
+      "creationTime": "1725497212158",
+      "id": "crypto-stellar:crypto_stellar.accounts",
+      "kind": "bigquery#table",
+      "labels": {
+        "dataplex-data-documentation-published-location": "us-central1",
+        "dataplex-data-documentation-published-project": "hubble-261722",
+        "dataplex-data-documentation-published-scan": "a09b0f38d-7a84-4b7e-bbc3-d48806913dd2"
+      },
+      "tableReference": {
+        "datasetId": "crypto_stellar",
+        "projectId": "crypto-stellar",
+        "tableId": "accounts"
+      },
+      "timePartitioning": {
+        "field": "batch_run_date",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "account_id"
+        ]
+      },
+      "creationTime": "1793134229877",
+      "id": "crypto-stellar:crypto_stellar.accounts_v2",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar",
+        "projectId": "crypto-stellar",
+        "tableId": "accounts_v2"
+      },
+      "timePartitioning": {
+        "field": "closed_at",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "asset_id",
+          "last_modified_ledger"
+        ]
+      },
+      "creationTime": "1725497203211",
+      "id": "crypto-stellar:crypto_stellar.claimable_balances",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar",
+        "projectId": "crypto-stellar",
+        "tableId": "claimable_balances"
+      },
+      "timePartitioning": {
+        "field": "batch_run_date",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "asset_id"
+        ]
+      },
+      "creationTime": "1793134231022",
+      "id": "crypto-stellar:crypto_stellar.claimable_balances_v2",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar",
+        "projectId": "crypto-stellar",
+        "tableId": "claimable_balances_v2"
+      },
+      "timePartitioning": {
+        "field": "closed_at",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "last_modified_ledger"
+        ]
+      },
+      "creationTime": "1725497208572",
+      "id": "crypto-stellar:crypto_stellar.config_settings",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar",
+        "projectId": "crypto-stellar",
+        "tableId": "config_settings"
+      },
+      "timePartitioning": {
+        "field": "closed_at",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "last_modified_ledger"
+        ]
+      },
+      "creationTime": "1793134239812",
+      "id": "crypto-stellar:crypto_stellar.config_settings_v2",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar",
+        "projectId": "crypto-stellar",
+        "tableId": "config_settings_v2"
+      },
+      "timePartitioning": {
+        "field": "closed_at",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "last_modified_ledger",
+          "contract_code_hash"
+        ]
+      },
+      "creationTime": "1725497236777",
+      "id": "crypto-stellar:crypto_stellar.contract_code",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar",
+        "projectId": "crypto-stellar",
+        "tableId": "contract_code"
+      },
+      "timePartitioning": {
+        "field": "closed_at",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "last_modified_ledger",
+          "contract_code_hash"
+        ]
+      },
+      "creationTime": "1793134238574",
+      "id": "crypto-stellar:crypto_stellar.contract_code_v2",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar",
+        "projectId": "crypto-stellar",
+        "tableId": "contract_code_v2"
+      },
+      "timePartitioning": {
+        "field": "closed_at",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "last_modified_ledger",
+          "contract_id"
+        ]
+      },
+      "creationTime": "1725497228707",
+      "id": "crypto-stellar:crypto_stellar.contract_data",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar",
+        "projectId": "crypto-stellar",
+        "tableId": "contract_data"
+      },
+      "timePartitioning": {
+        "field": "closed_at",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "contract_id"
+        ]
+      },
+      "creationTime": "1793134237238",
+      "id": "crypto-stellar:crypto_stellar.contract_data_v2",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar",
+        "projectId": "crypto-stellar",
+        "tableId": "contract_data_v2"
+      },
+      "timePartitioning": {
+        "field": "closed_at",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1757968553363",
+      "id": "crypto-stellar:crypto_stellar.enriched_history_operations",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar",
+        "projectId": "crypto-stellar",
+        "tableId": "enriched_history_operations"
+      },
+      "type": "VIEW",
+      "view": {
+        "useLegacySql": false
+      }
+    },
+    {
+      "creationTime": "1758822468208",
+      "id": "crypto-stellar:crypto_stellar.history_assets",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar",
+        "projectId": "crypto-stellar",
+        "tableId": "history_assets"
+      },
+      "type": "VIEW",
+      "view": {
+        "privacyPolicy": {},
+        "useLegacySql": false
+      }
+    },
+    {
+      "clustering": {
+        "fields": [
+          "asset_code",
+          "asset_issuer",
+          "asset_type"
+        ]
+      },
+      "creationTime": "1721164757385",
+      "id": "crypto-stellar:crypto_stellar.history_assets_staging",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar",
+        "projectId": "crypto-stellar",
+        "tableId": "history_assets_staging"
+      },
+      "timePartitioning": {
+        "field": "batch_run_date",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "asset_code",
+          "asset_issuer",
+          "asset_type"
+        ]
+      },
+      "creationTime": "1793134226154",
+      "id": "crypto-stellar:crypto_stellar.history_assets_staging_v2",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar",
+        "projectId": "crypto-stellar",
+        "tableId": "history_assets_staging_v2"
+      },
+      "timePartitioning": {
+        "field": "closed_at",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "contract_id"
+        ]
+      },
+      "creationTime": "1720750035927",
+      "id": "crypto-stellar:crypto_stellar.history_contract_events",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar",
+        "projectId": "crypto-stellar",
+        "tableId": "history_contract_events"
+      },
+      "timePartitioning": {
+        "field": "closed_at",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "contract_id"
+        ]
+      },
+      "creationTime": "1793134227399",
+      "id": "crypto-stellar:crypto_stellar.history_contract_events_v2",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar",
+        "projectId": "crypto-stellar",
+        "tableId": "history_contract_events_v2"
+      },
+      "timePartitioning": {
+        "field": "closed_at",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "address",
+          "operation_id",
+          "type"
+        ]
+      },
+      "creationTime": "1770160849547",
+      "id": "crypto-stellar:crypto_stellar.history_effects",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar",
+        "projectId": "crypto-stellar",
+        "tableId": "history_effects"
+      },
+      "timePartitioning": {
+        "field": "batch_run_date",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "address",
+          "operation_id",
+          "type"
+        ]
+      },
+      "creationTime": "1793134220432",
+      "id": "crypto-stellar:crypto_stellar.history_effects_v2",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar",
+        "projectId": "crypto-stellar",
+        "tableId": "history_effects_v2"
+      },
+      "timePartitioning": {
+        "field": "closed_at",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "sequence",
+          "closed_at"
+        ]
+      },
+      "creationTime": "1721164783499",
+      "id": "crypto-stellar:crypto_stellar.history_ledgers",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar",
+        "projectId": "crypto-stellar",
+        "tableId": "history_ledgers"
+      },
+      "timePartitioning": {
+        "field": "closed_at",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "sequence"
+        ]
+      },
+      "creationTime": "1793134224988",
+      "id": "crypto-stellar:crypto_stellar.history_ledgers_v2",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar",
+        "projectId": "crypto-stellar",
+        "tableId": "history_ledgers_v2"
+      },
+      "timePartitioning": {
+        "field": "closed_at",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "transaction_id",
+          "source_account",
+          "type"
+        ]
+      },
+      "creationTime": "1750708275394",
+      "id": "crypto-stellar:crypto_stellar.history_operations",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar",
+        "projectId": "crypto-stellar",
+        "tableId": "history_operations"
+      },
+      "timePartitioning": {
+        "field": "batch_run_date",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "transaction_id",
+          "source_account",
+          "type"
+        ]
+      },
+      "creationTime": "1793134217882",
+      "id": "crypto-stellar:crypto_stellar.history_operations_v2",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar",
+        "projectId": "crypto-stellar",
+        "tableId": "history_operations_v2"
+      },
+      "timePartitioning": {
+        "field": "closed_at",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "selling_asset_id",
+          "buying_asset_id",
+          "trade_type"
+        ]
+      },
+      "creationTime": "1721164811414",
+      "id": "crypto-stellar:crypto_stellar.history_trades",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar",
+        "projectId": "crypto-stellar",
+        "tableId": "history_trades"
+      },
+      "timePartitioning": {
+        "field": "ledger_closed_at",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "selling_asset_id",
+          "buying_asset_id",
+          "trade_type"
+        ]
+      },
+      "creationTime": "1793134219177",
+      "id": "crypto-stellar:crypto_stellar.history_trades_v2",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar",
+        "projectId": "crypto-stellar",
+        "tableId": "history_trades_v2"
+      },
+      "timePartitioning": {
+        "field": "closed_at",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "account",
+          "ledger_sequence",
+          "successful"
+        ]
+      },
+      "creationTime": "1725495120963",
+      "id": "crypto-stellar:crypto_stellar.history_transactions",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar",
+        "projectId": "crypto-stellar",
+        "tableId": "history_transactions"
+      },
+      "timePartitioning": {
+        "field": "batch_run_date",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "account",
+          "ledger_sequence",
+          "successful"
+        ]
+      },
+      "creationTime": "1793134221703",
+      "id": "crypto-stellar:crypto_stellar.history_transactions_v2",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar",
+        "projectId": "crypto-stellar",
+        "tableId": "history_transactions_v2"
+      },
+      "timePartitioning": {
+        "field": "closed_at",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "liquidity_pool_id",
+          "asset_a_id",
+          "asset_b_id",
+          "last_modified_ledger"
+        ]
+      },
+      "creationTime": "1725497244584",
+      "id": "crypto-stellar:crypto_stellar.liquidity_pools",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar",
+        "projectId": "crypto-stellar",
+        "tableId": "liquidity_pools"
+      },
+      "timePartitioning": {
+        "field": "batch_run_date",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "liquidity_pool_id",
+          "asset_a_id",
+          "asset_b_id"
+        ]
+      },
+      "creationTime": "1793134233514",
+      "id": "crypto-stellar:crypto_stellar.liquidity_pools_v2",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar",
+        "projectId": "crypto-stellar",
+        "tableId": "liquidity_pools_v2"
+      },
+      "timePartitioning": {
+        "field": "closed_at",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "selling_asset_id",
+          "buying_asset_id",
+          "last_modified_ledger"
+        ]
+      },
+      "creationTime": "1725497265031",
+      "id": "crypto-stellar:crypto_stellar.offers",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar",
+        "projectId": "crypto-stellar",
+        "tableId": "offers"
+      },
+      "timePartitioning": {
+        "field": "batch_run_date",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "selling_asset_id",
+          "buying_asset_id"
+        ]
+      },
+      "creationTime": "1793134232298",
+      "id": "crypto-stellar:crypto_stellar.offers_v2",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar",
+        "projectId": "crypto-stellar",
+        "tableId": "offers_v2"
+      },
+      "timePartitioning": {
+        "field": "closed_at",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "last_modified_ledger",
+          "ledger_key_hash"
+        ]
+      },
+      "creationTime": "1756924473690",
+      "id": "crypto-stellar:crypto_stellar.restored_key",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar",
+        "projectId": "crypto-stellar",
+        "tableId": "restored_key"
+      },
+      "timePartitioning": {
+        "field": "closed_at",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "ledger_key_hash"
+        ]
+      },
+      "creationTime": "1793134242122",
+      "id": "crypto-stellar:crypto_stellar.restored_key_v2",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar",
+        "projectId": "crypto-stellar",
+        "tableId": "restored_key_v2"
+      },
+      "timePartitioning": {
+        "field": "closed_at",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "contract_id",
+          "asset"
+        ]
+      },
+      "creationTime": "1747853858210",
+      "id": "crypto-stellar:crypto_stellar.token_transfers_raw",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar",
+        "projectId": "crypto-stellar",
+        "tableId": "token_transfers_raw"
+      },
+      "timePartitioning": {
+        "field": "closed_at",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "contract_id",
+          "asset"
+        ]
+      },
+      "creationTime": "1793134228667",
+      "id": "crypto-stellar:crypto_stellar.token_transfers_raw_v2",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar",
+        "projectId": "crypto-stellar",
+        "tableId": "token_transfers_raw_v2"
+      },
+      "timePartitioning": {
+        "field": "closed_at",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "account_id",
+          "asset_id",
+          "liquidity_pool_id",
+          "last_modified_ledger"
+        ]
+      },
+      "creationTime": "1725497293948",
+      "id": "crypto-stellar:crypto_stellar.trust_lines",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar",
+        "projectId": "crypto-stellar",
+        "tableId": "trust_lines"
+      },
+      "timePartitioning": {
+        "field": "batch_run_date",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "account_id",
+          "asset_id",
+          "liquidity_pool_id"
+        ]
+      },
+      "creationTime": "1793134236049",
+      "id": "crypto-stellar:crypto_stellar.trust_lines_v2",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar",
+        "projectId": "crypto-stellar",
+        "tableId": "trust_lines_v2"
+      },
+      "timePartitioning": {
+        "field": "closed_at",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "last_modified_ledger",
+          "key_hash"
+        ]
+      },
+      "creationTime": "1725497276475",
+      "id": "crypto-stellar:crypto_stellar.ttl",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar",
+        "projectId": "crypto-stellar",
+        "tableId": "ttl"
+      },
+      "timePartitioning": {
+        "field": "closed_at",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "key_hash"
+        ]
+      },
+      "creationTime": "1793134241014",
+      "id": "crypto-stellar:crypto_stellar.ttl_v2",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_stellar",
+        "projectId": "crypto-stellar",
+        "tableId": "ttl_v2"
+      },
+      "timePartitioning": {
+        "field": "closed_at",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    }
+  ],
+  "totalItems": 40
+}

@@ -1,0 +1,319 @@
+{
+  "creationTime": "1697809975213",
+  "etag": "drn+V/0fDayFBIFir0N+rA==",
+  "id": "bigquery-public-data:crypto_solana_mainnet_us.Accounts",
+  "kind": "bigquery#table",
+  "labels": {
+    "dataplex-data-documentation-published-location": "us-central1",
+    "dataplex-data-documentation-published-project": "solana-data-sandbox",
+    "dataplex-data-documentation-published-scan": "ad64f5488-4a5b-4fbe-9d18-973584a747f5"
+  },
+  "lastModifiedTime": "1795693622605",
+  "location": "us-central1",
+  "numActiveLogicalBytes": "17867893682",
+  "numActivePhysicalBytes": "4828534630",
+  "numBytes": "151164646125",
+  "numCurrentPhysicalBytes": "35228771797",
+  "numLongTermBytes": "133296752443",
+  "numLongTermLogicalBytes": "133296752443",
+  "numLongTermPhysicalBytes": "30400237167",
+  "numPartitions": "76",
+  "numRows": "176265066",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "151164646125",
+  "numTotalPhysicalBytes": "35228771797",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "The block's slot",
+        "name": "block_slot",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The block's hash",
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The block's timestamp",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The account's public key",
+        "mode": "NULLABLE",
+        "name": "pubkey",
+        "type": "STRING"
+      },
+      {
+        "description": "The signature of the transaction that created the account",
+        "mode": "NULLABLE",
+        "name": "tx_signature",
+        "type": "STRING"
+      },
+      {
+        "description": "A timestamp of when the account data was retrieved",
+        "mode": "NULLABLE",
+        "name": "retrieval_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "True if the account data is executable, false otherwise",
+        "mode": "NULLABLE",
+        "name": "executable",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "The account's balance, in Lamports",
+        "mode": "NULLABLE",
+        "name": "lamports",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "The program assigned to the account",
+        "mode": "NULLABLE",
+        "name": "owner",
+        "type": "STRING"
+      },
+      {
+        "description": "The next epoch when this account will owe rent",
+        "mode": "NULLABLE",
+        "name": "rent_epoch",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The owner program of the account",
+        "mode": "NULLABLE",
+        "name": "program",
+        "type": "STRING"
+      },
+      {
+        "description": "The fixed storage space (in bytes)",
+        "mode": "NULLABLE",
+        "name": "space",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The type of the account, e.g. \"account\" or \"mint\"",
+        "mode": "NULLABLE",
+        "name": "account_type",
+        "type": "STRING"
+      },
+      {
+        "description": "Used for token accounts to specify if the token is native",
+        "mode": "NULLABLE",
+        "name": "is_native",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "Used for token accounts to specify the SPL token address",
+        "mode": "NULLABLE",
+        "name": "mint",
+        "type": "STRING"
+      },
+      {
+        "description": "The state of the account at the time the data was requested from the node",
+        "mode": "NULLABLE",
+        "name": "state",
+        "type": "STRING"
+      },
+      {
+        "description": "Used for token accounts to specify the balance",
+        "mode": "NULLABLE",
+        "name": "token_amount",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "Used for token accounts to specify the balance's divisiibility",
+        "mode": "NULLABLE",
+        "name": "token_amount_decimals",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The raw data, for program accounts",
+        "mode": "NULLABLE",
+        "name": "program_data",
+        "type": "STRING"
+      },
+      {
+        "description": "A list of authorized voters, used for vote accounts",
+        "fields": [
+          {
+            "description": "The vote authority account",
+            "mode": "NULLABLE",
+            "name": "authorized_voter",
+            "type": "STRING"
+          },
+          {
+            "description": "The authorized epoch",
+            "mode": "NULLABLE",
+            "name": "epoch",
+            "type": "INTEGER"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "authorized_voters",
+        "type": "RECORD"
+      },
+      {
+        "description": "The public key of the authorized withdrawer account",
+        "mode": "NULLABLE",
+        "name": "authorized_withdrawer",
+        "type": "STRING"
+      },
+      {
+        "description": "Stores historical authorized voters, if the authorized voter has changed",
+        "fields": [
+          {
+            "description": "The pubkey of the authorized voter",
+            "mode": "NULLABLE",
+            "name": "authorized_pubkey",
+            "type": "STRING"
+          },
+          {
+            "description": "The epoch when the authorized voter last changed",
+            "mode": "NULLABLE",
+            "name": "epoch_of_last_authorized_switch",
+            "type": "INTEGER"
+          },
+          {
+            "description": "The epoch of the authorized voter change",
+            "mode": "NULLABLE",
+            "name": "target_epoch",
+            "type": "INTEGER"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "prior_voters",
+        "type": "RECORD"
+      },
+      {
+        "description": "The validator identity, as a base-58 encoded string",
+        "mode": "NULLABLE",
+        "name": "node_pubkey",
+        "type": "STRING"
+      },
+      {
+        "description": "The percentage of rewards payout owed to the vote account",
+        "mode": "NULLABLE",
+        "name": "commission",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The latest history of earned credits for up to five epochs",
+        "fields": [
+          {
+            "description": "The earned credits",
+            "mode": "NULLABLE",
+            "name": "credits",
+            "type": "STRING"
+          },
+          {
+            "description": "The epoch of the earned credits",
+            "mode": "NULLABLE",
+            "name": "epoch",
+            "type": "INTEGER"
+          },
+          {
+            "description": "The previous credits earned",
+            "mode": "NULLABLE",
+            "name": "previous_credits",
+            "type": "STRING"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "epoch_credits",
+        "type": "RECORD"
+      },
+      {
+        "description": "Used for vote accounts. The votes by the account",
+        "fields": [
+          {
+            "description": "The confirmation progress",
+            "mode": "NULLABLE",
+            "name": "confirmation_count",
+            "type": "INTEGER"
+          },
+          {
+            "description": "The slot of the block voted on",
+            "mode": "NULLABLE",
+            "name": "slot",
+            "type": "INTEGER"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "votes",
+        "type": "RECORD"
+      },
+      {
+        "description": "Used for vote accounts. Current root slot for the account",
+        "mode": "NULLABLE",
+        "name": "root_slot",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The most recent vote and timestamp from the vote account",
+        "fields": [
+          {
+            "description": "The slot voted on most recently",
+            "mode": "NULLABLE",
+            "name": "slot",
+            "type": "INTEGER"
+          },
+          {
+            "description": "The timestamp of the most recent vote",
+            "mode": "NULLABLE",
+            "name": "timestamp",
+            "type": "TIMESTAMP"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "last_timestamp",
+        "type": "RECORD"
+      },
+      {
+        "description": "The raw data, specified if the account could not be parsed",
+        "fields": [
+          {
+            "description": "The raw data",
+            "mode": "NULLABLE",
+            "name": "raw",
+            "type": "STRING"
+          },
+          {
+            "description": "The encoding type of the raw data",
+            "mode": "NULLABLE",
+            "name": "encoding",
+            "type": "STRING"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "data",
+        "type": "RECORD"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_solana_mainnet_us/tables/Accounts",
+  "streamingBuffer": {
+    "estimatedBytes": "51454",
+    "estimatedRows": "63",
+    "oldestEntryTime": "1795693582654"
+  },
+  "tableReference": {
+    "datasetId": "crypto_solana_mainnet_us",
+    "projectId": "bigquery-public-data",
+    "tableId": "Accounts"
+  },
+  "timePartitioning": {
+    "field": "block_timestamp",
+    "type": "MONTH"
+  },
+  "type": "TABLE"
+}

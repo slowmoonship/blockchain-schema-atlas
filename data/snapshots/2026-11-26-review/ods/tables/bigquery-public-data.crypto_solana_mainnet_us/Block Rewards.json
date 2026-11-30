@@ -1,0 +1,99 @@
+{
+  "clustering": {
+    "fields": [
+      "pubkey"
+    ]
+  },
+  "creationTime": "1697809978756",
+  "etag": "0a6idUh76RAnZTk4x0aCQA==",
+  "id": "bigquery-public-data:crypto_solana_mainnet_us.Block Rewards",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795693622544",
+  "location": "us-central1",
+  "numActiveLogicalBytes": "47308759772",
+  "numActivePhysicalBytes": "14874033404",
+  "numBytes": "12291567396630",
+  "numCurrentPhysicalBytes": "4227494491141",
+  "numLongTermBytes": "12244258636858",
+  "numLongTermLogicalBytes": "12244258636858",
+  "numLongTermPhysicalBytes": "4212620457737",
+  "numPartitions": "75",
+  "numRows": "84202786419",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "12291567396630",
+  "numTotalPhysicalBytes": "4227494491141",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_timestamp"
+      }
+    ]
+  },
+  "requirePartitionFilter": true,
+  "schema": {
+    "fields": [
+      {
+        "description": "The block's slot",
+        "name": "block_slot",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The block's hash",
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The block's timestamp",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The fee that the validator collected from staking delegators",
+        "mode": "NULLABLE",
+        "name": "commission",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "The amount of reward SOL, in Lamports",
+        "mode": "NULLABLE",
+        "name": "lamports",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "The account balance, in Lamports, after receiving the reward",
+        "mode": "NULLABLE",
+        "name": "post_balance",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "The public key of the account that received the reward",
+        "mode": "NULLABLE",
+        "name": "pubkey",
+        "type": "STRING"
+      },
+      {
+        "description": "The type of reward, such as fee, rent, voting, or staking",
+        "mode": "NULLABLE",
+        "name": "reward_type",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_solana_mainnet_us/tables/Block Rewards",
+  "streamingBuffer": {
+    "estimatedBytes": "59237",
+    "estimatedRows": "138",
+    "oldestEntryTime": "1795693582225"
+  },
+  "tableReference": {
+    "datasetId": "crypto_solana_mainnet_us",
+    "projectId": "bigquery-public-data",
+    "tableId": "Block Rewards"
+  },
+  "timePartitioning": {
+    "field": "block_timestamp",
+    "requirePartitionFilter": true,
+    "type": "MONTH"
+  },
+  "type": "TABLE"
+}

@@ -1,0 +1,12 @@
+flowchart LR
+  nd902c763a8d8["register_global_constant_operations · TABLE"]
+  n9357d1f2a9b7["reveal_operations · TABLE"]
+  ne1d9a33534a0["seed_nonce_revelation_operations · TABLE"]
+  nfe546d1bf8f0["set_deposits_limit_operations · TABLE"]
+  n87ec863436df["transaction_operations · TABLE"]
+  nb279b2902fcc["bigquery-public-data.crypto_tezos.blocks"]
+  nfe546d1bf8f0 -.->|"INFERRED · block_hash → block_hash"| nb279b2902fcc
+  n87ec863436df -.->|"INFERRED · block_hash → block_hash"| nb279b2902fcc
+  n9357d1f2a9b7 -.->|"INFERRED · block_hash → block_hash"| nb279b2902fcc
+  ne1d9a33534a0 -.->|"INFERRED · block_hash → block_hash"| nb279b2902fcc
+  nd902c763a8d8 -.->|"INFERRED · block_hash → block_hash"| nb279b2902fcc

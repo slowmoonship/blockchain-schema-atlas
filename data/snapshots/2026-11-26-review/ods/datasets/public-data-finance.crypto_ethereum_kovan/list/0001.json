@@ -1,0 +1,123 @@
+{
+  "etag": "IdSBfwhp5jME4sES8FAuLg==",
+  "kind": "bigquery#tableList",
+  "tables": [
+    {
+      "creationTime": "1616767654262",
+      "id": "public-data-finance:crypto_ethereum_kovan.balances",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_ethereum_kovan",
+        "projectId": "public-data-finance",
+        "tableId": "balances"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1627925917192",
+      "id": "public-data-finance:crypto_ethereum_kovan.blocks",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_ethereum_kovan",
+        "projectId": "public-data-finance",
+        "tableId": "blocks"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1616767228083",
+      "id": "public-data-finance:crypto_ethereum_kovan.contracts",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_ethereum_kovan",
+        "projectId": "public-data-finance",
+        "tableId": "contracts"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1616767242897",
+      "id": "public-data-finance:crypto_ethereum_kovan.logs",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_ethereum_kovan",
+        "projectId": "public-data-finance",
+        "tableId": "logs"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1616767275798",
+      "id": "public-data-finance:crypto_ethereum_kovan.token_transfers",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_ethereum_kovan",
+        "projectId": "public-data-finance",
+        "tableId": "token_transfers"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1616767232999",
+      "id": "public-data-finance:crypto_ethereum_kovan.tokens",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_ethereum_kovan",
+        "projectId": "public-data-finance",
+        "tableId": "tokens"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1616767481198",
+      "id": "public-data-finance:crypto_ethereum_kovan.traces",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_ethereum_kovan",
+        "projectId": "public-data-finance",
+        "tableId": "traces"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1627926539559",
+      "id": "public-data-finance:crypto_ethereum_kovan.transactions",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_ethereum_kovan",
+        "projectId": "public-data-finance",
+        "tableId": "transactions"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    }
+  ],
+  "totalItems": 8
+}

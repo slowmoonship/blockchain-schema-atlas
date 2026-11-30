@@ -1,0 +1,69 @@
+{
+  "creationTime": "1795662326308",
+  "etag": "xtfPUIR9u6l1oBvv52Fogw==",
+  "id": "web3-publicgoods:ens._state_resolver_abi",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795662326309",
+  "location": "US",
+  "numActiveLogicalBytes": "129672",
+  "numActivePhysicalBytes": "355627",
+  "numBytes": "129672",
+  "numCurrentPhysicalBytes": "44416",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "430",
+  "numTimeTravelPhysicalBytes": "311211",
+  "numTotalLogicalBytes": "129672",
+  "numTotalPhysicalBytes": "355627",
+  "schema": {
+    "fields": [
+      {
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "name": "node",
+        "type": "STRING"
+      },
+      {
+        "fields": [
+          {
+            "name": "abi_contentType",
+            "type": "STRING"
+          },
+          {
+            "name": "block_timestamp",
+            "type": "TIMESTAMP"
+          },
+          {
+            "name": "block_number",
+            "type": "INTEGER"
+          },
+          {
+            "name": "transaction_hash",
+            "type": "STRING"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "abi_types",
+        "type": "RECORD"
+      },
+      {
+        "name": "last_updated_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "last_updated_block",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/web3-publicgoods/datasets/ens/tables/_state_resolver_abi",
+  "tableReference": {
+    "datasetId": "ens",
+    "projectId": "web3-publicgoods",
+    "tableId": "_state_resolver_abi"
+  },
+  "type": "TABLE"
+}

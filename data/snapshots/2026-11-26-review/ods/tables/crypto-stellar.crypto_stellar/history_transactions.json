@@ -1,0 +1,329 @@
+{
+  "clustering": {
+    "fields": [
+      "account",
+      "ledger_sequence",
+      "successful"
+    ]
+  },
+  "creationTime": "1725495120963",
+  "etag": "UAaaLiWJS8LAl4G49H52/g==",
+  "id": "crypto-stellar:crypto_stellar.history_transactions",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795693363979",
+  "location": "US",
+  "numActiveLogicalBytes": "53784661390854",
+  "numActivePhysicalBytes": "6270876937178",
+  "numBytes": "53784661390854",
+  "numCurrentPhysicalBytes": "6270876937178",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numPartitions": "136",
+  "numRows": "10927829458",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "53784661390854",
+  "numTotalPhysicalBytes": "6270876937178",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "batch_run_date"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "A unique identifier for this transaction.",
+        "mode": "NULLABLE",
+        "name": "id",
+        "type": "INTEGER"
+      },
+      {
+        "description": "A hex-encoded SHA-256 hash of this transaction's XDR-encoded form.",
+        "mode": "NULLABLE",
+        "name": "transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The sequence number of this ledger. It represents the order of the ledger within the Stellar blockchain. Each ledger has a unique sequence number that increments with every new ledger, ensuring that ledgers are processed in the correct order.",
+        "mode": "NULLABLE",
+        "name": "ledger_sequence",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The account address that originates the transaction.",
+        "mode": "NULLABLE",
+        "name": "account",
+        "type": "STRING"
+      },
+      {
+        "description": "The source account's sequence number that this transaction consumed. Sequence numbers can only be used once and help maintain atomicity and idempotency on the network.",
+        "mode": "NULLABLE",
+        "name": "account_sequence",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The maximum total fee (in stroops) the inner transaction is willing to pay. For non-fee-bump Soroban transactions, this is the ceiling. For fee-bump transactions, this is superseded by new_max_fee. For Classic transactions, this is the maximum the submitter will pay for inclusion.",
+        "mode": "NULLABLE",
+        "name": "max_fee",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The number of operations contained within this transaction.",
+        "mode": "NULLABLE",
+        "name": "operation_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The date the transaction was created.",
+        "mode": "NULLABLE",
+        "name": "created_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The type of memo.",
+        "mode": "NULLABLE",
+        "name": "memo_type",
+        "type": "STRING"
+      },
+      {
+        "description": "An optional freeform field that attaches a memo to a transaction",
+        "mode": "NULLABLE",
+        "name": "memo",
+        "type": "STRING"
+      },
+      {
+        "description": "A transaction precondition that can be set to determine when a transaction is valid. The user can set a lower and upper timebound, defined as a UNIX timestamp when the transaction can be executed.",
+        "mode": "NULLABLE",
+        "name": "time_bounds",
+        "type": "STRING"
+      },
+      {
+        "description": "Indicates if this transaction was successful or not",
+        "mode": "NULLABLE",
+        "name": "successful",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "The net total fee (in stroops) actually deducted from the account after all refunds. This is what the submitter ultimately pays. For Classic transactions, fee_charged is the inclusion fee. For Soroban transactions, `fee_charged = inclusion_fee_charged + non_refundable_resource_fee_charged + refundable_resource_fee_charged -  resource_fee_refund`.",
+        "mode": "NULLABLE",
+        "name": "fee_charged",
+        "type": "INTEGER"
+      },
+      {
+        "description": "A transaction hash of a transaction wrapped with its signatures for fee-bump transactions",
+        "mode": "NULLABLE",
+        "name": "inner_transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "An account that is not the originating source account for a transaction is allowed to pay transaction fees on behalf of the source account.",
+        "mode": "NULLABLE",
+        "name": "fee_account",
+        "type": "STRING"
+      },
+      {
+        "description": "The maximum total fee (in stroops) the fee-bump transaction is willing to pay. Only populated on fee-bump transactions. This is the actual ceiling used by the network, superseding max_fee. NULL if not a fee bump.",
+        "mode": "NULLABLE",
+        "name": "new_max_fee",
+        "type": "INTEGER"
+      },
+      {
+        "description": "If the user has defined multiplexed (muxed) accounts, the account exists \"virtually\" under a traditional Stellar account address.",
+        "mode": "NULLABLE",
+        "name": "account_muxed",
+        "type": "STRING"
+      },
+      {
+        "description": "If the fee account that sponsors fee is a multiplexed account, the virtual address will be listed here",
+        "mode": "NULLABLE",
+        "name": "fee_account_muxed",
+        "type": "STRING"
+      },
+      {
+        "description": "String representation of the run id for a given DAG in Airflow. Takes the form of \"scheduled__<batch_end_date>-<dag_alias>\". Batch ids are unique to the batch and help with monitoring and rerun capabilities",
+        "mode": "NULLABLE",
+        "name": "batch_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The start date for the batch interval. When taken with the date in the batch_id, the date represents the interval of ledgers processed. The batch run date can be seen as a proxy of closed_at for a ledger.",
+        "mode": "NULLABLE",
+        "name": "batch_run_date",
+        "type": "DATETIME"
+      },
+      {
+        "description": "The timestamp in UTC when a batch of records was inserted into the database. This field can help identify if a batch executed in real time or as part of a backfill. The timestamp should not be used during ad hoc analysis and is useful for data engineering purposes.",
+        "mode": "NULLABLE",
+        "name": "batch_insert_ts",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "A transaction precondition that can be set to determine valid conditions for a transaction to be submitted to the network.",
+        "mode": "NULLABLE",
+        "name": "ledger_bounds",
+        "type": "STRING"
+      },
+      {
+        "description": "A transaction precondition that can be set to determine valid conditions for a transaction to be submitted to the network.",
+        "mode": "NULLABLE",
+        "name": "min_account_sequence",
+        "type": "INTEGER"
+      },
+      {
+        "description": "A transaction precondition that can be set to determine valid conditions for a transaction to be submitted to the network.",
+        "mode": "NULLABLE",
+        "name": "min_account_sequence_age",
+        "type": "INTEGER"
+      },
+      {
+        "description": "A transaction precondition that can be set to determine valid conditions for a transaction to be submitted to the network.",
+        "mode": "NULLABLE",
+        "name": "min_account_sequence_ledger_gap",
+        "type": "INTEGER"
+      },
+      {
+        "description": "A base-64 encoded XDR blob of the tx envelope (transaction and its signatures)",
+        "mode": "NULLABLE",
+        "name": "tx_envelope",
+        "type": "STRING"
+      },
+      {
+        "description": "A base-64 encoded XDR blob of the tx result",
+        "mode": "NULLABLE",
+        "name": "tx_result",
+        "type": "STRING"
+      },
+      {
+        "description": "A base-64 encoded XDR blob of the tx meta",
+        "mode": "NULLABLE",
+        "name": "tx_meta",
+        "type": "STRING"
+      },
+      {
+        "description": "A base-64 encoded XDR blob of the tx fee meta",
+        "mode": "NULLABLE",
+        "name": "tx_fee_meta",
+        "type": "STRING"
+      },
+      {
+        "description": "An array of up to two additional signers that must have corresponding signatures for this transaction to be valid",
+        "mode": "REPEATED",
+        "name": "extra_signers",
+        "type": "STRING"
+      },
+      {
+        "description": "The portion of the total fee budget allocated to pay for Soroban resource consumption (CPU, reads, writes, rent, events, etc.). This is a pre-execution budget, not what is actually charged -- the actual cost will be <= this amount. Only populated for Soroban transactions (resource_fee > 0).",
+        "mode": "NULLABLE",
+        "name": "resource_fee",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Number of CPU instructions the transaction uses",
+        "mode": "NULLABLE",
+        "name": "soroban_resources_instructions",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Number of bytes read by the transaction",
+        "mode": "NULLABLE",
+        "name": "soroban_resources_read_bytes",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Number of bytes read by the transaction",
+        "mode": "NULLABLE",
+        "name": "soroban_resources_write_bytes",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Timestamp in UTC when this ledger closed and committed to the network. Ledgers are expected to close ~every 5 seconds",
+        "mode": "NULLABLE",
+        "name": "closed_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Ledger close time in milliseconds since the Unix epoch",
+        "mode": "NULLABLE",
+        "name": "closed_at_ms",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The detailed result code that outlines why a transaction failed. This code is only useful for failed transactions. The full list of domain values can be found [here](https://pkg.go.dev/github.com/stellar/go/xdr#TransactionResultCode).",
+        "mode": "NULLABLE",
+        "name": "transaction_result_code",
+        "type": "STRING"
+      },
+      {
+        "description": "The maximum the submitter is willing to pay to be included in the ledger (i.e., to compete for ledger space). This is the \"tip\" to get prioritized during surge pricing. Soroban transactions only.",
+        "mode": "NULLABLE",
+        "name": "inclusion_fee_bid",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The inclusion fee actually charged. During normal conditions this is 100 stroops for a transaction and 200 for a fee-bump transaction. In surge pricing, this is the lowest amount needed for the transaction to make it into the ledger (as long as it is within the ceiling of the inclusion fee bid). Soroban transactions only.",
+        "mode": "NULLABLE",
+        "name": "inclusion_fee_charged",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Represents the unused portion of resource_fee returned to the account after execution. resource_fee is charged from the source account before the transaction is executed, and then refunded resource_fee_refund based on the actual usage.",
+        "mode": "NULLABLE",
+        "name": "resource_fee_refund",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The resource fee for non-refundable resources: CPU instructions, read bytes, write bytes, and bandwidth (tx size). Charged based on what was declared in the envelope, regardless of whether the transaction succeeds or fails. From SorobanTransactionMetaExtV1 in tx metadata.",
+        "mode": "NULLABLE",
+        "name": "non_refundable_resource_fee_charged",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The resource fee for refundable resources: rent, events, and return value. Charged based on actual usage after execution. Will be 0 for failed transactions since refundable resources are only consumed on success. From SorobanTransactionMetaExtV1 in tx metadata.",
+        "mode": "NULLABLE",
+        "name": "refundable_resource_fee_charged",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The portion of refundable_resource_fee_charged that went to ledger entry TTL extensions (rent). The remainder (refundable_resource_fee_charged - rent_fee_charged) covers events and return value fees. From SorobanTransactionMetaExtV1 in tx metadata.",
+        "mode": "NULLABLE",
+        "name": "rent_fee_charged",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Number of bytes the transaction read from disk. Since Protocol 23 only disk reads are metered for fees, while reads of live in-memory Soroban state are free, so this is the fee-bearing subset of `soroban_resources_read_bytes`.",
+        "mode": "NULLABLE",
+        "name": "soroban_resources_disk_read_bytes",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Positions in the transaction's Soroban footprint of the ledger entries that had been archived and were automatically restored by this transaction (Protocol 23 automatic restoration). Empty when nothing was restored.",
+        "mode": "REPEATED",
+        "name": "soroban_resources_archived_entries",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "REPEATED",
+        "name": "tx_signers",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "refundable_fee",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar/tables/history_transactions",
+  "tableReference": {
+    "datasetId": "crypto_stellar",
+    "projectId": "crypto-stellar",
+    "tableId": "history_transactions"
+  },
+  "timePartitioning": {
+    "field": "batch_run_date",
+    "type": "MONTH"
+  },
+  "type": "TABLE"
+}

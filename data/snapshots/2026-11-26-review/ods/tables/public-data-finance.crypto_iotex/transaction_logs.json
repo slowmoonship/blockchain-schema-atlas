@@ -1,0 +1,96 @@
+{
+  "creationTime": "1598868405877",
+  "etag": "qzhmwn3bemkxCg+fehrebg==",
+  "id": "public-data-finance:crypto_iotex.transaction_logs",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1760148161574",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "72293773955",
+  "numCurrentPhysicalBytes": "14778561985",
+  "numLongTermBytes": "72293773955",
+  "numLongTermLogicalBytes": "72293773955",
+  "numLongTermPhysicalBytes": "14778561985",
+  "numPartitions": "2066",
+  "numRows": "361469230",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "72293773955",
+  "numTotalPhysicalBytes": "14778561985",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "transaction_log_type",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "height",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "action_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "topic",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "amount",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "sender",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "recipient",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/public-data-finance/datasets/crypto_iotex/tables/transaction_logs",
+  "tableReference": {
+    "datasetId": "crypto_iotex",
+    "projectId": "public-data-finance",
+    "tableId": "transaction_logs"
+  },
+  "timePartitioning": {
+    "field": "timestamp",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

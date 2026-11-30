@@ -1,0 +1,206 @@
+{
+  "etag": "EC59gKSrDJ/mm4IcuSs92g==",
+  "kind": "bigquery#tableList",
+  "tables": [
+    {
+      "creationTime": "1534263142634",
+      "id": "bigquery-public-data:ethereum_blockchain.blocks",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ethereum_blockchain",
+        "projectId": "bigquery-public-data",
+        "tableId": "blocks"
+      },
+      "timePartitioning": {
+        "field": "timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1534262678837",
+      "id": "bigquery-public-data:ethereum_blockchain.contracts",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ethereum_blockchain",
+        "projectId": "bigquery-public-data",
+        "tableId": "contracts"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1581058961098",
+      "id": "bigquery-public-data:ethereum_blockchain.live_blocks",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ethereum_blockchain",
+        "projectId": "bigquery-public-data",
+        "tableId": "live_blocks"
+      },
+      "type": "VIEW",
+      "view": {
+        "useLegacySql": false
+      }
+    },
+    {
+      "creationTime": "1581059052814",
+      "id": "bigquery-public-data:ethereum_blockchain.live_contracts",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ethereum_blockchain",
+        "projectId": "bigquery-public-data",
+        "tableId": "live_contracts"
+      },
+      "type": "VIEW",
+      "view": {
+        "useLegacySql": false
+      }
+    },
+    {
+      "creationTime": "1581059066683",
+      "id": "bigquery-public-data:ethereum_blockchain.live_logs",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ethereum_blockchain",
+        "projectId": "bigquery-public-data",
+        "tableId": "live_logs"
+      },
+      "type": "VIEW",
+      "view": {
+        "useLegacySql": false
+      }
+    },
+    {
+      "creationTime": "1581059101381",
+      "id": "bigquery-public-data:ethereum_blockchain.live_token_tokens",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ethereum_blockchain",
+        "projectId": "bigquery-public-data",
+        "tableId": "live_token_tokens"
+      },
+      "type": "VIEW",
+      "view": {
+        "useLegacySql": false
+      }
+    },
+    {
+      "creationTime": "1581059113644",
+      "id": "bigquery-public-data:ethereum_blockchain.live_token_traces",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ethereum_blockchain",
+        "projectId": "bigquery-public-data",
+        "tableId": "live_token_traces"
+      },
+      "type": "VIEW",
+      "view": {
+        "useLegacySql": false
+      }
+    },
+    {
+      "creationTime": "1581059088960",
+      "id": "bigquery-public-data:ethereum_blockchain.live_token_transfers",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ethereum_blockchain",
+        "projectId": "bigquery-public-data",
+        "tableId": "live_token_transfers"
+      },
+      "type": "VIEW",
+      "view": {
+        "useLegacySql": false
+      }
+    },
+    {
+      "creationTime": "1581059035969",
+      "id": "bigquery-public-data:ethereum_blockchain.live_transactions",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ethereum_blockchain",
+        "projectId": "bigquery-public-data",
+        "tableId": "live_transactions"
+      },
+      "type": "VIEW",
+      "view": {
+        "useLegacySql": false
+      }
+    },
+    {
+      "creationTime": "1534263691842",
+      "id": "bigquery-public-data:ethereum_blockchain.logs",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ethereum_blockchain",
+        "projectId": "bigquery-public-data",
+        "tableId": "logs"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1534264089197",
+      "id": "bigquery-public-data:ethereum_blockchain.token_transfers",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ethereum_blockchain",
+        "projectId": "bigquery-public-data",
+        "tableId": "token_transfers"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1533666942956",
+      "id": "bigquery-public-data:ethereum_blockchain.tokens",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ethereum_blockchain",
+        "projectId": "bigquery-public-data",
+        "tableId": "tokens"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1542116060358",
+      "id": "bigquery-public-data:ethereum_blockchain.traces",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ethereum_blockchain",
+        "projectId": "bigquery-public-data",
+        "tableId": "traces"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1534264759663",
+      "id": "bigquery-public-data:ethereum_blockchain.transactions",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "ethereum_blockchain",
+        "projectId": "bigquery-public-data",
+        "tableId": "transactions"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    }
+  ],
+  "totalItems": 14
+}

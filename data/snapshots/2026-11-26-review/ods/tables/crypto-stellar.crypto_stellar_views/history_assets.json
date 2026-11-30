@@ -1,0 +1,58 @@
+{
+  "creationTime": "1793322098291",
+  "description": "Reads crypto-stellar.crypto_stellar_dbt.history_assets.",
+  "etag": "MJkZ+ZhF6tvCwPllXtA8pQ==",
+  "id": "crypto-stellar:crypto_stellar_views.history_assets",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1793322098291",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numRows": "0",
+  "numTotalLogicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "name": "asset_id",
+        "type": "INTEGER"
+      },
+      {
+        "name": "asset_type",
+        "type": "STRING"
+      },
+      {
+        "name": "asset_code",
+        "type": "STRING"
+      },
+      {
+        "name": "asset_issuer",
+        "type": "STRING"
+      },
+      {
+        "name": "batch_id",
+        "type": "STRING"
+      },
+      {
+        "name": "batch_run_date",
+        "type": "DATETIME"
+      },
+      {
+        "name": "airflow_start_ts",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar_views/tables/history_assets",
+  "tableReference": {
+    "datasetId": "crypto_stellar_views",
+    "projectId": "crypto-stellar",
+    "tableId": "history_assets"
+  },
+  "type": "VIEW",
+  "view": {
+    "query": "SELECT * FROM `crypto-stellar.crypto_stellar_dbt.history_assets`",
+    "useLegacySql": false
+  }
+}

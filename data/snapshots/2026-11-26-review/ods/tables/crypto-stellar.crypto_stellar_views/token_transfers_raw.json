@@ -1,0 +1,110 @@
+{
+  "creationTime": "1793204205297",
+  "description": "token_transfers_raw partitioned by closed_at (day). Reads crypto_stellar.token_transfers_raw_v2.",
+  "etag": "jdhYq7C3ziXjIzjeTu8pBw==",
+  "id": "crypto-stellar:crypto_stellar_views.token_transfers_raw",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1793204205297",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numRows": "0",
+  "numTotalLogicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "name": "transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "name": "transaction_id",
+        "type": "INTEGER"
+      },
+      {
+        "name": "operation_id",
+        "type": "INTEGER"
+      },
+      {
+        "name": "event_topic",
+        "type": "STRING"
+      },
+      {
+        "name": "from",
+        "type": "STRING"
+      },
+      {
+        "name": "to",
+        "type": "STRING"
+      },
+      {
+        "name": "asset",
+        "type": "STRING"
+      },
+      {
+        "name": "asset_type",
+        "type": "STRING"
+      },
+      {
+        "name": "asset_code",
+        "type": "STRING"
+      },
+      {
+        "name": "asset_issuer",
+        "type": "STRING"
+      },
+      {
+        "name": "amount",
+        "type": "FLOAT"
+      },
+      {
+        "name": "amount_raw",
+        "type": "STRING"
+      },
+      {
+        "name": "contract_id",
+        "type": "STRING"
+      },
+      {
+        "name": "ledger_sequence",
+        "type": "INTEGER"
+      },
+      {
+        "name": "closed_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "to_muxed",
+        "type": "STRING"
+      },
+      {
+        "name": "to_muxed_id",
+        "type": "STRING"
+      },
+      {
+        "name": "batch_id",
+        "type": "STRING"
+      },
+      {
+        "name": "batch_run_date",
+        "type": "DATETIME"
+      },
+      {
+        "name": "batch_insert_ts",
+        "type": "TIMESTAMP"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar_views/tables/token_transfers_raw",
+  "tableReference": {
+    "datasetId": "crypto_stellar_views",
+    "projectId": "crypto-stellar",
+    "tableId": "token_transfers_raw"
+  },
+  "type": "VIEW",
+  "view": {
+    "query": "SELECT * FROM `crypto-stellar.crypto_stellar.token_transfers_raw_v2`",
+    "useLegacySql": false
+  }
+}

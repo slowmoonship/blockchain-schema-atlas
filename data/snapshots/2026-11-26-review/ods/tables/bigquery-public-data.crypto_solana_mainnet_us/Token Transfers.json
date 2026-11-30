@@ -1,0 +1,109 @@
+{
+  "creationTime": "1764713019227",
+  "etag": "Fss4YFcfUYbLegMqK+l6PA==",
+  "id": "bigquery-public-data:crypto_solana_mainnet_us.Token Transfers",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795693592874",
+  "location": "us-central1",
+  "numActiveLogicalBytes": "3132627115386",
+  "numActivePhysicalBytes": "840581800753",
+  "numBytes": "46931226567019",
+  "numCurrentPhysicalBytes": "16989659337992",
+  "numLongTermBytes": "43798599451633",
+  "numLongTermLogicalBytes": "43798599451633",
+  "numLongTermPhysicalBytes": "16149077537239",
+  "numPartitions": "2243",
+  "numRows": "156300362409",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "46931226567019",
+  "numTotalPhysicalBytes": "16989659337992",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_timestamp"
+      }
+    ]
+  },
+  "requirePartitionFilter": true,
+  "schema": {
+    "fields": [
+      {
+        "name": "block_slot",
+        "type": "INTEGER"
+      },
+      {
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "tx_signature",
+        "type": "STRING"
+      },
+      {
+        "name": "source",
+        "type": "STRING"
+      },
+      {
+        "name": "destination",
+        "type": "STRING"
+      },
+      {
+        "name": "authority",
+        "type": "STRING"
+      },
+      {
+        "name": "value",
+        "type": "NUMERIC"
+      },
+      {
+        "name": "decimals",
+        "type": "NUMERIC"
+      },
+      {
+        "name": "mint",
+        "type": "STRING"
+      },
+      {
+        "name": "mint_authority",
+        "type": "STRING"
+      },
+      {
+        "name": "fee",
+        "type": "NUMERIC"
+      },
+      {
+        "name": "fee_decimals",
+        "type": "NUMERIC"
+      },
+      {
+        "name": "memo",
+        "type": "STRING"
+      },
+      {
+        "name": "transfer_type",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_solana_mainnet_us/tables/Token Transfers",
+  "streamingBuffer": {
+    "estimatedBytes": "10752978",
+    "estimatedRows": "52634",
+    "oldestEntryTime": "1795693552164"
+  },
+  "tableReference": {
+    "datasetId": "crypto_solana_mainnet_us",
+    "projectId": "bigquery-public-data",
+    "tableId": "Token Transfers"
+  },
+  "timePartitioning": {
+    "field": "block_timestamp",
+    "requirePartitionFilter": true,
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

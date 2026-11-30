@@ -1,0 +1,65 @@
+{
+  "etag": "fLGjO6k3z4+0WXKHVLoaww==",
+  "kind": "bigquery#tableList",
+  "tables": [
+    {
+      "creationTime": "1547660836749",
+      "id": "bigquery-public-data:crypto_bitcoin_cash.blocks",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_bitcoin_cash",
+        "projectId": "bigquery-public-data",
+        "tableId": "blocks"
+      },
+      "timePartitioning": {
+        "field": "timestamp_month",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1547661424625",
+      "id": "bigquery-public-data:crypto_bitcoin_cash.inputs",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_bitcoin_cash",
+        "projectId": "bigquery-public-data",
+        "tableId": "inputs"
+      },
+      "type": "VIEW",
+      "view": {
+        "useLegacySql": false
+      }
+    },
+    {
+      "creationTime": "1547661423422",
+      "id": "bigquery-public-data:crypto_bitcoin_cash.outputs",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_bitcoin_cash",
+        "projectId": "bigquery-public-data",
+        "tableId": "outputs"
+      },
+      "type": "VIEW",
+      "view": {
+        "useLegacySql": false
+      }
+    },
+    {
+      "creationTime": "1547661388843",
+      "id": "bigquery-public-data:crypto_bitcoin_cash.transactions",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_bitcoin_cash",
+        "projectId": "bigquery-public-data",
+        "tableId": "transactions"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp_month",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    }
+  ],
+  "totalItems": 4
+}

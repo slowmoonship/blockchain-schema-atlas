@@ -1,0 +1,91 @@
+{
+  "creationTime": "1689482915107",
+  "description": "Some transactions create smart contracts from their input bytes, and this smart contract is stored at a particular 20-byte address.\nThis table contains a subset of Polygon addresses that contain contract byte-code, as well as some basic analysis of that byte-code.\nData is exported using https://github.com/blockchain-etl/polygon-etl",
+  "etag": "vEfvVtWT771QhcKCYHZs9w==",
+  "id": "bigquery-public-data:crypto_polygon.contracts",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1725260470977",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "145077468424",
+  "numCurrentPhysicalBytes": "12398841981",
+  "numLongTermBytes": "145077468424",
+  "numLongTermLogicalBytes": "145077468424",
+  "numLongTermPhysicalBytes": "12398841981",
+  "numPartitions": "1503",
+  "numRows": "362273003",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "145077468424",
+  "numTotalPhysicalBytes": "12398841981",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "Address of the contract",
+        "mode": "REQUIRED",
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "description": "Bytecode of the contract",
+        "mode": "NULLABLE",
+        "name": "bytecode",
+        "type": "STRING"
+      },
+      {
+        "description": "4-byte function signature hashes",
+        "mode": "REPEATED",
+        "name": "function_sighashes",
+        "type": "STRING"
+      },
+      {
+        "description": "Whether this contract is an ERC20 contract",
+        "mode": "NULLABLE",
+        "name": "is_erc20",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "Whether this contract is an ERC721 contract",
+        "mode": "NULLABLE",
+        "name": "is_erc721",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "Timestamp of the block where this contract was created",
+        "mode": "REQUIRED",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Block number where this contract was created",
+        "mode": "REQUIRED",
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Hash of the block where this contract was created",
+        "mode": "REQUIRED",
+        "name": "block_hash",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_polygon/tables/contracts",
+  "tableReference": {
+    "datasetId": "crypto_polygon",
+    "projectId": "bigquery-public-data",
+    "tableId": "contracts"
+  },
+  "timePartitioning": {
+    "field": "block_timestamp",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

@@ -1,0 +1,42 @@
+{
+  "creationTime": "1591035158355",
+  "description": "BigQuery deduplication job state",
+  "etag": "WubJSGvB1YKrZoufwXBcjg==",
+  "id": "hedera-etl:mainnet.dedupe_state",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1711395492750",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "79",
+  "numCurrentPhysicalBytes": "1486",
+  "numLongTermBytes": "79",
+  "numLongTermLogicalBytes": "79",
+  "numLongTermPhysicalBytes": "1486",
+  "numRows": "2",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "79",
+  "numTotalPhysicalBytes": "1486",
+  "schema": {
+    "fields": [
+      {
+        "description": "Name of the state variable",
+        "mode": "REQUIRED",
+        "name": "name",
+        "type": "STRING"
+      },
+      {
+        "description": "Value of the state variable",
+        "name": "value",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/hedera-etl/datasets/mainnet/tables/dedupe_state",
+  "tableReference": {
+    "datasetId": "mainnet",
+    "projectId": "hedera-etl",
+    "tableId": "dedupe_state"
+  },
+  "type": "TABLE"
+}

@@ -1,0 +1,184 @@
+{
+  "creationTime": "1790241723585",
+  "etag": "nrkJq6pddeDFrpe9sHvEBg==",
+  "id": "classix-etc-data:crypto_ethereum_classic.blocks",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795693376331",
+  "location": "US",
+  "numActiveLogicalBytes": "28575517626",
+  "numActivePhysicalBytes": "4858565972",
+  "numBytes": "28575517626",
+  "numCurrentPhysicalBytes": "4858565972",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numPartitions": "139",
+  "numRows": "25809072",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "28575517626",
+  "numTotalPhysicalBytes": "4858565972",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "The timestamp for when the block was collated",
+        "mode": "REQUIRED",
+        "name": "timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The block number",
+        "mode": "REQUIRED",
+        "name": "number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Hash of the block",
+        "mode": "REQUIRED",
+        "name": "hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Hash of the parent block",
+        "name": "parent_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Hash of the generated proof-of-work",
+        "mode": "REQUIRED",
+        "name": "nonce",
+        "type": "STRING"
+      },
+      {
+        "description": "SHA3 of the uncles data in the block",
+        "name": "sha3_uncles",
+        "type": "STRING"
+      },
+      {
+        "description": "The bloom filter for the logs of the block",
+        "name": "logs_bloom",
+        "type": "STRING"
+      },
+      {
+        "description": "The root of the transaction trie of the block",
+        "name": "transactions_root",
+        "type": "STRING"
+      },
+      {
+        "description": "The root of the final state trie of the block",
+        "name": "state_root",
+        "type": "STRING"
+      },
+      {
+        "description": "The root of the receipts trie of the block",
+        "name": "receipts_root",
+        "type": "STRING"
+      },
+      {
+        "description": "The address of the beneficiary to whom the mining rewards were given",
+        "name": "miner",
+        "type": "STRING"
+      },
+      {
+        "description": "Integer of the difficulty for this block",
+        "name": "difficulty",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "Integer of the total difficulty of the chain until this block",
+        "name": "total_difficulty",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "The size of this block in bytes",
+        "name": "size",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The extra data field of this block",
+        "name": "extra_data",
+        "type": "STRING"
+      },
+      {
+        "description": "The maximum gas allowed in this block",
+        "name": "gas_limit",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The total used gas by all transactions in this block",
+        "name": "gas_used",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The number of transactions in the block",
+        "name": "transaction_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Protocol base fee per gas, which can move up or down",
+        "name": "base_fee_per_gas",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The root of the withdrawal trie of the block",
+        "name": "withdrawals_root",
+        "type": "STRING"
+      },
+      {
+        "description": "Validator withdrawals",
+        "fields": [
+          {
+            "description": "",
+            "name": "index",
+            "type": "INTEGER"
+          },
+          {
+            "description": "",
+            "name": "validator_index",
+            "type": "INTEGER"
+          },
+          {
+            "description": "",
+            "name": "address",
+            "type": "STRING"
+          },
+          {
+            "description": "",
+            "name": "amount",
+            "type": "STRING"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "withdrawals",
+        "type": "RECORD"
+      },
+      {
+        "description": "The total amount of blob gas consumed by transactions in the block",
+        "name": "blob_gas_used",
+        "type": "INTEGER"
+      },
+      {
+        "description": "A running total of blob gas consumed in excess of the target, prior to the block. This is used to set blob gas pricing",
+        "name": "excess_blob_gas",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/classix-etc-data/datasets/crypto_ethereum_classic/tables/blocks",
+  "tableReference": {
+    "datasetId": "crypto_ethereum_classic",
+    "projectId": "classix-etc-data",
+    "tableId": "blocks"
+  },
+  "timePartitioning": {
+    "field": "timestamp",
+    "type": "MONTH"
+  },
+  "type": "TABLE"
+}

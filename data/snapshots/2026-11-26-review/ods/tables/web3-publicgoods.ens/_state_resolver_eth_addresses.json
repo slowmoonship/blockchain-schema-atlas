@@ -1,0 +1,54 @@
+{
+  "creationTime": "1795662310521",
+  "etag": "1oJ3NgPGDsinLoWm2Oho0w==",
+  "id": "web3-publicgoods:ens._state_resolver_eth_addresses",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795662310522",
+  "location": "US",
+  "numActiveLogicalBytes": "696365280",
+  "numActivePhysicalBytes": "2189321181",
+  "numBytes": "696365280",
+  "numCurrentPhysicalBytes": "273678233",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "2901522",
+  "numTimeTravelPhysicalBytes": "1915642948",
+  "numTotalLogicalBytes": "696365280",
+  "numTotalPhysicalBytes": "2189321181",
+  "schema": {
+    "fields": [
+      {
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "name": "node",
+        "type": "STRING"
+      },
+      {
+        "name": "addr",
+        "type": "STRING"
+      },
+      {
+        "name": "last_updated_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "last_updated_block",
+        "type": "INTEGER"
+      },
+      {
+        "name": "last_updated_tx",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/web3-publicgoods/datasets/ens/tables/_state_resolver_eth_addresses",
+  "tableReference": {
+    "datasetId": "ens",
+    "projectId": "web3-publicgoods",
+    "tableId": "_state_resolver_eth_addresses"
+  },
+  "type": "TABLE"
+}

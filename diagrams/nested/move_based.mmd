@@ -1,0 +1,76 @@
+flowchart LR
+  n162bb5b6d01f["bigquery-public-data.crypto_aptos_testnet_us.transactions"]
+  nad4b7d0fa7c1["block_unixtimestamp · RECORD · REQUIRED"]
+  n162bb5b6d01f --> nad4b7d0fa7c1
+  n2c40f2cb44e5["nanos · INTEGER · REQUIRED"]
+  nad4b7d0fa7c1 --> n2c40f2cb44e5
+  n75cd5581f363["seconds · INTEGER · REQUIRED"]
+  nad4b7d0fa7c1 --> n75cd5581f363
+  nf64efe950b89["expiration_unixtimestamp · RECORD · NULLABLE"]
+  n162bb5b6d01f --> nf64efe950b89
+  n101def8936da["nanos · INTEGER · REQUIRED"]
+  nf64efe950b89 --> n101def8936da
+  na02c583dd341["seconds · INTEGER · REQUIRED"]
+  nf64efe950b89 --> na02c583dd341
+  n81be5f8fae66["num_changes · RECORD · REQUIRED"]
+  n162bb5b6d01f --> n81be5f8fae66
+  nb3daa9060ef1["delete_module · INTEGER · REQUIRED"]
+  n81be5f8fae66 --> nb3daa9060ef1
+  nd0870b9f9ce6["delete_resource · INTEGER · REQUIRED"]
+  n81be5f8fae66 --> nd0870b9f9ce6
+  n026628847143["delete_table_item · INTEGER · REQUIRED"]
+  n81be5f8fae66 --> n026628847143
+  n5a805328b9ee["total · INTEGER · REQUIRED"]
+  n81be5f8fae66 --> n5a805328b9ee
+  n6ec83baaed1a["write_module · INTEGER · REQUIRED"]
+  n81be5f8fae66 --> n6ec83baaed1a
+  nd2a5fbed9d10["write_resource · INTEGER · REQUIRED"]
+  n81be5f8fae66 --> nd2a5fbed9d10
+  n943e23c5807b["write_table_item · INTEGER · REQUIRED"]
+  n81be5f8fae66 --> n943e23c5807b
+  n4039511016be["payload · RECORD · NULLABLE"]
+  n162bb5b6d01f --> n4039511016be
+  nb3bc1a205583["arguments · STRING · REPEATED"]
+  n4039511016be --> nb3bc1a205583
+  n61530d03b9b2["code · RECORD · NULLABLE"]
+  n4039511016be --> n61530d03b9b2
+  n42bf34687556["abi · RECORD · NULLABLE"]
+  n61530d03b9b2 --> n42bf34687556
+  n17da2ffa228e["generic_type_params · RECORD · REPEATED"]
+  n42bf34687556 --> n17da2ffa228e
+  nea787b20e358["constraints · STRING · REPEATED"]
+  n17da2ffa228e --> nea787b20e358
+  nf0bdccf25fe0["generics_types · STRING · REPEATED"]
+  n17da2ffa228e --> nf0bdccf25fe0
+  n3bbf1a997092["is_entry · BOOLEAN · REQUIRED"]
+  n42bf34687556 --> n3bbf1a997092
+  nf661b6877ab4["is_view · BOOLEAN · NULLABLE"]
+  n42bf34687556 --> nf661b6877ab4
+  nbaf3da8b87ed["name · STRING · REQUIRED"]
+  n42bf34687556 --> nbaf3da8b87ed
+  n18f906c4be56["params · STRING · REPEATED"]
+  n42bf34687556 --> n18f906c4be56
+  n1a60225450f5["return · STRING · REPEATED"]
+  n42bf34687556 --> n1a60225450f5
+  n6efa65aa180b["visibility · STRING · REQUIRED"]
+  n42bf34687556 --> n6efa65aa180b
+  n124a35520c8d["bytecode · BYTES · NULLABLE"]
+  n61530d03b9b2 --> n124a35520c8d
+  n27287d6ed5d8["entry_function_id_str · STRING · NULLABLE"]
+  n4039511016be --> n27287d6ed5d8
+  naa1863c3b69c["execute_as · STRING · NULLABLE"]
+  n4039511016be --> naa1863c3b69c
+  nf90db31656a8["function · STRING · NULLABLE"]
+  n4039511016be --> nf90db31656a8
+  n0b3d35a7e57b["multisig_address · STRING · NULLABLE"]
+  n4039511016be --> n0b3d35a7e57b
+  n88250297350c["tx_payload · RECORD · NULLABLE"]
+  n4039511016be --> n88250297350c
+  nfef1d55ded58["arguments · STRING · REPEATED"]
+  n88250297350c --> nfef1d55ded58
+  nbe0bec24b58f["function · STRING · REQUIRED"]
+  n88250297350c --> nbe0bec24b58f
+  n1bddc0ca90fa["type_arguments · STRING · REPEATED"]
+  n88250297350c --> n1bddc0ca90fa
+  n6eee9aae560e["type_arguments · STRING · REPEATED"]
+  n4039511016be --> n6eee9aae560e

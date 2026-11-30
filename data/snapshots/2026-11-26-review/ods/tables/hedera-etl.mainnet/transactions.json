@@ -1,0 +1,448 @@
+{
+  "clustering": {
+    "fields": [
+      "transactionType"
+    ]
+  },
+  "creationTime": "1591035155674",
+  "description": "Hedera network transactions",
+  "etag": "gOWKe+sSpYX7ecyb4rNTNw==",
+  "id": "hedera-etl:mainnet.transactions",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1677282229343",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "2472125414228",
+  "numCurrentPhysicalBytes": "1004988353668",
+  "numLongTermBytes": "2472125414228",
+  "numLongTermLogicalBytes": "2472125414228",
+  "numLongTermPhysicalBytes": "1004988353668",
+  "numPartitions": "1239",
+  "numRows": "3683395589",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "2472125414228",
+  "numTotalPhysicalBytes": "1004988353668",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "consensusTimestampTruncated"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "consensusTimestamp truncated to microseconds. Used for partitioning.",
+        "name": "consensusTimestampTruncated",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "consensusTimestamp",
+        "type": "INTEGER"
+      },
+      {
+        "name": "transactionType",
+        "type": "INTEGER"
+      },
+      {
+        "fields": [
+          {
+            "name": "shardNum",
+            "type": "INTEGER"
+          },
+          {
+            "name": "realmNum",
+            "type": "INTEGER"
+          },
+          {
+            "name": "entityNum",
+            "type": "INTEGER"
+          },
+          {
+            "name": "type",
+            "type": "INTEGER"
+          }
+        ],
+        "name": "entity",
+        "type": "RECORD"
+      },
+      {
+        "fields": [
+          {
+            "fields": [
+              {
+                "fields": [
+                  {
+                    "fields": [
+                      {
+                        "name": "seconds",
+                        "type": "INTEGER"
+                      },
+                      {
+                        "name": "nanos",
+                        "type": "INTEGER"
+                      }
+                    ],
+                    "name": "transactionValidStart",
+                    "type": "RECORD"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "shardNum",
+                        "type": "INTEGER"
+                      },
+                      {
+                        "name": "realmNum",
+                        "type": "INTEGER"
+                      },
+                      {
+                        "name": "accountNum",
+                        "type": "INTEGER"
+                      }
+                    ],
+                    "name": "accountID",
+                    "type": "RECORD"
+                  }
+                ],
+                "name": "transactionID",
+                "type": "RECORD"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "shardNum",
+                    "type": "INTEGER"
+                  },
+                  {
+                    "name": "realmNum",
+                    "type": "INTEGER"
+                  },
+                  {
+                    "name": "accountNum",
+                    "type": "INTEGER"
+                  }
+                ],
+                "name": "nodeAccountID",
+                "type": "RECORD"
+              },
+              {
+                "name": "transactionFee",
+                "type": "INTEGER"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "seconds",
+                    "type": "INTEGER"
+                  }
+                ],
+                "name": "transactionValidDuration",
+                "type": "RECORD"
+              },
+              {
+                "name": "memo",
+                "type": "STRING"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "initialBalance",
+                    "type": "INTEGER"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "shardNum",
+                        "type": "INTEGER"
+                      },
+                      {
+                        "name": "realmNum",
+                        "type": "INTEGER"
+                      },
+                      {
+                        "name": "accountNum",
+                        "type": "INTEGER"
+                      }
+                    ],
+                    "name": "proxyAccountID",
+                    "type": "RECORD"
+                  }
+                ],
+                "name": "cryptoCreateAccount",
+                "type": "RECORD"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "gas",
+                    "type": "INTEGER"
+                  },
+                  {
+                    "name": "amount",
+                    "type": "INTEGER"
+                  },
+                  {
+                    "name": "functionParameters",
+                    "type": "BYTES"
+                  }
+                ],
+                "name": "contractCall",
+                "type": "RECORD"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "gas",
+                    "type": "INTEGER"
+                  },
+                  {
+                    "name": "initialBalance",
+                    "type": "INTEGER"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "shardNum",
+                        "type": "INTEGER"
+                      },
+                      {
+                        "name": "realmNum",
+                        "type": "INTEGER"
+                      },
+                      {
+                        "name": "accountNum",
+                        "type": "INTEGER"
+                      }
+                    ],
+                    "name": "proxyAccountID",
+                    "type": "RECORD"
+                  },
+                  {
+                    "name": "constructorParameters",
+                    "type": "BYTES"
+                  },
+                  {
+                    "name": "memo",
+                    "type": "STRING"
+                  }
+                ],
+                "name": "contractCreateInstance",
+                "type": "RECORD"
+              },
+              {
+                "fields": [
+                  {
+                    "fields": [
+                      {
+                        "name": "hash",
+                        "type": "BYTES"
+                      }
+                    ],
+                    "name": "claim",
+                    "type": "RECORD"
+                  }
+                ],
+                "name": "cryptoAddClaim",
+                "type": "RECORD"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "message",
+                    "type": "BYTES"
+                  }
+                ],
+                "name": "consensusSubmitMessage",
+                "type": "RECORD"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "contents",
+                    "type": "BYTES"
+                  }
+                ],
+                "name": "fileCreate",
+                "type": "RECORD"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "contents",
+                    "type": "BYTES"
+                  }
+                ],
+                "name": "fileAppend",
+                "type": "RECORD"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "contents",
+                    "type": "BYTES"
+                  }
+                ],
+                "name": "fileUpdate",
+                "type": "RECORD"
+              }
+            ],
+            "name": "body",
+            "type": "RECORD"
+          }
+        ],
+        "name": "transaction",
+        "type": "RECORD"
+      },
+      {
+        "fields": [
+          {
+            "fields": [
+              {
+                "name": "status",
+                "type": "STRING"
+              },
+              {
+                "name": "topicSequenceNumber",
+                "type": "INTEGER"
+              },
+              {
+                "name": "topicRunningHash",
+                "type": "BYTES"
+              }
+            ],
+            "name": "receipt",
+            "type": "RECORD"
+          },
+          {
+            "name": "transactionHash",
+            "type": "BYTES"
+          },
+          {
+            "name": "transactionFee",
+            "type": "INTEGER"
+          },
+          {
+            "fields": [
+              {
+                "name": "contractCallResult",
+                "type": "BYTES"
+              },
+              {
+                "name": "errorMessage",
+                "type": "STRING"
+              },
+              {
+                "name": "gasUsed",
+                "type": "INTEGER"
+              }
+            ],
+            "name": "contractCallResult",
+            "type": "RECORD"
+          },
+          {
+            "fields": [
+              {
+                "name": "contractCallResult",
+                "type": "BYTES"
+              },
+              {
+                "name": "errorMessage",
+                "type": "STRING"
+              },
+              {
+                "name": "gasUsed",
+                "type": "INTEGER"
+              }
+            ],
+            "name": "contractCreateResult",
+            "type": "RECORD"
+          },
+          {
+            "fields": [
+              {
+                "fields": [
+                  {
+                    "fields": [
+                      {
+                        "name": "shardNum",
+                        "type": "INTEGER"
+                      },
+                      {
+                        "name": "realmNum",
+                        "type": "INTEGER"
+                      },
+                      {
+                        "name": "accountNum",
+                        "type": "INTEGER"
+                      }
+                    ],
+                    "name": "accountID",
+                    "type": "RECORD"
+                  },
+                  {
+                    "name": "amount",
+                    "type": "INTEGER"
+                  }
+                ],
+                "mode": "REPEATED",
+                "name": "accountAmounts",
+                "type": "RECORD"
+              }
+            ],
+            "name": "transferList",
+            "type": "RECORD"
+          }
+        ],
+        "name": "transactionRecord",
+        "type": "RECORD"
+      },
+      {
+        "fields": [
+          {
+            "fields": [
+              {
+                "name": "shardNum",
+                "type": "INTEGER"
+              },
+              {
+                "name": "realmNum",
+                "type": "INTEGER"
+              },
+              {
+                "name": "accountNum",
+                "type": "INTEGER"
+              }
+            ],
+            "name": "accountID",
+            "type": "RECORD"
+          },
+          {
+            "name": "amount",
+            "type": "INTEGER"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "nonFeeTransfers",
+        "type": "RECORD"
+      },
+      {
+        "description": "Used internally for deduplication of rows.",
+        "name": "dedupe",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/hedera-etl/datasets/mainnet/tables/transactions",
+  "tableReference": {
+    "datasetId": "mainnet",
+    "projectId": "hedera-etl",
+    "tableId": "transactions"
+  },
+  "timePartitioning": {
+    "field": "consensusTimestampTruncated",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

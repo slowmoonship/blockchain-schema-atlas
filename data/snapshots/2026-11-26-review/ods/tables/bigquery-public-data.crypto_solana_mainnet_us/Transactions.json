@@ -1,0 +1,191 @@
+{
+  "clustering": {
+    "fields": [
+      "signature"
+    ]
+  },
+  "creationTime": "1764692836096",
+  "etag": "KqiVjhjOJU6ap3tTHToKhA==",
+  "id": "bigquery-public-data:crypto_solana_mainnet_us.Transactions",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795693597616",
+  "location": "us-central1",
+  "numActiveLogicalBytes": "82449487167291",
+  "numActivePhysicalBytes": "13065653520274",
+  "numBytes": "1025216059013857",
+  "numCurrentPhysicalBytes": "140550050667760",
+  "numLongTermBytes": "942766571846566",
+  "numLongTermLogicalBytes": "942766571846566",
+  "numLongTermPhysicalBytes": "127484397147486",
+  "numPartitions": "2243",
+  "numRows": "593653026220",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "1025216059013857",
+  "numTotalPhysicalBytes": "140550050667760",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_timestamp"
+      }
+    ]
+  },
+  "requirePartitionFilter": true,
+  "schema": {
+    "fields": [
+      {
+        "name": "block_slot",
+        "type": "INTEGER"
+      },
+      {
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "recent_block_hash",
+        "type": "STRING"
+      },
+      {
+        "name": "signature",
+        "type": "STRING"
+      },
+      {
+        "name": "index",
+        "type": "INTEGER"
+      },
+      {
+        "name": "fee",
+        "type": "NUMERIC"
+      },
+      {
+        "name": "status",
+        "type": "STRING"
+      },
+      {
+        "name": "err",
+        "type": "STRING"
+      },
+      {
+        "name": "compute_units_consumed",
+        "type": "NUMERIC"
+      },
+      {
+        "fields": [
+          {
+            "name": "pubkey",
+            "type": "STRING"
+          },
+          {
+            "name": "signer",
+            "type": "BOOLEAN"
+          },
+          {
+            "name": "writable",
+            "type": "BOOLEAN"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "accounts",
+        "type": "RECORD"
+      },
+      {
+        "mode": "REPEATED",
+        "name": "log_messages",
+        "type": "STRING"
+      },
+      {
+        "fields": [
+          {
+            "name": "account",
+            "type": "STRING"
+          },
+          {
+            "name": "before",
+            "type": "NUMERIC"
+          },
+          {
+            "name": "after",
+            "type": "NUMERIC"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "balance_changes",
+        "type": "RECORD"
+      },
+      {
+        "fields": [
+          {
+            "name": "account_index",
+            "type": "INTEGER"
+          },
+          {
+            "name": "mint",
+            "type": "STRING"
+          },
+          {
+            "name": "owner",
+            "type": "STRING"
+          },
+          {
+            "name": "amount",
+            "type": "BIGNUMERIC"
+          },
+          {
+            "name": "decimals",
+            "type": "INTEGER"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "pre_token_balances",
+        "type": "RECORD"
+      },
+      {
+        "fields": [
+          {
+            "name": "account_index",
+            "type": "INTEGER"
+          },
+          {
+            "name": "mint",
+            "type": "STRING"
+          },
+          {
+            "name": "owner",
+            "type": "STRING"
+          },
+          {
+            "name": "amount",
+            "type": "BIGNUMERIC"
+          },
+          {
+            "name": "decimals",
+            "type": "INTEGER"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "post_token_balances",
+        "type": "RECORD"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_solana_mainnet_us/tables/Transactions",
+  "streamingBuffer": {
+    "estimatedBytes": "116218179",
+    "estimatedRows": "100457",
+    "oldestEntryTime": "1795693551980"
+  },
+  "tableReference": {
+    "datasetId": "crypto_solana_mainnet_us",
+    "projectId": "bigquery-public-data",
+    "tableId": "Transactions"
+  },
+  "timePartitioning": {
+    "field": "block_timestamp",
+    "requirePartitionFilter": true,
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

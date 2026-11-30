@@ -1,0 +1,92 @@
+{
+  "creationTime": "1697809973843",
+  "etag": "XffbZ19M502vOXzyLgPAAg==",
+  "id": "bigquery-public-data:crypto_solana_mainnet_us.Blocks",
+  "kind": "bigquery#table",
+  "labels": {
+    "dataplex-data-documentation-published-location": "us-central1",
+    "dataplex-data-documentation-published-project": "solana-data-sandbox",
+    "dataplex-data-documentation-published-scan": "abb26bb84-5b75-45af-ba6d-02b5e7245b13"
+  },
+  "lastModifiedTime": "1795693592665",
+  "location": "us-central1",
+  "numActiveLogicalBytes": "21084123190",
+  "numActivePhysicalBytes": "10291517825",
+  "numBytes": "80688510606",
+  "numCurrentPhysicalBytes": "40068564771",
+  "numLongTermBytes": "59604387416",
+  "numLongTermLogicalBytes": "59604387416",
+  "numLongTermPhysicalBytes": "29777046946",
+  "numPartitions": "77",
+  "numRows": "452047290",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "80688510606",
+  "numTotalPhysicalBytes": "40068564771",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "The block's slot",
+        "name": "slot",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The block's hash",
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The block's timestamp",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The block height at the block",
+        "name": "height",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The hash of the previous block",
+        "name": "previous_block_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The number of transactions in the block",
+        "name": "transaction_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The amount of rewarded SOL, in Lamports, of the leading validator",
+        "name": "leader_reward",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "The leading validator account",
+        "name": "leader",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_solana_mainnet_us/tables/Blocks",
+  "streamingBuffer": {
+    "estimatedBytes": "115518",
+    "estimatedRows": "251",
+    "oldestEntryTime": "1795693551722"
+  },
+  "tableReference": {
+    "datasetId": "crypto_solana_mainnet_us",
+    "projectId": "bigquery-public-data",
+    "tableId": "Blocks"
+  },
+  "timePartitioning": {
+    "field": "block_timestamp",
+    "type": "MONTH"
+  },
+  "type": "TABLE"
+}

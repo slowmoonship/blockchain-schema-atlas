@@ -1,0 +1,62 @@
+{
+  "creationTime": "1795647649309",
+  "etag": "yrFCcK0I3fQvrPrzOdbcTA==",
+  "id": "web3-publicgoods:ens._decoded_name_wrapper_FusesSet",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795647649310",
+  "location": "US",
+  "numActiveLogicalBytes": "4508000",
+  "numActivePhysicalBytes": "13059732",
+  "numBytes": "4508000",
+  "numCurrentPhysicalBytes": "1632410",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "16100",
+  "numTimeTravelPhysicalBytes": "11427322",
+  "numTotalLogicalBytes": "4508000",
+  "numTotalPhysicalBytes": "13059732",
+  "schema": {
+    "fields": [
+      {
+        "name": "transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "name": "log_index",
+        "type": "INTEGER"
+      },
+      {
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "name": "node",
+        "type": "STRING"
+      },
+      {
+        "name": "fuses",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/web3-publicgoods/datasets/ens/tables/_decoded_name_wrapper_FusesSet",
+  "tableReference": {
+    "datasetId": "ens",
+    "projectId": "web3-publicgoods",
+    "tableId": "_decoded_name_wrapper_FusesSet"
+  },
+  "type": "TABLE"
+}

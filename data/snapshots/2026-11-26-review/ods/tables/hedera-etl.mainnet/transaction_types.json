@@ -1,0 +1,41 @@
+{
+  "creationTime": "1591035159707",
+  "description": "Transaction Types",
+  "etag": "YlVIw7SDfM4wUIk7Tm5qkA==",
+  "id": "hedera-etl:mainnet.transaction_types",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1591035162498",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "543",
+  "numCurrentPhysicalBytes": "1460",
+  "numLongTermBytes": "543",
+  "numLongTermLogicalBytes": "543",
+  "numLongTermPhysicalBytes": "1460",
+  "numRows": "21",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "543",
+  "numTotalPhysicalBytes": "1460",
+  "schema": {
+    "fields": [
+      {
+        "description": "transactionType id",
+        "name": "id",
+        "type": "INTEGER"
+      },
+      {
+        "description": "transactionType name",
+        "name": "name",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/hedera-etl/datasets/mainnet/tables/transaction_types",
+  "tableReference": {
+    "datasetId": "mainnet",
+    "projectId": "hedera-etl",
+    "tableId": "transaction_types"
+  },
+  "type": "TABLE"
+}

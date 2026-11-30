@@ -1,0 +1,167 @@
+{
+  "clustering": {
+    "fields": [
+      "contract_id"
+    ]
+  },
+  "creationTime": "1793134237238",
+  "etag": "0Lo0jDYYKhREGWTr4jvXgQ==",
+  "id": "crypto-stellar:crypto_stellar.contract_data_v2",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795693298266",
+  "location": "US",
+  "numActiveLogicalBytes": "1717284875309",
+  "numActivePhysicalBytes": "197678581485",
+  "numBytes": "1717284875309",
+  "numCurrentPhysicalBytes": "197678581485",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numPartitions": "1009",
+  "numRows": "1392727629",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "1717284875309",
+  "numTotalPhysicalBytes": "197678581485",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "closed_at"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "mode": "NULLABLE",
+        "name": "contract_id",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "contract_key_type",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "contract_durability",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "asset_code",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "asset_issuer",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "asset_type",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "balance_holder",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "balance",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "last_modified_ledger",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "ledger_entry_change",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "deleted",
+        "type": "BOOLEAN"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "batch_id",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "batch_run_date",
+        "type": "DATETIME"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "batch_insert_ts",
+        "type": "TIMESTAMP"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "closed_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "closed_at_ms",
+        "type": "TIMESTAMP"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "ledger_sequence",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "ledger_key_hash",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "key",
+        "type": "JSON"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "key_decoded",
+        "type": "JSON"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "val",
+        "type": "JSON"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "val_decoded",
+        "type": "JSON"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "contract_data_xdr",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "ledger_key_hash_base_64",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar/tables/contract_data_v2",
+  "tableReference": {
+    "datasetId": "crypto_stellar",
+    "projectId": "crypto-stellar",
+    "tableId": "contract_data_v2"
+  },
+  "timePartitioning": {
+    "field": "closed_at",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

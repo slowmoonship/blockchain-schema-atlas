@@ -1,0 +1,152 @@
+{
+  "etag": "Pg8B0TSkWfIsqVQO+lYqbw==",
+  "kind": "bigquery#tableList",
+  "tables": [
+    {
+      "creationTime": "1697809975213",
+      "id": "bigquery-public-data:crypto_solana_mainnet_us.Accounts",
+      "kind": "bigquery#table",
+      "labels": {
+        "dataplex-data-documentation-published-location": "us-central1",
+        "dataplex-data-documentation-published-project": "solana-data-sandbox",
+        "dataplex-data-documentation-published-scan": "ad64f5488-4a5b-4fbe-9d18-973584a747f5"
+      },
+      "tableReference": {
+        "datasetId": "crypto_solana_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "Accounts"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "pubkey"
+        ]
+      },
+      "creationTime": "1697809978756",
+      "id": "bigquery-public-data:crypto_solana_mainnet_us.Block Rewards",
+      "kind": "bigquery#table",
+      "requirePartitionFilter": true,
+      "tableReference": {
+        "datasetId": "crypto_solana_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "Block Rewards"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1697809973843",
+      "id": "bigquery-public-data:crypto_solana_mainnet_us.Blocks",
+      "kind": "bigquery#table",
+      "labels": {
+        "dataplex-data-documentation-published-location": "us-central1",
+        "dataplex-data-documentation-published-project": "solana-data-sandbox",
+        "dataplex-data-documentation-published-scan": "abb26bb84-5b75-45af-ba6d-02b5e7245b13"
+      },
+      "tableReference": {
+        "datasetId": "crypto_solana_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "Blocks"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "program_id"
+        ]
+      },
+      "creationTime": "1764712998277",
+      "id": "bigquery-public-data:crypto_solana_mainnet_us.Instructions",
+      "kind": "bigquery#table",
+      "requirePartitionFilter": true,
+      "tableReference": {
+        "datasetId": "crypto_solana_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "Instructions"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1764713019227",
+      "id": "bigquery-public-data:crypto_solana_mainnet_us.Token Transfers",
+      "kind": "bigquery#table",
+      "requirePartitionFilter": true,
+      "tableReference": {
+        "datasetId": "crypto_solana_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "Token Transfers"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1697809974965",
+      "id": "bigquery-public-data:crypto_solana_mainnet_us.Tokens",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_solana_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "Tokens"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "signature"
+        ]
+      },
+      "creationTime": "1764692836096",
+      "id": "bigquery-public-data:crypto_solana_mainnet_us.Transactions",
+      "kind": "bigquery#table",
+      "requirePartitionFilter": true,
+      "tableReference": {
+        "datasetId": "crypto_solana_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "Transactions"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1745616980224",
+      "id": "bigquery-public-data:crypto_solana_mainnet_us.tmp_weekly_usage",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_solana_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "tmp_weekly_usage"
+      },
+      "type": "TABLE"
+    }
+  ],
+  "totalItems": 8
+}

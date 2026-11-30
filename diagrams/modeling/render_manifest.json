@@ -1,0 +1,276 @@
+{
+  "renderer": "dot - graphviz version 2.43.0 (0)",
+  "rasterizer": "resvg",
+  "files": [
+    {
+      "file": "algorand.dot",
+      "source_sha256": "0edda752cd4c2375fb6e5e587e5a254fa481661e016c5f0bab442cebed22e20a",
+      "svg_sha256": "c0f86a9d14006bc7381cb6036fe8aa79402cd12ba569394f0db2032373d09480",
+      "node_count": 7,
+      "edge_count": 9,
+      "raster_width": 1400,
+      "raster_height": 753
+    },
+    {
+      "file": "aptos.dot",
+      "source_sha256": "a3637cdb0dd0af9c25bad8ec76debd24739e6dd0852d9d3241b6d444c9f9ba32",
+      "svg_sha256": "4e7985a6c4663218e4ad9d9cf956ea6112fa1e4343397690484cc13f005800f2",
+      "node_count": 7,
+      "edge_count": 6,
+      "raster_width": 1400,
+      "raster_height": 552
+    },
+    {
+      "file": "arbitrum.dot",
+      "source_sha256": "9dd8c2998df8ca41b5fb271353f5d893bdd5a9230ff1066649f5abd17ec65fcf",
+      "svg_sha256": "68b83ee6205acd416b49f238114d478f8bbcfe3ee826b8ba69b0d0bea38c0c9f",
+      "node_count": 8,
+      "edge_count": 9,
+      "raster_width": 1400,
+      "raster_height": 1081
+    },
+    {
+      "file": "avalanche.dot",
+      "source_sha256": "2e6048456d57b922d0e09e91e79c0edc3317800204e93da0c928acbfd5ea7044",
+      "svg_sha256": "68e60cf41e3933a08989175302c8c046aa9ce9a72b7687c5afea407d996ab9cd",
+      "node_count": 5,
+      "edge_count": 4,
+      "raster_width": 1400,
+      "raster_height": 155
+    },
+    {
+      "file": "band.dot",
+      "source_sha256": "e1fe75431559db622aa0e7224f0b783a7342c899d1244b3aa30a43b49a1e870b",
+      "svg_sha256": "231c3538ddecd890ab8450118a1159088b654090963330bd70a01388ce5397fb",
+      "node_count": 9,
+      "edge_count": 5,
+      "raster_width": 1400,
+      "raster_height": 1010
+    },
+    {
+      "file": "bitcoin.dot",
+      "source_sha256": "e156a9157141b72e5951736b32366eb9d907a7d3b1ddbede2e923d9b676a663d",
+      "svg_sha256": "c9eb20aadb4de65d1904c4578dea0985b0807e365b96702f538e628dccf0cfea",
+      "node_count": 6,
+      "edge_count": 6,
+      "raster_width": 1400,
+      "raster_height": 209
+    },
+    {
+      "file": "bitcoin_cash.dot",
+      "source_sha256": "81e59c5b575f9becf10cfc54d1aa96c202061ce9fb788e1f052bcb03b3d37867",
+      "svg_sha256": "adf764879ed2386aa903dba8bc36a3df54371b40aa634d4f1fbddbcbafd72d2c",
+      "node_count": 6,
+      "edge_count": 8,
+      "raster_width": 1400,
+      "raster_height": 897
+    },
+    {
+      "file": "cronos.dot",
+      "source_sha256": "d904b37f6b19f47b6e92814f2ce2e11d70e122ee87e5ef2a61ac44501171b000",
+      "svg_sha256": "7e9d043868ec138b935c5076e00e73bd20d848149be3e4f1668115751dcc7842",
+      "node_count": 8,
+      "edge_count": 9,
+      "raster_width": 1400,
+      "raster_height": 1081
+    },
+    {
+      "file": "dash.dot",
+      "source_sha256": "4f03436949f0a6667663c3011b80cb5230e1179ef9e17a501f75651810e66d80",
+      "svg_sha256": "d0285c69facafb83de0cb06b176ef0b427fcae90b5cab7f72f3f4a7b0c296c1c",
+      "node_count": 6,
+      "edge_count": 8,
+      "raster_width": 1400,
+      "raster_height": 897
+    },
+    {
+      "file": "dogecoin.dot",
+      "source_sha256": "772ba35404294fc90f177f02e9a703d7c7479a20459676bbf67c9470bc4e21b9",
+      "svg_sha256": "0156bd92b7d3e43eb4b32f31c96af51eb389252a02c624bd2653594aa6a6d90f",
+      "node_count": 6,
+      "edge_count": 8,
+      "raster_width": 1400,
+      "raster_height": 897
+    },
+    {
+      "file": "ethereum.dot",
+      "source_sha256": "ee035af15e42d3d70763e9bd9b84b44c564138da8e85771374437e577091d266",
+      "svg_sha256": "06ab6c548b88a545d0a0ca4b7f24c78270c045d61ad0811ebdfa888296d1c73b",
+      "node_count": 8,
+      "edge_count": 9,
+      "raster_width": 1400,
+      "raster_height": 268
+    },
+    {
+      "file": "ethereum_classic.dot",
+      "source_sha256": "e66e886eb424aa5f013d4e6c6f687a83e5ace609c92623303b509eedc8770032",
+      "svg_sha256": "1dd84d652fcf3e116870ac3827bfc3b1c025adcfa62e5d0ce2d9dd047ed38766",
+      "node_count": 7,
+      "edge_count": 8,
+      "raster_width": 1400,
+      "raster_height": 2575
+    },
+    {
+      "file": "fantom.dot",
+      "source_sha256": "49a227f225ee7d64be9bc43883c04df88965cc0cf843853a2fdb0ecdbbfcddd4",
+      "svg_sha256": "3faa52998e0944ccb2c0bc4ee751282c1866f8969180b53272cde43d287de171",
+      "node_count": 8,
+      "edge_count": 9,
+      "raster_width": 1400,
+      "raster_height": 1081
+    },
+    {
+      "file": "hedera.dot",
+      "source_sha256": "ae8d6e73a496d6e2266e6552aff8e8b9d8fe3731656b7e325f6329ab565a6b6e",
+      "svg_sha256": "582903604792f76fa3ddc600519b4bc403d76a5439482ee17648374666c92613",
+      "node_count": 3,
+      "edge_count": 2,
+      "raster_width": 1400,
+      "raster_height": 588
+    },
+    {
+      "file": "iotex.dot",
+      "source_sha256": "8784d9aa2c606c626f6d22106b5b688ead34e4be20c33a7c04884d1316f68d7b",
+      "svg_sha256": "e261c16fe5c6b9ed731fcbd2703b26ead3074daffd8064ad739ba38a98bdd99b",
+      "node_count": 6,
+      "edge_count": 2,
+      "raster_width": 1400,
+      "raster_height": 956
+    },
+    {
+      "file": "klaytn.dot",
+      "source_sha256": "8e5975bd6045985995f92706ec343e3f480ab92c7b4d1cb308ea919345e7a4f5",
+      "svg_sha256": "d45dd29d203df5d8129fcbc98287fdb280015e6afd4a635e47180a99e5098ea1",
+      "node_count": 9,
+      "edge_count": 12,
+      "raster_width": 1400,
+      "raster_height": 1427
+    },
+    {
+      "file": "litecoin.dot",
+      "source_sha256": "2e4ab51722c2c33aad833f449edfd24526dada66d534a8268427d2181a02c71c",
+      "svg_sha256": "47ae9ea2eb03ed12f08c4decbe4ca28946d7d240d38e2d14b8a2228c15085e3d",
+      "node_count": 6,
+      "edge_count": 8,
+      "raster_width": 1400,
+      "raster_height": 897
+    },
+    {
+      "file": "multiversx.dot",
+      "source_sha256": "0a0c78d51435727ce24533739ade515518f8c31899ba731acf5441e3a7de527e",
+      "svg_sha256": "4e800123184e5a9252af2044be388e64265f73225bfdfbe753b3192a8de978ce",
+      "node_count": 6,
+      "edge_count": 5,
+      "raster_width": 1400,
+      "raster_height": 534
+    },
+    {
+      "file": "near.dot",
+      "source_sha256": "c01ed9c5e624f0d2376c2935448f1da77a40e986fd9dcc5c5b7f9d744a5c94af",
+      "svg_sha256": "aece8ccd9759c7ad7425a9a3ef9ea9b6ccbe3e60ffb24d2b5a2349866cb21cf8",
+      "node_count": 6,
+      "edge_count": 5,
+      "raster_width": 1400,
+      "raster_height": 561
+    },
+    {
+      "file": "optimism.dot",
+      "source_sha256": "b7e34ad3fdb903ee3a410f5c33d5303fe6748afae0e91b98e355be20c2fe79c3",
+      "svg_sha256": "288974f739b8c6aff59860575c83c3b4ea62c38df69b3f9a1a4e6dc0134cdb59",
+      "node_count": 8,
+      "edge_count": 9,
+      "raster_width": 1400,
+      "raster_height": 1081
+    },
+    {
+      "file": "polygon.dot",
+      "source_sha256": "1fe49d4cf7f87c65d0704f2f2d387f75e6e46f55388e124915cbd676665669da",
+      "svg_sha256": "00c7666d5d95726a5a7678a85cdba769ed2387b097b693fed5097760d653a451",
+      "node_count": 6,
+      "edge_count": 8,
+      "raster_width": 1400,
+      "raster_height": 2297
+    },
+    {
+      "file": "solana.dot",
+      "source_sha256": "e243ec0c5b10fc28c710c0409ea9b2fd468034808a216e939e9456ff03cbbe7e",
+      "svg_sha256": "18006228d80c1cfaa8160f5e160b7ca0f3dd6145b493f53d495f90d2ea46f93c",
+      "node_count": 7,
+      "edge_count": 4,
+      "raster_width": 1400,
+      "raster_height": 637
+    },
+    {
+      "file": "stellar.dot",
+      "source_sha256": "5e32df52c5c5c8f6d7eb32ab728acadd55d0d45bc8a1065c7c243b2b98834183",
+      "svg_sha256": "e038f06164f09797bdb063f3e2517e2462113cf56ff60f9f71b125eaaeb21135",
+      "node_count": 6,
+      "edge_count": 4,
+      "raster_width": 1400,
+      "raster_height": 288
+    },
+    {
+      "file": "sui.dot",
+      "source_sha256": "d9c0c69fe1ab5d95a6eed6da5d0c79b2db2452a53de10b2d163148ac1af26f42",
+      "svg_sha256": "4f5fca8a57ca269709d87c61134bcce06974e008752c5802b0941e094c644c1e",
+      "node_count": 7,
+      "edge_count": 6,
+      "raster_width": 1400,
+      "raster_height": 537
+    },
+    {
+      "file": "tezos.dot",
+      "source_sha256": "948d9fd04e0719f678d7713019ceac6e40496576863c8e28dea897b3cec2c6e5",
+      "svg_sha256": "b212b0be629f7231ea24e09196d3eb38e9d131d322f1ac61ce3eb3c78fddccd9",
+      "node_count": 6,
+      "edge_count": 4,
+      "raster_width": 1400,
+      "raster_height": 867
+    },
+    {
+      "file": "theta.dot",
+      "source_sha256": "d7f1e16d28138abb542e2c09a9b76aec0e3cae3a39d8d684e74ceb063feae58e",
+      "svg_sha256": "661808f5fcbe270cc006f93cc15b73f775668112c3184d300a1770ea8a5a39b7",
+      "node_count": 3,
+      "edge_count": 2,
+      "raster_width": 1400,
+      "raster_height": 508
+    },
+    {
+      "file": "tron.dot",
+      "source_sha256": "b162d06cd73759177e4427f968e68ef85b2b67b8f097e0a6345c6eb200fdaacd",
+      "svg_sha256": "db5c097e7a46083c6f876913fe15ab94dc281336a921da45fe833b16c56a718a",
+      "node_count": 6,
+      "edge_count": 5,
+      "raster_width": 1400,
+      "raster_height": 209
+    },
+    {
+      "file": "xrp.dot",
+      "source_sha256": "dce56813944343fcdf990e8481014f32adbe2ca9d0fc5bebaba055c9b5b045d3",
+      "svg_sha256": "00e5b1b3a70a5783bd3431fafc1a0d931ce934c22f4ae8c161205f357d19fdb5",
+      "node_count": 4,
+      "edge_count": 2,
+      "raster_width": 1400,
+      "raster_height": 695
+    },
+    {
+      "file": "zcash.dot",
+      "source_sha256": "a70d113204ce7b1458b2a3a2d22da306cd35519000a7c3435a2b40d6c6475e67",
+      "svg_sha256": "7f905efb9c2107cb2023db15c2ae197333ef0eac7807507f027575f64793eba0",
+      "node_count": 6,
+      "edge_count": 5,
+      "raster_width": 1400,
+      "raster_height": 289
+    },
+    {
+      "file": "zilliqa.dot",
+      "source_sha256": "ba6862c038216724aecc6a63ad8803e5cc7e19d547ae715510d14acd537732a3",
+      "svg_sha256": "013db24fedb0eb6f24a304bef79e017263284a4df3ca3c78df9bdbfec2060364",
+      "node_count": 4,
+      "edge_count": 3,
+      "raster_width": 1400,
+      "raster_height": 814
+    }
+  ]
+}

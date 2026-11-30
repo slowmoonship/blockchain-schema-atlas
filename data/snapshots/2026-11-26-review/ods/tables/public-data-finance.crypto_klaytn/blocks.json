@@ -1,0 +1,173 @@
+{
+  "clustering": {
+    "fields": [
+      "block_timestamp"
+    ]
+  },
+  "creationTime": "1670837008415",
+  "etag": "KFxASU0P68gjpoDNmLnuBg==",
+  "id": "public-data-finance:crypto_klaytn.blocks",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1727858621216",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "986913659980",
+  "numCurrentPhysicalBytes": "263682655204",
+  "numLongTermBytes": "986913659980",
+  "numLongTermLogicalBytes": "986913659980",
+  "numLongTermPhysicalBytes": "263682655204",
+  "numPartitions": "1929",
+  "numRows": "165842059",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "986913659980",
+  "numTotalPhysicalBytes": "263682655204",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "The block number",
+        "mode": "NULLABLE",
+        "name": "number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Hash of the block",
+        "mode": "NULLABLE",
+        "name": "hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Hash of the parent block",
+        "mode": "NULLABLE",
+        "name": "parent_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The bloom filter for the logs of the block",
+        "mode": "NULLABLE",
+        "name": "logs_bloom",
+        "type": "STRING"
+      },
+      {
+        "description": "The root of the transaction trie of the block",
+        "mode": "NULLABLE",
+        "name": "transactions_root",
+        "type": "STRING"
+      },
+      {
+        "description": "The root of the final state trie of the block",
+        "mode": "NULLABLE",
+        "name": "state_root",
+        "type": "STRING"
+      },
+      {
+        "description": "The root of the receipts trie of the block",
+        "mode": "NULLABLE",
+        "name": "receipts_root",
+        "type": "STRING"
+      },
+      {
+        "description": "The size of this block in bytes",
+        "mode": "NULLABLE",
+        "name": "size",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The extra data field of this block",
+        "mode": "NULLABLE",
+        "name": "extra_data",
+        "type": "STRING"
+      },
+      {
+        "description": "The total used gas by all transactions in this block",
+        "mode": "NULLABLE",
+        "name": "gas_used",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "The UTC timestamp for when the block was collated",
+        "mode": "NULLABLE",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The unix timestamp for when the block was collated",
+        "mode": "NULLABLE",
+        "name": "block_unix_timestamp",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The number of transactions in the block",
+        "mode": "NULLABLE",
+        "name": "transaction_count",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Former difficulty. Always 1 in the BFT consensus engine",
+        "mode": "NULLABLE",
+        "name": "block_score",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "Integer of the total blockScore of the chain until this block",
+        "mode": "NULLABLE",
+        "name": "total_block_score",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "RLP encoded governance configuration",
+        "mode": "NULLABLE",
+        "name": "governance_data",
+        "type": "STRING"
+      },
+      {
+        "description": "RLP encoded governance vote of the proposer",
+        "mode": "NULLABLE",
+        "name": "vote_data",
+        "type": "STRING"
+      },
+      {
+        "description": "Array of addresses of committee members of this block. The committee is a subset of validators participated in the consensus protocol for this block",
+        "mode": "REPEATED",
+        "name": "committee",
+        "type": "STRING"
+      },
+      {
+        "description": "The address of the block proposer",
+        "mode": "NULLABLE",
+        "name": "proposer",
+        "type": "STRING"
+      },
+      {
+        "description": "The address of the beneficiary to whom the block rewards were givem",
+        "mode": "NULLABLE",
+        "name": "reward_address",
+        "type": "STRING"
+      },
+      {
+        "description": "The base fee per gas. This value is returned only when EthTxTypeCompatibleBlock is activated for that block number",
+        "mode": "NULLABLE",
+        "name": "base_fee_per_gas",
+        "type": "NUMERIC"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/public-data-finance/datasets/crypto_klaytn/tables/blocks",
+  "tableReference": {
+    "datasetId": "crypto_klaytn",
+    "projectId": "public-data-finance",
+    "tableId": "blocks"
+  },
+  "timePartitioning": {
+    "field": "block_timestamp",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

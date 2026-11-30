@@ -1,0 +1,325 @@
+{
+  "etag": "Uj7h5qJiZR2D7qfeT6p1Kg==",
+  "kind": "bigquery#tableList",
+  "tables": [
+    {
+      "clustering": {
+        "fields": [
+          "epoch",
+          "sequence_number"
+        ]
+      },
+      "creationTime": "1764785788991",
+      "id": "bigquery-public-data:crypto_sui_mainnet_us.CHECKPOINT",
+      "kind": "bigquery#table",
+      "rangePartitioning": {
+        "field": "epoch",
+        "range": {
+          "end": "100000",
+          "interval": "10",
+          "start": "0"
+        }
+      },
+      "tableReference": {
+        "datasetId": "crypto_sui_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "CHECKPOINT"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "transaction_digest",
+          "event_index"
+        ]
+      },
+      "creationTime": "1764785609987",
+      "id": "bigquery-public-data:crypto_sui_mainnet_us.EVENT",
+      "kind": "bigquery#table",
+      "rangePartitioning": {
+        "field": "epoch",
+        "range": {
+          "end": "100000",
+          "interval": "10",
+          "start": "0"
+        }
+      },
+      "tableReference": {
+        "datasetId": "crypto_sui_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "EVENT"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "transaction_digest"
+        ]
+      },
+      "creationTime": "1774995639321",
+      "id": "bigquery-public-data:crypto_sui_mainnet_us.MOVE_CALL",
+      "kind": "bigquery#table",
+      "rangePartitioning": {
+        "field": "epoch",
+        "range": {
+          "end": "100000",
+          "interval": "10",
+          "start": "0"
+        }
+      },
+      "tableReference": {
+        "datasetId": "crypto_sui_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "MOVE_CALL"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "transaction_digest"
+        ]
+      },
+      "creationTime": "1764785713844",
+      "id": "bigquery-public-data:crypto_sui_mainnet_us.MOVE_CALL_OLD",
+      "kind": "bigquery#table",
+      "rangePartitioning": {
+        "field": "epoch",
+        "range": {
+          "end": "100000",
+          "interval": "10",
+          "start": "0"
+        }
+      },
+      "tableReference": {
+        "datasetId": "crypto_sui_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "MOVE_CALL_OLD"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "package_id"
+        ]
+      },
+      "creationTime": "1764785745420",
+      "id": "bigquery-public-data:crypto_sui_mainnet_us.MOVE_PACKAGE",
+      "kind": "bigquery#table",
+      "rangePartitioning": {
+        "field": "epoch",
+        "range": {
+          "end": "100000",
+          "interval": "10",
+          "start": "0"
+        }
+      },
+      "tableReference": {
+        "datasetId": "crypto_sui_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "MOVE_PACKAGE"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "object_id",
+          "version"
+        ]
+      },
+      "creationTime": "1764785813757",
+      "id": "bigquery-public-data:crypto_sui_mainnet_us.OBJECT",
+      "kind": "bigquery#table",
+      "rangePartitioning": {
+        "field": "epoch",
+        "range": {
+          "end": "100000",
+          "interval": "10",
+          "start": "0"
+        }
+      },
+      "tableReference": {
+        "datasetId": "crypto_sui_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "OBJECT"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "transaction_digest"
+        ]
+      },
+      "creationTime": "1764785836451",
+      "id": "bigquery-public-data:crypto_sui_mainnet_us.TRANSACTION",
+      "kind": "bigquery#table",
+      "rangePartitioning": {
+        "field": "epoch",
+        "range": {
+          "end": "100000",
+          "interval": "10",
+          "start": "0"
+        }
+      },
+      "tableReference": {
+        "datasetId": "crypto_sui_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "TRANSACTION"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "transaction_digest",
+          "object_id",
+          "version"
+        ]
+      },
+      "creationTime": "1764785866071",
+      "id": "bigquery-public-data:crypto_sui_mainnet_us.TRANSACTION_OBJECT",
+      "kind": "bigquery#table",
+      "rangePartitioning": {
+        "field": "epoch",
+        "range": {
+          "end": "100000",
+          "interval": "10",
+          "start": "0"
+        }
+      },
+      "tableReference": {
+        "datasetId": "crypto_sui_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "TRANSACTION_OBJECT"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1764786577764",
+      "id": "bigquery-public-data:crypto_sui_mainnet_us.ausd_token_objects",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_sui_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "ausd_token_objects"
+      },
+      "type": "MATERIALIZED_VIEW"
+    },
+    {
+      "creationTime": "1764786661676",
+      "id": "bigquery-public-data:crypto_sui_mainnet_us.fdusd_token_objects",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_sui_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "fdusd_token_objects"
+      },
+      "type": "MATERIALIZED_VIEW"
+    },
+    {
+      "creationTime": "1764827228337",
+      "id": "bigquery-public-data:crypto_sui_mainnet_us.pool_objects",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_sui_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "pool_objects"
+      },
+      "type": "MATERIALIZED_VIEW"
+    },
+    {
+      "creationTime": "1764827385454",
+      "id": "bigquery-public-data:crypto_sui_mainnet_us.sui_token_objects",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_sui_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "sui_token_objects"
+      },
+      "type": "MATERIALIZED_VIEW"
+    },
+    {
+      "creationTime": "1764825592623",
+      "id": "bigquery-public-data:crypto_sui_mainnet_us.sui_token_objects_prev",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_sui_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "sui_token_objects_prev"
+      },
+      "type": "MATERIALIZED_VIEW"
+    },
+    {
+      "creationTime": "1764825342374",
+      "id": "bigquery-public-data:crypto_sui_mainnet_us.suilend_main_pool_objects",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_sui_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "suilend_main_pool_objects"
+      },
+      "type": "MATERIALIZED_VIEW"
+    },
+    {
+      "creationTime": "1764787421669",
+      "id": "bigquery-public-data:crypto_sui_mainnet_us.transaction_values_view",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_sui_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "transaction_values_view"
+      },
+      "type": "MATERIALIZED_VIEW"
+    },
+    {
+      "creationTime": "1764825465298",
+      "id": "bigquery-public-data:crypto_sui_mainnet_us.treasury_cap_objects",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_sui_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "treasury_cap_objects"
+      },
+      "type": "MATERIALIZED_VIEW"
+    },
+    {
+      "creationTime": "1764825709269",
+      "id": "bigquery-public-data:crypto_sui_mainnet_us.usdc_token_objects",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_sui_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "usdc_token_objects"
+      },
+      "type": "MATERIALIZED_VIEW"
+    },
+    {
+      "creationTime": "1764825423649",
+      "id": "bigquery-public-data:crypto_sui_mainnet_us.usdt_token_objects",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_sui_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "usdt_token_objects"
+      },
+      "type": "MATERIALIZED_VIEW"
+    },
+    {
+      "creationTime": "1764825395995",
+      "id": "bigquery-public-data:crypto_sui_mainnet_us.usdy_token_objects",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_sui_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "usdy_token_objects"
+      },
+      "type": "MATERIALIZED_VIEW"
+    }
+  ],
+  "totalItems": 19
+}

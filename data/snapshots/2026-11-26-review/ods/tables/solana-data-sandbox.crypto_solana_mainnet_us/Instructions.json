@@ -1,0 +1,118 @@
+{
+  "clustering": {
+    "fields": [
+      "program_id"
+    ]
+  },
+  "creationTime": "1764712998277",
+  "etag": "Qd6AKSFMSRGQiWpehHlpHQ==",
+  "id": "solana-data-sandbox:crypto_solana_mainnet_us.Instructions",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795693626105",
+  "location": "us-central1",
+  "numActiveLogicalBytes": "69556211555005",
+  "numActivePhysicalBytes": "9815298036248",
+  "numBytes": "1008242415596527",
+  "numCurrentPhysicalBytes": "161535281299073",
+  "numLongTermBytes": "938686204041522",
+  "numLongTermLogicalBytes": "938686204041522",
+  "numLongTermPhysicalBytes": "151719983262825",
+  "numPartitions": "2243",
+  "numRows": "1229569813873",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "1008242415596527",
+  "numTotalPhysicalBytes": "161535281299073",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_timestamp"
+      }
+    ]
+  },
+  "requirePartitionFilter": true,
+  "schema": {
+    "fields": [
+      {
+        "name": "block_slot",
+        "type": "INTEGER"
+      },
+      {
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "tx_signature",
+        "type": "STRING"
+      },
+      {
+        "name": "index",
+        "type": "INTEGER"
+      },
+      {
+        "name": "parent_index",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "REPEATED",
+        "name": "accounts",
+        "type": "STRING"
+      },
+      {
+        "name": "data",
+        "type": "STRING"
+      },
+      {
+        "name": "parsed",
+        "type": "STRING"
+      },
+      {
+        "name": "program",
+        "type": "STRING"
+      },
+      {
+        "name": "program_id",
+        "type": "STRING"
+      },
+      {
+        "name": "instruction_type",
+        "type": "STRING"
+      },
+      {
+        "fields": [
+          {
+            "name": "key",
+            "type": "STRING"
+          },
+          {
+            "name": "value",
+            "type": "STRING"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "params",
+        "type": "RECORD"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/solana-data-sandbox/datasets/crypto_solana_mainnet_us/tables/Instructions",
+  "streamingBuffer": {
+    "estimatedBytes": "90163942",
+    "estimatedRows": "350407",
+    "oldestEntryTime": "1795693582185"
+  },
+  "tableReference": {
+    "datasetId": "crypto_solana_mainnet_us",
+    "projectId": "solana-data-sandbox",
+    "tableId": "Instructions"
+  },
+  "timePartitioning": {
+    "field": "block_timestamp",
+    "requirePartitionFilter": true,
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

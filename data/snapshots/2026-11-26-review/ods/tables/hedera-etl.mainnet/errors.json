@@ -1,0 +1,41 @@
+{
+  "creationTime": "1591035157010",
+  "description": "Hedera ETL Errors",
+  "etag": "etc+A2il2TetlySUKiN3AQ==",
+  "id": "hedera-etl:mainnet.errors",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1591035157138",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "0",
+  "numCurrentPhysicalBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "0",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "0",
+  "numTotalPhysicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "description": "Failed TableRow serialized to json string",
+        "name": "tableRow",
+        "type": "STRING"
+      },
+      {
+        "description": "Insert errors serialized to json string",
+        "name": "errors",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/hedera-etl/datasets/mainnet/tables/errors",
+  "tableReference": {
+    "datasetId": "mainnet",
+    "projectId": "hedera-etl",
+    "tableId": "errors"
+  },
+  "type": "TABLE"
+}

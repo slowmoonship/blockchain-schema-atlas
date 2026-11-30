@@ -1,0 +1,162 @@
+{
+  "creationTime": "1548355780184",
+  "description": "Traces exported using Parity trace module https://wiki.parity.io/JSONRPC-trace-module.\nData is exported using https://github.com/medvedev1088/ethereum-etl\n",
+  "etag": "oFooUQqPpF/qO4gxPTvFIQ==",
+  "id": "bigquery-public-data:crypto_ethereum_classic.traces",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1606138962741",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "86922492631",
+  "numCurrentPhysicalBytes": "8368108161",
+  "numLongTermBytes": "86922492631",
+  "numLongTermLogicalBytes": "86922492631",
+  "numLongTermPhysicalBytes": "8368108161",
+  "numPartitions": "1944",
+  "numRows": "227130552",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "86922492631",
+  "numTotalPhysicalBytes": "8368108161",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "Transaction hash where this trace was in",
+        "mode": "NULLABLE",
+        "name": "transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Integer of the transactions index position in the block",
+        "mode": "NULLABLE",
+        "name": "transaction_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Address of the sender, null when trace_type is genesis or reward",
+        "mode": "NULLABLE",
+        "name": "from_address",
+        "type": "STRING"
+      },
+      {
+        "description": "Address of the receiver if trace_type is call, address of new contract or null if trace_type is create, beneficiary address if trace_type is suicide, miner address if trace_type is reward, shareholder address if trace_type is genesis, WithdrawDAO address if trace_type is daofork",
+        "mode": "NULLABLE",
+        "name": "to_address",
+        "type": "STRING"
+      },
+      {
+        "description": "Value transferred in Wei",
+        "mode": "NULLABLE",
+        "name": "value",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "The data sent along with the message call",
+        "mode": "NULLABLE",
+        "name": "input",
+        "type": "STRING"
+      },
+      {
+        "description": "The output of the message call, bytecode of contract when trace_type is create",
+        "mode": "NULLABLE",
+        "name": "output",
+        "type": "STRING"
+      },
+      {
+        "description": "One of call, create, suicide, reward, genesis, daofork",
+        "mode": "REQUIRED",
+        "name": "trace_type",
+        "type": "STRING"
+      },
+      {
+        "description": "One of call, callcode, delegatecall, staticcall",
+        "mode": "NULLABLE",
+        "name": "call_type",
+        "type": "STRING"
+      },
+      {
+        "description": "One of block, uncle",
+        "mode": "NULLABLE",
+        "name": "reward_type",
+        "type": "STRING"
+      },
+      {
+        "description": "Gas provided with the message call",
+        "mode": "NULLABLE",
+        "name": "gas",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Gas used by the message call",
+        "mode": "NULLABLE",
+        "name": "gas_used",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Number of subtraces",
+        "mode": "NULLABLE",
+        "name": "subtraces",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Comma separated list of trace address in call tree",
+        "mode": "NULLABLE",
+        "name": "trace_address",
+        "type": "STRING"
+      },
+      {
+        "description": "Error if message call failed. This field doesn't contain top-level trace errors.",
+        "mode": "NULLABLE",
+        "name": "error",
+        "type": "STRING"
+      },
+      {
+        "description": "Either 1 (success) or 0 (failure, due to any operation that can cause the call itself or any top-level call to revert)",
+        "mode": "NULLABLE",
+        "name": "status",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Timestamp of the block where this trace was in",
+        "mode": "REQUIRED",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Block number where this trace was in",
+        "mode": "REQUIRED",
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Hash of the block where this trace was in",
+        "mode": "REQUIRED",
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Unique string that identifies the trace. For transaction-scoped traces it is {trace_type}_{transaction_hash}_{trace_address}. For block-scoped traces it is {trace_type}_{block_number}_{index_within_block}",
+        "name": "trace_id",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_ethereum_classic/tables/traces",
+  "tableReference": {
+    "datasetId": "crypto_ethereum_classic",
+    "projectId": "bigquery-public-data",
+    "tableId": "traces"
+  },
+  "timePartitioning": {
+    "field": "block_timestamp",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

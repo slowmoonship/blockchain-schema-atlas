@@ -1,0 +1,30 @@
+flowchart LR
+  n2e2f0cb6283d["accounts · VIEW"]
+  n6de13a167517["accounts_state · VIEW"]
+  nb8cb32f057a6["accounts_state_by_address · VIEW"]
+  nd255e9f7e049["blocks · VIEW"]
+  n0691defcbc5a["decoded_events · VIEW"]
+  n044f2712b02e["logs · VIEW"]
+  nc100dc628af6["receipts · VIEW"]
+  n15dcb6c367cf["token_transfers · VIEW"]
+  n752693429b06["traces · VIEW"]
+  n440d09568b89["transactions · VIEW"]
+  nef8fbb62b9de["transactions_by_from_address · VIEW"]
+  n937de8c1dcd9["transactions_by_to_address · VIEW"]
+  nc100dc628af6 -.->|"INFERRED · block_hash → block_hash"| nd255e9f7e049
+  nef8fbb62b9de -.->|"INFERRED · transaction_hash → transaction_hash"| n440d09568b89
+  n044f2712b02e -.->|"INFERRED · transaction_hash → transaction_hash"| n440d09568b89
+  nb8cb32f057a6 -.->|"INFERRED · block_hash → block_hash"| nd255e9f7e049
+  n752693429b06 -.->|"INFERRED · block_hash → block_hash"| nd255e9f7e049
+  n15dcb6c367cf -.->|"INFERRED · transaction_hash → transaction_hash"| n440d09568b89
+  n6de13a167517 -.->|"INFERRED · block_hash → block_hash"| nd255e9f7e049
+  n0691defcbc5a -.->|"INFERRED · block_hash → block_hash"| nd255e9f7e049
+  n0691defcbc5a -.->|"INFERRED · transaction_hash → transaction_hash"| n440d09568b89
+  n440d09568b89 -.->|"INFERRED · block_hash → block_hash"| nd255e9f7e049
+  n15dcb6c367cf -.->|"INFERRED · block_hash → block_hash"| nd255e9f7e049
+  n937de8c1dcd9 -.->|"INFERRED · transaction_hash → transaction_hash"| n440d09568b89
+  n937de8c1dcd9 -.->|"INFERRED · block_hash → block_hash"| nd255e9f7e049
+  n044f2712b02e -.->|"INFERRED · block_hash → block_hash"| nd255e9f7e049
+  nc100dc628af6 -.->|"INFERRED · transaction_hash → transaction_hash"| n440d09568b89
+  nef8fbb62b9de -.->|"INFERRED · block_hash → block_hash"| nd255e9f7e049
+  n752693429b06 -.->|"INFERRED · transaction_hash → transaction_hash"| n440d09568b89

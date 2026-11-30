@@ -1,0 +1,126 @@
+{
+  "creationTime": "1793204202396",
+  "description": "liquidity_pools partitioned by closed_at (day). Reads crypto_stellar.liquidity_pools_v2.",
+  "etag": "VX2NWTUD2gDkL18h+2X3ZA==",
+  "id": "crypto-stellar:crypto_stellar_views.liquidity_pools",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1793204202396",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numRows": "0",
+  "numTotalLogicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "name": "liquidity_pool_id",
+        "type": "STRING"
+      },
+      {
+        "name": "type",
+        "type": "STRING"
+      },
+      {
+        "name": "fee",
+        "type": "INTEGER"
+      },
+      {
+        "name": "trustline_count",
+        "type": "INTEGER"
+      },
+      {
+        "name": "pool_share_count",
+        "type": "FLOAT"
+      },
+      {
+        "name": "asset_a_type",
+        "type": "STRING"
+      },
+      {
+        "name": "asset_a_code",
+        "type": "STRING"
+      },
+      {
+        "name": "asset_a_issuer",
+        "type": "STRING"
+      },
+      {
+        "name": "asset_a_id",
+        "type": "INTEGER"
+      },
+      {
+        "name": "asset_a_amount",
+        "type": "FLOAT"
+      },
+      {
+        "name": "asset_b_type",
+        "type": "STRING"
+      },
+      {
+        "name": "asset_b_code",
+        "type": "STRING"
+      },
+      {
+        "name": "asset_b_issuer",
+        "type": "STRING"
+      },
+      {
+        "name": "asset_b_id",
+        "type": "INTEGER"
+      },
+      {
+        "name": "asset_b_amount",
+        "type": "FLOAT"
+      },
+      {
+        "name": "last_modified_ledger",
+        "type": "INTEGER"
+      },
+      {
+        "name": "ledger_entry_change",
+        "type": "INTEGER"
+      },
+      {
+        "name": "deleted",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "batch_id",
+        "type": "STRING"
+      },
+      {
+        "name": "batch_run_date",
+        "type": "DATETIME"
+      },
+      {
+        "name": "batch_insert_ts",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "closed_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "ledger_sequence",
+        "type": "INTEGER"
+      },
+      {
+        "name": "liquidity_pool_id_strkey",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar_views/tables/liquidity_pools",
+  "tableReference": {
+    "datasetId": "crypto_stellar_views",
+    "projectId": "crypto-stellar",
+    "tableId": "liquidity_pools"
+  },
+  "type": "VIEW",
+  "view": {
+    "query": "SELECT * FROM `crypto-stellar.crypto_stellar.liquidity_pools_v2`",
+    "useLegacySql": false
+  }
+}

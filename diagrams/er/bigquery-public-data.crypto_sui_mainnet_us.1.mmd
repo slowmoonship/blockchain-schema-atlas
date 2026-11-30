@@ -1,0 +1,20 @@
+flowchart LR
+  n497db989da78["CHECKPOINT · TABLE"]
+  n071eed345c55["EVENT · TABLE"]
+  nf0d173d99678["MOVE_CALL · CLONE"]
+  nafc9ba38cd1e["MOVE_CALL_OLD · TABLE"]
+  nf10352cf5b01["MOVE_PACKAGE · TABLE"]
+  nf7c4b61460c7["OBJECT · TABLE"]
+  n7061eb452382["TRANSACTION · TABLE"]
+  n2256a5a93516["TRANSACTION_OBJECT · TABLE"]
+  nd5b8eb06e198["ausd_token_objects · MATERIALIZED_VIEW"]
+  nc7b4bbf6b443["fdusd_token_objects · MATERIALIZED_VIEW"]
+  n85166c89b80f["pool_objects · MATERIALIZED_VIEW"]
+  nd1277c80fe85["sui_token_objects · MATERIALIZED_VIEW"]
+  n9bf634dc91c9["sui_token_objects_prev · MATERIALIZED_VIEW"]
+  n0b717ae00c38["suilend_main_pool_objects · MATERIALIZED_VIEW"]
+  nf0d173d99678 -.->|"INFERRED · transaction_digest → transaction_digest"| n7061eb452382
+  nafc9ba38cd1e -.->|"INFERRED · transaction_digest → transaction_digest"| n7061eb452382
+  n071eed345c55 -.->|"INFERRED · transaction_digest → transaction_digest"| n7061eb452382
+  n2256a5a93516 -.->|"INFERRED · transaction_digest → transaction_digest"| n7061eb452382
+  nf10352cf5b01 -.->|"INFERRED · transaction_digest → transaction_digest"| n7061eb452382

@@ -1,0 +1,70 @@
+{
+  "creationTime": "1788287544794",
+  "etag": "MIhmKZxWBNk4h8x0LNJlYQ==",
+  "id": "bigquery-public-data:crypto_ethereum.token_transfers",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1788287544794",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numRows": "0",
+  "numTotalLogicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "description": "ERC20 token address",
+        "name": "token_address",
+        "type": "STRING"
+      },
+      {
+        "description": "Address of the sender",
+        "name": "from_address",
+        "type": "STRING"
+      },
+      {
+        "description": "Address of the receiver",
+        "name": "to_address",
+        "type": "STRING"
+      },
+      {
+        "description": "Amount of tokens transferred (ERC20) / id of the token transferred (ERC721). Use safe_cast for casting to NUMERIC or FLOAT64",
+        "name": "value",
+        "type": "STRING"
+      },
+      {
+        "description": "Transaction hash",
+        "name": "transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "Log index in the transaction receipt",
+        "name": "log_index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Timestamp of the block where this transfer was in",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Block number where this transfer was in",
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Hash of the block where this transfer was in",
+        "name": "block_hash",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_ethereum/tables/token_transfers",
+  "tableReference": {
+    "datasetId": "crypto_ethereum",
+    "projectId": "bigquery-public-data",
+    "tableId": "token_transfers"
+  },
+  "type": "VIEW"
+}

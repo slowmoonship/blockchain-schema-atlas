@@ -1,0 +1,80 @@
+{
+  "creationTime": "1581059066683",
+  "description": "Live Ethereum data in bigquery-public-data.crypto_ethereum dataset",
+  "etag": "WrfCp1FTKEtis1RBGy3/pw==",
+  "id": "bigquery-public-data:ethereum_blockchain.live_logs",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1581059066801",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "0",
+  "numCurrentPhysicalBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "0",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "0",
+  "numTotalPhysicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "mode": "NULLABLE",
+        "name": "log_index",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "transaction_index",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "data",
+        "type": "STRING"
+      },
+      {
+        "mode": "REPEATED",
+        "name": "topics",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "block_hash",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/ethereum_blockchain/tables/live_logs",
+  "tableReference": {
+    "datasetId": "ethereum_blockchain",
+    "projectId": "bigquery-public-data",
+    "tableId": "live_logs"
+  },
+  "type": "VIEW",
+  "view": {
+    "query": "SELECT * FROM `bigquery-public-data.crypto_ethereum.logs`",
+    "useLegacySql": false
+  }
+}

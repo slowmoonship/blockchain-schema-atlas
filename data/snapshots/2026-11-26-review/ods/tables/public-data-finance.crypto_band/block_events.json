@@ -1,0 +1,86 @@
+{
+  "creationTime": "1614840654867",
+  "etag": "VaquiCLY8UKsPi1E3GvGgA==",
+  "id": "public-data-finance:crypto_band.block_events",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1632999003496",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "214707721215",
+  "numCurrentPhysicalBytes": "13073374844",
+  "numLongTermBytes": "214707721215",
+  "numLongTermLogicalBytes": "214707721215",
+  "numLongTermPhysicalBytes": "13073374844",
+  "numPartitions": "344",
+  "numRows": "3285547037",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "214707721215",
+  "numTotalPhysicalBytes": "13073374844",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_timestamp_truncated"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "mode": "NULLABLE",
+        "name": "block_height",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "block_timestamp",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "block_timestamp_truncated",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "event_type",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "block_event_type",
+        "type": "STRING"
+      },
+      {
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "key",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "value",
+            "type": "STRING"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "attributes",
+        "type": "RECORD"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/public-data-finance/datasets/crypto_band/tables/block_events",
+  "tableReference": {
+    "datasetId": "crypto_band",
+    "projectId": "public-data-finance",
+    "tableId": "block_events"
+  },
+  "timePartitioning": {
+    "field": "block_timestamp_truncated",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

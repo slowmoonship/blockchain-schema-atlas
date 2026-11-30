@@ -1,0 +1,121 @@
+{
+  "clustering": {
+    "fields": [
+      "block_timestamp",
+      "blockmetadata_tx_version",
+      "proposer",
+      "round"
+    ]
+  },
+  "creationTime": "1713443551543",
+  "etag": "aKacSL4ahLTQcpiL02vTIA==",
+  "id": "bigquery-public-data:crypto_aptos_mainnet_us.blocks",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795693513025",
+  "location": "US",
+  "numActiveLogicalBytes": "43084328755",
+  "numActivePhysicalBytes": "12367483255",
+  "numBytes": "243237108983",
+  "numCurrentPhysicalBytes": "67030387652",
+  "numLongTermBytes": "200152780228",
+  "numLongTermLogicalBytes": "200152780228",
+  "numLongTermPhysicalBytes": "55673215396",
+  "numPartitions": "1213",
+  "numRows": "1210651414",
+  "numTimeTravelPhysicalBytes": "1010310999",
+  "numTotalLogicalBytes": "243237108983",
+  "numTotalPhysicalBytes": "68040698651",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_height"
+      }
+    ]
+  },
+  "rangePartitioning": {
+    "field": "block_height",
+    "range": {
+      "end": "4000000000",
+      "interval": "1000000",
+      "start": "0"
+    }
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "The block's hash.",
+        "mode": "REQUIRED",
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "The timestamp of when the block was finalized.",
+        "mode": "REQUIRED",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The unix timestamp of when the block was finalized.",
+        "fields": [
+          {
+            "description": "The number of seconds since the unix epoch.",
+            "mode": "REQUIRED",
+            "name": "seconds",
+            "type": "INTEGER"
+          },
+          {
+            "description": "The number of nanoseconds that have elapsed since the beginning of the second specified in the seconds field.",
+            "mode": "REQUIRED",
+            "name": "nanos",
+            "type": "INTEGER"
+          }
+        ],
+        "mode": "REQUIRED",
+        "name": "block_unixtimestamp",
+        "type": "RECORD"
+      },
+      {
+        "description": "The block height.",
+        "mode": "REQUIRED",
+        "name": "block_height",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The transaction version belongs to the block metadata transaction.",
+        "mode": "REQUIRED",
+        "name": "blockmetadata_tx_version",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The shared counter used to select leaders during an epoch of the consensus protocol.",
+        "mode": "REQUIRED",
+        "name": "round",
+        "type": "INTEGER"
+      },
+      {
+        "description": "The previous vote blocks.",
+        "mode": "REQUIRED",
+        "name": "previous_block_votes_bitvec",
+        "type": "BYTES"
+      },
+      {
+        "description": "The address of the account that proposed the block.  Represented as a hex encoded 32 byte Aptos account address represented as a 64 character string, left-padded with zeros.",
+        "mode": "REQUIRED",
+        "name": "proposer",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_aptos_mainnet_us/tables/blocks",
+  "streamingBuffer": {
+    "estimatedBytes": "26224373",
+    "estimatedRows": "48662",
+    "oldestEntryTime": "1795689970933"
+  },
+  "tableReference": {
+    "datasetId": "crypto_aptos_mainnet_us",
+    "projectId": "bigquery-public-data",
+    "tableId": "blocks"
+  },
+  "type": "TABLE"
+}

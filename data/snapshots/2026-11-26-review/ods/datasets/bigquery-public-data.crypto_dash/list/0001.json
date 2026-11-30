@@ -1,0 +1,65 @@
+{
+  "etag": "tsSRU+GuYPq2y1sJZgCUgQ==",
+  "kind": "bigquery#tableList",
+  "tables": [
+    {
+      "creationTime": "1547202847271",
+      "id": "bigquery-public-data:crypto_dash.blocks",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_dash",
+        "projectId": "bigquery-public-data",
+        "tableId": "blocks"
+      },
+      "timePartitioning": {
+        "field": "timestamp_month",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1547203065435",
+      "id": "bigquery-public-data:crypto_dash.inputs",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_dash",
+        "projectId": "bigquery-public-data",
+        "tableId": "inputs"
+      },
+      "type": "VIEW",
+      "view": {
+        "useLegacySql": false
+      }
+    },
+    {
+      "creationTime": "1547203086264",
+      "id": "bigquery-public-data:crypto_dash.outputs",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_dash",
+        "projectId": "bigquery-public-data",
+        "tableId": "outputs"
+      },
+      "type": "VIEW",
+      "view": {
+        "useLegacySql": false
+      }
+    },
+    {
+      "creationTime": "1547203032636",
+      "id": "bigquery-public-data:crypto_dash.transactions",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_dash",
+        "projectId": "bigquery-public-data",
+        "tableId": "transactions"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp_month",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    }
+  ],
+  "totalItems": 4
+}

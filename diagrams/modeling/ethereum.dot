@@ -1,0 +1,23 @@
+digraph model {
+  graph [rankdir=LR, bgcolor="#ffffff", pad=0.25, nodesep=0.33, ranksep=0.65, labelloc=t, labeljust=l, fontname="Noto Sans CJK SC", fontsize=16];
+  label="Ethereum · 数据仓库模型\nP 协议   D 声明   I 推测   W 仓库   L 文档";
+  node [shape=box, style="rounded,filled", color="#335a76", fillcolor="#eef4f8", fontcolor="#17324a", fontname="Noto Sans CJK SC", fontsize=12, margin="0.18,0.10"];
+  edge [fontname="Noto Sans CJK SC", fontsize=10, arrowsize=0.66];
+  n86353e9c60d2 [label="blocks\n区块与共识"];
+  n200e0224a26e [label="transactions\n交易"];
+  nb1c22367b405 [label="receipts\n执行结果"];
+  na05264829bc6 [label="logs\n事件与日志"];
+  nd30c22e785be [label="decoded_events\n事件与日志"];
+  n40c9c796189f [label="traces\n内部调用与指令"];
+  n421a84c38a7d [label="accounts_state\n账户状态"];
+  na3c953922745 [label="transactions_by_to_address\n查询优化入口"];
+  n86353e9c60d2 -> n200e0224a26e [label="P · 区块包含交易", color="#245f64", fontcolor="#245f64", style=solid];
+  n200e0224a26e -> nb1c22367b405 [label="P · 交易产生回执", color="#245f64", fontcolor="#245f64", style=solid];
+  nb1c22367b405 -> na05264829bc6 [label="P · 回执记录日志", color="#245f64", fontcolor="#245f64", style=solid];
+  na05264829bc6 -> nd30c22e785be [label="W · 解码事件另行发布", color="#6a4977", fontcolor="#6a4977", style=solid];
+  n200e0224a26e -> n40c9c796189f [label="W · 另行发布调用轨迹", color="#6a4977", fontcolor="#6a4977", style=solid];
+  n200e0224a26e -> na3c953922745 [label="W · 另有地址查询入口", color="#6a4977", fontcolor="#6a4977", style=solid];
+  n421a84c38a7d -> n86353e9c60d2 [label="I · 候选区块哈希", color="#876320", fontcolor="#876320", style=dashed, constraint=false];
+  n200e0224a26e -> n86353e9c60d2 [label="L · 文档关系 block_number", color="#465a70", fontcolor="#465a70", style=solid];
+  nb1c22367b405 -> n200e0224a26e [label="L · 文档关系 block_number + transaction_hash", color="#465a70", fontcolor="#465a70", style=solid];
+}

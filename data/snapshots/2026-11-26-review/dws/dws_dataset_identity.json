@@ -1,0 +1,834 @@
+[
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "tektonic_x402",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "1035301635708",
+    "resource_identity": "1035301635708.tektonic_x402"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "crypto_aleo_mainnet",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "871317139806",
+    "resource_identity": "871317139806.crypto_aleo_mainnet"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "arbitrum_one_eu",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "938420344946",
+    "resource_identity": "938420344946.arbitrum_one_eu"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "arbitrum_one_us",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "938420344946",
+    "resource_identity": "938420344946.arbitrum_one_us"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "avalanche_contract_chain_eu",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "938420344946",
+    "resource_identity": "938420344946.avalanche_contract_chain_eu"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "avalanche_contract_chain_us",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "938420344946",
+    "resource_identity": "938420344946.avalanche_contract_chain_us"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "cronos_mainnet_eu",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "938420344946",
+    "resource_identity": "938420344946.cronos_mainnet_eu"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "cronos_mainnet_us",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "938420344946",
+    "resource_identity": "938420344946.cronos_mainnet_us"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "ethereum_goerli_eu",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "938420344946",
+    "resource_identity": "938420344946.ethereum_goerli_eu"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "ethereum_goerli_us",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "938420344946",
+    "resource_identity": "938420344946.ethereum_goerli_us"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "ethereum_mainnet_eu",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "938420344946",
+    "resource_identity": "938420344946.ethereum_mainnet_eu"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "ethereum_mainnet_us",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "938420344946",
+    "resource_identity": "938420344946.ethereum_mainnet_us"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "fantom_opera_eu",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "938420344946",
+    "resource_identity": "938420344946.fantom_opera_eu"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "fantom_opera_us",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "938420344946",
+    "resource_identity": "938420344946.fantom_opera_us"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "optimism_mainnet_eu",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "938420344946",
+    "resource_identity": "938420344946.optimism_mainnet_eu"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "optimism_mainnet_us",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "938420344946",
+    "resource_identity": "938420344946.optimism_mainnet_us"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "polygon_mainnet_eu",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "938420344946",
+    "resource_identity": "938420344946.polygon_mainnet_eu"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "polygon_mainnet_us",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "938420344946",
+    "resource_identity": "938420344946.polygon_mainnet_us"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "tron_mainnet_eu",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "938420344946",
+    "resource_identity": "938420344946.tron_mainnet_eu"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "tron_mainnet_us",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "938420344946",
+    "resource_identity": "938420344946.tron_mainnet_us"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "base_mainnet",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "base-data-pdp",
+    "resource_identity": "base-data-pdp.base_mainnet"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "0g_mainnet",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "bigquery-public-data",
+    "resource_identity": "bigquery-public-data.0g_mainnet"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "aleo_blockchain",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "bigquery-public-data",
+    "resource_identity": "bigquery-public-data.aleo_blockchain"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "bitcoin_blockchain",
+    "evidence": "REGISTERED_ID",
+    "location": "US",
+    "project_id": "bigquery-public-data",
+    "resource_identity": "bigquery-public-data.bitcoin_blockchain"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "blockchain_analytics_ethereum_mainnet_us",
+    "evidence": "LINKED_SOURCE",
+    "location": "US",
+    "project_id": "bigquery-public-data",
+    "resource_identity": "267067226573.ethereum_us"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "crypto_aptos_mainnet_us",
+    "evidence": "LINKED_SOURCE",
+    "location": "US",
+    "project_id": "bigquery-public-data",
+    "resource_identity": "487975363010.crypto_aptos_mainnet_us"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "crypto_aptos_testnet_us",
+    "evidence": "LINKED_SOURCE",
+    "location": "US",
+    "project_id": "bigquery-public-data",
+    "resource_identity": "487975363010.crypto_aptos_testnet_us"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "crypto_avalanche",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "bigquery-public-data",
+    "resource_identity": "bigquery-public-data.crypto_avalanche"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "crypto_band",
+    "evidence": "REGISTERED_ID",
+    "location": "US",
+    "project_id": "bigquery-public-data",
+    "resource_identity": "bigquery-public-data.crypto_band"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "crypto_bitcoin",
+    "evidence": "LINKED_SOURCE",
+    "location": "US",
+    "project_id": "bigquery-public-data",
+    "resource_identity": "267067226573.bitcoin_us"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "crypto_bitcoin_cash",
+    "evidence": "REGISTERED_ID",
+    "location": "US",
+    "project_id": "bigquery-public-data",
+    "resource_identity": "bigquery-public-data.crypto_bitcoin_cash"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "crypto_dash",
+    "evidence": "REGISTERED_ID",
+    "location": "US",
+    "project_id": "bigquery-public-data",
+    "resource_identity": "bigquery-public-data.crypto_dash"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "crypto_dogecoin",
+    "evidence": "REGISTERED_ID",
+    "location": "US",
+    "project_id": "bigquery-public-data",
+    "resource_identity": "bigquery-public-data.crypto_dogecoin"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "crypto_ethereum",
+    "evidence": "LINKED_SOURCE",
+    "location": "US",
+    "project_id": "bigquery-public-data",
+    "resource_identity": "267067226573.crypto_ethereum_us"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "crypto_ethereum_classic",
+    "evidence": "REGISTERED_ID",
+    "location": "US",
+    "project_id": "bigquery-public-data",
+    "resource_identity": "bigquery-public-data.crypto_ethereum_classic"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "crypto_iotex",
+    "evidence": "REGISTERED_ID",
+    "location": "US",
+    "project_id": "bigquery-public-data",
+    "resource_identity": "bigquery-public-data.crypto_iotex"
+  },
+  {
+    "accessibility": "METADATA_ONLY",
+    "dataset_id": "crypto_kusama",
+    "evidence": "REGISTERED_ID",
+    "location": "US",
+    "project_id": "bigquery-public-data",
+    "resource_identity": "bigquery-public-data.crypto_kusama"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "crypto_litecoin",
+    "evidence": "REGISTERED_ID",
+    "location": "US",
+    "project_id": "bigquery-public-data",
+    "resource_identity": "bigquery-public-data.crypto_litecoin"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "crypto_multiversx_mainnet_eu",
+    "evidence": "LINKED_SOURCE",
+    "location": "EU",
+    "project_id": "bigquery-public-data",
+    "resource_identity": "667383445384.crypto_multiversx_mainnet_eu"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "crypto_near_mainnet",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "bigquery-public-data",
+    "resource_identity": "bigquery-public-data.crypto_near_mainnet"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "crypto_near_mainnet_us",
+    "evidence": "LINKED_SOURCE",
+    "location": "us-east1",
+    "project_id": "bigquery-public-data",
+    "resource_identity": "221971855968.crypto_near_mainnet_us"
+  },
+  {
+    "accessibility": "METADATA_ONLY",
+    "dataset_id": "crypto_polkadot",
+    "evidence": "REGISTERED_ID",
+    "location": "US",
+    "project_id": "bigquery-public-data",
+    "resource_identity": "bigquery-public-data.crypto_polkadot"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "crypto_polygon",
+    "evidence": "LINKED_SOURCE",
+    "location": "US",
+    "project_id": "bigquery-public-data",
+    "resource_identity": "1075678564676.crypto_polygon"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "crypto_polygon_mumbai",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "bigquery-public-data",
+    "resource_identity": "bigquery-public-data.crypto_polygon_mumbai"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "crypto_solana_mainnet_us",
+    "evidence": "LINKED_SOURCE",
+    "location": "us-central1",
+    "project_id": "bigquery-public-data",
+    "resource_identity": "208882271657.crypto_solana_mainnet_us"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "crypto_sui_mainnet_us",
+    "evidence": "LINKED_SOURCE",
+    "location": "US",
+    "project_id": "bigquery-public-data",
+    "resource_identity": "818648048405.crypto_sui_mainnet"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "crypto_tezos",
+    "evidence": "REGISTERED_ID",
+    "location": "US",
+    "project_id": "bigquery-public-data",
+    "resource_identity": "bigquery-public-data.crypto_tezos"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "crypto_theta",
+    "evidence": "REGISTERED_ID",
+    "location": "US",
+    "project_id": "bigquery-public-data",
+    "resource_identity": "bigquery-public-data.crypto_theta"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "crypto_zcash",
+    "evidence": "REGISTERED_ID",
+    "location": "US",
+    "project_id": "bigquery-public-data",
+    "resource_identity": "bigquery-public-data.crypto_zcash"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "crypto_zilliqa",
+    "evidence": "REGISTERED_ID",
+    "location": "US",
+    "project_id": "bigquery-public-data",
+    "resource_identity": "bigquery-public-data.crypto_zilliqa"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "ethereum_blockchain",
+    "evidence": "REGISTERED_ID",
+    "location": "US",
+    "project_id": "bigquery-public-data",
+    "resource_identity": "bigquery-public-data.ethereum_blockchain"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "goog_blockchain_arbitrum_one_us",
+    "evidence": "LINKED_SOURCE",
+    "location": "US",
+    "project_id": "bigquery-public-data",
+    "resource_identity": "267067226573.arbitrum_us"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "goog_blockchain_avalanche_contract_chain_us",
+    "evidence": "LINKED_SOURCE",
+    "location": "US",
+    "project_id": "bigquery-public-data",
+    "resource_identity": "267067226573.avalanche_us"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "goog_blockchain_cronos_mainnet_us",
+    "evidence": "LINKED_SOURCE",
+    "location": "US",
+    "project_id": "bigquery-public-data",
+    "resource_identity": "267067226573.cronos_us"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "goog_blockchain_ethereum_goerli_us",
+    "evidence": "LINKED_SOURCE",
+    "location": "US",
+    "project_id": "bigquery-public-data",
+    "resource_identity": "938420344946.ethereum_goerli_us"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "goog_blockchain_ethereum_mainnet_us",
+    "evidence": "LINKED_SOURCE",
+    "location": "US",
+    "project_id": "bigquery-public-data",
+    "resource_identity": "267067226573.ethereum_us"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "goog_blockchain_fantom_opera_us",
+    "evidence": "LINKED_SOURCE",
+    "location": "US",
+    "project_id": "bigquery-public-data",
+    "resource_identity": "938420344946.fantom_opera_us"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "goog_blockchain_optimism_mainnet_us",
+    "evidence": "LINKED_SOURCE",
+    "location": "US",
+    "project_id": "bigquery-public-data",
+    "resource_identity": "267067226573.optimism_us"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "goog_blockchain_polygon_mainnet_us",
+    "evidence": "LINKED_SOURCE",
+    "location": "US",
+    "project_id": "bigquery-public-data",
+    "resource_identity": "267067226573.polygon_us"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "goog_blockchain_tron_mainnet_us",
+    "evidence": "LINKED_SOURCE",
+    "location": "US",
+    "project_id": "bigquery-public-data",
+    "resource_identity": "267067226573.tron_us"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "mantra_mainnet",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "bigquery-public-data",
+    "resource_identity": "bigquery-public-data.mantra_mainnet"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "crypto_ethereum_classic",
+    "evidence": "REGISTERED_ID",
+    "location": "US",
+    "project_id": "classix-etc-data",
+    "resource_identity": "classix-etc-data.crypto_ethereum_classic"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "crypto_stellar",
+    "evidence": "REGISTERED_ID",
+    "location": "US",
+    "project_id": "crypto-stellar",
+    "resource_identity": "crypto-stellar.crypto_stellar"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "crypto_stellar_dbt",
+    "evidence": "REGISTERED_ID",
+    "location": "US",
+    "project_id": "crypto-stellar",
+    "resource_identity": "crypto-stellar.crypto_stellar_dbt"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "crypto_stellar_views",
+    "evidence": "REGISTERED_ID",
+    "location": "US",
+    "project_id": "crypto-stellar",
+    "resource_identity": "crypto-stellar.crypto_stellar_views"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "snapshots",
+    "evidence": "REGISTERED_ID",
+    "location": "US",
+    "project_id": "crypto-stellar",
+    "resource_identity": "crypto-stellar.snapshots"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "arbitrum_one_eu",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "goog-blockchain",
+    "resource_identity": "goog-blockchain.arbitrum_one_eu"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "arbitrum_one_us",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "goog-blockchain",
+    "resource_identity": "goog-blockchain.arbitrum_one_us"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "avalanche_contract_chain_eu",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "goog-blockchain",
+    "resource_identity": "goog-blockchain.avalanche_contract_chain_eu"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "avalanche_contract_chain_us",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "goog-blockchain",
+    "resource_identity": "goog-blockchain.avalanche_contract_chain_us"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "cronos_mainnet_eu",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "goog-blockchain",
+    "resource_identity": "goog-blockchain.cronos_mainnet_eu"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "cronos_mainnet_us",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "goog-blockchain",
+    "resource_identity": "goog-blockchain.cronos_mainnet_us"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "ethereum_goerli_eu",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "goog-blockchain",
+    "resource_identity": "goog-blockchain.ethereum_goerli_eu"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "ethereum_goerli_us",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "goog-blockchain",
+    "resource_identity": "goog-blockchain.ethereum_goerli_us"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "ethereum_mainnet_eu",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "goog-blockchain",
+    "resource_identity": "goog-blockchain.ethereum_mainnet_eu"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "ethereum_mainnet_us",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "goog-blockchain",
+    "resource_identity": "goog-blockchain.ethereum_mainnet_us"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "fantom_opera_eu",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "goog-blockchain",
+    "resource_identity": "goog-blockchain.fantom_opera_eu"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "fantom_opera_us",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "goog-blockchain",
+    "resource_identity": "goog-blockchain.fantom_opera_us"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "optimism_mainnet_eu",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "goog-blockchain",
+    "resource_identity": "goog-blockchain.optimism_mainnet_eu"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "optimism_mainnet_us",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "goog-blockchain",
+    "resource_identity": "goog-blockchain.optimism_mainnet_us"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "polygon_mainnet_eu",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "goog-blockchain",
+    "resource_identity": "goog-blockchain.polygon_mainnet_eu"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "polygon_mainnet_us",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "goog-blockchain",
+    "resource_identity": "goog-blockchain.polygon_mainnet_us"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "tron_mainnet_eu",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "goog-blockchain",
+    "resource_identity": "goog-blockchain.tron_mainnet_eu"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "tron_mainnet_us",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "goog-blockchain",
+    "resource_identity": "goog-blockchain.tron_mainnet_us"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "mainnet",
+    "evidence": "REGISTERED_ID",
+    "location": "US",
+    "project_id": "hedera-etl",
+    "resource_identity": "hedera-etl.mainnet"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "crypto_ethereum",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "lakehouse-public-data",
+    "resource_identity": "lakehouse-public-data.crypto_ethereum"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "crypto_celo",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "nansen-public-data",
+    "resource_identity": "nansen-public-data.crypto_celo"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "crypto_fantom",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "nansen-public-data",
+    "resource_identity": "nansen-public-data.crypto_fantom"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "algorand_mainnet_daily",
+    "evidence": "REGISTERED_ID",
+    "location": "US",
+    "project_id": "nodely-data-pub",
+    "resource_identity": "nodely-data-pub.algorand_mainnet_daily"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "crypto_band",
+    "evidence": "REGISTERED_ID",
+    "location": "US",
+    "project_id": "public-data-finance",
+    "resource_identity": "public-data-finance.crypto_band"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "crypto_ethereum2",
+    "evidence": "REGISTERED_ID",
+    "location": "US",
+    "project_id": "public-data-finance",
+    "resource_identity": "public-data-finance.crypto_ethereum2"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "crypto_ethereum2_medalla",
+    "evidence": "REGISTERED_ID",
+    "location": "US",
+    "project_id": "public-data-finance",
+    "resource_identity": "public-data-finance.crypto_ethereum2_medalla"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "crypto_ethereum_kovan",
+    "evidence": "REGISTERED_ID",
+    "location": "US",
+    "project_id": "public-data-finance",
+    "resource_identity": "public-data-finance.crypto_ethereum_kovan"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "crypto_iotex",
+    "evidence": "REGISTERED_ID",
+    "location": "US",
+    "project_id": "public-data-finance",
+    "resource_identity": "public-data-finance.crypto_iotex"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "crypto_klaytn",
+    "evidence": "REGISTERED_ID",
+    "location": "US",
+    "project_id": "public-data-finance",
+    "resource_identity": "public-data-finance.crypto_klaytn"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "crypto_polygon",
+    "evidence": "REGISTERED_ID",
+    "location": "US",
+    "project_id": "public-data-finance",
+    "resource_identity": "public-data-finance.crypto_polygon"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "crypto_tezos",
+    "evidence": "REGISTERED_ID",
+    "location": "US",
+    "project_id": "public-data-finance",
+    "resource_identity": "public-data-finance.crypto_tezos"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "crypto_theta",
+    "evidence": "REGISTERED_ID",
+    "location": "US",
+    "project_id": "public-data-finance",
+    "resource_identity": "public-data-finance.crypto_theta"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "crypto_zilliqa",
+    "evidence": "REGISTERED_ID",
+    "location": "US",
+    "project_id": "public-data-finance",
+    "resource_identity": "public-data-finance.crypto_zilliqa"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "crypto_solana_mainnet_us",
+    "evidence": "REGISTERED_ID",
+    "location": "us-central1",
+    "project_id": "solana-data-sandbox",
+    "resource_identity": "solana-data-sandbox.crypto_solana_mainnet_us"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "ens",
+    "evidence": "REGISTERED_ID",
+    "location": "US",
+    "project_id": "web3-publicgoods",
+    "resource_identity": "web3-publicgoods.ens"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "mempool_dumpster",
+    "evidence": "REGISTERED_ID",
+    "location": "US",
+    "project_id": "web3-publicgoods",
+    "resource_identity": "web3-publicgoods.mempool_dumpster"
+  },
+  {
+    "accessibility": "UNAVAILABLE",
+    "dataset_id": "tektonic_x402",
+    "evidence": "REGISTERED_ID",
+    "location": null,
+    "project_id": "web3-publicgoods",
+    "resource_identity": "web3-publicgoods.tektonic_x402"
+  },
+  {
+    "accessibility": "ACCESSIBLE",
+    "dataset_id": "fullhistory",
+    "evidence": "REGISTERED_ID",
+    "location": "US",
+    "project_id": "xrpledgerdata",
+    "resource_identity": "xrpledgerdata.fullhistory"
+  }
+]

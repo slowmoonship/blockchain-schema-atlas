@@ -1,0 +1,107 @@
+{
+  "etag": "AjKltNuME0lxJ4DuwYcTpw==",
+  "kind": "bigquery#tableList",
+  "tables": [
+    {
+      "clustering": {
+        "fields": [
+          "block_timestamp"
+        ]
+      },
+      "creationTime": "1701719153837",
+      "id": "bigquery-public-data:goog_blockchain_fantom_opera_us.blocks",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "goog_blockchain_fantom_opera_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "blocks"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "block_timestamp"
+        ]
+      },
+      "creationTime": "1716927024052",
+      "id": "bigquery-public-data:goog_blockchain_fantom_opera_us.decoded_events",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "goog_blockchain_fantom_opera_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "decoded_events"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "block_timestamp"
+        ]
+      },
+      "creationTime": "1701719153792",
+      "id": "bigquery-public-data:goog_blockchain_fantom_opera_us.logs",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "goog_blockchain_fantom_opera_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "logs"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "block_timestamp"
+        ]
+      },
+      "creationTime": "1701719153822",
+      "id": "bigquery-public-data:goog_blockchain_fantom_opera_us.receipts",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "goog_blockchain_fantom_opera_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "receipts"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "block_timestamp"
+        ]
+      },
+      "creationTime": "1701719153797",
+      "id": "bigquery-public-data:goog_blockchain_fantom_opera_us.transactions",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "goog_blockchain_fantom_opera_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "transactions"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp",
+        "type": "MONTH"
+      },
+      "type": "TABLE"
+    }
+  ],
+  "totalItems": 5
+}

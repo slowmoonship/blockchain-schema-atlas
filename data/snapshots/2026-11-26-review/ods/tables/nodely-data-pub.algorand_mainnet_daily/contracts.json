@@ -1,0 +1,184 @@
+{
+  "clustering": {
+    "fields": [
+      "contract_id"
+    ]
+  },
+  "creationTime": "1795651895133",
+  "description": "Algorand mainnet contracts. See: https://nodely.io/docs/public/bigquery",
+  "etag": "KpNeZQF1ApXKpB+QbWLtwA==",
+  "id": "nodely-data-pub:algorand_mainnet_daily.contracts",
+  "kind": "bigquery#table",
+  "labels": {
+    "status": "production"
+  },
+  "lastModifiedTime": "1795651931679",
+  "location": "US",
+  "numActiveLogicalBytes": "6197306653",
+  "numActivePhysicalBytes": "353173763",
+  "numBytes": "6197306653",
+  "numCurrentPhysicalBytes": "353173763",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numPartitions": "73",
+  "numRows": "49199016",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "6197306653",
+  "numTotalPhysicalBytes": "353173763",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "Id of the contract (app)",
+        "mode": "REQUIRED",
+        "name": "contract_id",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Block the contract was created at",
+        "mode": "REQUIRED",
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Timestamp the contract was created at",
+        "mode": "REQUIRED",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Addr_id of the creating account",
+        "mode": "REQUIRED",
+        "name": "creator_addr_id",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Is the contract deleted",
+        "mode": "REQUIRED",
+        "name": "is_deleted",
+        "type": "BOOLEAN"
+      },
+      {
+        "description": "Block numnber the contract got deleted at",
+        "mode": "NULLABLE",
+        "name": "closed_at",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Timestamp the contract got deleted at",
+        "mode": "NULLABLE",
+        "name": "closed_at_ts",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "Contract byte code",
+        "mode": "NULLABLE",
+        "name": "code",
+        "type": "BYTES"
+      },
+      {
+        "description": "SHA256 of the contract bytecode",
+        "mode": "NULLABLE",
+        "name": "code_hash_sha256",
+        "type": "BYTES"
+      },
+      {
+        "description": "Contract clear bytecode",
+        "mode": "NULLABLE",
+        "name": "clear_code",
+        "type": "BYTES"
+      },
+      {
+        "description": "SHA256 of the contract clear bytecodwe",
+        "mode": "NULLABLE",
+        "name": "clear_code_hash_sha256",
+        "type": "BYTES"
+      },
+      {
+        "description": "Id of account address of the contract",
+        "mode": "NULLABLE",
+        "name": "addr_id",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Number of boxes this contract holds",
+        "mode": "REQUIRED",
+        "name": "boxes",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Number of addresses that ever opted into this contract",
+        "mode": "REQUIRED",
+        "name": "users",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Number of addresses that are not opted into the contract",
+        "mode": "REQUIRED",
+        "name": "users_current",
+        "type": "INTEGER"
+      },
+      {
+        "description": "Row version (block number), use the latest one",
+        "mode": "REQUIRED",
+        "name": "row_ver",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/nodely-data-pub/datasets/algorand_mainnet_daily/tables/contracts",
+  "tableConstraints": {
+    "foreignKeys": [
+      {
+        "columnReferences": [
+          {
+            "referencedColumn": "addr_id",
+            "referencingColumn": "addr_id"
+          }
+        ],
+        "name": "fk$1",
+        "referencedTable": {
+          "datasetId": "algorand_mainnet_daily",
+          "projectId": "nodely-data-pub",
+          "tableId": "accounts"
+        }
+      },
+      {
+        "columnReferences": [
+          {
+            "referencedColumn": "addr_id",
+            "referencingColumn": "creator_addr_id"
+          }
+        ],
+        "name": "fk$2",
+        "referencedTable": {
+          "datasetId": "algorand_mainnet_daily",
+          "projectId": "nodely-data-pub",
+          "tableId": "accounts"
+        }
+      }
+    ],
+    "primaryKey": {
+      "columns": [
+        "contract_id"
+      ]
+    }
+  },
+  "tableReference": {
+    "datasetId": "algorand_mainnet_daily",
+    "projectId": "nodely-data-pub",
+    "tableId": "contracts"
+  },
+  "timePartitioning": {
+    "field": "block_timestamp",
+    "type": "MONTH"
+  },
+  "type": "TABLE"
+}

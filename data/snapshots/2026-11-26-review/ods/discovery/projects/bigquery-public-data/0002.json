@@ -1,0 +1,2687 @@
+{
+  "datasets": [
+    {
+      "datasetReference": {
+        "datasetId": "idc_v14",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:idc_v14",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "idc_v14_clinical",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:idc_v14_clinical",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "idc_v15",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:idc_v15",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "idc_v15_clinical",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:idc_v15_clinical",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "idc_v16",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:idc_v16",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "idc_v16_clinical",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:idc_v16_clinical",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "idc_v17",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:idc_v17",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "idc_v17_clinical",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:idc_v17_clinical",
+      "kind": "bigquery#dataset",
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "idc_v18",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:idc_v18",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "idc_v18_clinical",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:idc_v18_clinical",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "idc_v19",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:idc_v19",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "idc_v19_clinical",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:idc_v19_clinical",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "idc_v2",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:idc_v2",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "idc_v20",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:idc_v20",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "idc_v20_clinical",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:idc_v20_clinical",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "idc_v21",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:idc_v21",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "idc_v21_clinical",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:idc_v21_clinical",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "idc_v22",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:idc_v22",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "idc_v22_clinical",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:idc_v22_clinical",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "idc_v23",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:idc_v23",
+      "kind": "bigquery#dataset",
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "idc_v23_clinical",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:idc_v23_clinical",
+      "kind": "bigquery#dataset",
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "idc_v24",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:idc_v24",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "idc_v24_clinical",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:idc_v24_clinical",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "idc_v25",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:idc_v25",
+      "kind": "bigquery#dataset",
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "idc_v25_clinical",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:idc_v25_clinical",
+      "kind": "bigquery#dataset",
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "idc_v3",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:idc_v3",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "idc_v4",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:idc_v4",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "idc_v5",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:idc_v5",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "idc_v6",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:idc_v6",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "idc_v7",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:idc_v7",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "idc_v8",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:idc_v8",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "idc_v9",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:idc_v9",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "imdb",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:imdb",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "immune_epitope_db",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:immune_epitope_db",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public",
+        "freebqcovid": "freebqcovid"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "iowa_liquor_sales",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:iowa_liquor_sales",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "iowa_liquor_sales_forecasting",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:iowa_liquor_sales_forecasting",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "irs_990",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:irs_990",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "labeled_patents",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:labeled_patents",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "catalogSource": "BIGLAKE",
+      "datasetReference": {
+        "datasetId": "lakehouse-public-data.austin_bikeshare",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:lakehouse-public-data.austin_bikeshare",
+      "kind": "bigquery#dataset",
+      "location": "us-east1",
+      "type": "BIGLAKE_ICEBERG"
+    },
+    {
+      "catalogSource": "BIGLAKE",
+      "datasetReference": {
+        "datasetId": "lakehouse-public-data.bls",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:lakehouse-public-data.bls",
+      "kind": "bigquery#dataset",
+      "location": "us-east1",
+      "type": "BIGLAKE_ICEBERG"
+    },
+    {
+      "catalogSource": "BIGLAKE",
+      "datasetReference": {
+        "datasetId": "lakehouse-public-data.census_bureau_acs",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:lakehouse-public-data.census_bureau_acs",
+      "kind": "bigquery#dataset",
+      "location": "us-east1",
+      "type": "BIGLAKE_ICEBERG"
+    },
+    {
+      "catalogSource": "BIGLAKE",
+      "datasetReference": {
+        "datasetId": "lakehouse-public-data.chicago_taxi_trips",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:lakehouse-public-data.chicago_taxi_trips",
+      "kind": "bigquery#dataset",
+      "location": "us-east1",
+      "type": "BIGLAKE_ICEBERG"
+    },
+    {
+      "catalogSource": "BIGLAKE",
+      "datasetReference": {
+        "datasetId": "lakehouse-public-data.crypto_ethereum",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:lakehouse-public-data.crypto_ethereum",
+      "kind": "bigquery#dataset",
+      "location": "us-east1",
+      "type": "BIGLAKE_ICEBERG"
+    },
+    {
+      "catalogSource": "BIGLAKE",
+      "datasetReference": {
+        "datasetId": "lakehouse-public-data.ga4_obfuscated_sample_ecommerce",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:lakehouse-public-data.ga4_obfuscated_sample_ecommerce",
+      "kind": "bigquery#dataset",
+      "location": "us-east1",
+      "type": "BIGLAKE_ICEBERG"
+    },
+    {
+      "catalogSource": "BIGLAKE",
+      "datasetReference": {
+        "datasetId": "lakehouse-public-data.geo_openstreetmap",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:lakehouse-public-data.geo_openstreetmap",
+      "kind": "bigquery#dataset",
+      "location": "us-east1",
+      "type": "BIGLAKE_ICEBERG"
+    },
+    {
+      "catalogSource": "BIGLAKE",
+      "datasetReference": {
+        "datasetId": "lakehouse-public-data.geo_us_boundaries",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:lakehouse-public-data.geo_us_boundaries",
+      "kind": "bigquery#dataset",
+      "location": "us-east1",
+      "type": "BIGLAKE_ICEBERG"
+    },
+    {
+      "catalogSource": "BIGLAKE",
+      "datasetReference": {
+        "datasetId": "lakehouse-public-data.github_repos",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:lakehouse-public-data.github_repos",
+      "kind": "bigquery#dataset",
+      "location": "us-east1",
+      "type": "BIGLAKE_ICEBERG"
+    },
+    {
+      "catalogSource": "BIGLAKE",
+      "datasetReference": {
+        "datasetId": "lakehouse-public-data.google_trends",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:lakehouse-public-data.google_trends",
+      "kind": "bigquery#dataset",
+      "location": "us-east1",
+      "type": "BIGLAKE_ICEBERG"
+    },
+    {
+      "catalogSource": "BIGLAKE",
+      "datasetReference": {
+        "datasetId": "lakehouse-public-data.imdb",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:lakehouse-public-data.imdb",
+      "kind": "bigquery#dataset",
+      "location": "us-east1",
+      "type": "BIGLAKE_ICEBERG"
+    },
+    {
+      "catalogSource": "BIGLAKE",
+      "datasetReference": {
+        "datasetId": "lakehouse-public-data.iowa_liquor_sales",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:lakehouse-public-data.iowa_liquor_sales",
+      "kind": "bigquery#dataset",
+      "location": "us-east1",
+      "type": "BIGLAKE_ICEBERG"
+    },
+    {
+      "catalogSource": "BIGLAKE",
+      "datasetReference": {
+        "datasetId": "lakehouse-public-data.ml_datasets",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:lakehouse-public-data.ml_datasets",
+      "kind": "bigquery#dataset",
+      "location": "us-east1",
+      "type": "BIGLAKE_ICEBERG"
+    },
+    {
+      "catalogSource": "BIGLAKE",
+      "datasetReference": {
+        "datasetId": "lakehouse-public-data.new_york_citibike",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:lakehouse-public-data.new_york_citibike",
+      "kind": "bigquery#dataset",
+      "location": "us-east1",
+      "type": "BIGLAKE_ICEBERG"
+    },
+    {
+      "catalogSource": "BIGLAKE",
+      "datasetReference": {
+        "datasetId": "lakehouse-public-data.new_york_taxi_trips",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:lakehouse-public-data.new_york_taxi_trips",
+      "kind": "bigquery#dataset",
+      "location": "us-east1",
+      "type": "BIGLAKE_ICEBERG"
+    },
+    {
+      "catalogSource": "BIGLAKE",
+      "datasetReference": {
+        "datasetId": "lakehouse-public-data.noaa_gsod",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:lakehouse-public-data.noaa_gsod",
+      "kind": "bigquery#dataset",
+      "location": "us-east1",
+      "type": "BIGLAKE_ICEBERG"
+    },
+    {
+      "catalogSource": "BIGLAKE",
+      "datasetReference": {
+        "datasetId": "lakehouse-public-data.sec_quarterly_financials",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:lakehouse-public-data.sec_quarterly_financials",
+      "kind": "bigquery#dataset",
+      "location": "us-east1",
+      "type": "BIGLAKE_ICEBERG"
+    },
+    {
+      "catalogSource": "BIGLAKE",
+      "datasetReference": {
+        "datasetId": "lakehouse-public-data.stackoverflow",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:lakehouse-public-data.stackoverflow",
+      "kind": "bigquery#dataset",
+      "location": "us-east1",
+      "type": "BIGLAKE_ICEBERG"
+    },
+    {
+      "catalogSource": "BIGLAKE",
+      "datasetReference": {
+        "datasetId": "lakehouse-public-data.tpc_ds_1g",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:lakehouse-public-data.tpc_ds_1g",
+      "kind": "bigquery#dataset",
+      "location": "us-east1",
+      "type": "BIGLAKE_ICEBERG"
+    },
+    {
+      "catalogSource": "BIGLAKE",
+      "datasetReference": {
+        "datasetId": "lakehouse-public-data.wikipedia",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:lakehouse-public-data.wikipedia",
+      "kind": "bigquery#dataset",
+      "location": "us-east1",
+      "type": "BIGLAKE_ICEBERG"
+    },
+    {
+      "catalogSource": "BIGLAKE",
+      "datasetReference": {
+        "datasetId": "lakehouse-public-data.world_bank_health_population",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:lakehouse-public-data.world_bank_health_population",
+      "kind": "bigquery#dataset",
+      "location": "us-east1",
+      "type": "BIGLAKE_ICEBERG"
+    },
+    {
+      "catalogSource": "BIGLAKE",
+      "datasetReference": {
+        "datasetId": "lakehouse-public-data.world_bank_wdi",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:lakehouse-public-data.world_bank_wdi",
+      "kind": "bigquery#dataset",
+      "location": "us-east1",
+      "type": "BIGLAKE_ICEBERG"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "libraries_io",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:libraries_io",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "listenbrainz",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:listenbrainz",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "london_bicycles",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:london_bicycles",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "EU",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "london_crime",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:london_crime",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "EU",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "london_fire_brigade",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:london_fire_brigade",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "EU",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "marec",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:marec",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "medicare",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:medicare",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "ml_datasets",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:ml_datasets",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "ml_datasets_uscentral1",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:ml_datasets_uscentral1",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "us-central1",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "modis_terra_net_primary_production",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:modis_terra_net_primary_production",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "moon_phases",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:moon_phases",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "multilingual_spoken_words_corpus",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:multilingual_spoken_words_corpus",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "nasa_wildfire",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:nasa_wildfire",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "national_water_model",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:national_water_model",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dataplex-data-documentation-published-location": "us-central1",
+        "dataplex-data-documentation-published-project": "bigquery-public-data",
+        "dataplex-data-documentation-published-scan": "ac6474457-f403-4c99-9d5b-6a3ef8d6b23d",
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "ncaa_basketball",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:ncaa_basketball",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dataplex-data-documentation-published-location": "us-central1",
+        "dataplex-data-documentation-published-project": "bigquery-public-data",
+        "dataplex-data-documentation-published-scan": "aaa19b694-a3e8-4f42-84b7-050f8465b71e",
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "nces_ipeds",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:nces_ipeds",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "new_york",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:new_york",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dataplex-data-documentation-published-location": "us-central1",
+        "dataplex-data-documentation-published-project": "bigquery-public-data",
+        "dataplex-data-documentation-published-scan": "ad84c1280-00ca-49c7-9128-d18b3a6f4397",
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "new_york_311",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:new_york_311",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "new_york_citibike",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:new_york_citibike",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "new_york_mv_collisions",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:new_york_mv_collisions",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "new_york_subway",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:new_york_subway",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "new_york_taxi_trips",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:new_york_taxi_trips",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "new_york_trees",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:new_york_trees",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "nhtsa_traffic_fatalities",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:nhtsa_traffic_fatalities",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "nih_gudid",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:nih_gudid",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "nih_sequence_read",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:nih_sequence_read",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "nlm_rxnorm",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:nlm_rxnorm",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "noaa_gfs_025_degree_0th_hour_estimates_via_google_data_commons",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:noaa_gfs_025_degree_0th_hour_estimates_via_google_data_commons",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dataplex-data-documentation-published-location": "us-central1",
+        "dataplex-data-documentation-published-project": "bigquery-public-data",
+        "dataplex-data-documentation-published-scan": "a2c833f88-255a-4dc7-9b5c-e5b8de71cad5"
+      },
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "noaa_global_forecast_system",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:noaa_global_forecast_system",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "noaa_global_forecast_system_2weeks",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:noaa_global_forecast_system_2weeks",
+      "kind": "bigquery#dataset",
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "noaa_goes16",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:noaa_goes16",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "noaa_goes17",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:noaa_goes17",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "noaa_gsod",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:noaa_gsod",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "noaa_historic_severe_storms",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:noaa_historic_severe_storms",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "noaa_hurricanes",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:noaa_hurricanes",
+      "kind": "bigquery#dataset",
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "noaa_icoads",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:noaa_icoads",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "noaa_lightning",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:noaa_lightning",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dataplex-data-documentation-published-location": "us-central1",
+        "dataplex-data-documentation-published-project": "bigquery-public-data",
+        "dataplex-data-documentation-published-scan": "a5cdc8a9d-51ce-4f5d-8870-e55b7256a887"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "noaa_passive_acoustic_index",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:noaa_passive_acoustic_index",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "noaa_passive_bioacoustic",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:noaa_passive_bioacoustic",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "noaa_pifsc_metadata",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:noaa_pifsc_metadata",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "noaa_preliminary_severe_storms",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:noaa_preliminary_severe_storms",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "noaa_significant_earthquakes",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:noaa_significant_earthquakes",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "noaa_tsunami",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:noaa_tsunami",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "nppes",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:nppes",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "nrel_nsrdb",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:nrel_nsrdb",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "open_buildings",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:open_buildings",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "open_images",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:open_images",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "open_targets_platform",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:open_targets_platform",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "openaq",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:openaq",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "overture_maps",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:overture_maps",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "patents",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:patents",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "patents_cpc",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:patents_cpc",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "patents_dsep",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:patents_dsep",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "patents_view",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:patents_view",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "persistent_udfs",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:persistent_udfs",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "pmc_open_access_commercial",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:pmc_open_access_commercial",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "properati_properties_ar",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:properati_properties_ar",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "properati_properties_br",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:properati_properties_br",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "properati_properties_cl",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:properati_properties_cl",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "properati_properties_co",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:properati_properties_co",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "properati_properties_mx",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:properati_properties_mx",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "properati_properties_pe",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:properati_properties_pe",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "properati_properties_uy",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:properati_properties_uy",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "pypi",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:pypi",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dataplex-data-documentation-published-location": "us-central1",
+        "dataplex-data-documentation-published-project": "bigquery-public-data",
+        "dataplex-data-documentation-published-scan": "a7b08fb7a-bfd3-4d0d-aa07-dd9ed3c6264b",
+        "dataplex-knowledge-engine-published-location": "us-central1",
+        "dataplex-knowledge-engine-published-project": "bigquery-public-data",
+        "dataplex-knowledge-engine-published-scan": "abb9a564e-b74d-4cdc-8293-1f5ae99b4eac",
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "python_udfs",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:python_udfs",
+      "kind": "bigquery#dataset",
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "rekor",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:rekor",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "samples",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:samples",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dataplex-data-documentation-published-location": "us-central1",
+        "dataplex-data-documentation-published-project": "bigquery-public-data",
+        "dataplex-data-documentation-published-scan": "a9bb275bd-2f20-4e05-9a3d-486ab8fbf6fb",
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "san_francisco",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:san_francisco",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "san_francisco_311",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:san_francisco_311",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "san_francisco_bikeshare",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:san_francisco_bikeshare",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "san_francisco_film_locations",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:san_francisco_film_locations",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "san_francisco_neighborhoods",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:san_francisco_neighborhoods",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "san_francisco_sffd_service_calls",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:san_francisco_sffd_service_calls",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "san_francisco_sfpd_incidents",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:san_francisco_sfpd_incidents",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "san_francisco_transit_muni",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:san_francisco_transit_muni",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "san_francisco_trees",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:san_francisco_trees",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "sdoh_bea_cainc30",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:sdoh_bea_cainc30",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public",
+        "freebqcovid": "freebqcovid"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "sdoh_cdc_wonder_natality",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:sdoh_cdc_wonder_natality",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public",
+        "freebqcovid": "freebqcovid"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "sdoh_cms_dual_eligible_enrollment",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:sdoh_cms_dual_eligible_enrollment",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public",
+        "freebqcovid": "freebqcovid"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "sdoh_hrsa_shortage_areas",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:sdoh_hrsa_shortage_areas",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public",
+        "freebqcovid": "freebqcovid"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "sdoh_hud_housing",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:sdoh_hud_housing",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public",
+        "freebqcovid": "freebqcovid"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "sdoh_hud_pit_homelessness",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:sdoh_hud_pit_homelessness",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public",
+        "freebqcovid": "freebqcovid"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "sdoh_snap_enrollment",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:sdoh_snap_enrollment",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public",
+        "freebqcovid": "freebqcovid"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "sec_quarterly_financials",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:sec_quarterly_financials",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "stackoverflow",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:stackoverflow",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dataplex-data-documentation-published-location": "us-central1",
+        "dataplex-data-documentation-published-project": "bigquery-public-data",
+        "dataplex-data-documentation-published-scan": "a6032071b-ab3f-4b30-87c8-9a78def6663e",
+        "dataplex-knowledge-engine-published-location": "us-central1",
+        "dataplex-knowledge-engine-published-project": "bigquery-public-data",
+        "dataplex-knowledge-engine-published-scan": "afec5255c-040a-498b-9401-0190789f6d3b",
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "sunroof_solar",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:sunroof_solar",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "the_general_index",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:the_general_index",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "the_met",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:the_met",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "thelook_ecommerce",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:thelook_ecommerce",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dataplex-data-documentation-published-location": "us-central1",
+        "dataplex-data-documentation-published-project": "bigquery-public-data",
+        "dataplex-data-documentation-published-scan": "a641ead54-7156-49a9-92a7-1ea548a86b79",
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "tpc_ds_10t",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:tpc_ds_10t",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "tpc_ds_1g",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:tpc_ds_1g",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "travel_impact_model",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:travel_impact_model",
+      "kind": "bigquery#dataset",
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "ucb_fung_patent_data",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:ucb_fung_patent_data",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "umiami_lincs",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:umiami_lincs",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "un_sdg",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:un_sdg",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "us_census_bureau_acs_5year_via_google_data_commons",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:us_census_bureau_acs_5year_via_google_data_commons",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dataplex-data-documentation-published-location": "us-central1",
+        "dataplex-data-documentation-published-project": "bigquery-public-data",
+        "dataplex-data-documentation-published-scan": "af823d0ae-ac11-4434-af07-a4f572e39f1f"
+      },
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "us_census_bureau_american_community_survey_detailed_tables",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:us_census_bureau_american_community_survey_detailed_tables",
+      "kind": "bigquery#dataset",
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "us_res_real_est_data",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:us_res_real_est_data",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "usa_contagious_disease",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:usa_contagious_disease",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "usa_library_of_congress_national_jukebox",
+        "projectId": "bigquery-public-data"
+      },
+      "friendlyName": "",
+      "id": "bigquery-public-data:usa_library_of_congress_national_jukebox",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "LINKED"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "usa_names",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:usa_names",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dataplex-data-documentation-published-location": "us-central1",
+        "dataplex-data-documentation-published-project": "bigquery-public-data",
+        "dataplex-data-documentation-published-scan": "a98ee4cb0-de2f-49a4-8fa4-dc98fba62d3f",
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "usda_nass_agriculture",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:usda_nass_agriculture",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "usfs_fia",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:usfs_fia",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "usitc_investigations",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:usitc_investigations",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "uspto_oce_assignment",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:uspto_oce_assignment",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "uspto_oce_cancer",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:uspto_oce_cancer",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "uspto_oce_claims",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:uspto_oce_claims",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "uspto_oce_litigation",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:uspto_oce_litigation",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "uspto_oce_office_actions",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:uspto_oce_office_actions",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "uspto_oce_pair",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:uspto_oce_pair",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "uspto_ptab",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:uspto_ptab",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "utility_eu",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:utility_eu",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "EU",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "utility_us",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:utility_us",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "wikipedia",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:wikipedia",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dataplex-data-documentation-published-location": "us-central1",
+        "dataplex-data-documentation-published-project": "bigquery-public-data",
+        "dataplex-data-documentation-published-scan": "aeb1843cc-35eb-4f3a-9832-50ef733e3267",
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "wise_all_sky_data_release",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:wise_all_sky_data_release",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "world_bank_global_population",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:world_bank_global_population",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "world_bank_health_population",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:world_bank_health_population",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "world_bank_intl_debt",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:world_bank_intl_debt",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "world_bank_intl_education",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:world_bank_intl_education",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "world_bank_wdi",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:world_bank_wdi",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "worldbank_wdi",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:worldbank_wdi",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    },
+    {
+      "datasetReference": {
+        "datasetId": "worldpop",
+        "projectId": "bigquery-public-data"
+      },
+      "id": "bigquery-public-data:worldpop",
+      "kind": "bigquery#dataset",
+      "labels": {
+        "dg_data_confidentiality": "public",
+        "dg_data_context": "metadata",
+        "dg_data_source": "public",
+        "freebqcovid": "freebqcovid"
+      },
+      "location": "US",
+      "type": "DEFAULT"
+    }
+  ],
+  "etag": "Ujd2ZoKYtHhpGQhztsZYtA==",
+  "kind": "bigquery#datasetList"
+}

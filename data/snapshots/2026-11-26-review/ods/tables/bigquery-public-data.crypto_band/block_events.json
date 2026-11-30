@@ -1,0 +1,86 @@
+{
+  "creationTime": "1662446550776",
+  "etag": "jjTpjzUtnAl7CaVJLbiTWQ==",
+  "id": "bigquery-public-data:crypto_band.block_events",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1662446550776",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "214707721215",
+  "numCurrentPhysicalBytes": "13053123322",
+  "numLongTermBytes": "214707721215",
+  "numLongTermLogicalBytes": "214707721215",
+  "numLongTermPhysicalBytes": "13053123322",
+  "numPartitions": "344",
+  "numRows": "3285547037",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "214707721215",
+  "numTotalPhysicalBytes": "13053123322",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "block_timestamp_truncated"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "mode": "NULLABLE",
+        "name": "block_height",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "block_timestamp",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "block_timestamp_truncated",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "event_type",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "block_event_type",
+        "type": "STRING"
+      },
+      {
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "key",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "value",
+            "type": "STRING"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "attributes",
+        "type": "RECORD"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_band/tables/block_events",
+  "tableReference": {
+    "datasetId": "crypto_band",
+    "projectId": "bigquery-public-data",
+    "tableId": "block_events"
+  },
+  "timePartitioning": {
+    "field": "block_timestamp_truncated",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

@@ -1,0 +1,187 @@
+{
+  "clustering": {
+    "fields": [
+      "sequence"
+    ]
+  },
+  "creationTime": "1793134224988",
+  "etag": "QAS7a1O3gOKM3+S+RbScFg==",
+  "id": "crypto-stellar:crypto_stellar.history_ledgers_v2",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795693317792",
+  "location": "US",
+  "numActiveLogicalBytes": "130048410434",
+  "numActivePhysicalBytes": "36033863850",
+  "numBytes": "130048410434",
+  "numCurrentPhysicalBytes": "36033863850",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numPartitions": "4077",
+  "numRows": "65681305",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "130048410434",
+  "numTotalPhysicalBytes": "36033863850",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "closed_at"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "mode": "NULLABLE",
+        "name": "sequence",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "ledger_hash",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "previous_ledger_hash",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "transaction_count",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "operation_count",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "closed_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "closed_at_ms",
+        "type": "TIMESTAMP"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "id",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "total_coins",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "fee_pool",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "base_fee",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "base_reserve",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "max_tx_set_size",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "protocol_version",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "ledger_header",
+        "type": "BYTES"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "successful_transaction_count",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "failed_transaction_count",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "tx_set_operation_count",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "batch_id",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "batch_run_date",
+        "type": "DATETIME"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "batch_insert_ts",
+        "type": "TIMESTAMP"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "soroban_fee_write_1kb",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "node_id",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "signature",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "total_byte_size_of_bucket_list",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "total_byte_size_of_live_soroban_state",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "REPEATED",
+        "name": "evicted_ledger_keys_type",
+        "type": "STRING"
+      },
+      {
+        "mode": "REPEATED",
+        "name": "evicted_ledger_keys_hash",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/crypto-stellar/datasets/crypto_stellar/tables/history_ledgers_v2",
+  "tableReference": {
+    "datasetId": "crypto_stellar",
+    "projectId": "crypto-stellar",
+    "tableId": "history_ledgers_v2"
+  },
+  "timePartitioning": {
+    "field": "closed_at",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

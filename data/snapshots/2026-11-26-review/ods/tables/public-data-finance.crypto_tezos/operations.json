@@ -1,0 +1,89 @@
+{
+  "creationTime": "1598858586137",
+  "etag": "T+nVyCldHcR7Q5ljn/6wrA==",
+  "id": "public-data-finance:crypto_tezos.operations",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1664330696177",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "0",
+  "numCurrentPhysicalBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "0",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "0",
+  "numTotalPhysicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "mode": "NULLABLE",
+        "name": "level",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "branch",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "signature",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "operation_hash",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "operation_group_index",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "operation_index",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "content_index",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "internal_operation_index",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "operation_kind",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/public-data-finance/datasets/crypto_tezos/tables/operations",
+  "tableReference": {
+    "datasetId": "crypto_tezos",
+    "projectId": "public-data-finance",
+    "tableId": "operations"
+  },
+  "type": "VIEW",
+  "view": {
+    "query": "\n\nSELECT\n    level,\n    timestamp,\n    block_hash,\n    branch,\n    signature,\n    operation_hash,\n    operation_group_index,\n    operation_index,\n    content_index,\n    internal_operation_index,\n    'activate_account' AS operation_kind\nFROM\n    `public-data-finance.crypto_tezos.activate_account_operations`\n\nUNION ALL\nSELECT\n    level,\n    timestamp,\n    block_hash,\n    branch,\n    signature,\n    operation_hash,\n    operation_group_index,\n    operation_index,\n    content_index,\n    internal_operation_index,\n    'ballot' AS operation_kind\nFROM\n    `public-data-finance.crypto_tezos.ballot_operations`\n\nUNION ALL\nSELECT\n    level,\n    timestamp,\n    block_hash,\n    branch,\n    signature,\n    operation_hash,\n    operation_group_index,\n    operation_index,\n    content_index,\n    internal_operation_index,\n    'delegation' AS operation_kind\nFROM\n    `public-data-finance.crypto_tezos.delegation_operations`\n\nUNION ALL\nSELECT\n    level,\n    timestamp,\n    block_hash,\n    branch,\n    signature,\n    operation_hash,\n    operation_group_index,\n    operation_index,\n    content_index,\n    internal_operation_index,\n    'double_baking_evidence' AS operation_kind\nFROM\n    `public-data-finance.crypto_tezos.double_baking_evidence_operations`\n\nUNION ALL\nSELECT\n    level,\n    timestamp,\n    block_hash,\n    branch,\n    signature,\n    operation_hash,\n    operation_group_index,\n    operation_index,\n    content_index,\n    internal_operation_index,\n    'double_endorsement_evidence' AS operation_kind\nFROM\n    `public-data-finance.crypto_tezos.double_endorsement_evidence_operations`\n\nUNION ALL\nSELECT\n    level,\n    timestamp,\n    block_hash,\n    branch,\n    signature,\n    operation_hash,\n    operation_group_index,\n    operation_index,\n    content_index,\n    internal_operation_index,\n    'double_preendorsement_evidence' AS operation_kind\nFROM\n    `public-data-finance.crypto_tezos.double_preendorsement_evidence_operations`\n\nUNION ALL\nSELECT\n    level,\n    timestamp,\n    block_hash,\n    branch,\n    signature,\n    operation_hash,\n    operation_group_index,\n    operation_index,\n    content_index,\n    internal_operation_index,\n    'endorsement' AS operation_kind\nFROM\n    `public-data-finance.crypto_tezos.endorsement_operations`\n\nUNION ALL\nSELECT\n    level,\n    timestamp,\n    block_hash,\n    branch,\n    signature,\n    operation_hash,\n    operation_group_index,\n    operation_index,\n    content_index,\n    internal_operation_index,\n    'preendorsement' AS operation_kind\nFROM\n    `public-data-finance.crypto_tezos.preendorsement_operations`\n\nUNION ALL\nSELECT\n    level,\n    timestamp,\n    block_hash,\n    branch,\n    signature,\n    operation_hash,\n    operation_group_index,\n    operation_index,\n    content_index,\n    internal_operation_index,\n    'endorsement_with_slot' AS operation_kind\nFROM\n    `public-data-finance.crypto_tezos.endorsement_with_slot_operations`\n\nUNION ALL\nSELECT\n    level,\n    timestamp,\n    block_hash,\n    branch,\n    signature,\n    operation_hash,\n    operation_group_index,\n    operation_index,\n    content_index,\n    internal_operation_index,\n    'origination' AS operation_kind\nFROM\n    `public-data-finance.crypto_tezos.origination_operations`\n\nUNION ALL\nSELECT\n    level,\n    timestamp,\n    block_hash,\n    branch,\n    signature,\n    operation_hash,\n    operation_group_index,\n    operation_index,\n    content_index,\n    internal_operation_index,\n    'proposals' AS operation_kind\nFROM\n    `public-data-finance.crypto_tezos.proposals_operations`\n\nUNION ALL\nSELECT\n    level,\n    timestamp,\n    block_hash,\n    branch,\n    signature,\n    operation_hash,\n    operation_group_index,\n    operation_index,\n    content_index,\n    internal_operation_index,\n    'register_global_constant' AS operation_kind\nFROM\n    `public-data-finance.crypto_tezos.register_global_constant_operations`\n\nUNION ALL\nSELECT\n    level,\n    timestamp,\n    block_hash,\n    branch,\n    signature,\n    operation_hash,\n    operation_group_index,\n    operation_index,\n    content_index,\n    internal_operation_index,\n    'reveal' AS operation_kind\nFROM\n    `public-data-finance.crypto_tezos.reveal_operations`\n\nUNION ALL\nSELECT\n    level,\n    timestamp,\n    block_hash,\n    branch,\n    signature,\n    operation_hash,\n    operation_group_index,\n    operation_index,\n    content_index,\n    internal_operation_index,\n    'seed_nonce_revelation' AS operation_kind\nFROM\n    `public-data-finance.crypto_tezos.seed_nonce_revelation_operations`\n\nUNION ALL\nSELECT\n    level,\n    timestamp,\n    block_hash,\n    branch,\n    signature,\n    operation_hash,\n    operation_group_index,\n    operation_index,\n    content_index,\n    internal_operation_index,\n    'set_deposits_limit' AS operation_kind\nFROM\n    `public-data-finance.crypto_tezos.set_deposits_limit_operations`\n\nUNION ALL\nSELECT\n    level,\n    timestamp,\n    block_hash,\n    branch,\n    signature,\n    operation_hash,\n    operation_group_index,\n    operation_index,\n    content_index,\n    internal_operation_index,\n    'transaction' AS operation_kind\nFROM\n    `public-data-finance.crypto_tezos.transaction_operations`\n",
+    "useLegacySql": false
+  }
+}

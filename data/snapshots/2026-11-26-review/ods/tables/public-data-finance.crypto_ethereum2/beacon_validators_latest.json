@@ -1,0 +1,103 @@
+{
+  "creationTime": "1681227095637",
+  "etag": "r/36SgfXGVm3XVlwS8IWfA==",
+  "id": "public-data-finance:crypto_ethereum2.beacon_validators_latest",
+  "kind": "bigquery#table",
+  "labels": {
+    "chain": "ethereum2"
+  },
+  "lastModifiedTime": "1795693613969",
+  "location": "US",
+  "numActiveLogicalBytes": "700785137",
+  "numActivePhysicalBytes": "266259004839",
+  "numBytes": "700785137",
+  "numCurrentPhysicalBytes": "169047973",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "2414343",
+  "numTimeTravelPhysicalBytes": "266089956866",
+  "numTotalLogicalBytes": "700785137",
+  "numTotalPhysicalBytes": "266259004839",
+  "schema": {
+    "fields": [
+      {
+        "mode": "NULLABLE",
+        "name": "epoch",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "epoch_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "pubkey",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "validator_index",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "balance",
+        "type": "NUMERIC"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "withdrawal_credentials",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "effective_balance",
+        "type": "NUMERIC"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "slashed",
+        "type": "BOOLEAN"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "activation_eligibility_epoch",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "activation_epoch",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "exit_epoch",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "withdrawable_epoch",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "status",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "load_timestamp",
+        "type": "TIMESTAMP"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/public-data-finance/datasets/crypto_ethereum2/tables/beacon_validators_latest",
+  "tableReference": {
+    "datasetId": "crypto_ethereum2",
+    "projectId": "public-data-finance",
+    "tableId": "beacon_validators_latest"
+  },
+  "type": "TABLE"
+}

@@ -1,0 +1,65 @@
+{
+  "etag": "Gto+hxnM+PLfm/NiGEcH5A==",
+  "kind": "bigquery#tableList",
+  "tables": [
+    {
+      "creationTime": "1547202894716",
+      "id": "bigquery-public-data:crypto_litecoin.blocks",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_litecoin",
+        "projectId": "bigquery-public-data",
+        "tableId": "blocks"
+      },
+      "timePartitioning": {
+        "field": "timestamp_month",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    },
+    {
+      "creationTime": "1547203092578",
+      "id": "bigquery-public-data:crypto_litecoin.inputs",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_litecoin",
+        "projectId": "bigquery-public-data",
+        "tableId": "inputs"
+      },
+      "type": "VIEW",
+      "view": {
+        "useLegacySql": false
+      }
+    },
+    {
+      "creationTime": "1547203063929",
+      "id": "bigquery-public-data:crypto_litecoin.outputs",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_litecoin",
+        "projectId": "bigquery-public-data",
+        "tableId": "outputs"
+      },
+      "type": "VIEW",
+      "view": {
+        "useLegacySql": false
+      }
+    },
+    {
+      "creationTime": "1547203038383",
+      "id": "bigquery-public-data:crypto_litecoin.transactions",
+      "kind": "bigquery#table",
+      "tableReference": {
+        "datasetId": "crypto_litecoin",
+        "projectId": "bigquery-public-data",
+        "tableId": "transactions"
+      },
+      "timePartitioning": {
+        "field": "block_timestamp_month",
+        "type": "DAY"
+      },
+      "type": "TABLE"
+    }
+  ],
+  "totalItems": 4
+}

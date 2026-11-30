@@ -1,0 +1,23 @@
+{
+  "etag": "4R+32w69npjFfN/uUNK8Ag==",
+  "kind": "bigquery#tableList",
+  "tables": [
+    {
+      "creationTime": "1739819200159",
+      "id": "web3-publicgoods:mempool_dumpster.transactions",
+      "kind": "bigquery#table",
+      "labels": {
+        "dataplex-data-documentation-published-location": "us-central1",
+        "dataplex-data-documentation-published-project": "web3-publicgoods",
+        "dataplex-data-documentation-published-scan": "a166bb4fe-a08e-407b-bad3-5cd2f08d3e22"
+      },
+      "tableReference": {
+        "datasetId": "mempool_dumpster",
+        "projectId": "web3-publicgoods",
+        "tableId": "transactions"
+      },
+      "type": "TABLE"
+    }
+  ],
+  "totalItems": 1
+}

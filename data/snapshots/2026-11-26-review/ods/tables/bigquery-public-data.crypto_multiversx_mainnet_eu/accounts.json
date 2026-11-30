@@ -1,0 +1,134 @@
+{
+  "creationTime": "1698650393921",
+  "description": "Accounts data.",
+  "etag": "98d2QF4MYgt8OmhHwqlm0A==",
+  "id": "bigquery-public-data:crypto_multiversx_mainnet_eu.accounts",
+  "kind": "bigquery#table",
+  "labels": {
+    "dataplex-data-documentation-published-location": "europe-west1",
+    "dataplex-data-documentation-published-project": "multiversx-blockchain-etl",
+    "dataplex-data-documentation-published-scan": "ad8d8beac-d8a0-4916-aebf-7911d401b5a9"
+  },
+  "lastModifiedTime": "1791797134697",
+  "location": "EU",
+  "numActiveLogicalBytes": "1847600790",
+  "numActivePhysicalBytes": "539819430",
+  "numBytes": "1847600790",
+  "numCurrentPhysicalBytes": "539819430",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "9269220",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "1847600790",
+  "numTotalPhysicalBytes": "539819430",
+  "schema": {
+    "fields": [
+      {
+        "description": "The address of the account, in bech32 encoding. Same as `address`.",
+        "mode": "NULLABLE",
+        "name": "_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The address in bech32 encoding. Should be equal to the `_id` field.",
+        "mode": "NULLABLE",
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "description": "The herotag the address possesses.",
+        "mode": "NULLABLE",
+        "name": "userName",
+        "type": "STRING"
+      },
+      {
+        "description": "The EGLD balance, in atomic units. E.g. '1500000000000000000' means 1.5 EGLD.",
+        "mode": "NULLABLE",
+        "name": "balance",
+        "type": "STRING"
+      },
+      {
+        "description": "See `balance`. This value is expressed in EGLD.",
+        "mode": "NULLABLE",
+        "name": "balanceNum",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The sequence number of the address.",
+        "mode": "NULLABLE",
+        "name": "nonce",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The shard of the account.",
+        "mode": "NULLABLE",
+        "name": "shardID",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "The last moment when the address balance was changed.",
+        "mode": "NULLABLE",
+        "name": "timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The developer rewards (for smart contract calls), in atomic units of EGLD. E.g. '1500000000000000000' means 1.5 EGLD.",
+        "mode": "NULLABLE",
+        "name": "developerRewards",
+        "type": "STRING"
+      },
+      {
+        "description": "See `developerRewards`. This value is expressed in EGLD.",
+        "mode": "NULLABLE",
+        "name": "developerRewardsNum",
+        "type": "FLOAT"
+      },
+      {
+        "description": "Total balance of the account, including the staked amount, in atomic units of EGLD. E.g. '1500000000000000000' means 1.5 EGLD.",
+        "mode": "NULLABLE",
+        "name": "totalBalanceWithStake",
+        "type": "STRING"
+      },
+      {
+        "description": "See `totalBalanceWithStake`. This value is expressed in EGLD.",
+        "mode": "NULLABLE",
+        "name": "totalBalanceWithStakeNum",
+        "type": "FLOAT"
+      },
+      {
+        "description": "The address in a bech32 format of the current owner of the smart contract. This field is populated only for the smart contract addresses.",
+        "mode": "NULLABLE",
+        "name": "currentOwner",
+        "type": "STRING"
+      },
+      {
+        "description": "The current code hash of the smart contract.",
+        "name": "codeHash",
+        "type": "STRING"
+      },
+      {
+        "description": "The root hash of the smart contract's data trie.",
+        "name": "rootHash",
+        "type": "STRING"
+      },
+      {
+        "description": "The code metadata of the smart contract.",
+        "name": "codeMetadata",
+        "type": "STRING"
+      },
+      {
+        "description": "The last moment when the address balance was changed, in milliseconds.",
+        "name": "timestampMs",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_multiversx_mainnet_eu/tables/accounts",
+  "tableReference": {
+    "datasetId": "crypto_multiversx_mainnet_eu",
+    "projectId": "bigquery-public-data",
+    "tableId": "accounts"
+  },
+  "type": "TABLE"
+}

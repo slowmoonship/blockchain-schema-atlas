@@ -1,0 +1,35 @@
+{
+  "creationTime": "1788287482248",
+  "etag": "Rbxa5P5kuMDs7T9CV/OcUA==",
+  "id": "bigquery-public-data:crypto_ethereum.balances",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1788287482248",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numRows": "0",
+  "numTotalLogicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "description": "Address",
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "description": "Ether balance",
+        "name": "eth_balance",
+        "type": "NUMERIC"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_ethereum/tables/balances",
+  "tableReference": {
+    "datasetId": "crypto_ethereum",
+    "projectId": "bigquery-public-data",
+    "tableId": "balances"
+  },
+  "type": "VIEW"
+}

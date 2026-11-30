@@ -1,0 +1,50 @@
+{
+  "creationTime": "1795647707897",
+  "etag": "Wuv5pPV79vbywfO2rhzltQ==",
+  "id": "web3-publicgoods:ens._state_effective_owners",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795647707898",
+  "location": "US",
+  "numActiveLogicalBytes": "803045611",
+  "numActivePhysicalBytes": "2158282645",
+  "numBytes": "803045611",
+  "numCurrentPhysicalBytes": "269759929",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "4915887",
+  "numTimeTravelPhysicalBytes": "1888522716",
+  "numTotalLogicalBytes": "803045611",
+  "numTotalPhysicalBytes": "2158282645",
+  "schema": {
+    "fields": [
+      {
+        "name": "node",
+        "type": "STRING"
+      },
+      {
+        "name": "registry_owner",
+        "type": "STRING"
+      },
+      {
+        "name": "wrapper_owner",
+        "type": "STRING"
+      },
+      {
+        "name": "is_wrapped",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "effective_owner",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/web3-publicgoods/datasets/ens/tables/_state_effective_owners",
+  "tableReference": {
+    "datasetId": "ens",
+    "projectId": "web3-publicgoods",
+    "tableId": "_state_effective_owners"
+  },
+  "type": "TABLE"
+}

@@ -1,0 +1,146 @@
+{
+  "creationTime": "1698650395564",
+  "description": "Smart contract deploys.",
+  "etag": "LeS4UDUWqE4tC1e1Y/k9pQ==",
+  "id": "bigquery-public-data:crypto_multiversx_mainnet_eu.scdeploys",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1791797135009",
+  "location": "EU",
+  "numActiveLogicalBytes": "8188832",
+  "numActivePhysicalBytes": "2413001",
+  "numBytes": "8188832",
+  "numCurrentPhysicalBytes": "2413001",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "12584",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "8188832",
+  "numTotalPhysicalBytes": "2413001",
+  "schema": {
+    "fields": [
+      {
+        "description": "The address of the smart contract.",
+        "mode": "NULLABLE",
+        "name": "_id",
+        "type": "STRING"
+      },
+      {
+        "description": "The deployTxHash holds the hex encoded hash of the transaction that deployed the smart contract.",
+        "mode": "NULLABLE",
+        "name": "deployTxHash",
+        "type": "STRING"
+      },
+      {
+        "description": "The address in bech32 encoding of the smart contract deployer.",
+        "mode": "NULLABLE",
+        "name": "deployer",
+        "type": "STRING"
+      },
+      {
+        "description": "The timestamp of the block in which the smart contract was deployed.",
+        "mode": "NULLABLE",
+        "name": "timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "The current owner of the smart contract.",
+        "mode": "NULLABLE",
+        "name": "currentOwner",
+        "type": "STRING"
+      },
+      {
+        "description": "The initial code hash of the smart contract.",
+        "mode": "NULLABLE",
+        "name": "initialCodeHash",
+        "type": "STRING"
+      },
+      {
+        "description": "The current code hash of the smart contract.",
+        "mode": "NULLABLE",
+        "name": "codeHash",
+        "type": "STRING"
+      },
+      {
+        "description": "A list with details about the upgrades of the smart contract.",
+        "fields": [
+          {
+            "description": "The timestamp of the block in which the smart contract was upgraded.",
+            "mode": "NULLABLE",
+            "name": "timestamp",
+            "type": "TIMESTAMP"
+          },
+          {
+            "description": "The hex encoded hash of the contract upgrade transaction.",
+            "mode": "NULLABLE",
+            "name": "upgradeTxHash",
+            "type": "STRING"
+          },
+          {
+            "description": "The bech32 encoded address of the sender of the contract upgrade transaction.",
+            "mode": "NULLABLE",
+            "name": "upgrader",
+            "type": "STRING"
+          },
+          {
+            "description": "The new code hash of the smart contract.",
+            "mode": "NULLABLE",
+            "name": "codeHash",
+            "type": "STRING"
+          },
+          {
+            "description": "The timestamp of the block in which the smart contract was upgraded, in milliseconds.",
+            "name": "timestampMs",
+            "type": "INTEGER"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "upgrades",
+        "type": "RECORD"
+      },
+      {
+        "description": "An array of smart contract owners, as they changed over time.",
+        "fields": [
+          {
+            "description": "The 'change owner' transaction.",
+            "mode": "NULLABLE",
+            "name": "txHash",
+            "type": "STRING"
+          },
+          {
+            "description": "The timestamp of the 'change owner' transaction.",
+            "mode": "NULLABLE",
+            "name": "timestamp",
+            "type": "TIMESTAMP"
+          },
+          {
+            "description": "The address of the owner.",
+            "mode": "NULLABLE",
+            "name": "address",
+            "type": "STRING"
+          },
+          {
+            "description": "The timestamp of the 'change owner' transaction, in milliseconds.",
+            "name": "timestampMs",
+            "type": "INTEGER"
+          }
+        ],
+        "mode": "REPEATED",
+        "name": "owners",
+        "type": "RECORD"
+      },
+      {
+        "description": "The timestamp of the block in which the smart contract was deployed, in milliseconds.",
+        "name": "timestampMs",
+        "type": "INTEGER"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_multiversx_mainnet_eu/tables/scdeploys",
+  "tableReference": {
+    "datasetId": "crypto_multiversx_mainnet_eu",
+    "projectId": "bigquery-public-data",
+    "tableId": "scdeploys"
+  },
+  "type": "TABLE"
+}

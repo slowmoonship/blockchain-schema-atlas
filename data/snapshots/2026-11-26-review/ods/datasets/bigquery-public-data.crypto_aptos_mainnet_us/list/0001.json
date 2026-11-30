@@ -1,0 +1,223 @@
+{
+  "etag": "KweDKElAPaPMznq0Asb3vg==",
+  "kind": "bigquery#tableList",
+  "tables": [
+    {
+      "clustering": {
+        "fields": [
+          "block_timestamp",
+          "blockmetadata_tx_version",
+          "proposer",
+          "round"
+        ]
+      },
+      "creationTime": "1713443551543",
+      "id": "bigquery-public-data:crypto_aptos_mainnet_us.blocks",
+      "kind": "bigquery#table",
+      "rangePartitioning": {
+        "field": "block_height",
+        "range": {
+          "end": "4000000000",
+          "interval": "1000000",
+          "start": "0"
+        }
+      },
+      "tableReference": {
+        "datasetId": "crypto_aptos_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "blocks"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "block_timestamp",
+          "tx_version",
+          "change_type",
+          "state_key_hash"
+        ]
+      },
+      "creationTime": "1713443553738",
+      "id": "bigquery-public-data:crypto_aptos_mainnet_us.changes",
+      "kind": "bigquery#table",
+      "rangePartitioning": {
+        "field": "block_height",
+        "range": {
+          "end": "4000000000",
+          "interval": "1000000",
+          "start": "0"
+        }
+      },
+      "tableReference": {
+        "datasetId": "crypto_aptos_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "changes"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "block_timestamp",
+          "tx_version",
+          "event_type",
+          "address"
+        ]
+      },
+      "creationTime": "1713443549328",
+      "id": "bigquery-public-data:crypto_aptos_mainnet_us.events",
+      "kind": "bigquery#table",
+      "rangePartitioning": {
+        "field": "block_height",
+        "range": {
+          "end": "4000000000",
+          "interval": "1000000",
+          "start": "0"
+        }
+      },
+      "tableReference": {
+        "datasetId": "crypto_aptos_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "events"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "block_timestamp",
+          "tx_version",
+          "name",
+          "address"
+        ]
+      },
+      "creationTime": "1713443547317",
+      "id": "bigquery-public-data:crypto_aptos_mainnet_us.modules",
+      "kind": "bigquery#table",
+      "rangePartitioning": {
+        "field": "block_height",
+        "range": {
+          "end": "4000000000",
+          "interval": "1000000",
+          "start": "0"
+        }
+      },
+      "tableReference": {
+        "datasetId": "crypto_aptos_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "modules"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "block_timestamp",
+          "tx_version",
+          "change_type",
+          "address"
+        ]
+      },
+      "creationTime": "1713443545244",
+      "id": "bigquery-public-data:crypto_aptos_mainnet_us.resources",
+      "kind": "bigquery#table",
+      "rangePartitioning": {
+        "field": "block_height",
+        "range": {
+          "end": "4000000000",
+          "interval": "1000000",
+          "start": "0"
+        }
+      },
+      "tableReference": {
+        "datasetId": "crypto_aptos_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "resources"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "block_timestamp",
+          "tx_version",
+          "build_type",
+          "signer"
+        ]
+      },
+      "creationTime": "1713443555893",
+      "id": "bigquery-public-data:crypto_aptos_mainnet_us.signatures",
+      "kind": "bigquery#table",
+      "rangePartitioning": {
+        "field": "block_height",
+        "range": {
+          "end": "4000000000",
+          "interval": "1000000",
+          "start": "0"
+        }
+      },
+      "tableReference": {
+        "datasetId": "crypto_aptos_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "signatures"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "block_timestamp",
+          "tx_version",
+          "change_type",
+          "address"
+        ]
+      },
+      "creationTime": "1713443541249",
+      "id": "bigquery-public-data:crypto_aptos_mainnet_us.table_items",
+      "kind": "bigquery#table",
+      "rangePartitioning": {
+        "field": "block_height",
+        "range": {
+          "end": "4000000000",
+          "interval": "1000000",
+          "start": "0"
+        }
+      },
+      "tableReference": {
+        "datasetId": "crypto_aptos_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "table_items"
+      },
+      "type": "TABLE"
+    },
+    {
+      "clustering": {
+        "fields": [
+          "block_timestamp",
+          "tx_version",
+          "sender",
+          "sequence_number"
+        ]
+      },
+      "creationTime": "1713443543300",
+      "id": "bigquery-public-data:crypto_aptos_mainnet_us.transactions",
+      "kind": "bigquery#table",
+      "rangePartitioning": {
+        "field": "block_height",
+        "range": {
+          "end": "4000000000",
+          "interval": "1000000",
+          "start": "0"
+        }
+      },
+      "tableReference": {
+        "datasetId": "crypto_aptos_mainnet_us",
+        "projectId": "bigquery-public-data",
+        "tableId": "transactions"
+      },
+      "type": "TABLE"
+    }
+  ],
+  "totalItems": 8
+}

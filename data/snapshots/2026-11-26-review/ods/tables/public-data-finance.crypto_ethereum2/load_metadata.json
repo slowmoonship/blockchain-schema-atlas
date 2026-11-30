@@ -1,0 +1,55 @@
+{
+  "creationTime": "1671203714471",
+  "etag": "cV0oesEkKE+1tX8xDrIfiw==",
+  "id": "public-data-finance:crypto_ethereum2.load_metadata",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1780568658266",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "83754",
+  "numCurrentPhysicalBytes": "15308",
+  "numLongTermBytes": "83754",
+  "numLongTermLogicalBytes": "83754",
+  "numLongTermPhysicalBytes": "15308",
+  "numRows": "1269",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "83754",
+  "numTotalPhysicalBytes": "15308",
+  "schema": {
+    "fields": [
+      {
+        "mode": "NULLABLE",
+        "name": "chain",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "load_all_partitions",
+        "type": "BOOLEAN"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "ds",
+        "type": "DATE"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "run_id",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "complete_at",
+        "type": "TIMESTAMP"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/public-data-finance/datasets/crypto_ethereum2/tables/load_metadata",
+  "tableReference": {
+    "datasetId": "crypto_ethereum2",
+    "projectId": "public-data-finance",
+    "tableId": "load_metadata"
+  },
+  "type": "TABLE"
+}

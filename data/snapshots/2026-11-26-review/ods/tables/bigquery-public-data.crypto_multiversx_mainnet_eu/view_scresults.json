@@ -1,0 +1,250 @@
+{
+  "creationTime": "1751895439984",
+  "etag": "RrZMsHAosJxeyweR4M6zNg==",
+  "id": "bigquery-public-data:crypto_multiversx_mainnet_eu.view_scresults",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1751895439984",
+  "location": "EU",
+  "numActiveLogicalBytes": "0",
+  "numBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numRows": "0",
+  "numTotalLogicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "name": "_id",
+        "type": "STRING"
+      },
+      {
+        "name": "callType",
+        "type": "STRING"
+      },
+      {
+        "name": "canBeIgnored",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "code",
+        "type": "STRING"
+      },
+      {
+        "name": "data",
+        "type": "STRING"
+      },
+      {
+        "mode": "REPEATED",
+        "name": "esdtValues",
+        "type": "STRING"
+      },
+      {
+        "name": "fee",
+        "type": "STRING"
+      },
+      {
+        "name": "feeNum",
+        "type": "FLOAT"
+      },
+      {
+        "name": "function",
+        "type": "STRING"
+      },
+      {
+        "name": "gasLimit",
+        "type": "FLOAT"
+      },
+      {
+        "name": "gasPrice",
+        "type": "FLOAT"
+      },
+      {
+        "name": "gasUsed",
+        "type": "FLOAT"
+      },
+      {
+        "name": "hasOperations",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "hasScResults",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "hasLogs",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "initialPaidFee",
+        "type": "STRING"
+      },
+      {
+        "name": "isRelayed",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "isScCall",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "miniBlockHash",
+        "type": "STRING"
+      },
+      {
+        "name": "nonce",
+        "type": "NUMERIC"
+      },
+      {
+        "name": "operation",
+        "type": "STRING"
+      },
+      {
+        "name": "originalSender",
+        "type": "STRING"
+      },
+      {
+        "name": "originalTxHash",
+        "type": "STRING"
+      },
+      {
+        "name": "prevTxHash",
+        "type": "STRING"
+      },
+      {
+        "name": "receiver",
+        "type": "STRING"
+      },
+      {
+        "name": "receiverShard",
+        "type": "NUMERIC"
+      },
+      {
+        "mode": "REPEATED",
+        "name": "receivers",
+        "type": "STRING"
+      },
+      {
+        "mode": "REPEATED",
+        "name": "receiversShardIDs",
+        "type": "NUMERIC"
+      },
+      {
+        "name": "receiverUserName",
+        "type": "STRING"
+      },
+      {
+        "name": "relayedValue",
+        "type": "STRING"
+      },
+      {
+        "name": "relayerAddr",
+        "type": "STRING"
+      },
+      {
+        "name": "returnMessage",
+        "type": "STRING"
+      },
+      {
+        "name": "round",
+        "type": "NUMERIC"
+      },
+      {
+        "name": "searchOrder",
+        "type": "NUMERIC"
+      },
+      {
+        "name": "sender",
+        "type": "STRING"
+      },
+      {
+        "name": "senderShard",
+        "type": "NUMERIC"
+      },
+      {
+        "name": "senderUserName",
+        "type": "STRING"
+      },
+      {
+        "name": "signature",
+        "type": "STRING"
+      },
+      {
+        "name": "status",
+        "type": "STRING"
+      },
+      {
+        "name": "timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "mode": "REPEATED",
+        "name": "tokens",
+        "type": "STRING"
+      },
+      {
+        "name": "type",
+        "type": "STRING"
+      },
+      {
+        "name": "value",
+        "type": "STRING"
+      },
+      {
+        "name": "version",
+        "type": "NUMERIC"
+      },
+      {
+        "name": "valueNum",
+        "type": "FLOAT"
+      },
+      {
+        "mode": "REPEATED",
+        "name": "esdtValuesNum",
+        "type": "FLOAT"
+      },
+      {
+        "name": "guardian",
+        "type": "STRING"
+      },
+      {
+        "name": "guardianSignature",
+        "type": "STRING"
+      },
+      {
+        "name": "errorEvent",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "completedEvent",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "hadRefund",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "relayer",
+        "type": "STRING"
+      },
+      {
+        "name": "relayerSignature",
+        "type": "STRING"
+      },
+      {
+        "name": "uuid",
+        "type": "STRING"
+      },
+      {
+        "name": "epoch",
+        "type": "NUMERIC"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_multiversx_mainnet_eu/tables/view_scresults",
+  "tableReference": {
+    "datasetId": "crypto_multiversx_mainnet_eu",
+    "projectId": "bigquery-public-data",
+    "tableId": "view_scresults"
+  },
+  "type": "VIEW"
+}

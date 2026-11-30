@@ -1,0 +1,16 @@
+flowchart LR
+  n3601928483b5["liquidity_pools · TABLE"]
+  n76250e522c88["liquidity_pools_v2 · TABLE"]
+  n1ab3d9066525["offers · TABLE"]
+  n5e748807f053["offers_v2 · TABLE"]
+  n49ba91c494ed["restored_key · TABLE"]
+  n1258b520008c["restored_key_v2 · TABLE"]
+  nbfe442a2301f["token_transfers_raw · TABLE"]
+  nc05efea779d3["token_transfers_raw_v2 · TABLE"]
+  n7eedee4af89e["trust_lines · TABLE"]
+  n09e7497e31e4["trust_lines_v2 · TABLE"]
+  n4c0d22d9bdb7["ttl · TABLE"]
+  nffa8e689267d["ttl_v2 · TABLE"]
+  nffc9a75e976f["crypto-stellar.crypto_stellar.history_transactions"]
+  nc05efea779d3 -.->|"INFERRED · transaction_hash → transaction_hash"| nffc9a75e976f
+  nbfe442a2301f -.->|"INFERRED · transaction_hash → transaction_hash"| nffc9a75e976f

@@ -1,0 +1,96 @@
+{
+  "creationTime": "1662446593157",
+  "etag": "Zsm1mlKEfKxWtO/8N47plw==",
+  "id": "bigquery-public-data:crypto_iotex.transaction_logs",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1662446593157",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "12037516355",
+  "numCurrentPhysicalBytes": "2065586017",
+  "numLongTermBytes": "12037516355",
+  "numLongTermLogicalBytes": "12037516355",
+  "numLongTermPhysicalBytes": "2065586017",
+  "numPartitions": "1234",
+  "numRows": "60187942",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "12037516355",
+  "numTotalPhysicalBytes": "2065586017",
+  "partitionDefinition": {
+    "partitionedColumn": [
+      {
+        "field": "timestamp"
+      }
+    ]
+  },
+  "schema": {
+    "fields": [
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "transaction_log_type",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "height",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "action_hash",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "index",
+        "type": "INTEGER"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "topic",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "REQUIRED",
+        "name": "amount",
+        "type": "NUMERIC"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "sender",
+        "type": "STRING"
+      },
+      {
+        "description": "",
+        "mode": "NULLABLE",
+        "name": "recipient",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_iotex/tables/transaction_logs",
+  "tableReference": {
+    "datasetId": "crypto_iotex",
+    "projectId": "bigquery-public-data",
+    "tableId": "transaction_logs"
+  },
+  "timePartitioning": {
+    "field": "timestamp",
+    "type": "DAY"
+  },
+  "type": "TABLE"
+}

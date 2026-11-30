@@ -1,0 +1,58 @@
+{
+  "creationTime": "1795662324869",
+  "etag": "Woj7eUq3jz7OycT/0cZOVw==",
+  "id": "web3-publicgoods:ens._state_resolver_pubkeys",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1795662324870",
+  "location": "US",
+  "numActiveLogicalBytes": "2090672",
+  "numActivePhysicalBytes": "5751896",
+  "numBytes": "2090672",
+  "numCurrentPhysicalBytes": "718992",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "6374",
+  "numTimeTravelPhysicalBytes": "5032904",
+  "numTotalLogicalBytes": "2090672",
+  "numTotalPhysicalBytes": "5751896",
+  "schema": {
+    "fields": [
+      {
+        "name": "address",
+        "type": "STRING"
+      },
+      {
+        "name": "node",
+        "type": "STRING"
+      },
+      {
+        "name": "pubkey_x",
+        "type": "STRING"
+      },
+      {
+        "name": "pubkey_y",
+        "type": "STRING"
+      },
+      {
+        "name": "last_updated_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "last_updated_block",
+        "type": "INTEGER"
+      },
+      {
+        "name": "last_updated_tx",
+        "type": "STRING"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/web3-publicgoods/datasets/ens/tables/_state_resolver_pubkeys",
+  "tableReference": {
+    "datasetId": "ens",
+    "projectId": "web3-publicgoods",
+    "tableId": "_state_resolver_pubkeys"
+  },
+  "type": "TABLE"
+}

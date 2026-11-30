@@ -1,0 +1,57 @@
+{
+  "creationTime": "1766065836484",
+  "etag": "zOWCiDsPkjauktjLZGv1Mg==",
+  "id": "web3-publicgoods:ens.view_daily_summary",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1766065836484",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numRows": "0",
+  "numTotalLogicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "name": "event_date",
+        "type": "DATE"
+      },
+      {
+        "name": "daily_registrations",
+        "type": "INTEGER"
+      },
+      {
+        "name": "daily_renewals",
+        "type": "INTEGER"
+      },
+      {
+        "name": "daily_registration_cost",
+        "type": "FLOAT"
+      },
+      {
+        "name": "daily_renewal_cost",
+        "type": "FLOAT"
+      },
+      {
+        "name": "registrations_with_premium_count",
+        "type": "INTEGER"
+      },
+      {
+        "name": "total_premium_usd_for_registrations",
+        "type": "FLOAT"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/web3-publicgoods/datasets/ens/tables/view_daily_summary",
+  "tableReference": {
+    "datasetId": "ens",
+    "projectId": "web3-publicgoods",
+    "tableId": "view_daily_summary"
+  },
+  "type": "VIEW",
+  "view": {
+    "query": "SELECT\n  DATE(event_timestamp) AS event_date,\n  COUNTIF(event = 'registered') AS daily_registrations,\n  COUNTIF(event = 'renewed') AS daily_renewals,\n  SUM(CASE\n      WHEN event = 'registered' THEN cost\n      ELSE 0\n  END\n    ) AS daily_registration_cost,\n  SUM(CASE\n      WHEN event = 'renewed' THEN cost\n      ELSE 0\n  END\n    ) AS daily_renewal_cost,\n  COUNTIF(event = 'registered'\n    AND premium IS NOT NULL\n    AND premium > 0) AS registrations_with_premium_count,\n  SUM(CASE\n      WHEN event = 'registered' THEN premium_usd\n      ELSE 0\n  END\n    ) AS total_premium_usd_for_registrations\nFROM\n  `web3-publicgoods.ens.registration_periods`\nGROUP BY\n  event_date\nORDER BY\n  event_date DESC",
+    "useLegacySql": false
+  }
+}

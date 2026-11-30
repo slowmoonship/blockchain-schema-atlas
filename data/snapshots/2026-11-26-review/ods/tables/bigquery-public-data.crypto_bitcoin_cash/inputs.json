@@ -1,0 +1,105 @@
+{
+  "creationTime": "1547661424625",
+  "description": "Inputs from all transactions.\nData is exported using https://github.com/blockchain-etl/bitcoin-etl",
+  "etag": "cVgi22Ckith4ELOcN1VJTg==",
+  "id": "bigquery-public-data:crypto_bitcoin_cash.inputs",
+  "kind": "bigquery#table",
+  "lastModifiedTime": "1715708503801",
+  "location": "US",
+  "numActiveLogicalBytes": "0",
+  "numActivePhysicalBytes": "0",
+  "numBytes": "0",
+  "numCurrentPhysicalBytes": "0",
+  "numLongTermBytes": "0",
+  "numLongTermLogicalBytes": "0",
+  "numLongTermPhysicalBytes": "0",
+  "numRows": "0",
+  "numTimeTravelPhysicalBytes": "0",
+  "numTotalLogicalBytes": "0",
+  "numTotalPhysicalBytes": "0",
+  "schema": {
+    "fields": [
+      {
+        "mode": "NULLABLE",
+        "name": "transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "block_hash",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "block_number",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "block_timestamp",
+        "type": "TIMESTAMP"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "index",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "spent_transaction_hash",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "spent_output_index",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "script_asm",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "script_hex",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "sequence",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "required_signatures",
+        "type": "INTEGER"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "type",
+        "type": "STRING"
+      },
+      {
+        "mode": "REPEATED",
+        "name": "addresses",
+        "type": "STRING"
+      },
+      {
+        "mode": "NULLABLE",
+        "name": "value",
+        "type": "NUMERIC"
+      }
+    ]
+  },
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_bitcoin_cash/tables/inputs",
+  "tableReference": {
+    "datasetId": "crypto_bitcoin_cash",
+    "projectId": "bigquery-public-data",
+    "tableId": "inputs"
+  },
+  "type": "VIEW",
+  "view": {
+    "query": "SELECT\n    transactions.hash as transaction_hash,\n    transactions.block_hash,\n    transactions.block_number,\n    transactions.block_timestamp,\n    inputs.index,\n    inputs.spent_transaction_hash,\n    inputs.spent_output_index,\n    inputs.script_asm,\n    inputs.script_hex,\n    inputs.sequence,\n    inputs.required_signatures,\n    inputs.type,\n    inputs.addresses,\n    inputs.value\nFROM `bigquery-public-data.crypto_bitcoin_cash.transactions` as transactions,\n    transactions.inputs as inputs",
+    "useLegacySql": false
+  }
+}
