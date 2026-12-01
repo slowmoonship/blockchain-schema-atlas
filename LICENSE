@@ -43,3 +43,12 @@ Schema names, field descriptions, view SQL, and dataset descriptions collected
 from Google BigQuery and from dataset publishers remain the property of their
 respective publishers. SlowMoonShip does not claim ownership of that material.
 See `DATA_SOURCES.md` for providers, collection date, and what was withheld.
+
+## Dune research scope
+
+Atlas licenses cover original single-input parser code, public tests, original
+research text, aggregate measurements and conceptual illustrations as described
+above. Dune documentation and Spellbook retain their own terms and licensing.
+Spellbook 3.0.0 is licensed by Dune Analytics AS under the Business Source
+License 1.1. See DATA_SOURCES.md and reports/dune_publication_review.md for
+upstream attribution and the pinned license.

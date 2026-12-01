@@ -1,10 +1,10 @@
 [project]
 name = "blockchain-schema-atlas"
-version = "0.1.0"
-description = "An open atlas of blockchain data schemas, data models, and warehouse design patterns."
+version = "0.2.0"
+description = "Independent blockchain data architecture research across BigQuery and Dune."
 readme = "README.md"
 requires-python = ">=3.11"
-dependencies = ["google-cloud-bigquery>=3.30,<4", "requests>=2.31,<3", "pyarrow>=17,<30"]
+dependencies = ["google-cloud-bigquery>=3.30,<4", "requests>=2.31,<3", "pyarrow>=17,<30", "Jinja2>=3.1,<4", "sqlglot>=28,<29"]
 
 [tool.setuptools.packages.find]
 where = ["src"]

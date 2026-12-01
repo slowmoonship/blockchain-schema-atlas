@@ -41,3 +41,23 @@ Clustering uses average linkage and a cut of 0.32. Four input variants are kept:
 - The earlier working snapshot and the raw ACL responses are not in this repository. Recomputation starts from the published normalized tables.
 
 Recompute the headline counts with `python -m atlas.public_stats`.
+
+## Dune evidence and counting
+
+Dune uses a documentation and source study. The Data Catalog snapshot describes relations, and the pinned Spellbook tree supplies static code evidence. Identity normalization uses chain IDs and documentation titles to resolve confirmed aliases and preserve documented network distinctions. Static parsing associates SQL model files, source declarations, and macro references without rendering or executing dbt. SQL fragments that parse are kept separate from full-file successes. Path-based categories are assigned from source layout. The [Dune architecture report](reports/dune_data_architecture.md) specifies the counting unit and limitations for each public measure.
+
+## Dune tests and reproduction
+
+| Test scope | How it runs | What it checks |
+| --- | --- | --- |
+| Public and offline | `python -m unittest discover -s tests -v` | BigQuery regressions against published material, synthetic Dune parser checks, aggregate schema and counts, cards, links and public boundaries |
+| Optional local input | Supply a legally obtained SQL model and, optionally, a separate macro file using the command below | Static Jinja parsing of one model, with counts for references and unresolved occurrences |
+| Internal research | Requires the sealed documentation and Spellbook snapshots, extracted intermediate records and internal review tooling | Full reviewed census, cross-format comparison, identity and dependency checks, and snapshot rebuild |
+
+```bash
+python scripts/check_dune_input.py /path/to/model.sql --macros /path/to/macros.sql
+```
+
+Omit `--macros` if it is unnecessary. The checker reads the supplied local files and performs static analysis. Obtain inputs under applicable terms and licenses before running it. The public snapshot for Dune supports reviewing the measurement definitions and published aggregates. Rebuilding the full Dune census requires the internal inputs. Production availability and runtime lineage remain unverified.
+
+The Dune cards can be rendered from `data/dune/summary.json` using `scripts/render_dune_social.py` with Pycairo and Liberation Sans installed. The committed PNGs are ready to view.

@@ -1,5 +1,16 @@
 # Published data
 
+| Platform | Data downloads |
+| --- | --- |
+| BigQuery | [Metadata and modeling tables](#bigquery-metadata) |
+| Dune | [Reviewed aggregate](dune/summary.json) · [Counting methodology](../reports/dune_data_architecture.md#reviewed-measurements) |
+
+The Dune JSON is the complete set of public Dune statistics for snapshot
+`2026-12-01T08:16:04Z`. The [publication review](../reports/dune_publication_review.md)
+records the inputs and detailed data kept out of the public release.
+
+## BigQuery metadata
+
 The readable snapshot is `snapshots/2026-11-26-review`. Collection finished at `2026-11-26T11:47:30+00:00`.
 
 | Path | Contents |

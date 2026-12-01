@@ -53,3 +53,11 @@ Original code in this repository is MIT. Original narrative, model diagrams, and
 | `publication/` duplicate tree | The same catalog, diagram, and report files are stored at the repository root |
 
 The collection program can rebuild a private raw archive with the operator's own credentials. The public files are enough to recompute the published counts, similarity table, clusters, and model cards.
+
+## Dune data architecture sources
+
+The reviewed Dune snapshot is dated `2026-12-01T08:16:04Z`. The [official Data Catalog](https://docs.dune.com/data-catalog/overview) supports the documented-relation counts. The [pinned Spellbook source](https://github.com/duneanalytics/spellbook/tree/7b03f9a6c903374db96e758ede97b3ab6524cfc5) supports static model, declaration and dependency analysis. No production tables were verified.
+
+Spellbook 3.0.0 is attributed to **Dune Analytics AS** and is source-available under **Business Source License 1.1**. The [pinned license](https://github.com/duneanalytics/spellbook/blob/7b03f9a6c903374db96e758ede97b3ab6524cfc5/LICENSE) states a 2027-03-03 Change Date and GPL-3.0-or-later Change License. Source access and reuse have separate conditions. The [publication review](reports/dune_publication_review.md) gives the attribution and scope.
+
+The public Dune data consists of [twelve aggregate measurements](data/dune/summary.json). The [access study](reports/dune_accessibility_2026-12-01.md) cites official pricing, quota and entitlement pages checked on 2026-12-01.

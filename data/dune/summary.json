@@ -1,0 +1,17 @@
+{
+  "release": "0.2.0",
+  "snapshot_utc": "2026-12-01T08:16:04Z",
+  "spellbook_commit": "7b03f9a6c903374db96e758ede97b3ab6524cfc5",
+  "discovered_chain_identifiers": 98,
+  "identified_blockchains": 79,
+  "identified_networks": 81,
+  "documented_relations": 837,
+  "documented_relations_with_column_definitions": 160,
+  "sql_model_files": 7449,
+  "source_declarations": 10247,
+  "macros": 531,
+  "field_records": 79538,
+  "static_dependency_edges": 22913,
+  "path_based_business_categories": 12,
+  "production_verified_tables": 0
+}

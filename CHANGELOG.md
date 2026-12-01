@@ -2,6 +2,14 @@
 
 Public releases use their own version numbers. Internal research labels are not public release numbers.
 
+## 0.2.0 — 2026-12-01
+
+- Added Dune documentation and Spellbook-based architecture research, including cross-chain models, incremental computation, and evidence levels for static dependencies.
+- Published a minimal aggregate and five original figures. Production-verified Dune tables total zero.
+- Added a dated access comparison and publication review that documents Spellbook attribution, BSL 1.1, and scope.
+- Added offline parser tests with synthetic inputs and a separate single-file check for legally obtained local inputs.
+- Continued distributing the BigQuery catalog, data and models from v0.1.0.
+
 ## 0.1.0 — 2026-11-30
 
 First public release of Blockchain Schema Atlas.

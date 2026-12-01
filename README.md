@@ -2,17 +2,20 @@
 
 # Blockchain Schema Atlas
 
-An open atlas of blockchain data schemas, data models, and warehouse design patterns.
+Independent research on blockchain data architecture, data models, and warehouse design.
 
-![Cover: 37 registered chains, 30 modeled, 523 tables and views, 316 strict schemas](assets/cover.png)
+**Current release: [v0.2.0](https://github.com/slowmoonship/blockchain-schema-atlas/releases/tag/v0.2.0)** · Dune Data Architecture
 
-**v0.1.0** · metadata snapshot **2026-11-26** (`2026-11-26-review`, collected `2026-11-26T11:47:30+00:00`)
+| Platform | Research |
+| --- | --- |
+| Google BigQuery | Metadata catalog and blockchain data models |
+| Dune | Documentation-based and source-based data architecture research |
 
-This repository stores warehouse metadata. It does not contain blockchain transaction history.
+Browse the [platform index](catalog/platforms.md) and [data downloads](data/README.md). The two studies use different evidence and units.
 
-The figures below are computed from the published CSV tables by [`python -m atlas.public_stats`](src/atlas/public_stats.py).
+## BigQuery research
 
-## Results
+The [v0.1.0 BigQuery release](https://github.com/slowmoonship/blockchain-schema-atlas/releases/tag/v0.1.0) uses the **2026-11-26** metadata snapshot, collected at `2026-11-26T11:47:30+00:00`. Recompute the figures with [`python -m atlas.public_stats`](src/atlas/public_stats.py).
 
 | | |
 | --- | ---: |
@@ -25,13 +28,7 @@ The figures below are computed from the published CSV tables by [`python -m atla
 
 Registration is not coverage. Seven registered chains have no readable table metadata in this snapshot: 0G, Aleo, Base, Celo, Kusama, MANTRA, and Polkadot. Forty-nine dataset identifiers are unavailable and two are metadata-only.
 
-## Chains
-
-Modeled chains have a data model built from readable tables: Algorand, Aptos, Arbitrum, Avalanche, Band Protocol, Bitcoin, Bitcoin Cash, Cronos, Dash, Dogecoin, Ethereum, Ethereum Classic, Fantom, Hedera, IoTeX, Klaytn / Kaia, Litecoin, MultiversX, NEAR, Optimism, Polygon, Solana, Stellar, Sui, Tezos, Theta, TRON, XRP Ledger, Zcash, and Zilliqa.
-
-The chain index lists every registered identifier, including the ones that could not be read: [catalog/index.md](catalog/index.md).
-
-## Catalog
+### BigQuery catalog
 
 | | |
 | --- | --- |
@@ -45,7 +42,38 @@ The chain index lists every registered identifier, including the ones that could
 
 The generated research notes are in Chinese. This README is the English entry point. Model diagrams are labeled in Chinese and the table names are the published identifiers.
 
-## Figures
+## Dune research
+
+The **2026-12-01** snapshot yielded **98 discovered chain identifiers**, **79 identified blockchains**, **81 identified networks**, **837 documented relations**, **7,449 SQL model files**, and **0 production-verified tables**. The [architecture report](reports/dune_data_architecture.md) explains all twelve measures and their evidence levels. The [JSON summary](data/dune/summary.json) contains the published counts.
+
+- Raw execution records, ABI-decoded events, and curated business facts serve different analytical needs.
+- Shared SQL models and macros help align protocol and chain data. Incremental merges and views serve different update and access patterns.
+- External sources affect the coverage of curated datasets. Static dependencies describe code relationships and leave production lineage unverified.
+
+## Selected BigQuery findings
+
+Computed from `dws_schema_similarity.csv` unless noted.
+
+- 29 dataset pairs score 1.000 on table names, field types, nesting, and physical design.
+- Bitcoin Cash, Dash, Dogecoin, Litecoin, and Zcash match one another on those four scores. Bitcoin against Zcash does not: nesting score 0.952, physical-design score 0.500.
+- The Google Analytics datasets for Arbitrum, Avalanche, Cronos, Optimism, and Polygon match across chains. A second pair matches the Ethereum Goerli analytics dataset with Fantom Opera. That pair does not describe every Ethereum publication.
+- Polygon is published both as `crypto_polygon` and as `goog_blockchain_polygon_mainnet_us`. Their table-name score is 0.300 and their field-type score is 0.496.
+- Alias rules in `dws_object_identity.csv` reduce 523 table and view entries to 506 logical objects. Strict fingerprints on the table file distinguish 316 strict schemas.
+- Twelve warehouse patterns were checked against nineteen empirical pattern examples. The clustering cut and the four feature variants are described in [METHODOLOGY.md](METHODOLOGY.md).
+
+## Warehouse patterns
+
+The BigQuery [pattern catalog](catalog/patterns/index.md) includes nested and flat access, event decoding, and partitioning. Dune's [architecture report](reports/dune_data_architecture.md#from-execution-records-to-business-facts) covers layered transformations, cross-chain reuse, and incremental materialization.
+
+## Research figures
+
+![Dune Data Architecture overview](assets/social/dune/01-dune-overview.png)
+
+[Raw, Decoded, Curated](assets/social/dune/02-dune-architecture.png) · [Static dependency concept](assets/social/dune/03-spellbook-lineage.png) · [Dune access](assets/social/dune/04-open-data-access.png) · [BigQuery and Dune access](assets/social/dune/05-bigquery-dune-access.png)
+
+### BigQuery figures
+
+[BigQuery v0.1 cover](assets/cover.png)
 
 ![Cross-chain table coverage](assets/preview/coverage.png)
 
@@ -65,37 +93,11 @@ The generated research notes are in Chinese. This README is the English entry po
 
 Also modeled, not shown above: [Aptos](diagrams/modeling/aptos.svg) and [Stellar](diagrams/modeling/stellar.svg). The other model diagrams are indexed in [diagrams/modeling/index.md](diagrams/modeling/index.md). Entity-relationship sources are in [diagrams/index.md](diagrams/index.md).
 
-The preview PNGs use a white background so the figures stay readable on a dark page. Editable SVG and DOT files are kept beside them.
+## Research access
 
-## Findings
+As verified on 2026-12-01, BigQuery Sandbox allows queries against public data within a monthly 1 TiB processed-data quota. Dune Free allows browsing after the trial. SQL execution and API access require an active trial or paid plan. The two services have no shared per-query cost unit. See [BigQuery and Dune research access](reports/dune_accessibility_2026-12-01.md) for plan details and official sources.
 
-Computed from `dws_schema_similarity.csv` unless noted.
-
-- 29 dataset pairs score 1.000 on table names, field types, nesting, and physical design.
-- Bitcoin Cash, Dash, Dogecoin, Litecoin, and Zcash match one another on those four scores. Bitcoin against Zcash does not: nesting score 0.952, physical-design score 0.500.
-- The Google Analytics datasets for Arbitrum, Avalanche, Cronos, Optimism, and Polygon match across chains. A second pair matches the Ethereum Goerli analytics dataset with Fantom Opera. That pair does not describe every Ethereum publication.
-- Polygon is published both as `crypto_polygon` and as `goog_blockchain_polygon_mainnet_us`. Their table-name score is 0.300 and their field-type score is 0.496.
-- Alias rules in `dws_object_identity.csv` reduce 523 table and view entries to 506 logical objects. Strict fingerprints on the table file distinguish 316 strict schemas.
-- Twelve warehouse patterns were checked against nineteen empirical pattern examples. The clustering cut and the four feature variants are described in [METHODOLOGY.md](METHODOLOGY.md).
-
-## Warehouse patterns
-
-| Pattern | What it separates or preserves |
-| --- | --- |
-| [parent-child](catalog/patterns/parent-child.md) | Parent transaction and child records |
-| [nested-array](catalog/patterns/nested-array.md) | Repeated `ARRAY` and `STRUCT` values |
-| [nested-flat](catalog/patterns/nested-flat.md) | Nested storage with a flat access table |
-| [execution-separation](catalog/patterns/execution-separation.md) | Transaction and execution result |
-| [decode-events](catalog/patterns/decode-events.md) | Raw logs and decoded events |
-| [state-changes](catalog/patterns/state-changes.md) | Current state and changes |
-| [versions](catalog/patterns/versions.md) | Parallel versions kept for readers |
-| [address-access](catalog/patterns/address-access.md) | Address-oriented access tables |
-| [partition-cluster](catalog/patterns/partition-cluster.md) | Time partitioning and clustering |
-| [materialized-access](catalog/patterns/materialized-access.md) | Materialized access paths |
-| [precise-amount](catalog/patterns/precise-amount.md) | Exact integer amounts and a scaled reading |
-| [shared-schema](catalog/patterns/shared-schema.md) | One published schema reused across chains |
-
-## Use the data
+## Use the atlas
 
 ```bash
 python3 -m venv .venv
@@ -105,9 +107,9 @@ python -m unittest discover -s tests -v
 python -m atlas.public_stats
 ```
 
-Table layout and the withheld files are documented in [data/README.md](data/README.md). CSV, JSON, and Parquet copies of each normalized table contain the same rows.
+The default tests use the published BigQuery snapshot and synthetic Dune fixtures. Read the [data index](data/README.md) for downloads and [test and reproduction boundaries](METHODOLOGY.md#dune-tests-and-reproduction) for Dune.
 
-A fresh collection uses your own Application Default Credentials and is not required to read this snapshot:
+A fresh BigQuery collection uses your own Application Default Credentials. The published snapshot is ready to read offline.
 
 ```bash
 ./scripts/atlas run --date "$(date -u +%F)"
@@ -125,9 +127,11 @@ The full account is in [METHODOLOGY.md](METHODOLOGY.md). Acceptance of the seale
 
 Providers, collection time, and redistribution limits are in [DATA_SOURCES.md](DATA_SOURCES.md).
 
-Code is MIT. Original writing and original diagrams are CC BY 4.0. Publisher field descriptions, dataset descriptions, and view SQL are not SlowMoonShip content. See [LICENSE](LICENSE).
+Atlas code is MIT. Original analysis and figures are CC BY 4.0. Spellbook is attributed to Dune Analytics AS and is source-available under BSL 1.1. See [LICENSE](LICENSE) and the [publication review](reports/dune_publication_review.md).
 
 This project is an independent research initiative and is not affiliated with or endorsed by Google Cloud or the blockchain projects included in the atlas.
+
+The Dune study is also independent of Dune Analytics AS.
 
 ## Roadmap
 
@@ -135,13 +139,9 @@ This project is an independent research initiative and is not affiliated with or
 - [x] Cross-chain schema comparison
 - [x] Blockchain data models
 - [x] Data warehouse design patterns
-- [ ] Additional blockchain data providers
+- [x] Dune documentation and Spellbook architecture study
 - [ ] Cross-platform schema comparison
 - [ ] Historical schema evolution tracking
 - [ ] Interactive schema explorer
 
 The unchecked items are directions, not scheduled releases.
-
-## SlowMoonShip
-
-SlowMoonShip publishes independent data research. Blockchain Schema Atlas is one of those projects. The snapshot can be checked without a SlowMoonShip account, and corrections should cite a public dataset identifier.
