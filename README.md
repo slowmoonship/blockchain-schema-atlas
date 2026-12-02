@@ -2,6 +2,8 @@
 
 # Blockchain Schema Atlas
 
+**[Open the website](https://slowmoonship.github.io/blockchain-schema-atlas/)** · [Schema Explorer](https://slowmoonship.github.io/blockchain-schema-atlas/explorer/) · [中文网站](https://slowmoonship.github.io/blockchain-schema-atlas/zh-CN/)
+
 Independent research on blockchain data architecture, data models, and warehouse design.
 
 **Current release: [v0.3.0](https://github.com/slowmoonship/blockchain-schema-atlas/releases/tag/v0.3.0)** · Independent Onchain Data Modeling

@@ -2,6 +2,8 @@
 
 # Blockchain Schema Atlas
 
+**[访问网站](https://slowmoonship.github.io/blockchain-schema-atlas/zh-CN/)** · [Schema 浏览器](https://slowmoonship.github.io/blockchain-schema-atlas/zh-CN/explorer/) · [English website](https://slowmoonship.github.io/blockchain-schema-atlas/)
+
 面向多个数据平台的独立研究项目，关注区块链数据架构、数据模型与数仓设计。
 
 **当前版本 [v0.3.0](https://github.com/slowmoonship/blockchain-schema-atlas/releases/tag/v0.3.0)** · 独立链上数据建模
