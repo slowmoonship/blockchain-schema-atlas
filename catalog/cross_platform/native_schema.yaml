@@ -1,0 +1,104 @@
+# BIGINT is signed 64-bit, STRING is exact source text, TIMESTAMP is UTC.
+btc_blocks:
+  block_id: STRING
+  block_height: BIGINT
+  block_timestamp: TIMESTAMP
+  reported_tx_count: BIGINT
+btc_transactions:
+  block_id: STRING
+  tx_id: STRING
+  block_timestamp: TIMESTAMP
+  is_coinbase: BOOLEAN
+  input_count: BIGINT
+  output_count: BIGINT
+  input_raw: STRING
+  output_raw: STRING
+  reported_fee_raw: STRING
+btc_transaction_inputs:
+  block_id: STRING
+  tx_id: STRING
+  block_timestamp: TIMESTAMP
+  vin: BIGINT
+  spent_tx_id: STRING
+  spent_vout: BIGINT
+  value_raw: STRING
+  addresses: STRING_ARRAY
+btc_transaction_outputs:
+  block_id: STRING
+  tx_id: STRING
+  block_timestamp: TIMESTAMP
+  vout: BIGINT
+  value_raw: STRING
+  addresses: STRING_ARRAY
+  script_type: STRING
+eth_blocks:
+  block_id: STRING
+  block_height: BIGINT
+  block_timestamp: TIMESTAMP
+  reported_tx_count: BIGINT
+  base_fee_per_gas: BIGINT
+eth_transactions:
+  block_id: STRING
+  tx_id: STRING
+  block_timestamp: TIMESTAMP
+  tx_index: BIGINT
+  from_address: STRING
+  to_address: STRING
+  value_raw: STRING
+  transaction_type: BIGINT
+eth_receipts:
+  block_id: STRING
+  tx_id: STRING
+  block_timestamp: TIMESTAMP
+  status: BIGINT
+  gas_used: BIGINT
+  effective_gas_price: BIGINT
+  contract_address: STRING
+eth_logs:
+  block_id: STRING
+  tx_id: STRING
+  block_timestamp: TIMESTAMP
+  log_index: BIGINT
+  address: STRING
+  data: STRING
+  topics: STRING_ARRAY
+  removed: BOOLEAN
+eth_native_movements:
+  block_id: STRING
+  tx_id: STRING
+  block_timestamp: TIMESTAMP
+  from_address: STRING
+  to_address: STRING
+  amount_raw: STRING
+sol_blocks:
+  block_id: STRING
+  slot: BIGINT
+  block_height: BIGINT
+  block_timestamp: TIMESTAMP
+  reported_tx_count: BIGINT
+sol_transactions:
+  block_id: STRING
+  tx_id: STRING
+  slot: BIGINT
+  block_timestamp: TIMESTAMP
+  tx_index: BIGINT
+  reported_fee_raw: STRING
+  provider_status: STRING
+  provider_error: STRING
+sol_instructions:
+  block_id: STRING
+  tx_id: STRING
+  slot: BIGINT
+  block_timestamp: TIMESTAMP
+  provider_index: BIGINT
+  provider_parent_index: BIGINT
+  program_id: STRING
+sol_balance_changes:
+  block_id: STRING
+  tx_id: STRING
+  slot: BIGINT
+  block_timestamp: TIMESTAMP
+  balance_offset: BIGINT
+  address: STRING
+  pre_raw: STRING
+  post_raw: STRING

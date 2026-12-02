@@ -1,0 +1,80 @@
+[
+  {
+    "asset": "BTC",
+    "blockchain": "btc",
+    "decimals": 8,
+    "evidence_level": "SYNTHETIC_TESTED",
+    "fee_method": "input_minus_output",
+    "lineage": [
+      "common_transaction_fees"
+    ],
+    "mean_denominator": 3,
+    "mean_numerator_native_display": "0.00000130",
+    "mean_numerator_raw": "130",
+    "median_denominator": 1,
+    "median_numerator_native_display": "0.00000020",
+    "median_numerator_raw": "20",
+    "network": "mainnet",
+    "p50_native_display": "0.00000020",
+    "p50_raw": "20",
+    "p90_native_display": "0.00000110",
+    "p90_raw": "110",
+    "source_unit": "satoshi",
+    "total_native_display": "0.00000130",
+    "total_raw": "130",
+    "tx_count": 3,
+    "utc_date": "2024-04-20"
+  },
+  {
+    "asset": "ETH",
+    "blockchain": "eth",
+    "decimals": 18,
+    "evidence_level": "SYNTHETIC_TESTED",
+    "fee_method": "execution_gas_excludes_blob",
+    "lineage": [
+      "common_transaction_fees"
+    ],
+    "mean_denominator": 4,
+    "mean_numerator_native_display": "0.000000000004110000",
+    "mean_numerator_raw": "4110000",
+    "median_denominator": 2,
+    "median_numerator_native_display": "0.000000000001680000",
+    "median_numerator_raw": "1680000",
+    "network": "mainnet",
+    "p50_native_display": "0.000000000000630000",
+    "p50_raw": "630000",
+    "p90_native_display": "0.000000000001800000",
+    "p90_raw": "1800000",
+    "source_unit": "wei",
+    "total_native_display": "0.000000000004110000",
+    "total_raw": "4110000",
+    "tx_count": 4,
+    "utc_date": "2024-04-20"
+  },
+  {
+    "asset": "SOL",
+    "blockchain": "sol",
+    "decimals": 9,
+    "evidence_level": "SYNTHETIC_TESTED",
+    "fee_method": "reported_fee_unit_unverified",
+    "lineage": [
+      "common_transaction_fees"
+    ],
+    "mean_denominator": 2,
+    "mean_numerator_native_display": "0.000014000",
+    "mean_numerator_raw": "14000",
+    "median_denominator": 2,
+    "median_numerator_native_display": "0.000014000",
+    "median_numerator_raw": "14000",
+    "network": "mainnet",
+    "p50_native_display": "0.000005000",
+    "p50_raw": "5000",
+    "p90_native_display": "0.000009000",
+    "p90_raw": "9000",
+    "source_unit": "lamport_candidate",
+    "total_native_display": "0.000014000",
+    "total_raw": "14000",
+    "tx_count": 2,
+    "utc_date": "2024-04-20"
+  }
+]

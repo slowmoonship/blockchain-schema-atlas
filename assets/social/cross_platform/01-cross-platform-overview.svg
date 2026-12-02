@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img">
+<title>Independent onchain data modeling</title>
+<rect x="0" y="0" width="1600" height="900" fill="#f3f0e8" stroke="none"/>
+<text x="64" y="66" fill="#1e4d73" font-size="24" font-family="Liberation Sans, sans-serif" font-weight="700">SLOWMOONSHIP  /  BLOCKCHAIN SCHEMA ATLAS V0.3</text>
+<text x="64" y="154" fill="#1b2430" font-size="66" font-family="Liberation Sans, sans-serif" font-weight="700">Independent onchain data modeling</text>
+<text x="64" y="218" fill="#535e6a" font-size="33" font-family="Liberation Sans, sans-serif" font-weight="400">Three architectures, from raw evidence to analytical products</text>
+<rect x="64" y="826" width="1472" height="1" fill="#d1cbc1" stroke="none"/>
+<text x="64" y="868" fill="#1e4d73" font-size="22" font-family="Liberation Sans, sans-serif" font-weight="700">RESEARCH RELEASE   ·   BITCOIN / ETHEREUM / SOLANA</text>
+<rect x="64" y="285" width="478" height="200" fill="#fffcf8" stroke="#d1cbc1"/>
+<text x="86" y="387" fill="#1e4d73" font-size="80" font-family="Liberation Sans, sans-serif" font-weight="700">3</text>
+<text x="88" y="448" fill="#1b2430" font-size="38" font-family="Liberation Sans, sans-serif" font-weight="700">Blockchains</text>
+<rect x="559" y="285" width="478" height="200" fill="#fffcf8" stroke="#d1cbc1"/>
+<text x="581" y="387" fill="#1e4d73" font-size="80" font-family="Liberation Sans, sans-serif" font-weight="700">21</text>
+<text x="583" y="448" fill="#1b2430" font-size="38" font-family="Liberation Sans, sans-serif" font-weight="700">Models &amp; products</text>
+<rect x="1054" y="285" width="478" height="200" fill="#fffcf8" stroke="#d1cbc1"/>
+<text x="1076" y="387" fill="#1e4d73" font-size="80" font-family="Liberation Sans, sans-serif" font-weight="700">3</text>
+<text x="1078" y="448" fill="#1b2430" font-size="38" font-family="Liberation Sans, sans-serif" font-weight="700">Analytical products</text>
+<rect x="64" y="507" width="478" height="200" fill="#fffcf8" stroke="#d1cbc1"/>
+<text x="86" y="609" fill="#1e4d73" font-size="80" font-family="Liberation Sans, sans-serif" font-weight="700">2</text>
+<text x="88" y="670" fill="#1b2430" font-size="38" font-family="Liberation Sans, sans-serif" font-weight="700">SQL engines</text>
+<rect x="559" y="507" width="478" height="200" fill="#fffcf8" stroke="#d1cbc1"/>
+<text x="581" y="609" fill="#1e4d73" font-size="80" font-family="Liberation Sans, sans-serif" font-weight="700">0</text>
+<text x="583" y="670" fill="#1b2430" font-size="38" font-family="Liberation Sans, sans-serif" font-weight="700">Observed differences</text>
+<text x="1076" y="591" fill="#1e4d73" font-size="37" font-family="Liberation Sans, sans-serif" font-weight="700">18 have live or</text>
+<text x="1076" y="641" fill="#1e4d73" font-size="37" font-family="Liberation Sans, sans-serif" font-weight="700">live-input evidence</text>
+<text x="64" y="786" fill="#535e6a" font-size="29" font-family="Liberation Sans, sans-serif" font-weight="400">Output equality applies to the evaluated synthetic and bounded real inputs.</text>
+</svg>

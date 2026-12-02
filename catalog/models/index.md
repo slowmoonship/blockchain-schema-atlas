@@ -36,3 +36,7 @@
 | [XRP Ledger](xrp.md) | ACCOUNT_BASED | V0_1_TAXONOMY_NOT_REVALIDATED | BLOCK_CONSENSUS、TRANSACTION | `xrpledgerdata.fullhistory` |
 | [Zcash](zcash.md) | UTXO、PRIVACY_TRANSACTION | DOCUMENTED | BLOCK_CONSENSUS、TRANSACTION、UTXO_INPUT、UTXO_OUTPUT | `bigquery-public-data.crypto_zcash` |
 | [Zilliqa](zilliqa.md) | ACCOUNT_BASED、SCILLA_TRANSITIONS | DOCUMENTED | BLOCK_CONSENSUS、TRANSACTION、EVENT_LOG、INTERNAL_CALL | `bigquery-public-data.crypto_zilliqa` |
+
+## V0.3 独立分析模型
+
+新增 [Native、Common 和 Analytical 模型目录](../cross_platform/README.md)，覆盖 Bitcoin、Ethereum 与 Solana 的三项业务产品。

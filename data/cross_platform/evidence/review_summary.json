@@ -1,0 +1,156 @@
+{
+  "architecture_count": 3,
+  "table_mappings": 27,
+  "field_mappings": 55,
+  "table_mapping_classes": {
+    "EQUIVALENT": 0,
+    "PARTIAL": 15,
+    "ONE_TO_MANY": 3,
+    "DERIVABLE": 2,
+    "NO_EQUIVALENT": 3,
+    "MANY_TO_ONE": 1,
+    "UNKNOWN": 3
+  },
+  "model_counts": {
+    "native": 13,
+    "common": 5,
+    "analytical": 3,
+    "total": 21,
+    "real_sample_or_derived": 18
+  },
+  "samples": {
+    "scope": "Historical mainnet samples selected for specific behaviors; no network-wide coverage claim.",
+    "transactions": {
+      "btc": 4,
+      "eth": 3,
+      "sol": 3
+    },
+    "blocks": {
+      "btc": 1,
+      "eth": 1,
+      "sol": 1
+    },
+    "independent_checks": {
+      "btc_blocks": {
+        "INDEPENDENT_SOURCE_RECONCILED": 1
+      },
+      "eth_blocks": {
+        "INDEPENDENT_SOURCE_RECONCILED": 1
+      },
+      "sol_blocks": {
+        "INDEPENDENT_SOURCE_RECONCILED": 1
+      },
+      "btc_transactions_and_io": {
+        "INDEPENDENT_SOURCE_RECONCILED": 4
+      },
+      "eth_transactions_and_receipts": {
+        "INDEPENDENT_SOURCE_RECONCILED": 3
+      },
+      "sol_transactions": {
+        "INDEPENDENT_SOURCE_RECONCILED": 3
+      },
+      "sol_balance_changes": {
+        "BLOCKED": 2,
+        "INDEPENDENT_SOURCE_RECONCILED": 1
+      },
+      "sol_instructions": {
+        "BLOCKED": 3
+      }
+    },
+    "btc_provider_fee_reconciliations": 3
+  },
+  "bigquery": {
+    "completed": 14,
+    "live_source_jobs": 7,
+    "synthetic_and_edge_jobs": 4,
+    "inline_real_input_jobs": 3,
+    "processed_bytes": 558636915,
+    "billed_bytes": 581959680,
+    "per_job_cap": 268435456,
+    "cumulative_cap": 1073741824
+  },
+  "billing_context": "Existing unbound Sandbox. Billed bytes are an execution statistic; no invoice amount was read.",
+  "parity": [
+    {
+      "input": "synthetic",
+      "model": "dws_network_activity",
+      "bigquery_rows": 3,
+      "duckdb_rows": 3,
+      "differences": 0
+    },
+    {
+      "input": "synthetic",
+      "model": "dws_transaction_fees",
+      "bigquery_rows": 3,
+      "duckdb_rows": 3,
+      "differences": 0
+    },
+    {
+      "input": "synthetic",
+      "model": "dws_native_asset_movements",
+      "bigquery_rows": 12,
+      "duckdb_rows": 12,
+      "differences": 0
+    },
+    {
+      "input": "bigquery_sample",
+      "model": "dws_network_activity",
+      "bigquery_rows": 3,
+      "duckdb_rows": 3,
+      "differences": 0
+    },
+    {
+      "input": "bigquery_sample",
+      "model": "dws_transaction_fees",
+      "bigquery_rows": 3,
+      "duckdb_rows": 3,
+      "differences": 0
+    },
+    {
+      "input": "bigquery_sample",
+      "model": "dws_native_asset_movements",
+      "bigquery_rows": 11,
+      "duckdb_rows": 11,
+      "differences": 0
+    }
+  ],
+  "boundary_checks": [
+    {
+      "case": "uint256_text",
+      "duckdb": true,
+      "bigquery": true,
+      "match": true
+    },
+    {
+      "case": "int64_overflow",
+      "duckdb": true,
+      "bigquery": true,
+      "match": true
+    },
+    {
+      "case": "decimal_exact",
+      "duckdb": true,
+      "bigquery": true,
+      "match": true
+    },
+    {
+      "case": "empty_vs_null_array",
+      "duckdb": true,
+      "bigquery": true,
+      "match": true
+    },
+    {
+      "case": "nested_ordinal",
+      "duckdb": true,
+      "bigquery": true,
+      "match": true
+    },
+    {
+      "case": "duplicate_and_coinbase_exclusion",
+      "duckdb": true,
+      "bigquery": true,
+      "match": true
+    }
+  ],
+  "validation_limit": "Full result-field comparison on matched inputs only. Real inputs and cloud job logs are withheld."
+}

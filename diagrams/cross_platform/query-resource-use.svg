@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img">
+<title>BigQuery resources used</title>
+<rect x="0" y="0" width="1600" height="900" fill="#f3f0e8" stroke="#f3f0e8"/>
+<text x="60" y="58" font-family="Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#1e4d73">SLOWMOONSHIP   /   BLOCKCHAIN SCHEMA ATLAS V0.3</text>
+<text x="60" y="125" font-family="Liberation Sans, sans-serif" font-size="47" font-weight="700" fill="#1b2430">BigQuery resources used</text>
+<text x="60" y="172" font-family="Liberation Sans, sans-serif" font-size="23" font-weight="400" fill="#5b646f">Existing unbound Sandbox · provider job statistics vs reserved per-job limit</text>
+<rect x="60" y="830" width="1480" height="1" fill="#d0caca" stroke="#d0caca"/>
+<text x="60" y="866" font-family="Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#1e4d73">RESEARCH RELEASE</text>
+<text x="263" y="866" font-family="Liberation Sans, sans-serif" font-size="16" font-weight="400" fill="#5b646f">V0.3 VALIDATION    ·    BigQuery Sandbox, DuckDB and independent chain sources</text>
+<rect x="60" y="231" width="1480" height="54" fill="#1e4d73" stroke="#1e4d73"/>
+<text x="77" y="265" font-family="Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#fffcf8">Source</text>
+<text x="577" y="265" font-family="Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#fffcf8">Jobs</text>
+<text x="737" y="265" font-family="Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#fffcf8">Processed</text>
+<text x="1117" y="265" font-family="Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#fffcf8">Reported billed bytes</text>
+<rect x="60" y="285" width="1480" height="105" fill="#fffcf8" stroke="#d0caca"/>
+<text x="77" y="343" font-family="Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#1e4d73">Bitcoin source reads</text>
+<text x="577" y="343" font-family="Liberation Sans, sans-serif" font-size="19" font-weight="400" fill="#1b2430">2</text>
+<text x="737" y="343" font-family="Liberation Sans, sans-serif" font-size="19" font-weight="400" fill="#1b2430">18.26 MiB</text>
+<text x="1117" y="343" font-family="Liberation Sans, sans-serif" font-size="19" font-weight="400" fill="#1b2430">29.00 MiB</text>
+<rect x="60" y="390" width="1480" height="105" fill="#f8f5ef" stroke="#d0caca"/>
+<text x="77" y="448" font-family="Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#1e4d73">Ethereum source reads</text>
+<text x="577" y="448" font-family="Liberation Sans, sans-serif" font-size="19" font-weight="400" fill="#1b2430">2</text>
+<text x="737" y="448" font-family="Liberation Sans, sans-serif" font-size="19" font-weight="400" fill="#1b2430">146.70 MiB</text>
+<text x="1117" y="448" font-family="Liberation Sans, sans-serif" font-size="19" font-weight="400" fill="#1b2430">157.00 MiB</text>
+<rect x="60" y="495" width="1480" height="105" fill="#fffcf8" stroke="#d0caca"/>
+<text x="77" y="553" font-family="Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#1e4d73">Solana source reads</text>
+<text x="577" y="553" font-family="Liberation Sans, sans-serif" font-size="19" font-weight="400" fill="#1b2430">3</text>
+<text x="737" y="553" font-family="Liberation Sans, sans-serif" font-size="19" font-weight="400" fill="#1b2430">367.80 MiB</text>
+<text x="1117" y="553" font-family="Liberation Sans, sans-serif" font-size="19" font-weight="400" fill="#1b2430">369.00 MiB</text>
+<rect x="60" y="600" width="1480" height="105" fill="#f8f5ef" stroke="#d0caca"/>
+<text x="77" y="658" font-family="Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#1e4d73">Inline SQL and boundaries</text>
+<text x="577" y="658" font-family="Liberation Sans, sans-serif" font-size="19" font-weight="400" fill="#1b2430">7</text>
+<text x="737" y="658" font-family="Liberation Sans, sans-serif" font-size="19" font-weight="400" fill="#1b2430">0 MiB</text>
+<text x="1117" y="658" font-family="Liberation Sans, sans-serif" font-size="19" font-weight="400" fill="#1b2430">0 MiB</text>
+<text x="60" y="797" font-family="Liberation Sans, sans-serif" font-size="19" font-weight="400" fill="#5b646f">Total billed-byte statistic: 555 MiB of the 1 GiB review cap. No jobs ran on the billed project.</text>
+</svg>

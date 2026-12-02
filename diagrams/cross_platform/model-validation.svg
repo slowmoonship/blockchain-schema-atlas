@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img">
+<title>Live model coverage</title>
+<rect x="0" y="0" width="1600" height="900" fill="#f3f0e8" stroke="#f3f0e8"/>
+<text x="60" y="58" font-family="Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#1e4d73">SLOWMOONSHIP   /   BLOCKCHAIN SCHEMA ATLAS V0.3</text>
+<text x="60" y="125" font-family="Liberation Sans, sans-serif" font-size="47" font-weight="700" fill="#1b2430">Live model coverage</text>
+<text x="60" y="172" font-family="Liberation Sans, sans-serif" font-size="23" font-weight="400" fill="#5b646f">Live-source coverage and local derivations from bounded BigQuery inputs</text>
+<rect x="60" y="830" width="1480" height="1" fill="#d0caca" stroke="#d0caca"/>
+<text x="60" y="866" font-family="Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#1e4d73">RESEARCH RELEASE</text>
+<text x="263" y="866" font-family="Liberation Sans, sans-serif" font-size="16" font-weight="400" fill="#5b646f">V0.3 VALIDATION    ·    BigQuery Sandbox, DuckDB and independent chain sources</text>
+<rect x="60" y="231" width="1480" height="54" fill="#1e4d73" stroke="#1e4d73"/>
+<text x="77" y="265" font-family="Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#fffcf8">Layer</text>
+<text x="422" y="265" font-family="Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#fffcf8">Models</text>
+<text x="562" y="265" font-family="Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#fffcf8">Live evidence</text>
+<text x="787" y="265" font-family="Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#fffcf8">Scope</text>
+<rect x="60" y="285" width="1480" height="105" fill="#fffcf8" stroke="#d0caca"/>
+<text x="77" y="343" font-family="Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#1e4d73">DWD Native</text>
+<text x="422" y="343" font-family="Liberation Sans, sans-serif" font-size="19" font-weight="400" fill="#1b2430">13</text>
+<text x="562" y="343" font-family="Liberation Sans, sans-serif" font-size="19" font-weight="400" fill="#1b2430">11</text>
+<text x="787" y="343" font-family="Liberation Sans, sans-serif" font-size="19" font-weight="400" fill="#1b2430">Sampled rows and bounded derived external value</text>
+<rect x="60" y="390" width="1480" height="105" fill="#f8f5ef" stroke="#d0caca"/>
+<text x="77" y="448" font-family="Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#1e4d73">DWD Common</text>
+<text x="422" y="448" font-family="Liberation Sans, sans-serif" font-size="19" font-weight="400" fill="#1b2430">5</text>
+<text x="562" y="448" font-family="Liberation Sans, sans-serif" font-size="19" font-weight="400" fill="#1b2430">4</text>
+<text x="787" y="448" font-family="Liberation Sans, sans-serif" font-size="19" font-weight="400" fill="#1b2430">Sample-backed inputs. Execution events remain offline.</text>
+<rect x="60" y="495" width="1480" height="105" fill="#fffcf8" stroke="#d0caca"/>
+<text x="77" y="553" font-family="Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#1e4d73">DWS products</text>
+<text x="422" y="553" font-family="Liberation Sans, sans-serif" font-size="19" font-weight="400" fill="#1b2430">3</text>
+<text x="562" y="553" font-family="Liberation Sans, sans-serif" font-size="19" font-weight="400" fill="#1b2430">3</text>
+<text x="787" y="553" font-family="Liberation Sans, sans-serif" font-size="19" font-weight="400" fill="#1b2430">Three products compared in both engines</text>
+<text x="60" y="797" font-family="Liberation Sans, sans-serif" font-size="19" font-weight="400" fill="#5b646f">ETH logs were outside the live sample. SOL instruction evidence came from the official RPC.</text>
+</svg>

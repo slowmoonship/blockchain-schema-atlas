@@ -1,0 +1,204 @@
+[
+  {
+    "amount_precision_and_unit": "Signed exact decimal integer text, including full ETH uint256; satoshi, wei and provisional lamport kept separately.",
+    "chain_column": "blockchain",
+    "columns": {
+      "amount_native_display": "str",
+      "amount_raw": "str",
+      "asset": "str",
+      "block_id": "str",
+      "block_timestamp": "str",
+      "blockchain": "str",
+      "coverage_scope": "str",
+      "decimals": "int",
+      "evidence_index": "int",
+      "evidence_level": "str",
+      "evidence_type": "str",
+      "from_address": "str",
+      "limitations": "str",
+      "lineage": "json",
+      "movement_type": "str",
+      "network": "str",
+      "source_unit": "str",
+      "subject_address": "str",
+      "to_address": "str",
+      "tx_id": "str"
+    },
+    "completeness_and_not_applicable": "BTC payment/change unknown; ETH internal and token transfers excluded; SOL delta includes non-transfer factors.",
+    "evidence_level": "SYNTHETIC_TESTED",
+    "grain": "one movement evidence item",
+    "model": "common_asset_movements",
+    "network_column": "network",
+    "primary_key": [
+      "blockchain",
+      "network",
+      "block_id",
+      "tx_id",
+      "movement_type",
+      "evidence_index"
+    ],
+    "sources": [
+      "btc_transactions",
+      "btc_transaction_outputs",
+      "eth_native_movements",
+      "sol_transactions",
+      "sol_balance_changes"
+    ],
+    "time_semantics": "Included block timestamp interpreted as UTC, never provider ingestion time.",
+    "transaction_id_column": "tx_id",
+    "transformation": "BTC output; ETH committed external value; SOL signed pre/post delta for a subject account."
+  },
+  {
+    "amount_precision_and_unit": "All amounts inapplicable.",
+    "chain_column": "blockchain",
+    "columns": {
+      "block_height": "int",
+      "block_id": "str",
+      "block_timestamp": "str",
+      "blockchain": "str",
+      "evidence_level": "str",
+      "lineage": "json",
+      "network": "str",
+      "reported_tx_count": "int",
+      "slot": "int"
+    },
+    "completeness_and_not_applicable": "Missing blocks and missing parent links are outside this extract.",
+    "evidence_level": "SYNTHETIC_TESTED",
+    "grain": "one observed block",
+    "model": "common_blocks",
+    "network_column": "network",
+    "primary_key": [
+      "blockchain",
+      "network",
+      "block_id"
+    ],
+    "sources": [
+      "btc_blocks",
+      "eth_blocks",
+      "sol_blocks"
+    ],
+    "time_semantics": "Included block timestamp interpreted as UTC, never provider ingestion time.",
+    "transaction_id_column": null,
+    "transformation": "Height and Solana slot occupy separate columns. Skipped slots have no row."
+  },
+  {
+    "amount_precision_and_unit": "All amounts inapplicable.",
+    "chain_column": "blockchain",
+    "columns": {
+      "block_id": "str",
+      "block_timestamp": "str",
+      "blockchain": "str",
+      "event_parent_key": "str",
+      "event_type": "str",
+      "evidence_level": "str",
+      "lineage": "json",
+      "network": "str",
+      "program_or_contract": "str",
+      "provider_index": "int",
+      "provider_parent_index": "int",
+      "tx_id": "str"
+    },
+    "completeness_and_not_applicable": "BTC has no row. Only explicit nonremoved ETH logs; SOL indexing and full instructions await source validation.",
+    "evidence_level": "SYNTHETIC_TESTED",
+    "grain": "one EVM log or one provider Solana instruction row",
+    "model": "common_execution_events",
+    "network_column": "network",
+    "primary_key": [
+      "blockchain",
+      "network",
+      "block_id",
+      "tx_id",
+      "event_type",
+      "provider_index",
+      "event_parent_key"
+    ],
+    "sources": [
+      "eth_logs",
+      "sol_instructions"
+    ],
+    "time_semantics": "Included block timestamp interpreted as UTC, never provider ingestion time.",
+    "transaction_id_column": "tx_id",
+    "transformation": "Retain EVM log index and SOL provider indexes. Key encodes null parent explicitly."
+  },
+  {
+    "amount_precision_and_unit": "Exact satoshi/wei strings and provisional lamport strings. ETH base/priority split only when header base price is available.",
+    "chain_column": "blockchain",
+    "columns": {
+      "amount_native_display": "str",
+      "amount_raw": "str",
+      "asset": "str",
+      "block_id": "str",
+      "block_timestamp": "str",
+      "blockchain": "str",
+      "decimals": "int",
+      "evidence_level": "str",
+      "execution_base_fee_raw": "str",
+      "execution_priority_fee_raw": "str",
+      "fee_method": "str",
+      "lineage": "json",
+      "network": "str",
+      "source_unit": "str",
+      "tx_id": "str"
+    },
+    "completeness_and_not_applicable": "Missing inputs, coinbase, incomplete gas fields and unresolved units affect coverage. Blob fee excluded.",
+    "evidence_level": "SYNTHETIC_TESTED",
+    "grain": "one transaction and fee method",
+    "model": "common_transaction_fees",
+    "network_column": "network",
+    "primary_key": [
+      "blockchain",
+      "network",
+      "block_id",
+      "tx_id",
+      "fee_method"
+    ],
+    "sources": [
+      "btc_transactions",
+      "btc_transaction_inputs",
+      "btc_transaction_outputs",
+      "eth_transactions",
+      "eth_receipts",
+      "eth_blocks",
+      "sol_transactions"
+    ],
+    "time_semantics": "Included block timestamp interpreted as UTC, never provider ingestion time.",
+    "transaction_id_column": "tx_id",
+    "transformation": "BTC resolved spent-minus-created; ETH gas-used times receipt effective price; SOL reported fee."
+  },
+  {
+    "amount_precision_and_unit": "All amounts inapplicable.",
+    "chain_column": "blockchain",
+    "columns": {
+      "block_id": "str",
+      "block_timestamp": "str",
+      "blockchain": "str",
+      "evidence_level": "str",
+      "execution_status": "str",
+      "lineage": "json",
+      "network": "str",
+      "tx_id": "str",
+      "tx_index": "int",
+      "tx_kind": "str"
+    },
+    "completeness_and_not_applicable": "Absent receipt or unresolved Solana literals yields unknown. BTC execution status is inapplicable.",
+    "evidence_level": "SYNTHETIC_TESTED",
+    "grain": "one transaction inclusion in a block",
+    "model": "common_transactions",
+    "network_column": "network",
+    "primary_key": [
+      "blockchain",
+      "network",
+      "block_id",
+      "tx_id"
+    ],
+    "sources": [
+      "btc_transactions",
+      "eth_transactions",
+      "eth_receipts",
+      "sol_transactions"
+    ],
+    "time_semantics": "Included block timestamp interpreted as UTC, never provider ingestion time.",
+    "transaction_id_column": "tx_id",
+    "transformation": "Join ETH receipt by inclusion; keep BTC and SOL chain-specific categories."
+  }
+]

@@ -1,0 +1,459 @@
+{
+  "btc_blocks": {
+    "fields": {
+      "block_id": "str",
+      "block_height": "int",
+      "block_timestamp": "str",
+      "reported_tx_count": "int",
+      "blockchain": "str",
+      "network": "str",
+      "evidence_level": "str",
+      "lineage": "json"
+    },
+    "primary_key": [
+      "block_id"
+    ]
+  },
+  "btc_transaction_inputs": {
+    "fields": {
+      "block_id": "str",
+      "tx_id": "str",
+      "block_timestamp": "str",
+      "vin": "int",
+      "spent_tx_id": "str",
+      "spent_vout": "int",
+      "value_raw": "str",
+      "addresses": "json",
+      "blockchain": "str",
+      "network": "str",
+      "evidence_level": "str",
+      "lineage": "json"
+    },
+    "primary_key": [
+      "block_id",
+      "tx_id",
+      "vin"
+    ]
+  },
+  "btc_transaction_outputs": {
+    "fields": {
+      "block_id": "str",
+      "tx_id": "str",
+      "block_timestamp": "str",
+      "vout": "int",
+      "value_raw": "str",
+      "addresses": "json",
+      "script_type": "str",
+      "blockchain": "str",
+      "network": "str",
+      "evidence_level": "str",
+      "lineage": "json"
+    },
+    "primary_key": [
+      "block_id",
+      "tx_id",
+      "vout"
+    ]
+  },
+  "btc_transactions": {
+    "fields": {
+      "block_id": "str",
+      "tx_id": "str",
+      "block_timestamp": "str",
+      "is_coinbase": "bool",
+      "input_count": "int",
+      "output_count": "int",
+      "input_raw": "str",
+      "output_raw": "str",
+      "reported_fee_raw": "str",
+      "blockchain": "str",
+      "network": "str",
+      "evidence_level": "str",
+      "lineage": "json"
+    },
+    "primary_key": [
+      "block_id",
+      "tx_id"
+    ]
+  },
+  "common_asset_movements": {
+    "fields": {
+      "blockchain": "str",
+      "network": "str",
+      "block_id": "str",
+      "tx_id": "str",
+      "block_timestamp": "str",
+      "evidence_index": "int",
+      "movement_type": "str",
+      "evidence_type": "str",
+      "coverage_scope": "str",
+      "limitations": "str",
+      "asset": "str",
+      "source_unit": "str",
+      "decimals": "int",
+      "amount_raw": "str",
+      "from_address": "str",
+      "to_address": "str",
+      "subject_address": "str",
+      "evidence_level": "str",
+      "lineage": "json",
+      "amount_native_display": "str"
+    },
+    "primary_key": [
+      "blockchain",
+      "network",
+      "block_id",
+      "tx_id",
+      "movement_type",
+      "evidence_index"
+    ]
+  },
+  "common_blocks": {
+    "fields": {
+      "blockchain": "str",
+      "network": "str",
+      "block_id": "str",
+      "block_height": "int",
+      "slot": "int",
+      "block_timestamp": "str",
+      "reported_tx_count": "int",
+      "evidence_level": "str",
+      "lineage": "json"
+    },
+    "primary_key": [
+      "blockchain",
+      "network",
+      "block_id"
+    ]
+  },
+  "common_execution_events": {
+    "fields": {
+      "blockchain": "str",
+      "network": "str",
+      "block_id": "str",
+      "tx_id": "str",
+      "block_timestamp": "str",
+      "event_type": "str",
+      "provider_index": "int",
+      "provider_parent_index": "int",
+      "program_or_contract": "str",
+      "event_parent_key": "str",
+      "evidence_level": "str",
+      "lineage": "json"
+    },
+    "primary_key": [
+      "blockchain",
+      "network",
+      "block_id",
+      "tx_id",
+      "event_type",
+      "provider_index",
+      "event_parent_key"
+    ]
+  },
+  "common_transaction_fees": {
+    "fields": {
+      "blockchain": "str",
+      "network": "str",
+      "block_id": "str",
+      "tx_id": "str",
+      "block_timestamp": "str",
+      "asset": "str",
+      "source_unit": "str",
+      "decimals": "int",
+      "fee_method": "str",
+      "amount_raw": "str",
+      "execution_base_fee_raw": "str",
+      "execution_priority_fee_raw": "str",
+      "evidence_level": "str",
+      "lineage": "json",
+      "amount_native_display": "str"
+    },
+    "primary_key": [
+      "blockchain",
+      "network",
+      "block_id",
+      "tx_id",
+      "fee_method"
+    ]
+  },
+  "common_transactions": {
+    "fields": {
+      "blockchain": "str",
+      "network": "str",
+      "block_id": "str",
+      "tx_id": "str",
+      "block_timestamp": "str",
+      "tx_index": "int",
+      "execution_status": "str",
+      "tx_kind": "str",
+      "evidence_level": "str",
+      "lineage": "json"
+    },
+    "primary_key": [
+      "blockchain",
+      "network",
+      "block_id",
+      "tx_id"
+    ]
+  },
+  "dws_native_asset_movements": {
+    "fields": {
+      "blockchain": "str",
+      "network": "str",
+      "block_id": "str",
+      "tx_id": "str",
+      "block_timestamp": "str",
+      "evidence_index": "int",
+      "movement_type": "str",
+      "evidence_type": "str",
+      "coverage_scope": "str",
+      "limitations": "str",
+      "asset": "str",
+      "source_unit": "str",
+      "decimals": "int",
+      "amount_raw": "str",
+      "from_address": "str",
+      "to_address": "str",
+      "subject_address": "str",
+      "evidence_level": "str",
+      "lineage": "json",
+      "amount_native_display": "str"
+    },
+    "primary_key": [
+      "blockchain",
+      "network",
+      "block_id",
+      "tx_id",
+      "movement_type",
+      "evidence_index"
+    ]
+  },
+  "dws_network_activity": {
+    "fields": {
+      "blockchain": "str",
+      "network": "str",
+      "utc_date": "str",
+      "sample_blocks": "int",
+      "sample_transactions": "int",
+      "known_success": "int",
+      "known_failure": "int",
+      "unknown_status": "int",
+      "non_execution_transactions": "int",
+      "coinbase_count": "int",
+      "unclassified_solana_vote_count": "int",
+      "evidence_level": "str",
+      "lineage": "json"
+    },
+    "primary_key": [
+      "blockchain",
+      "network",
+      "utc_date"
+    ]
+  },
+  "dws_transaction_fees": {
+    "fields": {
+      "blockchain": "str",
+      "network": "str",
+      "utc_date": "str",
+      "asset": "str",
+      "source_unit": "str",
+      "decimals": "int",
+      "fee_method": "str",
+      "tx_count": "int",
+      "total_raw": "str",
+      "p50_raw": "str",
+      "p90_raw": "str",
+      "median_numerator_raw": "str",
+      "median_denominator": "int",
+      "mean_numerator_raw": "str",
+      "mean_denominator": "int",
+      "evidence_level": "str",
+      "lineage": "json",
+      "total_native_display": "str",
+      "p50_native_display": "str",
+      "p90_native_display": "str",
+      "mean_numerator_native_display": "str",
+      "median_numerator_native_display": "str"
+    },
+    "primary_key": [
+      "blockchain",
+      "network",
+      "utc_date",
+      "fee_method"
+    ]
+  },
+  "eth_blocks": {
+    "fields": {
+      "block_id": "str",
+      "block_height": "int",
+      "block_timestamp": "str",
+      "reported_tx_count": "int",
+      "base_fee_per_gas": "int",
+      "blockchain": "str",
+      "network": "str",
+      "evidence_level": "str",
+      "lineage": "json"
+    },
+    "primary_key": [
+      "block_id"
+    ]
+  },
+  "eth_logs": {
+    "fields": {
+      "block_id": "str",
+      "tx_id": "str",
+      "block_timestamp": "str",
+      "log_index": "int",
+      "address": "str",
+      "data": "str",
+      "topics": "json",
+      "removed": "bool",
+      "blockchain": "str",
+      "network": "str",
+      "evidence_level": "str",
+      "lineage": "json"
+    },
+    "primary_key": [
+      "block_id",
+      "tx_id",
+      "log_index"
+    ]
+  },
+  "eth_native_movements": {
+    "fields": {
+      "block_id": "str",
+      "tx_id": "str",
+      "block_timestamp": "str",
+      "from_address": "str",
+      "to_address": "str",
+      "amount_raw": "str",
+      "blockchain": "str",
+      "network": "str",
+      "evidence_level": "str",
+      "lineage": "json"
+    },
+    "primary_key": [
+      "block_id",
+      "tx_id"
+    ]
+  },
+  "eth_receipts": {
+    "fields": {
+      "block_id": "str",
+      "tx_id": "str",
+      "block_timestamp": "str",
+      "status": "int",
+      "gas_used": "int",
+      "effective_gas_price": "int",
+      "contract_address": "str",
+      "blockchain": "str",
+      "network": "str",
+      "evidence_level": "str",
+      "lineage": "json"
+    },
+    "primary_key": [
+      "block_id",
+      "tx_id"
+    ]
+  },
+  "eth_transactions": {
+    "fields": {
+      "block_id": "str",
+      "tx_id": "str",
+      "block_timestamp": "str",
+      "tx_index": "int",
+      "from_address": "str",
+      "to_address": "str",
+      "value_raw": "str",
+      "transaction_type": "int",
+      "blockchain": "str",
+      "network": "str",
+      "evidence_level": "str",
+      "lineage": "json"
+    },
+    "primary_key": [
+      "block_id",
+      "tx_id"
+    ]
+  },
+  "sol_balance_changes": {
+    "fields": {
+      "block_id": "str",
+      "tx_id": "str",
+      "slot": "int",
+      "block_timestamp": "str",
+      "balance_offset": "int",
+      "address": "str",
+      "pre_raw": "str",
+      "post_raw": "str",
+      "blockchain": "str",
+      "network": "str",
+      "evidence_level": "str",
+      "lineage": "json"
+    },
+    "primary_key": [
+      "block_id",
+      "tx_id",
+      "balance_offset"
+    ]
+  },
+  "sol_blocks": {
+    "fields": {
+      "block_id": "str",
+      "slot": "int",
+      "block_height": "int",
+      "block_timestamp": "str",
+      "reported_tx_count": "int",
+      "blockchain": "str",
+      "network": "str",
+      "evidence_level": "str",
+      "lineage": "json"
+    },
+    "primary_key": [
+      "block_id"
+    ]
+  },
+  "sol_instructions": {
+    "fields": {
+      "block_id": "str",
+      "tx_id": "str",
+      "slot": "int",
+      "block_timestamp": "str",
+      "provider_index": "int",
+      "provider_parent_index": "int",
+      "program_id": "str",
+      "blockchain": "str",
+      "network": "str",
+      "event_parent_key": "str",
+      "evidence_level": "str",
+      "lineage": "json"
+    },
+    "primary_key": [
+      "block_id",
+      "tx_id",
+      "provider_index",
+      "event_parent_key"
+    ]
+  },
+  "sol_transactions": {
+    "fields": {
+      "block_id": "str",
+      "tx_id": "str",
+      "slot": "int",
+      "block_timestamp": "str",
+      "tx_index": "int",
+      "reported_fee_raw": "str",
+      "provider_status": "str",
+      "provider_error": "str",
+      "blockchain": "str",
+      "network": "str",
+      "evidence_level": "str",
+      "lineage": "json"
+    },
+    "primary_key": [
+      "block_id",
+      "tx_id"
+    ]
+  }
+}

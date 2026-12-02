@@ -49,3 +49,7 @@ Parquet readers need PyArrow, which is declared in `pyproject.toml`. The headlin
 ```bash
 python -m atlas.public_stats
 ```
+
+## V0.3 independent modeling
+
+[Original synthetic inputs and expected results](cross_platform/samples/) · [Synthetic JSON, CSV and Parquet products](cross_platform/products/) · [Aggregate validation evidence](cross_platform/evidence/). These downloads omit transaction records from the historical sample and complete query logs. [Local reproduction](../catalog/cross_platform/README.md#offline-reproduction)

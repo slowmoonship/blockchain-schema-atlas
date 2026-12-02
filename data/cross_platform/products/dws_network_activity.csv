@@ -1,0 +1,4 @@
+blockchain,network,utc_date,sample_blocks,sample_transactions,known_success,known_failure,unknown_status,non_execution_transactions,coinbase_count,unclassified_solana_vote_count,evidence_level,lineage
+btc,mainnet,2024-04-20,1,5,0,0,0,5,1,0,SYNTHETIC_TESTED,"[""common_blocks"",""common_transactions""]"
+eth,mainnet,2024-04-20,1,6,4,1,1,0,0,0,SYNTHETIC_TESTED,"[""common_blocks"",""common_transactions""]"
+sol,mainnet,2024-04-20,1,3,0,0,3,0,0,3,SYNTHETIC_TESTED,"[""common_blocks"",""common_transactions""]"

@@ -61,3 +61,9 @@ python scripts/check_dune_input.py /path/to/model.sql --macros /path/to/macros.s
 Omit `--macros` if it is unnecessary. The checker reads the supplied local files and performs static analysis. Obtain inputs under applicable terms and licenses before running it. The public snapshot for Dune supports reviewing the measurement definitions and published aggregates. Rebuilding the full Dune census requires the internal inputs. Production availability and runtime lineage remain unverified.
 
 The Dune cards can be rendered from `data/dune/summary.json` using `scripts/render_dune_social.py` with Pycairo and Liberation Sans installed. The committed PNGs are ready to view.
+
+## V0.3 independent models and reproduction
+
+V0.3 uses native transaction and execution structures, common evidence facts, and three analytical outputs. Aggregations are scoped by chain, network, sample and evidence type. Exact integer strings preserve amounts beyond decimal capacity. Canonical keys and type normalization support full-field comparison across the paired SQL implementations. [Method and result limits](reports/independent_onchain_modeling.md) · [Offline reproduction](catalog/cross_platform/README.md#offline-reproduction)
+
+The validation matrix distinguishes a source read from a model derived using shared input. The offline default executes DuckDB against original synthetic fixtures and compares its results with archived synthetic BigQuery output and independently specified expectations. Actual live results are reported as aggregates. The repository does not require web credentials or replay the live sample by default.

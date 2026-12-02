@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img">
+<title>BigQuery and DuckDB agree</title>
+<rect x="0" y="0" width="1600" height="900" fill="#f3f0e8" stroke="none"/>
+<text x="64" y="66" fill="#1e4d73" font-size="24" font-family="Liberation Sans, sans-serif" font-weight="700">SLOWMOONSHIP  /  BLOCKCHAIN SCHEMA ATLAS V0.3</text>
+<text x="64" y="154" fill="#1b2430" font-size="66" font-family="Liberation Sans, sans-serif" font-weight="700">BigQuery and DuckDB agree</text>
+<text x="64" y="218" fill="#535e6a" font-size="33" font-family="Liberation Sans, sans-serif" font-weight="400">Executed row and field comparison under identical inputs</text>
+<rect x="64" y="826" width="1472" height="1" fill="#d1cbc1" stroke="none"/>
+<text x="64" y="868" fill="#1e4d73" font-size="22" font-family="Liberation Sans, sans-serif" font-weight="700">RESEARCH RELEASE   ·   BITCOIN / ETHEREUM / SOLANA</text>
+<text x="64" y="330" fill="#1e4d73" font-size="31" font-family="Liberation Sans, sans-serif" font-weight="700">PRODUCT</text>
+<text x="570" y="330" fill="#1e4d73" font-size="31" font-family="Liberation Sans, sans-serif" font-weight="700">SYNTHETIC</text>
+<text x="920" y="330" fill="#1e4d73" font-size="31" font-family="Liberation Sans, sans-serif" font-weight="700">LIVE INPUT</text>
+<text x="1285" y="330" fill="#1e4d73" font-size="31" font-family="Liberation Sans, sans-serif" font-weight="700">DIFFERENCES</text>
+<rect x="64" y="382" width="1472" height="91" fill="#fffcf8" stroke="#d1cbc1"/>
+<text x="86" y="440" fill="#1b2430" font-size="37" font-family="Liberation Sans, sans-serif" font-weight="700">Network Activity</text>
+<text x="588" y="440" fill="#1b2430" font-size="37" font-family="Liberation Sans, sans-serif" font-weight="700">3</text>
+<text x="942" y="440" fill="#1b2430" font-size="37" font-family="Liberation Sans, sans-serif" font-weight="700">3</text>
+<text x="1320" y="440" fill="#1b2430" font-size="37" font-family="Liberation Sans, sans-serif" font-weight="700">0</text>
+<rect x="64" y="487" width="1472" height="91" fill="#fffcf8" stroke="#d1cbc1"/>
+<text x="86" y="545" fill="#1b2430" font-size="37" font-family="Liberation Sans, sans-serif" font-weight="700">Transaction Fees</text>
+<text x="588" y="545" fill="#1b2430" font-size="37" font-family="Liberation Sans, sans-serif" font-weight="700">3</text>
+<text x="942" y="545" fill="#1b2430" font-size="37" font-family="Liberation Sans, sans-serif" font-weight="700">3</text>
+<text x="1320" y="545" fill="#1b2430" font-size="37" font-family="Liberation Sans, sans-serif" font-weight="700">0</text>
+<rect x="64" y="592" width="1472" height="91" fill="#fffcf8" stroke="#d1cbc1"/>
+<text x="86" y="650" fill="#1b2430" font-size="37" font-family="Liberation Sans, sans-serif" font-weight="700">Native Asset Movement</text>
+<text x="588" y="650" fill="#1b2430" font-size="37" font-family="Liberation Sans, sans-serif" font-weight="700">12</text>
+<text x="942" y="650" fill="#1b2430" font-size="37" font-family="Liberation Sans, sans-serif" font-weight="700">11</text>
+<text x="1320" y="650" fill="#1b2430" font-size="37" font-family="Liberation Sans, sans-serif" font-weight="700">0</text>
+<text x="64" y="776" fill="#1e4d73" font-size="32" font-family="Liberation Sans, sans-serif" font-weight="700">14 BigQuery jobs   ·   555 MiB reported billed bytes   ·   Unbound Sandbox</text>
+</svg>

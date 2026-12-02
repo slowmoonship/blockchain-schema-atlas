@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img">
+<title>Three chains, distinct evidence</title>
+<rect x="0" y="0" width="1600" height="900" fill="#f3f0e8" stroke="none"/>
+<text x="64" y="66" fill="#1e4d73" font-size="24" font-family="Liberation Sans, sans-serif" font-weight="700">SLOWMOONSHIP  /  BLOCKCHAIN SCHEMA ATLAS V0.3</text>
+<text x="64" y="154" fill="#1b2430" font-size="66" font-family="Liberation Sans, sans-serif" font-weight="700">Three chains, distinct evidence</text>
+<text x="64" y="218" fill="#535e6a" font-size="33" font-family="Liberation Sans, sans-serif" font-weight="400">Native roles survive the common model</text>
+<rect x="64" y="826" width="1472" height="1" fill="#d1cbc1" stroke="none"/>
+<text x="64" y="868" fill="#1e4d73" font-size="22" font-family="Liberation Sans, sans-serif" font-weight="700">RESEARCH RELEASE   ·   BITCOIN / ETHEREUM / SOLANA</text>
+<rect x="64" y="284" width="478" height="432" fill="#fffcf8" stroke="#d1cbc1"/>
+<rect x="64" y="284" width="478" height="7" fill="#1e4d73" stroke="none"/>
+<text x="84" y="356" fill="#1e4d73" font-size="39" font-family="Liberation Sans, sans-serif" font-weight="700">Bitcoin UTXO</text>
+<text x="84" y="432" fill="#535e6a" font-size="32" font-family="Liberation Sans, sans-serif" font-weight="400">Inputs consume outpoints</text>
+<text x="84" y="485" fill="#535e6a" font-size="32" font-family="Liberation Sans, sans-serif" font-weight="400">Outputs create evidence</text>
+<text x="84" y="538" fill="#535e6a" font-size="32" font-family="Liberation Sans, sans-serif" font-weight="400">Fees use input − output</text>
+<rect x="558" y="284" width="478" height="432" fill="#fffcf8" stroke="#d1cbc1"/>
+<rect x="558" y="284" width="478" height="7" fill="#1e4d73" stroke="none"/>
+<text x="578" y="356" fill="#1e4d73" font-size="39" font-family="Liberation Sans, sans-serif" font-weight="700">Ethereum Execution</text>
+<text x="578" y="432" fill="#535e6a" font-size="32" font-family="Liberation Sans, sans-serif" font-weight="400">Receipts record status</text>
+<text x="578" y="485" fill="#535e6a" font-size="32" font-family="Liberation Sans, sans-serif" font-weight="400">Gas and effective price</text>
+<text x="578" y="538" fill="#535e6a" font-size="32" font-family="Liberation Sans, sans-serif" font-weight="400">Successful external value</text>
+<rect x="1052" y="284" width="478" height="432" fill="#fffcf8" stroke="#d1cbc1"/>
+<rect x="1052" y="284" width="478" height="7" fill="#1e4d73" stroke="none"/>
+<text x="1072" y="356" fill="#1e4d73" font-size="39" font-family="Liberation Sans, sans-serif" font-weight="700">Solana</text>
+<text x="1072" y="432" fill="#535e6a" font-size="32" font-family="Liberation Sans, sans-serif" font-weight="400">Slots and signatures</text>
+<text x="1072" y="485" fill="#535e6a" font-size="32" font-family="Liberation Sans, sans-serif" font-weight="400">Instructions and balances</text>
+<text x="1072" y="538" fill="#535e6a" font-size="32" font-family="Liberation Sans, sans-serif" font-weight="400">Changes name the account</text>
+<text x="64" y="786" fill="#535e6a" font-size="29" font-family="Liberation Sans, sans-serif" font-weight="400">SOL instruction evidence is RPC-only. ETH Blob Fee is outside the verified scope.</text>
+</svg>

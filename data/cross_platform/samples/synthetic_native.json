@@ -1,0 +1,478 @@
+{
+  "btc_blocks": [
+    {
+      "block_id": "btc-block",
+      "block_height": 840000,
+      "block_timestamp": "2024-04-20T00:09:30Z",
+      "reported_tx_count": 5
+    }
+  ],
+  "eth_blocks": [
+    {
+      "block_id": "eth-block",
+      "block_height": 19695390,
+      "block_timestamp": "2024-04-20T00:09:30Z",
+      "reported_tx_count": 6,
+      "base_fee_per_gas": 20
+    }
+  ],
+  "sol_blocks": [
+    {
+      "block_id": "sol-block",
+      "block_height": 260000001,
+      "block_timestamp": "2024-04-20T00:09:30Z",
+      "reported_tx_count": 3,
+      "slot": 260000101
+    }
+  ],
+  "btc_transactions": [
+    {
+      "block_id": "btc-block",
+      "block_timestamp": "2024-04-20T00:09:30Z",
+      "tx_id": "btc-coinbase",
+      "is_coinbase": true,
+      "input_count": 1,
+      "output_count": 1,
+      "input_raw": null,
+      "output_raw": "312500130",
+      "reported_fee_raw": null
+    },
+    {
+      "block_id": "btc-block",
+      "block_timestamp": "2024-04-20T00:09:30Z",
+      "tx_id": "btc-regular",
+      "is_coinbase": false,
+      "input_count": 1,
+      "output_count": 2,
+      "input_raw": "4000",
+      "output_raw": "3890",
+      "reported_fee_raw": "110"
+    },
+    {
+      "block_id": "btc-block",
+      "block_timestamp": "2024-04-20T00:09:30Z",
+      "tx_id": "btc-small",
+      "is_coinbase": false,
+      "input_count": 1,
+      "output_count": 1,
+      "input_raw": "1000",
+      "output_raw": "980",
+      "reported_fee_raw": "20"
+    },
+    {
+      "block_id": "btc-block",
+      "block_timestamp": "2024-04-20T00:09:30Z",
+      "tx_id": "btc-missing",
+      "is_coinbase": false,
+      "input_count": 1,
+      "output_count": 1,
+      "input_raw": null,
+      "output_raw": "60",
+      "reported_fee_raw": null
+    },
+    {
+      "block_id": "btc-block",
+      "block_timestamp": "2024-04-20T00:09:30Z",
+      "tx_id": "btc-zero",
+      "is_coinbase": false,
+      "input_count": 1,
+      "output_count": 1,
+      "input_raw": "20",
+      "output_raw": "20",
+      "reported_fee_raw": "0"
+    }
+  ],
+  "btc_transaction_inputs": [
+    {
+      "block_id": "btc-block",
+      "block_timestamp": "2024-04-20T00:09:30Z",
+      "tx_id": "btc-coinbase",
+      "vin": 0,
+      "spent_tx_id": null,
+      "spent_vout": null,
+      "value_raw": null,
+      "addresses": []
+    },
+    {
+      "block_id": "btc-block",
+      "block_timestamp": "2024-04-20T00:09:30Z",
+      "tx_id": "btc-regular",
+      "vin": 0,
+      "spent_tx_id": "spent-1",
+      "spent_vout": 0,
+      "value_raw": "4000",
+      "addresses": [
+        "btc-script-a"
+      ]
+    },
+    {
+      "block_id": "btc-block",
+      "block_timestamp": "2024-04-20T00:09:30Z",
+      "tx_id": "btc-small",
+      "vin": 0,
+      "spent_tx_id": "spent-2",
+      "spent_vout": 1,
+      "value_raw": "1000",
+      "addresses": [
+        "btc-script-c"
+      ]
+    },
+    {
+      "block_id": "btc-block",
+      "block_timestamp": "2024-04-20T00:09:30Z",
+      "tx_id": "btc-missing",
+      "vin": 0,
+      "spent_tx_id": "spent-3",
+      "spent_vout": 1,
+      "value_raw": null,
+      "addresses": []
+    },
+    {
+      "block_id": "btc-block",
+      "block_timestamp": "2024-04-20T00:09:30Z",
+      "tx_id": "btc-zero",
+      "vin": 0,
+      "spent_tx_id": "spent-4",
+      "spent_vout": 0,
+      "value_raw": "20",
+      "addresses": []
+    }
+  ],
+  "btc_transaction_outputs": [
+    {
+      "block_id": "btc-block",
+      "block_timestamp": "2024-04-20T00:09:30Z",
+      "tx_id": "btc-coinbase",
+      "vout": 0,
+      "value_raw": "312500130",
+      "addresses": [
+        "btc-miner"
+      ],
+      "script_type": "pubkeyhash"
+    },
+    {
+      "block_id": "btc-block",
+      "block_timestamp": "2024-04-20T00:09:30Z",
+      "tx_id": "btc-regular",
+      "vout": 0,
+      "value_raw": "3500",
+      "addresses": [
+        "btc-script-a"
+      ],
+      "script_type": "pubkeyhash"
+    },
+    {
+      "block_id": "btc-block",
+      "block_timestamp": "2024-04-20T00:09:30Z",
+      "tx_id": "btc-regular",
+      "vout": 1,
+      "value_raw": "390",
+      "addresses": [
+        "btc-script-b"
+      ],
+      "script_type": "pubkeyhash"
+    },
+    {
+      "block_id": "btc-block",
+      "block_timestamp": "2024-04-20T00:09:30Z",
+      "tx_id": "btc-small",
+      "vout": 0,
+      "value_raw": "980",
+      "addresses": [
+        "btc-script-b",
+        "btc-script-c"
+      ],
+      "script_type": "multisig"
+    },
+    {
+      "block_id": "btc-block",
+      "block_timestamp": "2024-04-20T00:09:30Z",
+      "tx_id": "btc-missing",
+      "vout": 0,
+      "value_raw": "60",
+      "addresses": [],
+      "script_type": "unknown"
+    },
+    {
+      "block_id": "btc-block",
+      "block_timestamp": "2024-04-20T00:09:30Z",
+      "tx_id": "btc-zero",
+      "vout": 0,
+      "value_raw": "20",
+      "addresses": [],
+      "script_type": "nulldata"
+    }
+  ],
+  "eth_transactions": [
+    {
+      "block_id": "eth-block",
+      "block_timestamp": "2024-04-20T00:09:30Z",
+      "tx_id": "eth-success",
+      "tx_index": 0,
+      "from_address": "eth-a",
+      "to_address": "eth-b",
+      "value_raw": "1000000000000000001",
+      "transaction_type": 2
+    },
+    {
+      "block_id": "eth-block",
+      "block_timestamp": "2024-04-20T00:09:30Z",
+      "tx_id": "eth-failed",
+      "tx_index": 1,
+      "from_address": "eth-a",
+      "to_address": "eth-b",
+      "value_raw": "12",
+      "transaction_type": 2
+    },
+    {
+      "block_id": "eth-block",
+      "block_timestamp": "2024-04-20T00:09:30Z",
+      "tx_id": "eth-creation",
+      "tx_index": 2,
+      "from_address": "eth-b",
+      "to_address": null,
+      "value_raw": "1",
+      "transaction_type": 2
+    },
+    {
+      "block_id": "eth-block",
+      "block_timestamp": "2024-04-20T00:09:30Z",
+      "tx_id": "eth-blob",
+      "tx_index": 3,
+      "from_address": "eth-a",
+      "to_address": "eth-b",
+      "value_raw": "0",
+      "transaction_type": 3
+    },
+    {
+      "block_id": "eth-block",
+      "block_timestamp": "2024-04-20T00:09:30Z",
+      "tx_id": "eth-no-receipt",
+      "tx_index": 4,
+      "from_address": "eth-b",
+      "to_address": "eth-a",
+      "value_raw": "50",
+      "transaction_type": 2
+    },
+    {
+      "block_id": "eth-block",
+      "block_timestamp": "2024-04-20T00:09:30Z",
+      "tx_id": "eth-uint256",
+      "tx_index": 5,
+      "from_address": "eth-a",
+      "to_address": "eth-b",
+      "value_raw": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "transaction_type": 2
+    }
+  ],
+  "eth_receipts": [
+    {
+      "block_id": "eth-block",
+      "block_timestamp": "2024-04-20T00:09:30Z",
+      "tx_id": "eth-success",
+      "status": 1,
+      "gas_used": 21000,
+      "effective_gas_price": 30,
+      "contract_address": null
+    },
+    {
+      "block_id": "eth-block",
+      "block_timestamp": "2024-04-20T00:09:30Z",
+      "tx_id": "eth-failed",
+      "status": 0,
+      "gas_used": 42000,
+      "effective_gas_price": 25,
+      "contract_address": null
+    },
+    {
+      "block_id": "eth-block",
+      "block_timestamp": "2024-04-20T00:09:30Z",
+      "tx_id": "eth-creation",
+      "status": 1,
+      "gas_used": 45000,
+      "effective_gas_price": 40,
+      "contract_address": "eth-new-contract"
+    },
+    {
+      "block_id": "eth-block",
+      "block_timestamp": "2024-04-20T00:09:30Z",
+      "tx_id": "eth-blob",
+      "status": 1,
+      "gas_used": 21000,
+      "effective_gas_price": 30,
+      "contract_address": null
+    },
+    {
+      "block_id": "eth-block",
+      "block_timestamp": "2024-04-20T00:09:30Z",
+      "tx_id": "eth-uint256",
+      "status": 1,
+      "gas_used": null,
+      "effective_gas_price": null,
+      "contract_address": null
+    }
+  ],
+  "eth_logs": [
+    {
+      "block_id": "eth-block",
+      "block_timestamp": "2024-04-20T00:09:30Z",
+      "tx_id": "eth-success",
+      "log_index": 7,
+      "address": "eth-token",
+      "data": "0x01",
+      "topics": [
+        "0xtransfer-fixture",
+        "0xfrom",
+        "0xto"
+      ],
+      "removed": false
+    },
+    {
+      "block_id": "eth-block",
+      "block_timestamp": "2024-04-20T00:09:30Z",
+      "tx_id": "eth-success",
+      "log_index": 8,
+      "address": "eth-token",
+      "data": "0x",
+      "topics": [
+        "0xtransfer-fixture",
+        "0xfrom",
+        "0xto",
+        "0xindex"
+      ],
+      "removed": false
+    },
+    {
+      "block_id": "eth-block",
+      "block_timestamp": "2024-04-20T00:09:30Z",
+      "tx_id": "eth-success",
+      "log_index": 9,
+      "address": "eth-token",
+      "data": "0x",
+      "topics": [],
+      "removed": true
+    }
+  ],
+  "sol_transactions": [
+    {
+      "block_id": "sol-block",
+      "block_timestamp": "2024-04-20T00:09:30Z",
+      "tx_id": "sol-success",
+      "slot": 260000101,
+      "tx_index": 0,
+      "reported_fee_raw": "5000",
+      "provider_status": "fixture_ok",
+      "provider_error": null
+    },
+    {
+      "block_id": "sol-block",
+      "block_timestamp": "2024-04-20T00:09:30Z",
+      "tx_id": "sol-failed",
+      "slot": 260000101,
+      "tx_index": 1,
+      "reported_fee_raw": "9000",
+      "provider_status": "fixture_err",
+      "provider_error": "fixture error"
+    },
+    {
+      "block_id": "sol-block",
+      "block_timestamp": "2024-04-20T00:09:30Z",
+      "tx_id": "sol-third",
+      "slot": 260000101,
+      "tx_index": 2,
+      "reported_fee_raw": null,
+      "provider_status": null,
+      "provider_error": null
+    }
+  ],
+  "sol_instructions": [
+    {
+      "block_id": "sol-block",
+      "block_timestamp": "2024-04-20T00:09:30Z",
+      "tx_id": "sol-success",
+      "slot": 260000101,
+      "provider_index": 0,
+      "provider_parent_index": null,
+      "program_id": "fixture-system"
+    },
+    {
+      "block_id": "sol-block",
+      "block_timestamp": "2024-04-20T00:09:30Z",
+      "tx_id": "sol-success",
+      "slot": 260000101,
+      "provider_index": 0,
+      "provider_parent_index": 0,
+      "program_id": "fixture-inner"
+    },
+    {
+      "block_id": "sol-block",
+      "block_timestamp": "2024-04-20T00:09:30Z",
+      "tx_id": "sol-failed",
+      "slot": 260000101,
+      "provider_index": 1,
+      "provider_parent_index": null,
+      "program_id": "fixture-system"
+    },
+    {
+      "block_id": "sol-block",
+      "block_timestamp": "2024-04-20T00:09:30Z",
+      "tx_id": "sol-third",
+      "slot": 260000101,
+      "provider_index": 0,
+      "provider_parent_index": null,
+      "program_id": "fixture-vote-like"
+    }
+  ],
+  "sol_balance_changes": [
+    {
+      "block_id": "sol-block",
+      "block_timestamp": "2024-04-20T00:09:30Z",
+      "tx_id": "sol-success",
+      "slot": 260000101,
+      "balance_offset": 0,
+      "address": "sol-a",
+      "pre_raw": "1000000001",
+      "post_raw": "999995000"
+    },
+    {
+      "block_id": "sol-block",
+      "block_timestamp": "2024-04-20T00:09:30Z",
+      "tx_id": "sol-success",
+      "slot": 260000101,
+      "balance_offset": 1,
+      "address": "sol-b",
+      "pre_raw": "1230",
+      "post_raw": "1231"
+    },
+    {
+      "block_id": "sol-block",
+      "block_timestamp": "2024-04-20T00:09:30Z",
+      "tx_id": "sol-success",
+      "slot": 260000101,
+      "balance_offset": 2,
+      "address": "sol-c",
+      "pre_raw": "100",
+      "post_raw": "100"
+    },
+    {
+      "block_id": "sol-block",
+      "block_timestamp": "2024-04-20T00:09:30Z",
+      "tx_id": "sol-failed",
+      "slot": 260000101,
+      "balance_offset": 0,
+      "address": "sol-a",
+      "pre_raw": "999995000",
+      "post_raw": "999986000"
+    },
+    {
+      "block_id": "sol-block",
+      "block_timestamp": "2024-04-20T00:09:30Z",
+      "tx_id": "sol-third",
+      "slot": 260000101,
+      "balance_offset": 0,
+      "address": "sol-missing",
+      "pre_raw": null,
+      "post_raw": "1"
+    }
+  ]
+}

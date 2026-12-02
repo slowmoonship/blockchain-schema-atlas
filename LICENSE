@@ -2,7 +2,7 @@ Blockchain Schema Atlas uses more than one license.
 
 ## Source code
 
-The source code in `src/`, `scripts/`, `tests/`, and `config/` is released under the MIT License.
+The source code in `src/`, `scripts/`, `tests/`, `config/`, and original SQL in `sql/` is released under the MIT License.
 
 Copyright (c) 2026 SlowMoonShip
 
@@ -52,3 +52,11 @@ above. Dune documentation and Spellbook retain their own terms and licensing.
 Spellbook 3.0.0 is licensed by Dune Analytics AS under the Business Source
 License 1.1. See DATA_SOURCES.md and reports/dune_publication_review.md for
 upstream attribution and the pinned license.
+
+## V0.3 independent modeling scope
+
+Original SQL and test programs are MIT. Original synthetic fixture data, model
+documentation, aggregate review measurements, and original V0.3 figures are
+CC BY 4.0. The archived synthetic BigQuery product results derive from the
+project's original fixtures and SQL. No license grant extends to publisher
+schemas, third-party service responses, or underlying real transaction records.

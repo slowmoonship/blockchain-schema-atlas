@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img">
+<title>Independent live validation</title>
+<rect x="0" y="0" width="1600" height="900" fill="#f3f0e8" stroke="#f3f0e8"/>
+<text x="60" y="58" font-family="Liberation Sans, sans-serif" font-size="17" font-weight="700" fill="#1e4d73">SLOWMOONSHIP   /   BLOCKCHAIN SCHEMA ATLAS V0.3</text>
+<text x="60" y="125" font-family="Liberation Sans, sans-serif" font-size="47" font-weight="700" fill="#1b2430">Independent live validation</text>
+<text x="60" y="172" font-family="Liberation Sans, sans-serif" font-size="23" font-weight="400" fill="#5b646f">Historical mainnet samples from an existing unbound BigQuery Sandbox</text>
+<rect x="60" y="830" width="1480" height="1" fill="#d0caca" stroke="#d0caca"/>
+<text x="60" y="866" font-family="Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#1e4d73">RESEARCH RELEASE</text>
+<text x="263" y="866" font-family="Liberation Sans, sans-serif" font-size="16" font-weight="400" fill="#5b646f">V0.3 VALIDATION    ·    BigQuery Sandbox, DuckDB and independent chain sources</text>
+<rect x="60" y="230" width="477" height="490" fill="#fffcf8" stroke="#d0caca"/>
+<rect x="60" y="230" width="477" height="6" fill="#1e4d73" stroke="#1e4d73"/>
+<text x="82" y="278" font-family="Liberation Sans, sans-serif" font-size="18" font-weight="700" fill="#1e4d73">BITCOIN</text>
+<text x="82" y="336" font-family="Liberation Sans, sans-serif" font-size="33" font-weight="700" fill="#1b2430">4 transactions</text>
+<text x="82" y="394" font-family="Liberation Sans, sans-serif" font-size="22" font-weight="400" fill="#5b646f">One block, nested inputs and outputs</text>
+<text x="82" y="443" font-family="Liberation Sans, sans-serif" font-size="22" font-weight="400" fill="#5b646f">Coinbase, regular and multi-</text>
+<text x="82" y="472" font-family="Liberation Sans, sans-serif" font-size="22" font-weight="400" fill="#5b646f">input/output cases</text>
+<text x="82" y="521" font-family="Liberation Sans, sans-serif" font-size="22" font-weight="400" fill="#5b646f">Three non-coinbase fees</text>
+<text x="82" y="550" font-family="Liberation Sans, sans-serif" font-size="22" font-weight="400" fill="#5b646f">independently matched</text>
+<rect x="561" y="230" width="477" height="490" fill="#fffcf8" stroke="#d0caca"/>
+<rect x="561" y="230" width="477" height="6" fill="#1e4d73" stroke="#1e4d73"/>
+<text x="583" y="278" font-family="Liberation Sans, sans-serif" font-size="18" font-weight="700" fill="#1e4d73">ETHEREUM</text>
+<text x="583" y="336" font-family="Liberation Sans, sans-serif" font-size="33" font-weight="700" fill="#1b2430">3 transactions</text>
+<text x="583" y="394" font-family="Liberation Sans, sans-serif" font-size="22" font-weight="400" fill="#5b646f">One block and three receipts</text>
+<text x="583" y="443" font-family="Liberation Sans, sans-serif" font-size="22" font-weight="400" fill="#5b646f">Plain transfer plus successful and</text>
+<text x="583" y="472" font-family="Liberation Sans, sans-serif" font-size="22" font-weight="400" fill="#5b646f">failed contract calls</text>
+<text x="583" y="521" font-family="Liberation Sans, sans-serif" font-size="22" font-weight="400" fill="#5b646f">Execution gas matched; blob fees</text>
+<text x="583" y="550" font-family="Liberation Sans, sans-serif" font-size="22" font-weight="400" fill="#5b646f">excluded</text>
+<rect x="1062" y="230" width="477" height="490" fill="#fffcf8" stroke="#d0caca"/>
+<rect x="1062" y="230" width="477" height="6" fill="#1e4d73" stroke="#1e4d73"/>
+<text x="1084" y="278" font-family="Liberation Sans, sans-serif" font-size="18" font-weight="700" fill="#1e4d73">SOLANA</text>
+<text x="1084" y="336" font-family="Liberation Sans, sans-serif" font-size="33" font-weight="700" fill="#1b2430">3 transactions</text>
+<text x="1084" y="394" font-family="Liberation Sans, sans-serif" font-size="22" font-weight="400" fill="#5b646f">One slot and three fees/statuses</text>
+<text x="1084" y="443" font-family="Liberation Sans, sans-serif" font-size="22" font-weight="400" fill="#5b646f">Two changed account pairs on one</text>
+<text x="1084" y="472" font-family="Liberation Sans, sans-serif" font-size="22" font-weight="400" fill="#5b646f">transaction matched RPC</text>
+<text x="1084" y="521" font-family="Liberation Sans, sans-serif" font-size="22" font-weight="400" fill="#5b646f">Instructions verified through RPC</text>
+<text x="60" y="797" font-family="Liberation Sans, sans-serif" font-size="19" font-weight="400" fill="#5b646f">14 BigQuery jobs including parity checks  ·  Historical SOL window differs from BTC/ETH.</text>
+</svg>

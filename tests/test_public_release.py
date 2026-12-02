@@ -90,7 +90,7 @@ class PublicBoundary(unittest.TestCase):
     def test_no_credentials_local_paths_or_service_accounts(self):
         hits = []
         for path in ROOT.rglob("*"):
-            if not path.is_file() or ".git" in path.parts or "__pycache__" in path.parts:
+            if not path.is_file() or ".git" in path.parts or "__pycache__" in path.parts or ".venv" in path.parts:
                 continue
             if path.suffix == ".png":
                 continue
@@ -106,7 +106,7 @@ class PublicBoundary(unittest.TestCase):
     def test_relative_markdown_links_resolve(self):
         missing = []
         for path in ROOT.rglob("*.md"):
-            if ".git" in path.parts:
+            if ".git" in path.parts or ".venv" in path.parts:
                 continue
             for link in re.findall(r"\]\(([^)\s]+)\)", path.read_text(encoding="utf-8")):
                 if link.startswith(("http://", "https://", "mailto:")):

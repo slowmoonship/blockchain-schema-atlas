@@ -1,0 +1,350 @@
+[
+  {
+    "model": "btc_blocks",
+    "layer": "DWD_NATIVE",
+    "statuses": [
+      "DESIGN_ONLY",
+      "SQL_WRITTEN",
+      "SYNTHETIC_TESTED",
+      "DRY_RUN_PASSED",
+      "LIVE_SAMPLE_TESTED",
+      "INDEPENDENT_SOURCE_RECONCILED"
+    ],
+    "live_rows_or_local_derivations": 1,
+    "scope": "BTC block header",
+    "bigquery_engine": "LIVE_SOURCE_READ",
+    "duckdb_engine": "SYNTHETIC_TESTED",
+    "independent_evidence": "MATCHED_FIELDS"
+  },
+  {
+    "model": "btc_transaction_inputs",
+    "layer": "DWD_NATIVE",
+    "statuses": [
+      "DESIGN_ONLY",
+      "SQL_WRITTEN",
+      "SYNTHETIC_TESTED",
+      "DRY_RUN_PASSED",
+      "LIVE_SAMPLE_TESTED",
+      "INDEPENDENT_SOURCE_RECONCILED"
+    ],
+    "live_rows_or_local_derivations": 5,
+    "scope": "BTC nested inputs",
+    "bigquery_engine": "LIVE_SOURCE_READ",
+    "duckdb_engine": "SYNTHETIC_TESTED",
+    "independent_evidence": "MATCHED_FIELDS"
+  },
+  {
+    "model": "btc_transaction_outputs",
+    "layer": "DWD_NATIVE",
+    "statuses": [
+      "DESIGN_ONLY",
+      "SQL_WRITTEN",
+      "SYNTHETIC_TESTED",
+      "DRY_RUN_PASSED",
+      "LIVE_SAMPLE_TESTED",
+      "INDEPENDENT_SOURCE_RECONCILED"
+    ],
+    "live_rows_or_local_derivations": 7,
+    "scope": "BTC nested outputs",
+    "bigquery_engine": "LIVE_SOURCE_READ",
+    "duckdb_engine": "SYNTHETIC_TESTED",
+    "independent_evidence": "MATCHED_FIELDS"
+  },
+  {
+    "model": "btc_transactions",
+    "layer": "DWD_NATIVE",
+    "statuses": [
+      "DESIGN_ONLY",
+      "SQL_WRITTEN",
+      "SYNTHETIC_TESTED",
+      "DRY_RUN_PASSED",
+      "LIVE_SAMPLE_TESTED",
+      "INDEPENDENT_SOURCE_RECONCILED",
+      "PROVIDER_INTERNAL_RECONCILED"
+    ],
+    "live_rows_or_local_derivations": 4,
+    "scope": "Complete sampled BTC inclusions",
+    "bigquery_engine": "LIVE_SOURCE_READ",
+    "duckdb_engine": "SYNTHETIC_TESTED",
+    "independent_evidence": "MATCHED_FIELDS"
+  },
+  {
+    "model": "common_asset_movements",
+    "layer": "DWD_COMMON",
+    "statuses": [
+      "DESIGN_ONLY",
+      "SQL_WRITTEN",
+      "SYNTHETIC_TESTED",
+      "LIVE_SAMPLE_TESTED",
+      "INDEPENDENT_SOURCE_RECONCILED"
+    ],
+    "live_rows_or_local_derivations": 11,
+    "scope": "BTC outputs, successful ETH external values, one SOL balance transaction",
+    "bigquery_engine": "INPUTS_ONLY",
+    "duckdb_engine": "LIVE_SAMPLE_DERIVATION",
+    "independent_evidence": "MATCHED_FIELDS"
+  },
+  {
+    "model": "common_blocks",
+    "layer": "DWD_COMMON",
+    "statuses": [
+      "DESIGN_ONLY",
+      "SQL_WRITTEN",
+      "SYNTHETIC_TESTED",
+      "LIVE_SAMPLE_TESTED",
+      "INDEPENDENT_SOURCE_RECONCILED"
+    ],
+    "live_rows_or_local_derivations": 3,
+    "scope": "BigQuery blocks and independent references",
+    "bigquery_engine": "INPUTS_ONLY",
+    "duckdb_engine": "LIVE_SAMPLE_DERIVATION",
+    "independent_evidence": "MATCHED_FIELDS"
+  },
+  {
+    "model": "common_execution_events",
+    "layer": "DWD_COMMON",
+    "statuses": [
+      "DESIGN_ONLY",
+      "SQL_WRITTEN",
+      "SYNTHETIC_TESTED",
+      "BLOCKED"
+    ],
+    "live_rows_or_local_derivations": null,
+    "scope": "No BigQuery execution-event rows validated for this review.",
+    "bigquery_engine": "NO_LIVE_ROWS",
+    "duckdb_engine": "SYNTHETIC_TESTED",
+    "independent_evidence": "NONE"
+  },
+  {
+    "model": "common_transaction_fees",
+    "layer": "DWD_COMMON",
+    "statuses": [
+      "DESIGN_ONLY",
+      "SQL_WRITTEN",
+      "SYNTHETIC_TESTED",
+      "LIVE_SAMPLE_TESTED",
+      "INDEPENDENT_SOURCE_RECONCILED",
+      "PROVIDER_INTERNAL_RECONCILED"
+    ],
+    "live_rows_or_local_derivations": 9,
+    "scope": "BTC 3 plus ETH 3 plus SOL 3; ETH execution only",
+    "bigquery_engine": "INPUTS_ONLY",
+    "duckdb_engine": "LIVE_SAMPLE_DERIVATION",
+    "independent_evidence": "MATCHED_FIELDS"
+  },
+  {
+    "model": "common_transactions",
+    "layer": "DWD_COMMON",
+    "statuses": [
+      "DESIGN_ONLY",
+      "SQL_WRITTEN",
+      "SYNTHETIC_TESTED",
+      "LIVE_SAMPLE_TESTED",
+      "INDEPENDENT_SOURCE_RECONCILED"
+    ],
+    "live_rows_or_local_derivations": 10,
+    "scope": "Subset of transaction fields across the three tested blocks",
+    "bigquery_engine": "INPUTS_ONLY",
+    "duckdb_engine": "LIVE_SAMPLE_DERIVATION",
+    "independent_evidence": "MATCHED_FIELDS"
+  },
+  {
+    "model": "dws_native_asset_movements",
+    "layer": "DWS_ADS",
+    "statuses": [
+      "DESIGN_ONLY",
+      "SQL_WRITTEN",
+      "SYNTHETIC_TESTED",
+      "DRY_RUN_PASSED",
+      "LIVE_SAMPLE_TESTED"
+    ],
+    "live_rows_or_local_derivations": 11,
+    "scope": "Both engines executed on the same bounded BigQuery inputs; full row comparison. Independent source evidence applies to the input fields, not the product population.",
+    "bigquery_engine": "INLINE_PARITY_EXECUTED",
+    "duckdb_engine": "LIVE_SAMPLE_DERIVATION",
+    "independent_evidence": "INPUTS_ONLY"
+  },
+  {
+    "model": "dws_network_activity",
+    "layer": "DWS_ADS",
+    "statuses": [
+      "DESIGN_ONLY",
+      "SQL_WRITTEN",
+      "SYNTHETIC_TESTED",
+      "DRY_RUN_PASSED",
+      "LIVE_SAMPLE_TESTED"
+    ],
+    "live_rows_or_local_derivations": 3,
+    "scope": "Both engines executed on the same bounded BigQuery inputs; full row comparison. Independent source evidence applies to the input fields, not the product population.",
+    "bigquery_engine": "INLINE_PARITY_EXECUTED",
+    "duckdb_engine": "LIVE_SAMPLE_DERIVATION",
+    "independent_evidence": "INPUTS_ONLY"
+  },
+  {
+    "model": "dws_transaction_fees",
+    "layer": "DWS_ADS",
+    "statuses": [
+      "DESIGN_ONLY",
+      "SQL_WRITTEN",
+      "SYNTHETIC_TESTED",
+      "DRY_RUN_PASSED",
+      "LIVE_SAMPLE_TESTED"
+    ],
+    "live_rows_or_local_derivations": 3,
+    "scope": "Both engines executed on the same bounded BigQuery inputs; full row comparison. Independent source evidence applies to the input fields, not the product population.",
+    "bigquery_engine": "INLINE_PARITY_EXECUTED",
+    "duckdb_engine": "LIVE_SAMPLE_DERIVATION",
+    "independent_evidence": "INPUTS_ONLY"
+  },
+  {
+    "model": "eth_blocks",
+    "layer": "DWD_NATIVE",
+    "statuses": [
+      "DESIGN_ONLY",
+      "SQL_WRITTEN",
+      "SYNTHETIC_TESTED",
+      "DRY_RUN_PASSED",
+      "LIVE_SAMPLE_TESTED",
+      "INDEPENDENT_SOURCE_RECONCILED"
+    ],
+    "live_rows_or_local_derivations": 1,
+    "scope": "ETH block and base price",
+    "bigquery_engine": "LIVE_SOURCE_READ",
+    "duckdb_engine": "SYNTHETIC_TESTED",
+    "independent_evidence": "MATCHED_FIELDS"
+  },
+  {
+    "model": "eth_logs",
+    "layer": "DWD_NATIVE",
+    "statuses": [
+      "DESIGN_ONLY",
+      "SQL_WRITTEN",
+      "SYNTHETIC_TESTED",
+      "DRY_RUN_PASSED",
+      "BLOCKED"
+    ],
+    "live_rows_or_local_derivations": null,
+    "scope": "No live ETH log SQL submitted in this review.",
+    "bigquery_engine": "NO_LIVE_ROWS",
+    "duckdb_engine": "SYNTHETIC_TESTED",
+    "independent_evidence": "NONE"
+  },
+  {
+    "model": "eth_native_movements",
+    "layer": "DWD_NATIVE",
+    "statuses": [
+      "DESIGN_ONLY",
+      "SQL_WRITTEN",
+      "SYNTHETIC_TESTED",
+      "DRY_RUN_PASSED",
+      "LIVE_SAMPLE_TESTED",
+      "INDEPENDENT_SOURCE_RECONCILED"
+    ],
+    "live_rows_or_local_derivations": 2,
+    "scope": "Two successful nonzero external values derived from source transaction and receipt fields.",
+    "bigquery_engine": "DERIVED_FROM_LIVE_SOURCE",
+    "duckdb_engine": "SYNTHETIC_TESTED",
+    "independent_evidence": "MATCHED_FIELDS"
+  },
+  {
+    "model": "eth_receipts",
+    "layer": "DWD_NATIVE",
+    "statuses": [
+      "DESIGN_ONLY",
+      "SQL_WRITTEN",
+      "SYNTHETIC_TESTED",
+      "DRY_RUN_PASSED",
+      "LIVE_SAMPLE_TESTED",
+      "INDEPENDENT_SOURCE_RECONCILED"
+    ],
+    "live_rows_or_local_derivations": 3,
+    "scope": "ETH receipt fields, including one failure",
+    "bigquery_engine": "LIVE_SOURCE_READ",
+    "duckdb_engine": "SYNTHETIC_TESTED",
+    "independent_evidence": "MATCHED_FIELDS"
+  },
+  {
+    "model": "eth_transactions",
+    "layer": "DWD_NATIVE",
+    "statuses": [
+      "DESIGN_ONLY",
+      "SQL_WRITTEN",
+      "SYNTHETIC_TESTED",
+      "DRY_RUN_PASSED",
+      "LIVE_SAMPLE_TESTED",
+      "INDEPENDENT_SOURCE_RECONCILED"
+    ],
+    "live_rows_or_local_derivations": 3,
+    "scope": "Typed ETH transaction fields",
+    "bigquery_engine": "LIVE_SOURCE_READ",
+    "duckdb_engine": "SYNTHETIC_TESTED",
+    "independent_evidence": "MATCHED_FIELDS"
+  },
+  {
+    "model": "sol_balance_changes",
+    "layer": "DWD_NATIVE",
+    "statuses": [
+      "DESIGN_ONLY",
+      "SQL_WRITTEN",
+      "SYNTHETIC_TESTED",
+      "DRY_RUN_PASSED",
+      "LIVE_SAMPLE_TESTED",
+      "INDEPENDENT_SOURCE_RECONCILED"
+    ],
+    "live_rows_or_local_derivations": 23,
+    "scope": "One transaction; two changed account pairs independently matched; retained equal rows are outside comparison",
+    "bigquery_engine": "LIVE_SOURCE_READ",
+    "duckdb_engine": "SYNTHETIC_TESTED",
+    "independent_evidence": "MATCHED_FIELDS"
+  },
+  {
+    "model": "sol_blocks",
+    "layer": "DWD_NATIVE",
+    "statuses": [
+      "DESIGN_ONLY",
+      "SQL_WRITTEN",
+      "SYNTHETIC_TESTED",
+      "DRY_RUN_PASSED",
+      "LIVE_SAMPLE_TESTED",
+      "INDEPENDENT_SOURCE_RECONCILED"
+    ],
+    "live_rows_or_local_derivations": 1,
+    "scope": "SOL block and slot",
+    "bigquery_engine": "LIVE_SOURCE_READ",
+    "duckdb_engine": "SYNTHETIC_TESTED",
+    "independent_evidence": "MATCHED_FIELDS"
+  },
+  {
+    "model": "sol_instructions",
+    "layer": "DWD_NATIVE",
+    "statuses": [
+      "DESIGN_ONLY",
+      "SQL_WRITTEN",
+      "SYNTHETIC_TESTED",
+      "DRY_RUN_PASSED",
+      "BLOCKED"
+    ],
+    "live_rows_or_local_derivations": null,
+    "scope": "Official RPC verified top/inner frames on three transactions; BigQuery query over budget.",
+    "bigquery_engine": "NO_LIVE_ROWS",
+    "duckdb_engine": "SYNTHETIC_TESTED",
+    "independent_evidence": "RPC_ONLY"
+  },
+  {
+    "model": "sol_transactions",
+    "layer": "DWD_NATIVE",
+    "statuses": [
+      "DESIGN_ONLY",
+      "SQL_WRITTEN",
+      "SYNTHETIC_TESTED",
+      "DRY_RUN_PASSED",
+      "LIVE_SAMPLE_TESTED",
+      "INDEPENDENT_SOURCE_RECONCILED"
+    ],
+    "live_rows_or_local_derivations": 3,
+    "scope": "Identity, slot, fee, two status literals only",
+    "bigquery_engine": "LIVE_SOURCE_READ",
+    "duckdb_engine": "SYNTHETIC_TESTED",
+    "independent_evidence": "MATCHED_FIELDS"
+  }
+]

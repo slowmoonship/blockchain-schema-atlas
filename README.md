@@ -4,16 +4,16 @@
 
 Independent research on blockchain data architecture, data models, and warehouse design.
 
-**Current release: [v0.2.0](https://github.com/slowmoonship/blockchain-schema-atlas/releases/tag/v0.2.0)** · Dune Data Architecture
+**Current release: [v0.3.0](https://github.com/slowmoonship/blockchain-schema-atlas/releases/tag/v0.3.0)** · Independent Onchain Data Modeling
 
 | Platform | Research |
 | --- | --- |
 | Google BigQuery | Metadata catalog and blockchain data models |
 | Dune | Documentation-based and source-based data architecture research |
 
-Browse the [platform index](catalog/platforms.md) and [data downloads](data/README.md). The two studies use different evidence and units.
+Browse the [platform index](catalog/platforms.md) and [data downloads](data/README.md). Each stage uses its own evidence and counting units. Analytical execution is independent of Dune production and Spellbook.
 
-## BigQuery research
+## V0.1 — Discover
 
 The [v0.1.0 BigQuery release](https://github.com/slowmoonship/blockchain-schema-atlas/releases/tag/v0.1.0) uses the **2026-11-26** metadata snapshot, collected at `2026-11-26T11:47:30+00:00`. Recompute the figures with [`python -m atlas.public_stats`](src/atlas/public_stats.py).
 
@@ -42,13 +42,27 @@ Registration is not coverage. Seven registered chains have no readable table met
 
 The generated research notes are in Chinese. This README is the English entry point. Model diagrams are labeled in Chinese and the table names are the published identifiers.
 
-## Dune research
+## V0.2 — Understand
 
-The **2026-12-01** snapshot yielded **98 discovered chain identifiers**, **79 identified blockchains**, **81 identified networks**, **837 documented relations**, **7,449 SQL model files**, and **0 production-verified tables**. The [architecture report](reports/dune_data_architecture.md) explains all twelve measures and their evidence levels. The [JSON summary](data/dune/summary.json) contains the published counts.
+The **2026-12-01** snapshot yielded **98 discovered chain identifiers**, **79 identified blockchains**, **81 identified networks**, **837 documented relations**, **7,449 SQL model files**, and **0 production-verified tables**. The review counted **22,913 static dependency records**. The [architecture report](reports/dune_data_architecture.md) explains all twelve measures and their evidence levels. The [JSON summary](data/dune/summary.json) contains the published counts.
 
 - Raw execution records, ABI-decoded events, and curated business facts serve different analytical needs.
 - Shared SQL models and macros help align protocol and chain data. Incremental merges and views serve different update and access patterns.
 - External sources affect the coverage of curated datasets. Static dependencies describe code relationships and leave production lineage unverified.
+
+## V0.3 — Build
+
+![Independent onchain data modeling overview](assets/social/cross_platform/01-cross-platform-overview.png)
+
+Bitcoin, Ethereum, and Solana support **13 native models, five common models, and three analytical products**. **18 of 21** models and products have live-sample or real-input-derived evidence. The research assessed **27 table-level mappings and 55 field-level mappings**, with **zero whole-table equivalents established**.
+
+- **Network Activity** retains the differences between inclusion and execution counts.
+- **Transaction Fee Model** compares BTC input/output fees, ETH execution fees and SOL native fees. Ethereum Blob Fee is outside the verified scope.
+- **Native Asset Movement** keeps BTC output, successful external ETH value, and SOL account-balance evidence at their respective grains.
+
+BigQuery and DuckDB executed all three products. There were **zero observed output differences under matched inputs**. The review recorded **14 successful BigQuery jobs** and **555 MiB of reported billed bytes** in an unbound Sandbox. The billed-byte statistic is distinct from an invoice amount. This research validates small historical samples and derives selected models from those inputs.
+
+[Research report](reports/independent_onchain_modeling.md) · [Model catalog and offline reproduction](catalog/cross_platform/README.md#offline-reproduction) · [Aggregate evidence](data/cross_platform/evidence/review_summary.json) · [Four V0.3 figures](assets/social/cross_platform/)
 
 ## Selected BigQuery findings
 
@@ -107,7 +121,7 @@ python -m unittest discover -s tests -v
 python -m atlas.public_stats
 ```
 
-The default tests use the published BigQuery snapshot and synthetic Dune fixtures. Read the [data index](data/README.md) for downloads and [test and reproduction boundaries](METHODOLOGY.md#dune-tests-and-reproduction) for Dune.
+The default tests use the published BigQuery snapshot, synthetic Dune fixtures, and local DuckDB reproduction. Run `python scripts/cross_platform/reproduce.py` for the three V0.3 products. Read the [data index](data/README.md) for downloads and [test and reproduction boundaries](METHODOLOGY.md#dune-tests-and-reproduction) for Dune.
 
 A fresh BigQuery collection uses your own Application Default Credentials. The published snapshot is ready to read offline.
 
@@ -140,7 +154,7 @@ The Dune study is also independent of Dune Analytics AS.
 - [x] Blockchain data models
 - [x] Data warehouse design patterns
 - [x] Dune documentation and Spellbook architecture study
-- [ ] Cross-platform schema comparison
+- [x] Cross-platform schema comparison and independent analytical models
 - [ ] Historical schema evolution tracking
 - [ ] Interactive schema explorer
 

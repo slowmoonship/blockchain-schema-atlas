@@ -2,6 +2,14 @@
 
 Public releases use their own version numbers. Internal research labels are not public release numbers.
 
+## 0.3.0 — Independent Onchain Data Modeling
+
+- Added 13 native models, five common models and three analytical products for Bitcoin, Ethereum and Solana.
+- Reviewed 27 table-level and 55 field-level mapping candidates, with no whole-table equivalence established.
+- Added reproducible DuckDB SQL and paired GoogleSQL fixtures, full-field comparisons against archived synthetic BigQuery results, and six executed boundary checks.
+- Published aggregate evidence for 18 models or products backed by live samples or derived inputs. Both engines matched across all three products on the evaluated synthetic and live inputs.
+- Published model contracts, a public research report and editable figures. Live rows, third-party extracts and full operational logs remain withheld.
+
 ## 0.2.0 — 2026-12-01
 
 - Added Dune documentation and Spellbook-based architecture research, including cross-chain models, incremental computation, and evidence levels for static dependencies.

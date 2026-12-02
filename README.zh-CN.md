@@ -4,16 +4,16 @@
 
 面向多个数据平台的独立研究项目，关注区块链数据架构、数据模型与数仓设计。
 
-**当前版本 [v0.2.0](https://github.com/slowmoonship/blockchain-schema-atlas/releases/tag/v0.2.0)** · Dune 数据架构
+**当前版本 [v0.3.0](https://github.com/slowmoonship/blockchain-schema-atlas/releases/tag/v0.3.0)** · 独立链上数据建模
 
 | 平台 | 研究内容 |
 | --- | --- |
 | Google BigQuery | 元数据目录与公链数据模型 |
 | Dune | 基于文档与源码的数据架构研究 |
 
-浏览[平台索引](catalog/platforms.md)与[数据下载](data/README.md)。两项研究的证据和计数单位分别列出。
+浏览[平台索引](catalog/platforms.md)与[数据下载](data/README.md)。三个阶段的证据与统计口径分别列出。业务计算不依赖 Dune 生产环境或 Spellbook。
 
-## BigQuery 研究
+## V0.1 — Discover｜发现
 
 [v0.1.0 BigQuery 发行](https://github.com/slowmoonship/blockchain-schema-atlas/releases/tag/v0.1.0)基于 **2026-11-26** 的元数据快照，采集时间为 `2026-11-26T11:47:30+00:00`。可运行 [`python -m atlas.public_stats`](src/atlas/public_stats.py) 复算下表。
 
@@ -42,13 +42,27 @@
 
 生成的研究报告为中文。英文入口是 [README.md](README.md)。
 
-## Dune 研究
+## V0.2 — Understand｜理解
 
-**2026-12-01** 快照发现 **98 个链标识**。按本次身份归一化方法确认 **79 条公链**、**81 个网络**。另有 **837 个文档关系**、**7,449 个 SQL 模型文件**，生产核验表为 **0**。[架构报告](reports/dune_data_architecture.md)给出十二项指标及口径，[JSON 汇总](data/dune/summary.json)可下载。
+**2026-12-01** 快照发现 **98 个链标识**。按本次身份归一化方法确认 **79 条公链**、**81 个网络**。另有 **837 个文档关系**、**7,449 个 SQL 模型文件**及 **22,913 条静态依赖**，生产核验表为 **0**。[架构报告](reports/dune_data_architecture.md)给出十二项指标及口径，[JSON 汇总](data/dune/summary.json)可下载。
 
 - Raw 保存链上执行对象，Decoded 解释合约事件和调用，Curated 将各协议的记录对齐为业务事实。
 - 共享宏与链级模型支持跨链复用，增量合并与视图服务于不同的更新和访问需求。
 - 外部 source 会影响业务覆盖范围。静态依赖描述源码关系，生产血缘仍待核验。
+
+## V0.3 — Build｜建模
+
+![独立链上数据建模总览](assets/social/cross_platform/01-cross-platform-overview.png)
+
+Bitcoin、Ethereum、Solana 共建模 **13 个原生模型、5 个公共模型和 3 项业务产品**。21 个模型及产品中，**18 个具备真实样本或真实输入衍生证据**。本轮审查 **27 条表级映射、55 条字段级映射**，证实整表等价的关系为 **0**。
+
+- **Network Activity** 保留交易纳入和执行计数的定义差异。
+- **Transaction Fee Model** 验证 BTC 输入输出差额、ETH 执行费和 SOL 原生费。ETH Blob Fee 在本次验证范围外。
+- **Native Asset Movement** 分别记录 BTC 输出、成功外部 ETH value 和 SOL 账户余额变化证据。
+
+三项产品已在 BigQuery 与 DuckDB 上实际执行，同一输入、逻辑和输出字段下**观察差异为 0**。本次在未绑定计费账户的 Sandbox 完成 **14 个作业**，报告计费字节 **555 MiB**。该指标仅表示查询字节统计。本次验证为少量历史样本，不能用于整日网络指标或跨链资产流量比较。
+
+[研究报告](reports/independent_onchain_modeling.md) · [模型目录及离线复现](catalog/cross_platform/README.md#offline-reproduction) · [脱敏汇总](data/cross_platform/evidence/review_summary.json) · [四张研究图](assets/social/cross_platform/)
 
 ## BigQuery 精选发现
 
@@ -98,6 +112,8 @@ BigQuery 的[模式目录](catalog/patterns/index.md)整理了嵌套和扁平入
 按 2026-12-01 核验的官方文档，BigQuery Sandbox 可在每月 1 TiB 查询处理量内查询公开数据。Dune 免费档在试用结束后可浏览，执行 SQL 或访问 API 需要有效试用或付费套餐。两平台没有共同的单次查询计价单位。套餐条件及来源见[访问比较](reports/dune_accessibility_2026-12-01.md)。
 
 ## 使用数据
+
+运行 `python scripts/cross_platform/reproduce.py` 可离线复现三个 V0.3 产品，依赖及步骤见[模型目录](catalog/cross_platform/README.md#offline-reproduction)。
 
 ```bash
 python3 -m venv .venv

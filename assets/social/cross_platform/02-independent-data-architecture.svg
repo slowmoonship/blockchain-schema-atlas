@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img">
+<title>From source to analytical facts</title>
+<rect x="0" y="0" width="1600" height="900" fill="#f3f0e8" stroke="none"/>
+<text x="64" y="66" fill="#1e4d73" font-size="24" font-family="Liberation Sans, sans-serif" font-weight="700">SLOWMOONSHIP  /  BLOCKCHAIN SCHEMA ATLAS V0.3</text>
+<text x="64" y="154" fill="#1b2430" font-size="66" font-family="Liberation Sans, sans-serif" font-weight="700">From source to analytical facts</text>
+<text x="64" y="218" fill="#535e6a" font-size="33" font-family="Liberation Sans, sans-serif" font-weight="400">The independent execution path</text>
+<rect x="64" y="826" width="1472" height="1" fill="#d1cbc1" stroke="none"/>
+<text x="64" y="868" fill="#1e4d73" font-size="22" font-family="Liberation Sans, sans-serif" font-weight="700">RESEARCH RELEASE   ·   BITCOIN / ETHEREUM / SOLANA</text>
+<rect x="64" y="284" width="355" height="432" fill="#fffcf8" stroke="#d1cbc1"/>
+<rect x="64" y="284" width="355" height="7" fill="#1e4d73" stroke="none"/>
+<text x="84" y="356" fill="#1e4d73" font-size="35" font-family="Liberation Sans, sans-serif" font-weight="700">BigQuery</text>
+<text x="84" y="432" fill="#535e6a" font-size="32" font-family="Liberation Sans, sans-serif" font-weight="400">Public source</text>
+<text x="84" y="485" fill="#535e6a" font-size="32" font-family="Liberation Sans, sans-serif" font-weight="400">Field projection</text>
+<text x="84" y="538" fill="#535e6a" font-size="32" font-family="Liberation Sans, sans-serif" font-weight="400">Historical samples</text>
+<rect x="435" y="284" width="355" height="432" fill="#fffcf8" stroke="#d1cbc1"/>
+<rect x="435" y="284" width="355" height="7" fill="#1e4d73" stroke="none"/>
+<text x="455" y="356" fill="#1e4d73" font-size="35" font-family="Liberation Sans, sans-serif" font-weight="700">Native Models</text>
+<text x="455" y="432" fill="#535e6a" font-size="32" font-family="Liberation Sans, sans-serif" font-weight="400">Chain identities</text>
+<text x="455" y="485" fill="#535e6a" font-size="32" font-family="Liberation Sans, sans-serif" font-weight="400">Receipts and UTXOs</text>
+<text x="455" y="538" fill="#535e6a" font-size="32" font-family="Liberation Sans, sans-serif" font-weight="400">Instructions and slots</text>
+<rect x="806" y="284" width="355" height="432" fill="#fffcf8" stroke="#d1cbc1"/>
+<rect x="806" y="284" width="355" height="7" fill="#1e4d73" stroke="none"/>
+<text x="826" y="356" fill="#1e4d73" font-size="35" font-family="Liberation Sans, sans-serif" font-weight="700">Common Models</text>
+<text x="826" y="432" fill="#535e6a" font-size="32" font-family="Liberation Sans, sans-serif" font-weight="400">Explicit grain</text>
+<text x="826" y="485" fill="#535e6a" font-size="32" font-family="Liberation Sans, sans-serif" font-weight="400">Exact amounts</text>
+<text x="826" y="538" fill="#535e6a" font-size="32" font-family="Liberation Sans, sans-serif" font-weight="400">Evidence scope</text>
+<rect x="1177" y="284" width="355" height="432" fill="#fffcf8" stroke="#d1cbc1"/>
+<rect x="1177" y="284" width="355" height="7" fill="#1e4d73" stroke="none"/>
+<text x="1197" y="356" fill="#1e4d73" font-size="35" font-family="Liberation Sans, sans-serif" font-weight="700">Products</text>
+<text x="1197" y="432" fill="#535e6a" font-size="32" font-family="Liberation Sans, sans-serif" font-weight="400">Network activity</text>
+<text x="1197" y="485" fill="#535e6a" font-size="32" font-family="Liberation Sans, sans-serif" font-weight="400">Transaction fees</text>
+<text x="1197" y="538" fill="#535e6a" font-size="32" font-family="Liberation Sans, sans-serif" font-weight="400">Asset movement</text>
+<text x="424" y="550" fill="#1e4d73" font-size="40" font-family="Liberation Sans, sans-serif" font-weight="700">›</text>
+<text x="795" y="550" fill="#1e4d73" font-size="40" font-family="Liberation Sans, sans-serif" font-weight="700">›</text>
+<text x="1166" y="550" fill="#1e4d73" font-size="40" font-family="Liberation Sans, sans-serif" font-weight="700">›</text>
+<text x="64" y="786" fill="#535e6a" font-size="29" font-family="Liberation Sans, sans-serif" font-weight="400">DuckDB reproduces all three products from public synthetic inputs.</text>
+</svg>
