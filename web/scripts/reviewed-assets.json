@@ -24,5 +24,5 @@
   "tests/test_dex_modeling.py": "0aff74a32a42d2dea9c0be56562399e68923e74282dcfbc32eb3ac3b5b297bb9",
   "catalog/dex_modeling/release_manifest.csv": "e81806641cd8727fdfa1d20f74ba75eabb62e848bf61dec8421bb30d11cfd9c4",
   "data/schema_watch/pilot-2026-12-03.json": "c8d9662c4bfd5f7a0888bf7f8080a37ba82759cbddba3dc042291e496fe6e5f2",
-  "data/schema_watch/events.json": "ae516cc58594525eb315c70e1b5eb716a116c91b3ebc56932729cfbdabb85660"
+  "data/schema_watch/events.json": "9a1cb36920560fbad8a5c3ea39edf574b73f4a15ca473ef9fc29ef5dd644edfc"
 }
