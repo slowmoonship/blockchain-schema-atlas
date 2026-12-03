@@ -49,5 +49,12 @@
     "evidence": "https://github.com/slowmoonship/blockchain-schema-atlas/blob/main/data/schema_watch/pilot-2026-12-03.json",
     "label": "Controlled BigQuery metadata pilot",
     "zh": "BigQuery 元数据受控验证"
+  },
+  {
+    "type": "WEB_RELEASE",
+    "time": "2026-12-03T02:11:58Z",
+    "evidence": "https://github.com/slowmoonship/blockchain-schema-atlas/actions/runs/47017689836",
+    "label": "Web v0.2.0 · Schema Compare",
+    "zh": "Web v0.2.0 · Schema 比较"
   }
 ]
