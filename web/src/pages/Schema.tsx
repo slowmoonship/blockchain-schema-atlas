@@ -45,6 +45,7 @@ export function ChainPage({id,site}: {id:string;site:Site}) {
   if (!chain) return <Status failed={result?.failed}/>;
   return <>
     <Heading title={chain.name} description={chain.family.join(' · ')} back={['blockchains',t('Blockchains','公链目录')]}/>
+    <p><Link to={'compare?'+new URLSearchParams({mode:'chains',left:chain.id})}>{t('Compare blockchain','比较公链')} →</Link></p>
     <h2>{t('BigQuery datasets','BigQuery 数据集')}</h2>
     <p className="muted">{t('The snapshot includes discovery and access gaps. Field counts reflect the structures the collector could read.','快照包含发现和访问缺口。字段数对应采集器实际可读的结构。')}</p>
     {chain.data.length ? <DataTable headers={[t('Dataset','数据集'),t('Network','网络'),t('Access','访问'),t('Tables','表'),t('Source','来源')]}
@@ -182,6 +183,7 @@ export function TablePage({id}: {id:string}) {
   ];
   return <>
     <Heading title={table.table_id} description={table.id} back={['explorer?dataset='+id.split('.').slice(0,2).join('.'),t('Schema Explorer','Schema 浏览器')]}/>
+    <p><Link to={'compare?'+new URLSearchParams({mode:'tables',left:id})}>{t('Compare table','比较数据表')} →</Link></p>
     <div className="actions"><Copy text={table.id} title={t('Copy full table name','复制完整表名')}/><a href={bq(table.id)}>BigQuery ↗</a>
       {table.source && <a href={table.source}>{t('Dataset source','数据集来源')} ↗</a>}</div>
     <p className="muted">{table.table_type} · {table.fields} {t('field paths','条字段路径')}</p>

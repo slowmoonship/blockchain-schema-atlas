@@ -1,3 +1,4 @@
+import { Updates } from './Updates';
 import { useState } from 'react';
 import { asset, href, label, modelLayer, source, t, typeLabel, useAsset, zh } from '../lib/site';
 import type { ModelDetail, SearchEntry, Site } from '../lib/types';
@@ -148,7 +149,8 @@ interface History {
   before:string; after:string; checkedAt:string; changes:{kind:string;id:string;field?:string;status:string}[];
 }
 export function HistoryPage({site}: {site:Site}) {
-  const report=useAsset<{comparison:History|null}>('history')?.data?.comparison;
+  const watch=useAsset<{comparison:History|null;pilot:{observed:string;datasets:number;tables:number;fields:number;changes:number;queryJobs:number}}>('history')?.data;
+  const report=watch?.comparison;
   const [query,setQuery]=useState('');
   const history=site.history;
   return <>
@@ -156,6 +158,8 @@ export function HistoryPage({site}: {site:Site}) {
     <h2>{t('Current baseline','当前基准')}</h2>
     <p><a href={source(history.source)}>{history.baseline}</a> · <time>{history.collected}</time></p>
     <p>{t('Collection status','采集状态')} · {t('Archived public snapshot','已归档的公开快照')}</p>
+    {watch?.pilot && <section><h2>{t('BigQuery metadata pilot','BigQuery 元数据试点')}</h2>
+      <p><time>{watch.pilot.observed}</time> · {watch.pilot.datasets} {t('dataset','个数据集')} · {watch.pilot.tables} {t('tables and views','张表和视图')} · {watch.pilot.fields} {t('field paths','条字段路径')} · {watch.pilot.changes} {t('observed changes','项观测变更')} · {watch.pilot.queryJobs} {t('query jobs','个查询作业')}</p></section>}
     {!report && <p>{t('History begins with this baseline. No reviewed change records are available yet.','历史追踪从此基准开始，目前尚无已审查的变更记录。')}</p>}
     {report && <>
       <h2>{t('Offline comparison','离线对比')}</h2>
@@ -164,6 +168,7 @@ export function HistoryPage({site}: {site:Site}) {
       <DataTable headers={[t('Change','变更'),t('Object','对象'),t('Field','字段'),t('Evidence status','证据状态')]}
         rows={report.changes.filter(row=>row.id.toLowerCase().includes(query.toLowerCase())).map(row=>[row.kind,row.id,row.field ?? '—',row.status])}/>
     </>}
+    <h2>{t('Update history','更新历史')}</h2><Updates/>
     <p><a href={asset('downloads/tables.csv')} download>{t('Download baseline table dictionary','下载基准表目录')}</a></p>
   </>;
 }

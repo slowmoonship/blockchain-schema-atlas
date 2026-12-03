@@ -1,3 +1,4 @@
+import { URLSearchParams } from "node:url";
 import { test, expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 
@@ -95,4 +96,45 @@ test('DEX separates archived validation from interactive synthetic data', async 
   await expect(page.getByRole('link',{name:'Versioned SQL source'})).toHaveAttribute('href',/v0\.4\.0.*duckdb_synthetic/);
   await page.getByRole('link',{name:'切换为中文'}).click();
   await expect(page.getByRole('heading',{name:'合成 Swap 浏览器'})).toBeVisible();
+});
+
+test('Schema Compare restores filtered table and language state and exports actual differences',async ({page})=>{
+  const left='bigquery-public-data.crypto_bitcoin.transactions';
+  const right='bigquery-public-data.blockchain_analytics_ethereum_mainnet_us.transactions';
+  const query=new URLSearchParams({mode:'tables',left,right,field:'inputs.spent_transaction_hash',diff:'1'});
+  await page.setViewportSize({width:390,height:844});
+  await page.goto('compare/?'+query);
+  await expect(page.getByRole('heading',{name:left,exact:true})).toBeVisible();
+  await expect(page.getByRole('heading',{name:right,exact:true})).toBeVisible();
+  await expect(page.getByRole('row').filter({hasText:'inputs.spent_transaction_hash'})).toContainText('Left only');
+  await expect(page.getByRole('row').filter({hasText:'inputs.spent_transaction_hash'})).toContainText('Depth 1');
+  await expect(page.getByRole('status').filter({hasText:'1 matching field paths'})).toBeVisible();
+  const saved=page.waitForEvent('download');
+  await page.getByRole('button',{name:'Export JSON'}).click();
+  const download=await saved;
+  const {readFile}=await import('node:fs/promises');
+  const exported=JSON.parse(await readFile(await download.path(),'utf8'));
+  expect(exported.rows.map(row=>[row.path,row.change])).toEqual([['inputs.spent_transaction_hash','left']]);
+  await page.getByRole('button',{name:'Copy share link'}).click();
+  expect(new URL(await page.evaluate(()=>navigator.clipboard.readText())).searchParams.get('field')).toBe('inputs.spent_transaction_hash');
+  await page.getByRole('link',{name:'切换为中文'}).click();
+  await expect(page.getByRole('checkbox',{name:'仅显示差异'})).toBeChecked();
+  await page.reload();
+  await expect(page.getByRole('row').filter({hasText:'inputs.spent_transaction_hash'})).toContainText('仅左侧');
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
+});
+
+test('chain, platform and history views display published findings',async ({page})=>{
+  await page.goto('compare/?mode=chains&left=ethereum&right=bitcoin');
+  await expect(page.getByRole('combobox',{name:'Left blockchain'})).toHaveValue('ethereum');
+  await expect(page.getByRole('heading',{name:'Warehouse design patterns'})).toBeVisible();
+  await expect(page.getByRole('row').filter({hasText:'bigquery-public-data.bitcoin_blockchain'}).filter({hasText:'16.7%'}).first()).toBeVisible();
+  await page.getByRole('link',{name:'BigQuery and Dune'}).click();
+  await expect(page.getByText('27 table-level and 55 field-level candidates')).toBeVisible();
+  await expect(page.getByRole('row').filter({hasText:'Field-level comparison'})).toContainText('Not Available');
+  await page.goto('history/');
+  await page.getByRole('combobox',{name:'Blockchain',exact:true}).selectOption('ethereum');
+  await page.getByRole('combobox',{name:'Event type',exact:true}).selectOption('VALIDATION_UPDATED');
+  await expect(page.getByRole('link',{name:'Controlled BigQuery metadata pilot'})).toBeVisible();
+  await expect(page.getByText(/207 field paths.*0 observed changes/)).toBeVisible();
 });

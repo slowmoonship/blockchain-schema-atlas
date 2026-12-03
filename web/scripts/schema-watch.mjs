@@ -53,6 +53,9 @@ export function compare(before,after,checks={}) {
       }
       continue;
     }
+    if (old.table_type && row.table_type && old.table_type!==row.table_type) {
+      record('table_type_changed',id,'observed',{before:old.table_type,after:row.table_type});
+    }
     for (const key of layout) {
       if (!isDeepStrictEqual(old[key],row[key])) record(key==='clustering_fields'?'clustering_changed':'partition_changed',
         id,'observed',{property:key,before:old[key]??null,after:row[key]??null});

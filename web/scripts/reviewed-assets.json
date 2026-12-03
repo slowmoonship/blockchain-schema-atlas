@@ -22,5 +22,7 @@
   "sql/dex_modeling/route_edges.sql": "66b6c848837c89855cade08dec2293551265d58ade2910105dc4c16b4461cc2f",
   "sql/dex_modeling/swap_event_fact.sql": "1855f07d20094abcd05e1816a211d7797233c90a37a8abcc6f73e6f12372378a",
   "tests/test_dex_modeling.py": "0aff74a32a42d2dea9c0be56562399e68923e74282dcfbc32eb3ac3b5b297bb9",
-  "catalog/dex_modeling/release_manifest.csv": "e81806641cd8727fdfa1d20f74ba75eabb62e848bf61dec8421bb30d11cfd9c4"
+  "catalog/dex_modeling/release_manifest.csv": "e81806641cd8727fdfa1d20f74ba75eabb62e848bf61dec8421bb30d11cfd9c4",
+  "data/schema_watch/pilot-2026-12-03.json": "c8d9662c4bfd5f7a0888bf7f8080a37ba82759cbddba3dc042291e496fe6e5f2",
+  "data/schema_watch/events.json": "ae516cc58594525eb315c70e1b5eb716a116c91b3ebc56932729cfbdabb85660"
 }

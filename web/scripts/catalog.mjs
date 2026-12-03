@@ -40,7 +40,7 @@ export function reviewedSource() {
     return content;
   };
   const isDirectory = (directory) => directories.has(directory);
-  return { isApproved, isDirectory, read, json: (file) => JSON.parse(read(file)) };
+  return { isApproved, isDirectory, read, approvedPaths:Object.keys(approved), json: (file) => JSON.parse(read(file)) };
 }
 
 export function write(file, data) {
