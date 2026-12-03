@@ -1,5 +1,34 @@
 [
-  {"version":"0.1.0","date":"2026-11-30","title":"BigQuery Schema Atlas","zh":"BigQuery Schema 图谱","stage":"Discover","report":"reports/schema_atlas_v0.1.md"},
-  {"version":"0.2.0","date":"2026-12-01","title":"Dune Data Architecture","zh":"Dune 数据架构","stage":"Understand","report":"reports/dune_data_architecture.md"},
-  {"version":"0.3.0","date":"2026-12-02","title":"Independent Onchain Data Modeling","zh":"独立链上数据建模","stage":"Build","report":"reports/independent_onchain_modeling.md"}
+  {
+    "version": "0.1.0",
+    "date": "2026-11-30",
+    "title": "BigQuery Schema Atlas",
+    "zh": "BigQuery Schema 图谱",
+    "stage": "Discover",
+    "report": "reports/schema_atlas_v0.1.md"
+  },
+  {
+    "version": "0.2.0",
+    "date": "2026-12-01",
+    "title": "Dune Data Architecture",
+    "zh": "Dune 数据架构",
+    "stage": "Understand",
+    "report": "reports/dune_data_architecture.md"
+  },
+  {
+    "version": "0.3.0",
+    "date": "2026-12-02",
+    "title": "Independent Onchain Data Modeling",
+    "zh": "独立链上数据建模",
+    "stage": "Build",
+    "report": "reports/independent_onchain_modeling.md"
+  },
+  {
+    "version": "0.4.0",
+    "date": "2026-12-03",
+    "title": "Independent DEX Data Modeling",
+    "zh": "独立 DEX 数据建模",
+    "stage": "Validate",
+    "report": "reports/independent_dex_modeling_v0.4.md"
+  }
 ]

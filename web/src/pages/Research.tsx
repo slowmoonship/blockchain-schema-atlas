@@ -30,6 +30,7 @@ export function Search() {
 export function Models({site}: {site:Site}) {
   return <>
     <Heading title={t('Data Models','数据模型')} description={t('Public model contracts and validation evidence from the independent modeling research.','独立数据建模研究的公开模型合约与验证证据。')}/>
+    <p><Link to="models/dex">{t("DEX Models","DEX 模型")} →</Link></p>
     {['DWS_ADS','DWD_NATIVE','DWD_COMMON'].map(layer=>{
       const group=site.models.filter(row=>row.layer===layer);
       return <section key={layer}><h2>{modelLayer(layer)} <small>{group.length}</small></h2>
@@ -125,9 +126,10 @@ interface Document {title:string; file:string; html:string; localized:string|nul
 export function Report({id,site}: {id:string;site:Site}) {
   const result=useAsset<Document>('documents/'+(zh?'zh-CN':'en')+'/'+id);
   const doc=result?.data;
+  const version=id.startsWith('dex-') ? '0.4.0' : site.releases.find(row=>'v'+row.version===id)?.version;
   if (!doc) return <Status failed={result?.failed}/>;
   return <>
-    <div className="article-links"><Link to="research">← {t('Research','研究')}</Link><a href={source(doc.file)}>{t('Original on GitHub','GitHub 原文')} ↗</a></div>
+    <div className="article-links"><Link to="research">← {t('Research','研究')}</Link><a href={source(doc.file,version)}>{t('Original on GitHub','GitHub 原文')} ↗</a></div>
     <div className="article-layout">
       {doc.toc.length>0 && <nav className="toc" aria-label={t('On this page','本文目录')}>
         <strong>{t('On this page','本文目录')}</strong>

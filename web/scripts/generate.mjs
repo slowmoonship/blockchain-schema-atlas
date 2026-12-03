@@ -61,7 +61,31 @@ assert.deepEqual(dual.map(row => row.model).sort(),validation.filter(row => row.
 
 fs.rmSync(generated,{force:true,recursive:true});
 
+const dexContract = 'catalog/dex_modeling/README.md';
+const dexReview = 'reports/dex_review_v0.4.md';
+const dexSynthetic = json('data/dex_modeling/synthetic_bigquery_results.json');
+const dexValidation = json('data/dex_modeling/quality_summary.json');
+const dexAudit = json('data/dex_modeling/query_evidence.json');
+const fieldGroups = read(dexContract).toString().split('## Swap Event Fact')[1].split('## Route Edge')[0];
+const dexDictionary = fieldGroups.split('\n').filter(line=>line.startsWith('| `')).flatMap(line=>{
+  const [,fields,type,interpretation]=line.split('|').map(value=>value.trim());
+  return [...fields.matchAll(/`([\w]+)`/g)].map(([,name])=>({name,type:type.replaceAll('`',''),interpretation:interpretation.replaceAll('`','')}));
+});
+assert.deepEqual(dexDictionary.map(row=>row.name).sort(),Object.keys(dexSynthetic.swap_event_fact[0]).sort());
+assert.equal(dexSynthetic.swap_event_fact.length,dexValidation.synthetic.facts);
+assert.equal(dexSynthetic.route_edges.length,dexValidation.synthetic.route_edges);
+assert.ok(dexSynthetic.swap_event_fact.every(row=>Object.keys(row).length===dexDictionary.length));
+emit('dex',{
+  dictionary:dexDictionary, synthetic:dexSynthetic, validation:dexValidation,
+  sql:Object.fromEntries(['bigquery','duckdb'].map(engine=>{
+    const file='sql/dex_modeling/'+engine+'_synthetic.sql';
+    return [engine,{file,code:read(file).toString()}];
+  })),
+  audit:{actual_billed_bytes:dexAudit.actual_billed_bytes,jobs:Object.keys(dexAudit.jobs).length},
+});
+
 const documents = new Map([
+  [dexContract,'dex-contract'], [dexReview,'dex-review'],
   ...['DATA_SOURCES','METHODOLOGY','CHANGELOG'].map(id => [id+'.md',id.toLowerCase()]),
   ['catalog/platforms.md','platforms'], ['catalog/data_dictionary.md','data-dictionary'],
   ['catalog/cross_platform/README.md','model-guide'], ['diagrams/cross_platform/index.md','model-diagrams'],
@@ -74,9 +98,9 @@ const documents = new Map([
     return isApproved(file) ? [[file,group+'-'+row.blockchain]] : [];
   })),
 ]);
-const routes = new Set(['','blockchains','explorer','providers','providers/bigquery','providers/dune','providers/duckdb','models','research','research/versions','history','search']);
+const routes = new Set(['','blockchains','explorer','providers','providers/bigquery','providers/dune','providers/duckdb','models','research','research/versions','history','search','models/dex']);
 const mkSearch = (kind,label,detail,route,field) => [kind,label,detail,route,field];
-const search = [];
+const search = [mkSearch('Model','DEX Models','Uniswap V2 V3 · Swap Event Fact','models/dex')];
 const asset = (file) => {
   assert.match(file,/^(assets\/|diagrams\/)[\w./-]+\.(svg|png|webp|jpg)$/);
   write('media/'+file,read(file));
@@ -203,7 +227,7 @@ emit('site',{
   stats:{
     bigquery:{version:releases[0].version,time:manifest.collected_at,values:[native.length,tables.length,fields.length],source:snapshot},
     dune:{version:dune.release,time:dune.snapshot_utc,values:[dune.identified_blockchains,dune.sql_model_files,dune.static_dependency_edges],source:duneFile},
-    independent:{version:latest.version,time:latest.date,values:[validation.length,Object.keys(evidence.samples.transactions).length,dual.length],source:evidenceFile},
+    independent:{version:releases[2].version,time:releases[2].date,values:[validation.length,Object.keys(evidence.samples.transactions).length,dual.length],source:evidenceFile},
   },
 });
 emit('search',search);
