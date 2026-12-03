@@ -142,3 +142,9 @@ summary { cursor: pointer; font-weight: 650; }
   .release-row > span:last-child { grid-column: 2; grid-row: 2; justify-self: end; }
   .filters { grid-template-columns: repeat(2,minmax(0,1fr)); padding: .65rem; }
 }
+.dex-flow { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.8rem; padding-left:1.4rem; }
+.dex-flow li { padding:.7rem; background:var(--surface); border:1px solid var(--line); }
+.dex-flow span { display:block; margin-top:.4rem; }
+.dex-edges { list-style:none; padding:0; }
+.dex-edges li { display:flex; align-items:baseline; flex-wrap:wrap; gap:.6rem; padding:.55rem; border-bottom:1px solid var(--line); }
+@media (max-width:560px) { .dex-flow { grid-template-columns:1fr; } }

@@ -83,3 +83,16 @@ test('model SQL, research content and 404',async({page})=>{
   expect(response.status()).toBe(404);
   await expect(page.getByRole('heading',{name:'Page not found'})).toBeVisible();
 });
+
+test('DEX separates archived validation from interactive synthetic data', async ({page}) => {
+  await page.goto('models/dex/');
+  await expect(page.getByRole('heading', {name:'DEX Models',exact:true})).toBeVisible();
+  await expect(page.getByRole('row',{name:'Selected historical sample 8 4 4 0'})).toBeVisible();
+  await expect(page.getByRole('row',{name:'Synthetic boundary fixture 9 4 5 4'})).toBeVisible();
+  await page.getByRole('combobox',{name:'Protocol version'}).selectOption('v3');
+  await expect(page.getByText('Ambiguous candidate',{exact:true})).toHaveCount(2);
+  await page.getByRole('button',{name:'DuckDB',exact:true}).click();
+  await expect(page.getByRole('link',{name:'Versioned SQL source'})).toHaveAttribute('href',/v0\.4\.0.*duckdb_synthetic/);
+  await page.getByRole('link',{name:'切换为中文'}).click();
+  await expect(page.getByRole('heading',{name:'合成 Swap 浏览器'})).toBeVisible();
+});

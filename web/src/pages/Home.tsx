@@ -52,7 +52,7 @@ export function Home({site}: {site:Site}) {
     <section className="research-home">
       <h2>{t('Research releases','研究版本')}</h2>
       {site.releases.map((release,index)=><a className="release-row" key={release.version} href={href('research/v'+release.version)}>
-        <span>{zh ? ['发现','理解','构建'][index] : release.stage}</span>
+        <span>{zh ? ['发现','理解','构建','验证'][index] : release.stage}</span>
         <strong>{zh?release.zh:release.title}</strong><time>{release.date}</time><span aria-hidden="true">→</span>
       </a>)}
     </section>
