@@ -1,5 +1,7 @@
 [中文](README.zh-CN.md)
 
+[Research v0.4.0 — Independent DEX Data Modeling](reports/independent_dex_modeling_v0.4.md) · [Model contract](catalog/dex_modeling/README.md)
+
 # Blockchain Schema Atlas
 
 **[Open the website](https://slowmoonship.github.io/blockchain-schema-atlas/)** · [Schema Explorer](https://slowmoonship.github.io/blockchain-schema-atlas/explorer/) · [中文网站](https://slowmoonship.github.io/blockchain-schema-atlas/zh-CN/)

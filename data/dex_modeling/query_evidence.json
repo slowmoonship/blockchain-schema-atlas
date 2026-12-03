@@ -1,0 +1,159 @@
+{
+  "per_job_limit_bytes": 268435456,
+  "cumulative_limit_bytes": 1073741824,
+  "actual_processed_bytes": 128919423,
+  "actual_billed_bytes": 128974848,
+  "reserved_or_billed_bytes": 128974848,
+  "jobs": {
+    "synthetic_swap_event_fact": {
+      "state": "COMPLETE",
+      "checked_at": "2026-12-03T00:38:24+00:00",
+      "location": "US",
+      "sql_sha256": "477fce7e6c38840031150d7f4eaa38f024accbc3204adb7e84754907f84ceb8d",
+      "expected_rows": 9,
+      "parameters_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "billing_gate_before_dry_run": {
+        "http": 200,
+        "api_status": null,
+        "error_reasons": [],
+        "billing_enabled": false,
+        "linked": false
+      },
+      "dry_run_bytes": 0,
+      "dry_run_estimate_accuracy": "PRECISE",
+      "billing_gate_before_submission": {
+        "http": 200,
+        "api_status": null,
+        "error_reasons": [],
+        "billing_enabled": false,
+        "linked": false
+      },
+      "budget_bytes": 0,
+      "maximum_bytes_billed": 268435456,
+      "submitted_at": "2026-12-03T00:38:27+00:00",
+      "actual_processed_bytes": 0,
+      "actual_billed_bytes": 0,
+      "returned_rows": 9
+    },
+    "synthetic_route_edges": {
+      "state": "COMPLETE",
+      "checked_at": "2026-12-03T00:38:28+00:00",
+      "location": "US",
+      "sql_sha256": "c5316d9c102a078eb8c127b565ec20120db4e98d8a23c3448b190c45ebbeb891",
+      "expected_rows": 4,
+      "parameters_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "billing_gate_before_dry_run": {
+        "http": 200,
+        "api_status": null,
+        "error_reasons": [],
+        "billing_enabled": false,
+        "linked": false
+      },
+      "dry_run_bytes": 0,
+      "dry_run_estimate_accuracy": "PRECISE",
+      "billing_gate_before_submission": {
+        "http": 200,
+        "api_status": null,
+        "error_reasons": [],
+        "billing_enabled": false,
+        "linked": false
+      },
+      "budget_bytes": 0,
+      "maximum_bytes_billed": 268435456,
+      "submitted_at": "2026-12-03T00:38:30+00:00",
+      "actual_processed_bytes": 0,
+      "actual_billed_bytes": 0,
+      "returned_rows": 4
+    },
+    "live_swap_event_fact": {
+      "state": "COMPLETE",
+      "checked_at": "2026-12-03T00:38:43+00:00",
+      "location": "US",
+      "sql_sha256": "458f6b3ab8946bf933d22b14ffec9ccf55a43443a4ba78dcb0b6acf5a275f4c8",
+      "expected_rows": 8,
+      "parameters_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "billing_gate_before_dry_run": {
+        "http": 200,
+        "api_status": null,
+        "error_reasons": [],
+        "billing_enabled": false,
+        "linked": false
+      },
+      "dry_run_bytes": 0,
+      "dry_run_estimate_accuracy": "PRECISE",
+      "billing_gate_before_submission": {
+        "http": 200,
+        "api_status": null,
+        "error_reasons": [],
+        "billing_enabled": false,
+        "linked": false
+      },
+      "budget_bytes": 0,
+      "maximum_bytes_billed": 268435456,
+      "submitted_at": "2026-12-03T00:38:46+00:00",
+      "actual_processed_bytes": 0,
+      "actual_billed_bytes": 0,
+      "returned_rows": 8
+    },
+    "live_route_edges": {
+      "state": "COMPLETE",
+      "checked_at": "2026-12-03T00:38:47+00:00",
+      "location": "US",
+      "sql_sha256": "133a706e75242da786b389a765e6c1c804f147c54e99307e8b8fdbe3466a96ec",
+      "expected_rows": 0,
+      "parameters_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "billing_gate_before_dry_run": {
+        "http": 200,
+        "api_status": null,
+        "error_reasons": [],
+        "billing_enabled": false,
+        "linked": false
+      },
+      "dry_run_bytes": 0,
+      "dry_run_estimate_accuracy": "PRECISE",
+      "billing_gate_before_submission": {
+        "http": 200,
+        "api_status": null,
+        "error_reasons": [],
+        "billing_enabled": false,
+        "linked": false
+      },
+      "budget_bytes": 0,
+      "maximum_bytes_billed": 268435456,
+      "submitted_at": "2026-12-03T00:38:50+00:00",
+      "actual_processed_bytes": 0,
+      "actual_billed_bytes": 0,
+      "returned_rows": 0
+    },
+    "public_log_sample": {
+      "state": "COMPLETE",
+      "checked_at": "2026-12-03T00:38:51+00:00",
+      "location": "US",
+      "sql_sha256": "73578d82598ca9ca2ed079d60a70a68f8c71058186622e4c4c610bd90ea9f973",
+      "expected_rows": 8,
+      "parameters_sha256": "c1abe6297c9acc70820ca1167eaa60400fe4f864907690df98b4d17d392b3ca6",
+      "billing_gate_before_dry_run": {
+        "http": 200,
+        "api_status": null,
+        "error_reasons": [],
+        "billing_enabled": false,
+        "linked": false
+      },
+      "dry_run_bytes": 255466683,
+      "dry_run_estimate_accuracy": "UPPER_BOUND",
+      "billing_gate_before_submission": {
+        "http": 200,
+        "api_status": null,
+        "error_reasons": [],
+        "billing_enabled": false,
+        "linked": false
+      },
+      "budget_bytes": 128974848,
+      "maximum_bytes_billed": 268435456,
+      "submitted_at": "2026-12-03T00:38:54+00:00",
+      "actual_processed_bytes": 128919423,
+      "actual_billed_bytes": 128974848,
+      "returned_rows": 8
+    }
+  }
+}

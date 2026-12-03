@@ -1,0 +1,65 @@
+{
+  "synthetic": {
+    "facts": 9,
+    "fact_columns": 38,
+    "transactions": 4,
+    "by_version": {
+      "v2": 4,
+      "v3": 5
+    },
+    "by_direction": {
+      "token0_to_token1": 6,
+      "token1_to_token0": 1,
+      "complex": 1,
+      "zero": 1
+    },
+    "directed_facts_missing_display": 1,
+    "route_edges": 4,
+    "route_edges_by_evidence": {
+      "direct_pool_link": 2,
+      "ambiguous_direct_pool_link": 2
+    },
+    "quality": {
+      "ignored_unknown_pool": 1,
+      "ignored_non_swap": 0,
+      "removed": 1,
+      "duplicate": 1
+    }
+  },
+  "live": {
+    "facts": 8,
+    "fact_columns": 38,
+    "transactions": 8,
+    "by_version": {
+      "v3": 4,
+      "v2": 4
+    },
+    "by_direction": {
+      "token1_to_token0": 5,
+      "token0_to_token1": 3
+    },
+    "directed_facts_missing_display": 0,
+    "route_edges": 0,
+    "route_edges_by_evidence": {},
+    "quality": {
+      "ignored_unknown_pool": 0,
+      "ignored_non_swap": 0,
+      "removed": 0,
+      "duplicate": 0
+    }
+  },
+  "bigquery_source_matches": 8,
+  "reference_decoder": {
+    "topic_signatures": 4,
+    "eth_abi": {
+      "synthetic": {
+        "swaps": 9,
+        "registrations": 3
+      },
+      "live": {
+        "swaps": 8,
+        "registrations": 2
+      }
+    }
+  }
+}

@@ -12,3 +12,5 @@ credentials.json
 application_default_credentials.json
 adc.json
 .DS_Store
+
+/data/dex_modeling/internal/
