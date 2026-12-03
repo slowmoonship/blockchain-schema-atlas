@@ -1,0 +1,46 @@
+name: Schema Watch
+on:
+  workflow_dispatch:
+    inputs:
+      before:
+        description: Reviewed baseline directory under data/snapshots
+        default: data/snapshots/2026-11-26-review
+        required: true
+        type: string
+      after:
+        description: Reviewed comparison directory under data/snapshots
+        default: data/snapshots/2026-11-26-review
+        required: true
+        type: string
+      observations:
+        description: Optional reviewed JSON of evidence statuses keyed by dataset/table ID
+        required: false
+        type: string
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Compare archived metadata
+        working-directory: web
+        env:
+          BEFORE: ${{ inputs.before }}
+          AFTER: ${{ inputs.after }}
+          OBSERVATIONS: ${{ inputs.observations }}
+        run: |
+          npm test
+          node scripts/schema-watch.mjs "$BEFORE" "$AFTER" "$RUNNER_TEMP/schema-change-log.json" "$OBSERVATIONS"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: schema-change-log
+          path: ${{ runner.temp }}/schema-change-log.json
+          retention-days: 14

@@ -79,6 +79,14 @@ class PublicFigures(unittest.TestCase):
             self.assertIn(provider, text)
 
 
+def is_local_build_path(path):
+    relative = path.relative_to(ROOT)
+    return relative.parts[:2] in {
+        ("web", "node_modules"), ("web", "dist"), ("web", "test-results"),
+        ("web", "playwright-report"),
+    } or relative.parts[:3] == ("web", "public", "generated")
+
+
 class PublicBoundary(unittest.TestCase):
     def test_withheld_raw_payloads_are_absent(self):
         root = ROOT / "data"
@@ -90,7 +98,7 @@ class PublicBoundary(unittest.TestCase):
     def test_no_credentials_local_paths_or_service_accounts(self):
         hits = []
         for path in ROOT.rglob("*"):
-            if not path.is_file() or ".git" in path.parts or "__pycache__" in path.parts or ".venv" in path.parts:
+            if not path.is_file() or is_local_build_path(path) or {".git", "__pycache__", ".venv"}.intersection(path.parts):
                 continue
             if path.suffix == ".png":
                 continue
@@ -106,7 +114,7 @@ class PublicBoundary(unittest.TestCase):
     def test_relative_markdown_links_resolve(self):
         missing = []
         for path in ROOT.rglob("*.md"):
-            if ".git" in path.parts or ".venv" in path.parts:
+            if is_local_build_path(path) or {".git", ".venv"}.intersection(path.parts):
                 continue
             for link in re.findall(r"\]\(([^)\s]+)\)", path.read_text(encoding="utf-8")):
                 if link.startswith(("http://", "https://", "mailto:")):
