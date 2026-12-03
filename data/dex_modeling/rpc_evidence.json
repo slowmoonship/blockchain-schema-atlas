@@ -1,0 +1,31 @@
+{
+  "collected_at": "2026-12-03T00:37:55+00:00",
+  "chain_id": 1,
+  "block_range": [
+    20000000,
+    20000005
+  ],
+  "rpc": {
+    "logs": "https://eth.drpc.org",
+    "receipt_header_and_registry_checks": "https://eth-pokt.nodies.app"
+  },
+  "swap_logs": 8,
+  "transactions": 8,
+  "blocks_with_matches": 5,
+  "by_version": {
+    "v2": 4,
+    "v3": 4
+  },
+  "independent_swap_matches": 8,
+  "registry_event_matches": 2,
+  "registry_lookup_matches": 2,
+  "token_block_observations": 10,
+  "decimals_available": 10,
+  "symbols_available": 10,
+  "quality": {
+    "ignored_unknown_pool": 0,
+    "ignored_non_swap": 0,
+    "removed": 0,
+    "duplicate": 0
+  }
+}
