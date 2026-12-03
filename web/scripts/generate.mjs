@@ -2,10 +2,11 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
+import { reviewedEvents } from './events.mjs';
 import MarkdownIt from 'markdown-it';
 import { base, generated, reviewedSource, objectId, pick, write, page, repository, languages } from './catalog.mjs';
 
-const { read, json, isApproved, isDirectory } = reviewedSource();
+const { read, json, isApproved, isDirectory, approvedPaths } = reviewedSource();
 const emit = (file,data) => write(file + '.json', JSON.stringify(data));
 const snapshot = json('manifests/latest.json').manifest;
 const dir = path.posix.dirname(snapshot);
@@ -98,9 +99,9 @@ const documents = new Map([
     return isApproved(file) ? [[file,group+'-'+row.blockchain]] : [];
   })),
 ]);
-const routes = new Set(['','blockchains','explorer','providers','providers/bigquery','providers/dune','providers/duckdb','models','research','research/versions','history','search','models/dex']);
+const routes = new Set(['','blockchains','explorer','providers','providers/bigquery','providers/dune','providers/duckdb','models','research','research/versions','history','search','models/dex','compare']);
 const mkSearch = (kind,label,detail,route,field) => [kind,label,detail,route,field];
-const search = [mkSearch('Model','DEX Models','Uniswap V2 V3 · Swap Event Fact','models/dex')];
+const search = [mkSearch('Research','Schema Compare','BigQuery tables · blockchains · Dune','compare'), mkSearch('Model','DEX Models','Uniswap V2 V3 · Swap Event Fact','models/dex')];
 const asset = (file) => {
   assert.match(file,/^(assets\/|diagrams\/)[\w./-]+\.(svg|png|webp|jpg)$/);
   write('media/'+file,read(file));
@@ -221,7 +222,10 @@ const modelList = validation.map(row => {
 write('downloads/columns.csv',read(dir+'/dwd/dwd_columns.csv'));
 write('downloads/tables.csv',read(dir+'/dwd/dwd_tables.csv'));
 write('downloads/LICENSE',read('LICENSE'));
+const eventFiles=approvedPaths.filter(file=>/^data\/schema_watch\/(events|[0-9TZ-]+-events)\.json$/.test(file));
+const events=reviewedEvents(eventFiles.flatMap(json));
 emit('site',{
+  recentEvents:events.slice(0,5),
   chains, models:modelList, releases, documents:Object.fromEntries(documents),
   history:{baseline:manifest.snapshot_date,collected:manifest.collected_at,source:snapshot},
   stats:{
@@ -230,8 +234,43 @@ emit('site',{
     independent:{version:releases[2].version,time:releases[2].date,values:[validation.length,Object.keys(evidence.samples.transactions).length,dual.length],source:evidenceFile},
   },
 });
+const compareTables = tables.map(table => {
+  const id=objectId(table);
+  const dataset=datasetById.get(table.project_id+'.'+table.dataset_id);
+  assert.ok(dataset,id);
+  return {id,chain:dataset.blockchain,name:table.table_id,type:table.table_type,schema:table.schema_available,
+    types:[...new Set((byTable.get(id) ?? []).map(field=>field.data_type))].sort(),
+    partition:table.partition_type,cluster:table.clustering_fields};
+});
+const patternNames = {
+  'address-access':'Address-oriented access', 'decode-events':'Raw and decoded events',
+  'execution-separation':'Transactions and execution results', 'materialized-access':'Materialized access',
+  'nested-array':'ARRAY and STRUCT nesting', 'nested-flat':'Nested records and flat access',
+  'parent-child':'Parent and child entities', 'partition-cluster':'Time partitioning and clustering',
+  'precise-amount':'Exact amount representation', 'shared-schema':'Shared schemas across chains',
+  'state-changes':'State and change layers', versions:'Parallel versions and compatibility',
+};
+const examples=json('data/modeling/v0.2/dwd/dwd_schema_pattern_examples.json');
+emit('compare',{
+  tables:compareTables,
+  mappings:{tables:evidence.table_mappings,fields:evidence.field_mappings,classes:evidence.table_mapping_classes},
+  patterns:patterns.map(row=>({id:row.pattern_id,name:row.name,nameEn:patternNames[row.pattern_id],
+    tables:[...new Set(examples.filter(example=>example.pattern_id===row.pattern_id).flatMap(example=>example.tables))].filter(id=>tableById.has(id))})),
+});
+const similarityFile='dws/dws_schema_similarity.json';
+assert.equal(createHash('sha256').update(read(dir+'/'+similarityFile)).digest('hex'), manifest.data_files_sha256[similarityFile]);
+const scores=json(dir+'/'+similarityFile).filter(row=>row.comparison_type==='DATASET');
+for (const row of scores) {
+  assert.ok(datasetById.has(row.left_dataset) && datasetById.has(row.right_dataset));
+  for (const key of ['table_names','field_names','field_types','nesting','physical_design']) {
+    assert.ok(row[key]===null || (Number.isFinite(row[key]) && row[key]>=0 && row[key]<=1));
+  }
+}
+emit('compare-similarity',scores);
 emit('search',search);
 emit('field-search',Object.fromEntries([...byTable].map(([id,columns])=>[id,columns.map(column=>[column.field_path,column.data_type])])));
 emit('routes',[...routes]);
 const history = JSON.parse(fs.readFileSync(new URL('./history.json',import.meta.url)));
-emit('history',{comparison:history.reviewedComparison?json(history.reviewedComparison):null});
+emit('history',{comparison:history.reviewedComparison?json(history.reviewedComparison):null,
+  pilot:json('data/schema_watch/pilot-2026-12-03.json')});
+emit('events',events);

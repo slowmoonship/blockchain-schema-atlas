@@ -40,7 +40,13 @@ export interface ModelDetail extends Model {
 export interface Release { version: string; date: string; title: string; zh: string; stage: string; report: string }
 
 export interface Stat {version:string; time:string; values:number[]; source:string}
+export interface UpdateEvent {
+  type: string; time: string; evidence: string; label?: string; zh?: string; object?: string; change?: string;
+  field?: string; before?: unknown; after?: unknown; blockchain?: string; dataset?: string;
+}
 export interface Site {
+  recentEvents: UpdateEvent[];
+
   chains:Chain[]; models:Model[]; releases:Release[]; documents:Record<string,string>;
   stats:Record<'bigquery'|'dune'|'independent',Stat>;
   history:{baseline:string;collected:string;source:string};

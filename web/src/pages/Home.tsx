@@ -1,5 +1,6 @@
 import { href, source, t, zh } from '../lib/site';
 import type { Site } from '../lib/types';
+import { Updates } from './Updates';
 import { Link } from '../components/ui';
 
 export function SearchForm({value = ''}: {value?:string}) {
@@ -28,7 +29,7 @@ export function Home({site}: {site:Site}) {
       <h1>{t('Understand Onchain Data.','读懂链上数据。')}</h1>
       <p>{t('Explore blockchain schemas, data architectures, and independently verified analytical models.','探索公链数据结构、数据架构和独立验证的分析模型。')}</p>
       <SearchForm />
-      <div className="intro-links"><Link to="explorer">{t('Open Schema Explorer','打开 Schema 浏览器')} →</Link><Link to="blockchains">{t('Browse blockchains','浏览公链')} →</Link></div>
+      <div className="intro-links"><Link to="explorer">{t('Open Schema Explorer','打开 Schema 浏览器')} →</Link><Link to="blockchains">{t('Browse blockchains','浏览公链')} →</Link><Link to="compare">{t('Compare schemas','比较 Schema')} →</Link></div>
     </section>
     <section>
       <h2>{t('Research coverage','研究覆盖范围')}</h2>
@@ -56,6 +57,7 @@ export function Home({site}: {site:Site}) {
         <strong>{zh?release.zh:release.title}</strong><time>{release.date}</time><span aria-hidden="true">→</span>
       </a>)}
     </section>
+    <section><div className="section-title"><h2>{t('Recent updates','最近更新')}</h2><Link to="history">{t('View history','查看历史')} →</Link></div><Updates recent={site.recentEvents}/></section>
     <section className="baseline"><h2>{t('Latest baseline','当前基准')}</h2><p>{t('BigQuery public metadata snapshot','BigQuery 公开元数据快照')} · <time>{site.history.collected}</time></p>
       <Link to="history">{t('Schema History','Schema 历史')} →</Link></section>
   </>;

@@ -148,3 +148,16 @@ summary { cursor: pointer; font-weight: 650; }
 .dex-edges { list-style:none; padding:0; }
 .dex-edges li { display:flex; align-items:baseline; flex-wrap:wrap; gap:.6rem; padding:.55rem; border-bottom:1px solid var(--line); }
 @media (max-width:560px) { .dex-flow { grid-template-columns:1fr; } }
+.compare-tabs { flex-wrap:wrap; }
+.compare-tabs a { padding:.35rem .6rem; border:1px solid var(--line); border-radius:4px; text-decoration:none; }
+.compare-tabs a[aria-current] { background:var(--surface); text-decoration:underline; font-weight:650; }
+.compare-filters { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.compare-pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; margin:1rem 0; }
+.compare-pair article { border:1px solid var(--line); padding:.8rem; overflow-wrap:anywhere; }
+.compare-pair h2,.compare-pair h3 { margin:.25rem 0 .55rem; }
+.compare-pair ul { padding-left:1.25rem; }
+.compare-counts { padding:0; list-style:none; display:flex; gap:.45rem .85rem; flex-wrap:wrap; }
+.compare-counts li { border-bottom:1px solid var(--line); padding:.2rem 0; }
+@media (max-width:560px) {
+  .compare-pair,.compare-filters { grid-template-columns:1fr; }
+}

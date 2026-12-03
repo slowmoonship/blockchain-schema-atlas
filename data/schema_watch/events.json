@@ -1,0 +1,53 @@
+[
+  {
+    "type": "RESEARCH_RELEASE",
+    "time": "2026-11-30T13:59:39Z",
+    "evidence": "https://github.com/slowmoonship/blockchain-schema-atlas/releases/tag/v0.1.0",
+    "label": "v0.1.0 · BigQuery Schema Atlas",
+    "zh": "v0.1.0 · BigQuery Schema 图谱"
+  },
+  {
+    "type": "RESEARCH_RELEASE",
+    "time": "2026-12-01T09:57:29Z",
+    "evidence": "https://github.com/slowmoonship/blockchain-schema-atlas/releases/tag/v0.2.0",
+    "label": "v0.2.0 · Dune Data Architecture",
+    "zh": "v0.2.0 · Dune 数据架构"
+  },
+  {
+    "type": "RESEARCH_RELEASE",
+    "time": "2026-12-02T07:02:58Z",
+    "evidence": "https://github.com/slowmoonship/blockchain-schema-atlas/releases/tag/v0.3.0",
+    "label": "v0.3.0 · Independent Onchain Data Modeling",
+    "zh": "v0.3.0 · 独立链上数据建模"
+  },
+  {
+    "type": "RESEARCH_RELEASE",
+    "time": "2026-12-03T02:01:20Z",
+    "evidence": "https://github.com/slowmoonship/blockchain-schema-atlas/releases/tag/v0.4.0",
+    "label": "v0.4.0 · Independent DEX Data Modeling",
+    "zh": "v0.4.0 · 独立 DEX 数据建模"
+  },
+  {
+    "type": "WEB_RELEASE",
+    "time": "2026-12-03T00:31:22Z",
+    "evidence": "https://github.com/slowmoonship/blockchain-schema-atlas/actions/runs/47003872085",
+    "label": "Web v0.1.0 · Schema Explorer",
+    "zh": "Web v0.1.0 · Schema 浏览器"
+  },
+  {
+    "type": "WEB_RELEASE",
+    "time": "2026-12-03T02:05:24Z",
+    "evidence": "https://github.com/slowmoonship/blockchain-schema-atlas/actions/runs/47016798828",
+    "label": "Web v0.1.1 · DEX Models",
+    "zh": "Web v0.1.1 · DEX 模型"
+  },
+  {
+    "type": "VALIDATION_UPDATED",
+    "time": "2026-12-03T02:02:32+00:00",
+    "blockchain": "ethereum",
+    "dataset": "bigquery-public-data.blockchain_analytics_ethereum_mainnet_us",
+    "evidence": "https://github.com/slowmoonship/blockchain-schema-atlas/blob/main/data/schema_watch/pilot-2026-12-03.json",
+    "label": "Controlled BigQuery metadata pilot",
+    "zh": "BigQuery 元数据受控验证"
+  }
+]

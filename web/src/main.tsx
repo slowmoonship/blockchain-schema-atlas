@@ -2,6 +2,7 @@ import { createRoot } from 'react-dom/client';
 import { asset, href, repo, route, t, useAsset, zh } from './lib/site';
 import type { Site } from './lib/types';
 import { Heading, Link, Status } from './components/ui';
+import { Compare } from './pages/Compare';
 import { Dex } from './pages/Dex';
 import { Home } from './pages/Home';
 import { ChainPage, Chains, Explorer, TablePage } from './pages/Schema';
@@ -10,7 +11,7 @@ import './styles/main.css';
 
 const sections = [
   ['blockchains',t('Blockchains','公链目录')],['explorer',t('Schema Explorer','Schema 浏览器')],
-  ['providers',t('Providers','平台')],['models',t('Data Models','数据模型')],
+  ['compare',t('Compare','比较')],['providers',t('Providers','平台')],['models',t('Data Models','数据模型')],
   ['research',t('Research','研究')],['history',t('Schema History','Schema 历史')],
 ];
 const [section,id,table]=route.split('/');
@@ -24,6 +25,7 @@ function Content({site,routes}: {site:Site;routes:string[]}) {
     case '': return <Home site={site}/>;
     case 'blockchains': return id ? <ChainPage id={id} site={site}/> : <Chains site={site}/>;
     case 'explorer': return table ? <TablePage id={table}/> : <Explorer site={site}/>;
+    case 'compare': return <Compare site={site}/>;
     case 'providers': return <Providers id={id}/>;
     case 'models': return id==='dex' ? <Dex/> : id ? <ModelPage id={id}/> : <Models site={site}/>;
     case 'research': return id && id!=='versions' ? <Report id={id} site={site}/> : <Research site={site} history={id==='versions'}/>;
@@ -56,7 +58,7 @@ function App() {
       <strong>A SlowMoonShip Project</strong>
       <div><a href={repo}>GitHub ↗</a><Link to="research/data_sources">{t('Data Sources','数据来源')}</Link>
         <Link to="research/methodology">{t('Methodology','研究方法')}</Link><a href={asset('downloads/LICENSE')}>{t('License','许可')}</a></div>
-      <div className="version"><Link to="research/versions">{t('Research','研究版本')} v{site?.data?.releases.at(-1)?.version ?? '—'}</Link><span>{t('Website','网站版本')} v0.1.1</span></div>
+      <div className="version"><Link to="research/versions">{t('Research','研究版本')} v{site?.data?.releases.at(-1)?.version ?? '—'}</Link><span>{t('Website','网站版本')} v0.2.0</span></div>
     </div></footer>
   </>;
 }

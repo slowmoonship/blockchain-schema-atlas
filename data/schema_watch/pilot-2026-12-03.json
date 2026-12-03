@@ -1,0 +1,12 @@
+{
+  "observed": "2026-12-03T02:02:32+00:00",
+  "baseline": "data/snapshots/2026-11-26-review/manifest.json",
+  "scope": "bigquery-public-data.blockchain_analytics_ethereum_mainnet_us",
+  "source": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/blockchain_analytics_ethereum_mainnet_us",
+  "datasets": 1,
+  "tables": 12,
+  "fields": 207,
+  "checks": 0,
+  "changes": 0,
+  "queryJobs": 0
+}

@@ -53,6 +53,15 @@ for (const chain of site.chains) {
   }
 }
 for (const model of site.models) json('models/'+model.model);
+const compare=json('compare');
+assert.equal(compare.tables.length,new Set(compare.tables.map(row=>row.id)).size);
+assert.equal(compare.tables.length,files.filter(file=>file.startsWith('generated/tables/')).length);
+for (const row of compare.tables) {
+  const original=json('tables/'+row.id);
+  assert.deepEqual([row.types,row.schema,row.type],[original.types,original.schema_available,original.table_type]);
+}
+assert.equal(json('dex').dictionary.length,json('dex').validation.synthetic.fact_columns);
+assert.ok(json('events').some(row=>row.type==='RESEARCH_RELEASE'));
 for (const match of read('index.html').matchAll(/\b(?:href|src)="([^"]+)"/g)) internal(match[1],base);
 assert.deepEqual([...problems],[],'Broken internal links');
 
@@ -62,7 +71,7 @@ const prohibited = [
   /\b(?:ghp|gho|ghs|ghu|github_pat)_[A-Za-z0-9_]{24,}\b/,
   /\bAIza[\w-]{35}\b/,
   /https?:\/\/[^/\s":]+:[^/\s"@]+@/,
-  /(?:file:\/\/\/|\/home\/alex\/|application_(?:default)_credentials\.json|cross_platform_review\/internal\/)/,
+  /(?:file:\/\/\/|\/home\/alex\/|application_(?:default)_credentials\.json|(?:cross_platform_review|dex_modeling)\/internal\/)/,
 ];
 let bytes=0, bootGzip=0;
 for (const file of files) {
