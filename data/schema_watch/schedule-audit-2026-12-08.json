@@ -1,0 +1,16 @@
+{
+  "scheduled_slot": "2026-12-08T01:37:00Z",
+  "schedule": "37 9 * * 2 Asia/Shanghai",
+  "status": "SCHEDULE_NOT_TRIGGERED",
+  "collection": "NOT_STARTED",
+  "schema_change": "NOT_EVALUATED",
+  "query_jobs": 0,
+  "reason": "The computer was off at 09:37 Asia/Shanghai. The weekly user cron does not replay a missed minute after boot. No Schema Watch process, log, metadata request, or query job was created for that slot.",
+  "recovery": {
+    "label": "Manual metadata collection on 2026-12-09. This is not a replay of the missed 09:37 slot.",
+    "status": "COLLECTION_SUCCEEDED",
+    "observed_at": "2026-12-09T02:09:44Z",
+    "finished_at": "2026-12-09T02:14:54Z",
+    "evidence": "data/schema_watch/coverage-2026-12-09.json"
+  }
+}

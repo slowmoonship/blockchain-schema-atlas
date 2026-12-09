@@ -1,0 +1,403 @@
+{
+  "source_snapshot": "data/snapshots/2026-11-26-review",
+  "project": "bigquery-public-data",
+  "note": "Dataset identifiers from the reviewed V0.1 accessible snapshot. Counts are not assumed to remain unchanged.",
+  "batches": [
+    {
+      "name": "batch1",
+      "chains": [
+        "bitcoin",
+        "ethereum",
+        "solana"
+      ]
+    },
+    {
+      "name": "batch2",
+      "chains": [
+        "sui",
+        "aptos",
+        "avalanche",
+        "arbitrum",
+        "optimism",
+        "polygon"
+      ]
+    },
+    {
+      "name": "batch3",
+      "chains": "remaining_accessible"
+    }
+  ],
+  "datasets": [
+    {
+      "project_id": "bigquery-public-data",
+      "dataset_id": "bitcoin_blockchain",
+      "blockchain": "bitcoin",
+      "batch": "batch1",
+      "location": "US"
+    },
+    {
+      "project_id": "bigquery-public-data",
+      "dataset_id": "blockchain_analytics_ethereum_mainnet_us",
+      "blockchain": "ethereum",
+      "batch": "batch1",
+      "location": "US"
+    },
+    {
+      "project_id": "bigquery-public-data",
+      "dataset_id": "crypto_aptos_mainnet_us",
+      "blockchain": "aptos",
+      "batch": "batch2",
+      "location": "US"
+    },
+    {
+      "project_id": "bigquery-public-data",
+      "dataset_id": "crypto_aptos_testnet_us",
+      "blockchain": "aptos",
+      "batch": "batch2",
+      "location": "US"
+    },
+    {
+      "project_id": "bigquery-public-data",
+      "dataset_id": "crypto_band",
+      "blockchain": "band",
+      "batch": "batch3",
+      "location": "US"
+    },
+    {
+      "project_id": "bigquery-public-data",
+      "dataset_id": "crypto_bitcoin",
+      "blockchain": "bitcoin",
+      "batch": "batch1",
+      "location": "US"
+    },
+    {
+      "project_id": "bigquery-public-data",
+      "dataset_id": "crypto_bitcoin_cash",
+      "blockchain": "bitcoin_cash",
+      "batch": "batch3",
+      "location": "US"
+    },
+    {
+      "project_id": "bigquery-public-data",
+      "dataset_id": "crypto_dash",
+      "blockchain": "dash",
+      "batch": "batch3",
+      "location": "US"
+    },
+    {
+      "project_id": "bigquery-public-data",
+      "dataset_id": "crypto_dogecoin",
+      "blockchain": "dogecoin",
+      "batch": "batch3",
+      "location": "US"
+    },
+    {
+      "project_id": "bigquery-public-data",
+      "dataset_id": "crypto_ethereum",
+      "blockchain": "ethereum",
+      "batch": "batch1",
+      "location": "US"
+    },
+    {
+      "project_id": "bigquery-public-data",
+      "dataset_id": "crypto_ethereum_classic",
+      "blockchain": "ethereum_classic",
+      "batch": "batch3",
+      "location": "US"
+    },
+    {
+      "project_id": "bigquery-public-data",
+      "dataset_id": "crypto_iotex",
+      "blockchain": "iotex",
+      "batch": "batch3",
+      "location": "US"
+    },
+    {
+      "project_id": "bigquery-public-data",
+      "dataset_id": "crypto_litecoin",
+      "blockchain": "litecoin",
+      "batch": "batch3",
+      "location": "US"
+    },
+    {
+      "project_id": "bigquery-public-data",
+      "dataset_id": "crypto_multiversx_mainnet_eu",
+      "blockchain": "multiversx",
+      "batch": "batch3",
+      "location": "EU"
+    },
+    {
+      "project_id": "bigquery-public-data",
+      "dataset_id": "crypto_near_mainnet_us",
+      "blockchain": "near",
+      "batch": "batch3",
+      "location": "us-east1"
+    },
+    {
+      "project_id": "bigquery-public-data",
+      "dataset_id": "crypto_polygon",
+      "blockchain": "polygon",
+      "batch": "batch2",
+      "location": "US"
+    },
+    {
+      "project_id": "bigquery-public-data",
+      "dataset_id": "crypto_solana_mainnet_us",
+      "blockchain": "solana",
+      "batch": "batch1",
+      "location": "us-central1"
+    },
+    {
+      "project_id": "bigquery-public-data",
+      "dataset_id": "crypto_sui_mainnet_us",
+      "blockchain": "sui",
+      "batch": "batch2",
+      "location": "US"
+    },
+    {
+      "project_id": "bigquery-public-data",
+      "dataset_id": "crypto_tezos",
+      "blockchain": "tezos",
+      "batch": "batch3",
+      "location": "US"
+    },
+    {
+      "project_id": "bigquery-public-data",
+      "dataset_id": "crypto_theta",
+      "blockchain": "theta",
+      "batch": "batch3",
+      "location": "US"
+    },
+    {
+      "project_id": "bigquery-public-data",
+      "dataset_id": "crypto_zcash",
+      "blockchain": "zcash",
+      "batch": "batch3",
+      "location": "US"
+    },
+    {
+      "project_id": "bigquery-public-data",
+      "dataset_id": "crypto_zilliqa",
+      "blockchain": "zilliqa",
+      "batch": "batch3",
+      "location": "US"
+    },
+    {
+      "project_id": "bigquery-public-data",
+      "dataset_id": "ethereum_blockchain",
+      "blockchain": "ethereum",
+      "batch": "batch1",
+      "location": "US"
+    },
+    {
+      "project_id": "bigquery-public-data",
+      "dataset_id": "goog_blockchain_arbitrum_one_us",
+      "blockchain": "arbitrum",
+      "batch": "batch2",
+      "location": "US"
+    },
+    {
+      "project_id": "bigquery-public-data",
+      "dataset_id": "goog_blockchain_avalanche_contract_chain_us",
+      "blockchain": "avalanche",
+      "batch": "batch2",
+      "location": "US"
+    },
+    {
+      "project_id": "bigquery-public-data",
+      "dataset_id": "goog_blockchain_cronos_mainnet_us",
+      "blockchain": "cronos",
+      "batch": "batch3",
+      "location": "US"
+    },
+    {
+      "project_id": "bigquery-public-data",
+      "dataset_id": "goog_blockchain_ethereum_goerli_us",
+      "blockchain": "ethereum",
+      "batch": "batch1",
+      "location": "US"
+    },
+    {
+      "project_id": "bigquery-public-data",
+      "dataset_id": "goog_blockchain_ethereum_mainnet_us",
+      "blockchain": "ethereum",
+      "batch": "batch1",
+      "location": "US"
+    },
+    {
+      "project_id": "bigquery-public-data",
+      "dataset_id": "goog_blockchain_fantom_opera_us",
+      "blockchain": "fantom",
+      "batch": "batch3",
+      "location": "US"
+    },
+    {
+      "project_id": "bigquery-public-data",
+      "dataset_id": "goog_blockchain_optimism_mainnet_us",
+      "blockchain": "optimism",
+      "batch": "batch2",
+      "location": "US"
+    },
+    {
+      "project_id": "bigquery-public-data",
+      "dataset_id": "goog_blockchain_polygon_mainnet_us",
+      "blockchain": "polygon",
+      "batch": "batch2",
+      "location": "US"
+    },
+    {
+      "project_id": "bigquery-public-data",
+      "dataset_id": "goog_blockchain_tron_mainnet_us",
+      "blockchain": "tron",
+      "batch": "batch3",
+      "location": "US"
+    },
+    {
+      "project_id": "classix-etc-data",
+      "dataset_id": "crypto_ethereum_classic",
+      "blockchain": "ethereum_classic",
+      "batch": "batch3",
+      "location": "US"
+    },
+    {
+      "project_id": "crypto-stellar",
+      "dataset_id": "crypto_stellar",
+      "blockchain": "stellar",
+      "batch": "batch3",
+      "location": "US"
+    },
+    {
+      "project_id": "crypto-stellar",
+      "dataset_id": "crypto_stellar_dbt",
+      "blockchain": "stellar",
+      "batch": "batch3",
+      "location": "US"
+    },
+    {
+      "project_id": "crypto-stellar",
+      "dataset_id": "crypto_stellar_views",
+      "blockchain": "stellar",
+      "batch": "batch3",
+      "location": "US"
+    },
+    {
+      "project_id": "crypto-stellar",
+      "dataset_id": "snapshots",
+      "blockchain": "stellar",
+      "batch": "batch3",
+      "location": "US"
+    },
+    {
+      "project_id": "hedera-etl",
+      "dataset_id": "mainnet",
+      "blockchain": "hedera",
+      "batch": "batch3",
+      "location": "US"
+    },
+    {
+      "project_id": "nodely-data-pub",
+      "dataset_id": "algorand_mainnet_daily",
+      "blockchain": "algorand",
+      "batch": "batch3",
+      "location": "US"
+    },
+    {
+      "project_id": "public-data-finance",
+      "dataset_id": "crypto_band",
+      "blockchain": "band",
+      "batch": "batch3",
+      "location": "US"
+    },
+    {
+      "project_id": "public-data-finance",
+      "dataset_id": "crypto_ethereum2",
+      "blockchain": "ethereum",
+      "batch": "batch1",
+      "location": "US"
+    },
+    {
+      "project_id": "public-data-finance",
+      "dataset_id": "crypto_ethereum2_medalla",
+      "blockchain": "ethereum",
+      "batch": "batch1",
+      "location": "US"
+    },
+    {
+      "project_id": "public-data-finance",
+      "dataset_id": "crypto_ethereum_kovan",
+      "blockchain": "ethereum",
+      "batch": "batch1",
+      "location": "US"
+    },
+    {
+      "project_id": "public-data-finance",
+      "dataset_id": "crypto_iotex",
+      "blockchain": "iotex",
+      "batch": "batch3",
+      "location": "US"
+    },
+    {
+      "project_id": "public-data-finance",
+      "dataset_id": "crypto_klaytn",
+      "blockchain": "klaytn",
+      "batch": "batch3",
+      "location": "US"
+    },
+    {
+      "project_id": "public-data-finance",
+      "dataset_id": "crypto_polygon",
+      "blockchain": "polygon",
+      "batch": "batch2",
+      "location": "US"
+    },
+    {
+      "project_id": "public-data-finance",
+      "dataset_id": "crypto_tezos",
+      "blockchain": "tezos",
+      "batch": "batch3",
+      "location": "US"
+    },
+    {
+      "project_id": "public-data-finance",
+      "dataset_id": "crypto_theta",
+      "blockchain": "theta",
+      "batch": "batch3",
+      "location": "US"
+    },
+    {
+      "project_id": "public-data-finance",
+      "dataset_id": "crypto_zilliqa",
+      "blockchain": "zilliqa",
+      "batch": "batch3",
+      "location": "US"
+    },
+    {
+      "project_id": "solana-data-sandbox",
+      "dataset_id": "crypto_solana_mainnet_us",
+      "blockchain": "solana",
+      "batch": "batch1",
+      "location": "us-central1"
+    },
+    {
+      "project_id": "web3-publicgoods",
+      "dataset_id": "ens",
+      "blockchain": "ethereum",
+      "batch": "batch1",
+      "location": "US"
+    },
+    {
+      "project_id": "web3-publicgoods",
+      "dataset_id": "mempool_dumpster",
+      "blockchain": "ethereum",
+      "batch": "batch1",
+      "location": "US"
+    },
+    {
+      "project_id": "xrpledgerdata",
+      "dataset_id": "fullhistory",
+      "blockchain": "xrp",
+      "batch": "batch3",
+      "location": "US"
+    }
+  ]
+}

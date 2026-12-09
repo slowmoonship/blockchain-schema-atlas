@@ -1,0 +1,1951 @@
+{
+  "summary": {
+    "observed_at": "2026-12-09T02:09:44+00:00",
+    "finished_at": "2026-12-09T02:14:54+00:00",
+    "baseline": "data/snapshots/2026-11-26-review",
+    "method": "datasets.get, tables.list, tables.get",
+    "query_jobs": 0,
+    "requests": {
+      "datasets.get": 53,
+      "tables.list": 53,
+      "tables.get": 539,
+      "retries": 0
+    },
+    "datasets_attempted": 53,
+    "datasets_complete": 53,
+    "datasets_failed": 0,
+    "tables": 539,
+    "fields": 12189,
+    "confirmed_table_additions": 16,
+    "confirmed_table_deletions": 0,
+    "confirmed_field_changes_on_existing_tables": 0,
+    "chains": [
+      "algorand",
+      "aptos",
+      "arbitrum",
+      "avalanche",
+      "band",
+      "bitcoin",
+      "bitcoin_cash",
+      "cronos",
+      "dash",
+      "dogecoin",
+      "ethereum",
+      "ethereum_classic",
+      "fantom",
+      "hedera",
+      "iotex",
+      "klaytn",
+      "litecoin",
+      "multiversx",
+      "near",
+      "optimism",
+      "polygon",
+      "solana",
+      "stellar",
+      "sui",
+      "tezos",
+      "theta",
+      "tron",
+      "xrp",
+      "zcash",
+      "zilliqa"
+    ]
+  },
+  "changes": [
+    {
+      "kind": "table_added",
+      "status": "observed",
+      "id": "crypto-stellar.snapshots.accounts_snapshot_source",
+      "blockchain": "stellar",
+      "dataset": "crypto-stellar.snapshots",
+      "table_type": "TABLE",
+      "partition_type": null,
+      "partition_field": null,
+      "clustering_fields": null,
+      "fields": [
+        {
+          "field_path": "account_id",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "airflow_start_ts",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "balance",
+          "parent_field_path": null,
+          "data_type": "FLOAT",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "batch_id",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "batch_insert_ts",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "batch_run_date",
+          "parent_field_path": null,
+          "data_type": "DATETIME",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "buying_liabilities",
+          "parent_field_path": null,
+          "data_type": "FLOAT",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "closed_at",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "closed_at_ms",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "deleted",
+          "parent_field_path": null,
+          "data_type": "BOOLEAN",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "flags",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "home_domain",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "inflation_destination",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "last_modified_ledger",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "ledger_entry_change",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "ledger_sequence",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "master_weight",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "num_sponsored",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "num_sponsoring",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "num_subentries",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "selling_liabilities",
+          "parent_field_path": null,
+          "data_type": "FLOAT",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "sequence_ledger",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "sequence_number",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "sequence_time",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "sponsor",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "threshold_high",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "threshold_low",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "threshold_medium",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "valid_from",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        }
+      ]
+    },
+    {
+      "kind": "table_added",
+      "status": "observed",
+      "id": "crypto-stellar.snapshots.accounts_snapshot_target",
+      "blockchain": "stellar",
+      "dataset": "crypto-stellar.snapshots",
+      "table_type": "TABLE",
+      "partition_type": "TIME_UNIT_COLUMN",
+      "partition_field": "valid_to",
+      "clustering_fields": [
+        "account_id"
+      ],
+      "fields": [
+        {
+          "field_path": "account_id",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "airflow_start_ts",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "balance",
+          "parent_field_path": null,
+          "data_type": "FLOAT",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "batch_id",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "batch_insert_ts",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "batch_run_date",
+          "parent_field_path": null,
+          "data_type": "DATETIME",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "buying_liabilities",
+          "parent_field_path": null,
+          "data_type": "FLOAT",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "closed_at",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "closed_at_ms",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "deleted",
+          "parent_field_path": null,
+          "data_type": "BOOLEAN",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "flags",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "home_domain",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "inflation_destination",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "last_modified_ledger",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "ledger_entry_change",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "ledger_sequence",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "master_weight",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "num_sponsored",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "num_sponsoring",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "num_subentries",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "selling_liabilities",
+          "parent_field_path": null,
+          "data_type": "FLOAT",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "sequence_ledger",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "sequence_number",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "sequence_time",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "sponsor",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "threshold_high",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "threshold_low",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "threshold_medium",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "valid_from",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "valid_to",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        }
+      ]
+    },
+    {
+      "kind": "table_added",
+      "status": "observed",
+      "id": "crypto-stellar.snapshots.contract_data_snapshot_source",
+      "blockchain": "stellar",
+      "dataset": "crypto-stellar.snapshots",
+      "table_type": "TABLE",
+      "partition_type": null,
+      "partition_field": null,
+      "clustering_fields": null,
+      "fields": [
+        {
+          "field_path": "airflow_start_ts",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "asset_code",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "asset_issuer",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "asset_type",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "balance",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "balance_holder",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "batch_id",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "batch_insert_ts",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "batch_run_date",
+          "parent_field_path": null,
+          "data_type": "DATETIME",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "closed_at",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "closed_at_ms",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "contract_data_xdr",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "contract_durability",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "contract_id",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "contract_key_type",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "deleted",
+          "parent_field_path": null,
+          "data_type": "BOOLEAN",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "key",
+          "parent_field_path": null,
+          "data_type": "JSON",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "key_decoded",
+          "parent_field_path": null,
+          "data_type": "JSON",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "last_modified_ledger",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "ledger_entry_change",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "ledger_key_hash",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "ledger_sequence",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "val",
+          "parent_field_path": null,
+          "data_type": "JSON",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "val_decoded",
+          "parent_field_path": null,
+          "data_type": "JSON",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "valid_from",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        }
+      ]
+    },
+    {
+      "kind": "table_added",
+      "status": "observed",
+      "id": "crypto-stellar.snapshots.contract_data_snapshot_target",
+      "blockchain": "stellar",
+      "dataset": "crypto-stellar.snapshots",
+      "table_type": "TABLE",
+      "partition_type": "TIME_UNIT_COLUMN",
+      "partition_field": "valid_to",
+      "clustering_fields": [
+        "contract_id",
+        "ledger_key_hash"
+      ],
+      "fields": [
+        {
+          "field_path": "airflow_start_ts",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "asset_code",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "asset_issuer",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "asset_type",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "balance",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "balance_holder",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "batch_id",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "batch_insert_ts",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "batch_run_date",
+          "parent_field_path": null,
+          "data_type": "DATETIME",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "closed_at",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "closed_at_ms",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "contract_data_xdr",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "contract_durability",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "contract_id",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "contract_key_type",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "deleted",
+          "parent_field_path": null,
+          "data_type": "BOOLEAN",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "key",
+          "parent_field_path": null,
+          "data_type": "JSON",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "key_decoded",
+          "parent_field_path": null,
+          "data_type": "JSON",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "last_modified_ledger",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "ledger_entry_change",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "ledger_key_hash",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "ledger_sequence",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "val",
+          "parent_field_path": null,
+          "data_type": "JSON",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "val_decoded",
+          "parent_field_path": null,
+          "data_type": "JSON",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "valid_from",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "valid_to",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        }
+      ]
+    },
+    {
+      "kind": "table_added",
+      "status": "observed",
+      "id": "crypto-stellar.snapshots.evicted_keys_snapshot_source",
+      "blockchain": "stellar",
+      "dataset": "crypto-stellar.snapshots",
+      "table_type": "TABLE",
+      "partition_type": null,
+      "partition_field": null,
+      "clustering_fields": null,
+      "fields": [
+        {
+          "field_path": "closed_at",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "is_evicted",
+          "parent_field_path": null,
+          "data_type": "BOOLEAN",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "ledger_key_hash",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "ledger_sequence",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "valid_from",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        }
+      ]
+    },
+    {
+      "kind": "table_added",
+      "status": "observed",
+      "id": "crypto-stellar.snapshots.evicted_keys_snapshot_target",
+      "blockchain": "stellar",
+      "dataset": "crypto-stellar.snapshots",
+      "table_type": "TABLE",
+      "partition_type": "TIME_UNIT_COLUMN",
+      "partition_field": "valid_to",
+      "clustering_fields": [
+        "ledger_key_hash"
+      ],
+      "fields": [
+        {
+          "field_path": "closed_at",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "is_evicted",
+          "parent_field_path": null,
+          "data_type": "BOOLEAN",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "ledger_key_hash",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "ledger_sequence",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "valid_from",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "valid_to",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        }
+      ]
+    },
+    {
+      "kind": "table_added",
+      "status": "observed",
+      "id": "crypto-stellar.snapshots.liquidity_pools_snapshot_source",
+      "blockchain": "stellar",
+      "dataset": "crypto-stellar.snapshots",
+      "table_type": "TABLE",
+      "partition_type": null,
+      "partition_field": null,
+      "clustering_fields": null,
+      "fields": [
+        {
+          "field_path": "airflow_start_ts",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "asset_a_amount",
+          "parent_field_path": null,
+          "data_type": "FLOAT",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "asset_a_code",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "asset_a_id",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "asset_a_issuer",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "asset_a_type",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "asset_b_amount",
+          "parent_field_path": null,
+          "data_type": "FLOAT",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "asset_b_code",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "asset_b_id",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "asset_b_issuer",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "asset_b_type",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "batch_id",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "batch_insert_ts",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "batch_run_date",
+          "parent_field_path": null,
+          "data_type": "DATETIME",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "closed_at",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "closed_at_ms",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "deleted",
+          "parent_field_path": null,
+          "data_type": "BOOLEAN",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "fee",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "last_modified_ledger",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "ledger_entry_change",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "ledger_sequence",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "liquidity_pool_id",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "liquidity_pool_id_strkey",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "pool_share_count",
+          "parent_field_path": null,
+          "data_type": "FLOAT",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "trustline_count",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "type",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "valid_from",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        }
+      ]
+    },
+    {
+      "kind": "table_added",
+      "status": "observed",
+      "id": "crypto-stellar.snapshots.liquidity_pools_snapshot_target",
+      "blockchain": "stellar",
+      "dataset": "crypto-stellar.snapshots",
+      "table_type": "TABLE",
+      "partition_type": "TIME_UNIT_COLUMN",
+      "partition_field": "valid_to",
+      "clustering_fields": [
+        "liquidity_pool_id"
+      ],
+      "fields": [
+        {
+          "field_path": "airflow_start_ts",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "asset_a_amount",
+          "parent_field_path": null,
+          "data_type": "FLOAT",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "asset_a_code",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "asset_a_id",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "asset_a_issuer",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "asset_a_type",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "asset_b_amount",
+          "parent_field_path": null,
+          "data_type": "FLOAT",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "asset_b_code",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "asset_b_id",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "asset_b_issuer",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "asset_b_type",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "batch_id",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "batch_insert_ts",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "batch_run_date",
+          "parent_field_path": null,
+          "data_type": "DATETIME",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "closed_at",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "closed_at_ms",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "deleted",
+          "parent_field_path": null,
+          "data_type": "BOOLEAN",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "fee",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "last_modified_ledger",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "ledger_entry_change",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "ledger_sequence",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "liquidity_pool_id",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "liquidity_pool_id_strkey",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "pool_share_count",
+          "parent_field_path": null,
+          "data_type": "FLOAT",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "trustline_count",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "type",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "valid_from",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "valid_to",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        }
+      ]
+    },
+    {
+      "kind": "table_added",
+      "status": "observed",
+      "id": "crypto-stellar.snapshots.reflector_prices_data_cex_snapshot_source",
+      "blockchain": "stellar",
+      "dataset": "crypto-stellar.snapshots",
+      "table_type": "TABLE",
+      "partition_type": null,
+      "partition_field": null,
+      "clustering_fields": null,
+      "fields": [
+        {
+          "field_path": "asset_code",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "close_usd",
+          "parent_field_path": null,
+          "data_type": "FLOAT",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "day",
+          "parent_field_path": null,
+          "data_type": "DATE",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "high_usd",
+          "parent_field_path": null,
+          "data_type": "FLOAT",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "low_usd",
+          "parent_field_path": null,
+          "data_type": "FLOAT",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "open_usd",
+          "parent_field_path": null,
+          "data_type": "FLOAT",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "valid_from",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        }
+      ]
+    },
+    {
+      "kind": "table_added",
+      "status": "observed",
+      "id": "crypto-stellar.snapshots.reflector_prices_data_cex_snapshot_target",
+      "blockchain": "stellar",
+      "dataset": "crypto-stellar.snapshots",
+      "table_type": "TABLE",
+      "partition_type": null,
+      "partition_field": null,
+      "clustering_fields": [
+        "asset_code"
+      ],
+      "fields": [
+        {
+          "field_path": "asset_code",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "close_usd",
+          "parent_field_path": null,
+          "data_type": "FLOAT",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "day",
+          "parent_field_path": null,
+          "data_type": "DATE",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "high_usd",
+          "parent_field_path": null,
+          "data_type": "FLOAT",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "low_usd",
+          "parent_field_path": null,
+          "data_type": "FLOAT",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "open_usd",
+          "parent_field_path": null,
+          "data_type": "FLOAT",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "valid_from",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "valid_to",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        }
+      ]
+    },
+    {
+      "kind": "table_added",
+      "status": "observed",
+      "id": "crypto-stellar.snapshots.reflector_prices_data_fex_snapshot_source",
+      "blockchain": "stellar",
+      "dataset": "crypto-stellar.snapshots",
+      "table_type": "TABLE",
+      "partition_type": null,
+      "partition_field": null,
+      "clustering_fields": null,
+      "fields": [
+        {
+          "field_path": "asset_code",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "close_usd",
+          "parent_field_path": null,
+          "data_type": "FLOAT",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "day",
+          "parent_field_path": null,
+          "data_type": "DATE",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "high_usd",
+          "parent_field_path": null,
+          "data_type": "FLOAT",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "low_usd",
+          "parent_field_path": null,
+          "data_type": "FLOAT",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "open_usd",
+          "parent_field_path": null,
+          "data_type": "FLOAT",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "valid_from",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        }
+      ]
+    },
+    {
+      "kind": "table_added",
+      "status": "observed",
+      "id": "crypto-stellar.snapshots.reflector_prices_data_fex_snapshot_target",
+      "blockchain": "stellar",
+      "dataset": "crypto-stellar.snapshots",
+      "table_type": "TABLE",
+      "partition_type": null,
+      "partition_field": null,
+      "clustering_fields": [
+        "asset_code"
+      ],
+      "fields": [
+        {
+          "field_path": "asset_code",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "close_usd",
+          "parent_field_path": null,
+          "data_type": "FLOAT",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "day",
+          "parent_field_path": null,
+          "data_type": "DATE",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "high_usd",
+          "parent_field_path": null,
+          "data_type": "FLOAT",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "low_usd",
+          "parent_field_path": null,
+          "data_type": "FLOAT",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "open_usd",
+          "parent_field_path": null,
+          "data_type": "FLOAT",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "valid_from",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "valid_to",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        }
+      ]
+    },
+    {
+      "kind": "table_added",
+      "status": "observed",
+      "id": "crypto-stellar.snapshots.reflector_prices_data_sdex_snapshot_source",
+      "blockchain": "stellar",
+      "dataset": "crypto-stellar.snapshots",
+      "table_type": "TABLE",
+      "partition_type": null,
+      "partition_field": null,
+      "clustering_fields": null,
+      "fields": [
+        {
+          "field_path": "asset_code",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "asset_contract_id",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "asset_issuer",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "asset_type",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "close_usd",
+          "parent_field_path": null,
+          "data_type": "FLOAT",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "day",
+          "parent_field_path": null,
+          "data_type": "DATE",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "high_usd",
+          "parent_field_path": null,
+          "data_type": "FLOAT",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "low_usd",
+          "parent_field_path": null,
+          "data_type": "FLOAT",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "open_usd",
+          "parent_field_path": null,
+          "data_type": "FLOAT",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "valid_from",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        }
+      ]
+    },
+    {
+      "kind": "table_added",
+      "status": "observed",
+      "id": "crypto-stellar.snapshots.reflector_prices_data_sdex_snapshot_target",
+      "blockchain": "stellar",
+      "dataset": "crypto-stellar.snapshots",
+      "table_type": "TABLE",
+      "partition_type": null,
+      "partition_field": null,
+      "clustering_fields": [
+        "asset_contract_id"
+      ],
+      "fields": [
+        {
+          "field_path": "asset_code",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "asset_contract_id",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "asset_issuer",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "asset_type",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "close_usd",
+          "parent_field_path": null,
+          "data_type": "FLOAT",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "day",
+          "parent_field_path": null,
+          "data_type": "DATE",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "high_usd",
+          "parent_field_path": null,
+          "data_type": "FLOAT",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "low_usd",
+          "parent_field_path": null,
+          "data_type": "FLOAT",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "open_usd",
+          "parent_field_path": null,
+          "data_type": "FLOAT",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "valid_from",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "valid_to",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        }
+      ]
+    },
+    {
+      "kind": "table_added",
+      "status": "observed",
+      "id": "crypto-stellar.snapshots.trustlines_snapshot_source",
+      "blockchain": "stellar",
+      "dataset": "crypto-stellar.snapshots",
+      "table_type": "TABLE",
+      "partition_type": null,
+      "partition_field": null,
+      "clustering_fields": null,
+      "fields": [
+        {
+          "field_path": "account_id",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "airflow_start_ts",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "asset_code",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "asset_id",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "asset_issuer",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "asset_type",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "balance",
+          "parent_field_path": null,
+          "data_type": "FLOAT",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "batch_id",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "batch_insert_ts",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "batch_run_date",
+          "parent_field_path": null,
+          "data_type": "DATETIME",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "buying_liabilities",
+          "parent_field_path": null,
+          "data_type": "FLOAT",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "closed_at",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "closed_at_ms",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "deleted",
+          "parent_field_path": null,
+          "data_type": "BOOLEAN",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "flags",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "last_modified_ledger",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "ledger_entry_change",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "ledger_key",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "ledger_sequence",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "liquidity_pool_id",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "liquidity_pool_id_strkey",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "selling_liabilities",
+          "parent_field_path": null,
+          "data_type": "FLOAT",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "sponsor",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "trust_line_limit",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "valid_from",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        }
+      ]
+    },
+    {
+      "kind": "table_added",
+      "status": "observed",
+      "id": "crypto-stellar.snapshots.trustlines_snapshot_target",
+      "blockchain": "stellar",
+      "dataset": "crypto-stellar.snapshots",
+      "table_type": "TABLE",
+      "partition_type": "TIME_UNIT_COLUMN",
+      "partition_field": "valid_to",
+      "clustering_fields": [
+        "account_id",
+        "asset_id"
+      ],
+      "fields": [
+        {
+          "field_path": "account_id",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "airflow_start_ts",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "asset_code",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "asset_id",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "asset_issuer",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "asset_type",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "balance",
+          "parent_field_path": null,
+          "data_type": "FLOAT",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "batch_id",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "batch_insert_ts",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "batch_run_date",
+          "parent_field_path": null,
+          "data_type": "DATETIME",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "buying_liabilities",
+          "parent_field_path": null,
+          "data_type": "FLOAT",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "closed_at",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "closed_at_ms",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "deleted",
+          "parent_field_path": null,
+          "data_type": "BOOLEAN",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "flags",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "last_modified_ledger",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "ledger_entry_change",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "ledger_key",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "ledger_sequence",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "liquidity_pool_id",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "liquidity_pool_id_strkey",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "selling_liabilities",
+          "parent_field_path": null,
+          "data_type": "FLOAT",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "sponsor",
+          "parent_field_path": null,
+          "data_type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "trust_line_limit",
+          "parent_field_path": null,
+          "data_type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "valid_from",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        },
+        {
+          "field_path": "valid_to",
+          "parent_field_path": null,
+          "data_type": "TIMESTAMP",
+          "mode": "NULLABLE"
+        }
+      ]
+    }
+  ]
+}

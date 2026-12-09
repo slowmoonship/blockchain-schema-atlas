@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+<rect width="1200" height="720" fill="#eef3f8"/>
+<text x="48" y="56" fill="#1d3a5f" font-family="Georgia, serif" font-size="28">ERC-1155 batch stays one transaction</text>
+<rect x="48" y="140" width="360" height="140" rx="8" fill="#fff" stroke="#1d3a5f"/>
+<text x="64" y="168" fill="#1d3a5f" font-family="sans-serif" font-size="16">One log</text>
+<text x="64" y="190" fill="#445566" font-family="sans-serif" font-size="13">TransferBatch</text><rect x="470" y="120" width="280" height="80" rx="8" fill="#fff" stroke="#1d3a5f"/>
+<text x="486" y="148" fill="#1d3a5f" font-family="sans-serif" font-size="16">Item 0</text>
+<text x="486" y="170" fill="#445566" font-family="sans-serif" font-size="13">token id and amount</text><rect x="470" y="230" width="280" height="80" rx="8" fill="#fff" stroke="#1d3a5f"/>
+<text x="486" y="258" fill="#1d3a5f" font-family="sans-serif" font-size="16">Item 1</text>
+<text x="486" y="280" fill="#445566" font-family="sans-serif" font-size="13">batch_item_index 1</text><rect x="820" y="160" width="320" height="120" rx="8" fill="#fff" stroke="#1d3a5f"/>
+<text x="836" y="188" fill="#1d3a5f" font-family="sans-serif" font-size="16">Same transaction id</text>
+<text x="836" y="210" fill="#445566" font-family="sans-serif" font-size="13">rows are details, not extra transactions</text>
+<text x="48" y="690" fill="#5c6b7a" font-family="sans-serif" font-size="14">slowmoonship · research v0.5 · verified 2026-12-09</text>
+</svg>

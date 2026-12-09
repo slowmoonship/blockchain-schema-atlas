@@ -79,7 +79,8 @@ test('model SQL, research content and 404',async({page})=>{
   await chart.scrollIntoViewIfNeeded();
   await expect.poll(()=>chart.evaluate(img=>img.naturalWidth)).toBeGreaterThan(0);
   await page.goto('./history/');
-  await expect(page.getByText(/No reviewed change records/)).toBeVisible();
+  await expect(page.getByText('SCHEDULE_NOT_TRIGGERED')).toBeVisible();
+  await expect(page.getByRole('row',{name:/crypto-stellar\.snapshots\.accounts_snapshot_source/})).toBeVisible();
   const response=await page.goto('./invalid-page/');
   expect(response.status()).toBe(404);
   await expect(page.getByRole('heading',{name:'Page not found'})).toBeVisible();
@@ -137,4 +138,15 @@ test('chain, platform and history views display published findings',async ({page
   await page.getByRole('combobox',{name:'Event type',exact:true}).selectOption('VALIDATION_UPDATED');
   await expect(page.getByRole('link',{name:'Controlled BigQuery metadata pilot'})).toBeVisible();
   await expect(page.getByText(/207 field paths.*0 observed changes/)).toBeVisible();
+  await page.goto('history/?table=crypto-stellar.snapshots.accounts_snapshot_target');
+  await expect(page.getByRole('row').filter({hasText:'account_id'}).first()).toContainText('STRING');
+  await page.goto('models/token-movements/');
+  await expect(page.getByRole('heading',{name:'Token movements',exact:true})).toBeVisible();
+  await expect(page.getByRole('row',{name:'Synthetic movement rows 48'})).toBeVisible();
+  await page.getByRole('combobox',{name:'Asset standard'}).selectOption('ERC721');
+  await expect(page.getByRole('row',{name:'ERC721 TRANSFER 1 42'})).toBeVisible();
+  await page.getByRole('button',{name:'DuckDB',exact:true}).click();
+  await expect(page.getByRole('link',{name:'Versioned SQL source'})).toHaveAttribute('href',/v0\.5\.0.*duckdb/);
+  await page.getByRole('link',{name:'切换为中文'}).click();
+  await expect(page.getByRole('heading',{name:'代币流动',exact:true})).toBeVisible();
 });

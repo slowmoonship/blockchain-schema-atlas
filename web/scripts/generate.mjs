@@ -85,8 +85,24 @@ emit('dex',{
   audit:{actual_billed_bytes:dexAudit.actual_billed_bytes,jobs:Object.keys(dexAudit.jobs).length},
 });
 
+const tokenSummary = json('data/token_movements/quality_summary.json');
+const tokenSynthetic = json('data/token_movements/synthetic_movements.json');
+assert.equal(tokenSynthetic.length, tokenSummary.synthetic_movement_rows);
+emit('token-movements', {
+  summary: tokenSummary,
+  synthetic: tokenSynthetic,
+  dictionary: json('catalog/token_movements/dictionary.json'),
+  sql: Object.fromEntries(['bigquery','duckdb'].map(engine => {
+    const file = 'sql/'+engine+'/token_movements/decode.sql';
+    return [engine, {file, code: read(file).toString()}];
+  })),
+});
+
 const documents = new Map([
   [dexContract,'dex-contract'], [dexReview,'dex-review'],
+  ['reports/token_transfer_modeling_v0.5.md','v0.5.0'],
+  ['reports/token_movement_review_v0.5.md','token-review'],
+  ['catalog/token_movements/README.md','token-contract'],
   ...['DATA_SOURCES','METHODOLOGY','CHANGELOG'].map(id => [id+'.md',id.toLowerCase()]),
   ['catalog/platforms.md','platforms'], ['catalog/data_dictionary.md','data-dictionary'],
   ['catalog/cross_platform/README.md','model-guide'], ['diagrams/cross_platform/index.md','model-diagrams'],
@@ -99,9 +115,9 @@ const documents = new Map([
     return isApproved(file) ? [[file,group+'-'+row.blockchain]] : [];
   })),
 ]);
-const routes = new Set(['','blockchains','explorer','providers','providers/bigquery','providers/dune','providers/duckdb','models','research','research/versions','history','search','models/dex','compare']);
+const routes = new Set(['','blockchains','explorer','providers','providers/bigquery','providers/dune','providers/duckdb','models','research','research/versions','history','search','models/dex','models/token-movements','compare']);
 const mkSearch = (kind,label,detail,route,field) => [kind,label,detail,route,field];
-const search = [mkSearch('Research','Schema Compare','BigQuery tables · blockchains · Dune','compare'), mkSearch('Model','DEX Models','Uniswap V2 V3 · Swap Event Fact','models/dex')];
+const search = [mkSearch('Research','Schema Compare','BigQuery tables · blockchains · Dune','compare'), mkSearch('Model','DEX Models','Uniswap V2 V3 · Swap Event Fact','models/dex'), mkSearch('Model','Token movements','ERC-20 ERC-721 ERC-1155 SPL Token','models/token-movements')];
 const asset = (file) => {
   assert.match(file,/^(assets\/|diagrams\/)[\w./-]+\.(svg|png|webp|jpg)$/);
   write('media/'+file,read(file));
@@ -272,5 +288,8 @@ emit('field-search',Object.fromEntries([...byTable].map(([id,columns])=>[id,colu
 emit('routes',[...routes]);
 const history = JSON.parse(fs.readFileSync(new URL('./history.json',import.meta.url)));
 emit('history',{comparison:history.reviewedComparison?json(history.reviewedComparison):null,
-  pilot:json('data/schema_watch/pilot-2026-12-03.json')});
+  pilot:json('data/schema_watch/pilot-2026-12-03.json'),
+  monitoring:json('data/schema_watch/coverage-2026-12-09.json'),
+  diff:json('data/schema_watch/changes-2026-12-09.json'),
+  schedule:json('data/schema_watch/schedule-audit-2026-12-08.json')});
 emit('events',events);

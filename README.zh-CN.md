@@ -1,5 +1,7 @@
 [English](README.md)
 
+[研究 v0.5.0：独立代币转移与资产流动](reports/token_transfer_modeling_v0.5.md) · [模型合约](catalog/token_movements/README.md)
+
 [研究 v0.4.0：独立 DEX 数据建模](reports/independent_dex_modeling_v0.4.md) · [模型合约](catalog/dex_modeling/README.md)
 
 # Blockchain Schema Atlas
@@ -8,7 +10,7 @@
 
 面向多个数据平台的独立研究项目，关注区块链数据架构、数据模型与数仓设计。
 
-**当前版本 [v0.3.0](https://github.com/slowmoonship/blockchain-schema-atlas/releases/tag/v0.3.0)** · 独立链上数据建模
+**当前版本 [v0.5.0](https://github.com/slowmoonship/blockchain-schema-atlas/releases/tag/v0.5.0)** · 独立代币转移与资产流动
 
 | 平台 | 研究内容 |
 | --- | --- |

@@ -2,6 +2,21 @@
 
 Public releases use their own version numbers. Internal research labels are not public release numbers.
 
+## 0.5.0 — Independent Token Transfer and Asset Movement
+
+- Added one movement fact for Ethereum ERC-20, ERC-721, and ERC-1155 logs and for Solana SPL Token instructions. Token-2022 stays separate and its live extensions are unverified.
+- Added four products over that fact: fungible transfers, NFT and multi-token movements, mint and burn candidates, and account-flow evidence.
+- DuckDB SQL and BigQuery SQL each matched the Python decoder on 48 synthetic rows and matched the four products. Expected amounts are handwritten.
+- Recent Ethereum RPC samples for ERC-20, ERC-721, and ERC-1155 TransferSingle agreed across two endpoints. A historical USDC log at block 21000000 agreed across two archive endpoints. The BigQuery dry run was over the 256 MiB cap and was not submitted.
+- Solana public RPC observed Transfer, TransferChecked, an inner transfer, and one Token-2022 TransferChecked. Those Solana rows were not cross-checked on a second provider and were not checked in BigQuery.
+- Published the [research report](reports/token_transfer_modeling_v0.5.md) and [review](reports/token_movement_review_v0.5.md).
+
+## Web 0.3.0 — Schema History
+
+- Expanded metadata monitoring from the Ethereum pilot to 53 readable datasets: 539 tables and views and 12,189 field paths.
+- Recorded 16 confirmed Stellar snapshot table additions and 278 new field paths. No confirmed deletions.
+- Recorded the 2026-12-08 weekly slot as not triggered because the computer was off. The 2026-12-09 collection is a separate manual recovery.
+
 ## 0.4.0 — Independent DEX Data Modeling
 
 - Published Uniswap V2/V3 Ethereum mainnet Swap Event Fact and candidate route edges.

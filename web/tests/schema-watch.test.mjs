@@ -24,6 +24,13 @@ test('detects table layout and nested field changes',()=>{
     'partition_changed','clustering_changed','field_added','field_removed','field_type_changed','field_mode_changed','nesting_changed',
   ]));
 });
+test('a complete collection can add a table without inventing deletions',()=>{
+  const before=snap([d],[a],[field('hash')]);
+  const added={...a,table_id:'new_table'};
+  const changes=compare(before,snap([d],[a,added],[field('hash')]));
+  assert.deepEqual(changes,[{kind:'table_added',id:'public.chain.new_table',status:'observed'}]);
+  assert.deepEqual(compare(before,before),[]);
+});
 test('schema acquisition failure does not imply field deletion',()=>{
   assert.deepEqual(compare(snap([d],[a],[field('hash')]),snap([d],[{...a,schema_available:false}]),{'public.chain.tx':'collection_failure'}),
     [{id:'public.chain.tx',kind:'schema_unavailable',status:'collection_failure'}]);

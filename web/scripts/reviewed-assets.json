@@ -1,5 +1,5 @@
 {
-  "CHANGELOG.md": "2be9df12c88624ae8a55810341f4d083d4604aa3fb4d4c3014281240df677cb3",
+  "CHANGELOG.md": "a552f61b8dd7a1b29c320601e5ce6f0671c0c99f2dbb395f07617acd8fac12c6",
   "assets/social/dex/01-identity.png": "889f0171e236c657fa26c438ac2a5c3be9473f0ea772d60ae5093a007679a8b4",
   "assets/social/dex/02-amounts.png": "22cd1279ca8c702fd3155dbf9a327670093fc00c796dde27888e99c0fc5188f7",
   "assets/social/dex/03-edges.png": "0d83a5c8168ab1f646e49554a7f1856adb1ec48b8f41dc51cdba8cf79a095be7",
@@ -24,5 +24,20 @@
   "tests/test_dex_modeling.py": "0aff74a32a42d2dea9c0be56562399e68923e74282dcfbc32eb3ac3b5b297bb9",
   "catalog/dex_modeling/release_manifest.csv": "e81806641cd8727fdfa1d20f74ba75eabb62e848bf61dec8421bb30d11cfd9c4",
   "data/schema_watch/pilot-2026-12-03.json": "c8d9662c4bfd5f7a0888bf7f8080a37ba82759cbddba3dc042291e496fe6e5f2",
-  "data/schema_watch/events.json": "9a1cb36920560fbad8a5c3ea39edf574b73f4a15ca473ef9fc29ef5dd644edfc"
+  "data/schema_watch/events.json": "f7e174b57ec5ee99ea18e9452043feff335eb0bbe78d617f1df93df8009e7382",
+  "data/schema_watch/coverage-2026-12-09.json": "8c93fcf37e085489025e9601c744a5dbdc55b529a003fdc4fe2a8e378f96e8f9",
+  "data/schema_watch/changes-2026-12-09.json": "60fd5badcaefbfc3bc2cfa59def30e026f14c7c5821a7d66d4e81b44dcadfd40",
+  "data/schema_watch/schedule-audit-2026-12-08.json": "37c5a845e0f4db24c6eff25a13680c89d06f7e9a20fb32e76ce77b62efcaf66f",
+  "data/token_movements/quality_summary.json": "b03943a7f74395b09b61cd73361d5c28ad357e0cdb12e0048458d881f12179f3",
+  "data/token_movements/synthetic_movements.json": "7a8229c8868dde0c3585a9ef6a340af487ae75799a7c3112d7d3625710c85f11",
+  "catalog/token_movements/dictionary.json": "4ed3b7830b8956d6bbaeb9524a8389126fe6265739ebb1a42bbe6977f47851ad",
+  "catalog/token_movements/README.md": "2e56cfe1d57c9e359bf242600aa15e3ed28e87f351d567b3c7f11eac0af1661e",
+  "sql/bigquery/token_movements/decode.sql": "ac70ddc85a293b8e54ccb9d98641d26b1ec1803fff51b497941a34c619b15078",
+  "sql/duckdb/token_movements/decode.sql": "2f32fc9199e3f68afcfe3715f95537ae66dca21c998311d94a9170633456edf8",
+  "reports/token_transfer_modeling_v0.5.md": "8821dda377e3ec02759f9abd004668faba34c158ea23a9a442825342735706af",
+  "reports/token_movement_review_v0.5.md": "142af078321ad3ac438a46d148b8edc0345951f9be97c3b41e21d9e94cbeb9f2",
+  "assets/social/token_movements/01-overview.png": "b279a189f58772937577c4e8b5ea6507a740e8c7b32753e6d6a510f03521743c",
+  "assets/social/token_movements/02-chains.png": "3ca8ea67fc6ce280de28f1962ef09cd22723637c3fedacd2cf9679386b992084",
+  "assets/social/token_movements/03-facts.png": "175707cabf95447d9a9935b6a7fdb82db85107f4d76306f7e60a42e4b1658236",
+  "assets/social/token_movements/04-validation.png": "98bb415b7dab53759841a1ae7713033ebe652144f7450ffe630dfd6a7a12537e"
 }

@@ -9,7 +9,7 @@ export default defineConfig({
   use:{
     baseURL:origin ?? 'http://127.0.0.1:4173/blockchain-schema-atlas/',
     browserName:'chromium',
-    launchOptions: process.env.ATLAS_CHROMIUM ? {executablePath:process.env.ATLAS_CHROMIUM} : {},
+    launchOptions: process.env.ATLAS_CHROMIUM ? {executablePath:process.env.ATLAS_CHROMIUM, args:['--no-sandbox']} : {},
     permissions:['clipboard-read','clipboard-write'],
   },
   webServer:origin?undefined:{

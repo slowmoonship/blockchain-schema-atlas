@@ -32,6 +32,7 @@ export function Models({site}: {site:Site}) {
   return <>
     <Heading title={t('Data Models','数据模型')} description={t('Public model contracts and validation evidence from the independent modeling research.','独立数据建模研究的公开模型合约与验证证据。')}/>
     <p><Link to="models/dex">{t("DEX Models","DEX 模型")} →</Link></p>
+    <p><Link to="models/token-movements">{t("Token movements","代币流动")} →</Link></p>
     {['DWS_ADS','DWD_NATIVE','DWD_COMMON'].map(layer=>{
       const group=site.models.filter(row=>row.layer===layer);
       return <section key={layer}><h2>{modelLayer(layer)} <small>{group.length}</small></h2>
@@ -127,7 +128,7 @@ interface Document {title:string; file:string; html:string; localized:string|nul
 export function Report({id,site}: {id:string;site:Site}) {
   const result=useAsset<Document>('documents/'+(zh?'zh-CN':'en')+'/'+id);
   const doc=result?.data;
-  const version=id.startsWith('dex-') ? '0.4.0' : site.releases.find(row=>'v'+row.version===id)?.version;
+  const version=id.startsWith('dex-') ? '0.4.0' : id.startsWith('token') ? '0.5.0' : site.releases.find(row=>'v'+row.version===id)?.version;
   if (!doc) return <Status failed={result?.failed}/>;
   return <>
     <div className="article-links"><Link to="research">← {t('Research','研究')}</Link><a href={source(doc.file,version)}>{t('Original on GitHub','GitHub 原文')} ↗</a></div>
@@ -148,26 +149,85 @@ export function Report({id,site}: {id:string;site:Site}) {
 interface History {
   before:string; after:string; checkedAt:string; changes:{kind:string;id:string;field?:string;status:string}[];
 }
+type WatchField = { field_path: string; parent_field_path: string | null; data_type: string; mode: string };
+type WatchChange = { kind: string; id: string; blockchain: string; dataset: string; table_type: string; partition_type: string | null; partition_field: string | null; clustering_fields: string[] | null; fields: WatchField[] };
+type WatchDataset = { blockchain: string; dataset: string; monitoring: string; tables: number; fields: number; baseline_accessibility: string };
+type WatchFile = {
+  comparison: History | null;
+  pilot: { observed: string; datasets: number; tables: number; fields: number; changes: number; queryJobs: number };
+  monitoring?: { summary: { datasets_complete: number; tables: number; fields: number; confirmed_table_additions: number; confirmed_table_deletions: number; chains: string[] }; datasets: WatchDataset[] };
+  diff?: { changes: WatchChange[] };
+  schedule?: { status: string; reason: string; recovery: { status: string; observed_at: string; label: string } };
+};
+
 export function HistoryPage({site}: {site:Site}) {
-  const watch=useAsset<{comparison:History|null;pilot:{observed:string;datasets:number;tables:number;fields:number;changes:number;queryJobs:number}}>('history')?.data;
-  const report=watch?.comparison;
-  const [query,setQuery]=useState('');
-  const history=site.history;
+  const loaded=useAsset<WatchFile>('history');
+  const watch=loaded?.data;
+  const params=new URLSearchParams(location.search);
+  const [chain,setChain]=useState(params.get('chain') ?? '');
+  const [dataset,setDataset]=useState(params.get('dataset') ?? '');
+  const [table,setTable]=useState(params.get('table') ?? '');
+  const [kind,setKind]=useState(params.get('kind') ?? '');
+  if (!watch) return <Status failed={loaded?.failed}/>;
+  const changes=watch.diff?.changes ?? [];
+  const visible=changes.filter(row =>
+    (!chain || row.blockchain === chain) && (!dataset || row.dataset === dataset) &&
+    (!kind || row.kind === kind) && (!table || row.id.toLowerCase().includes(table.toLowerCase())));
+  const selected=changes.find(row => row.id === table) ?? visible[0];
+  const share=(next: Record<string, string>) => {
+    const query=new URLSearchParams();
+    for (const [key,value] of Object.entries(next)) if (value) query.set(key, value);
+    const route='history'+(query.toString() ? '?'+query : '');
+    history.replaceState(null, '', href(route));
+  };
+  const monitoringLabel: Record<string, string> = {
+    fully_monitored: t('Fully monitored','已完整监测'),
+    partially_monitored: t('Partially monitored','部分监测'),
+    temporarily_inaccessible: t('Temporarily inaccessible','暂时不可访问'),
+    not_connected: t('Not connected','尚未接入'),
+  };
   return <>
-    <Heading title={t('Schema History','Schema 历史')} description={t('Public metadata snapshots and offline schema comparisons.','公开元数据快照与离线结构对比。')}/>
+    <Heading title={t('Schema History','Schema 历史')} description={t('Metadata monitoring for the reviewed public datasets. A missed run is not reported as zero change.','已审查公开数据集的元数据监测。错过的运行不会被写成零变化。')}/>
+    <h2>{t('Monitoring overview','监测概览')}</h2>
+    {watch.monitoring && <DataTable headers={[t('Measure','指标'), t('Value','数值')]} rows={[
+      [t('Monitored chains','已监测公链'), new Set(watch.monitoring.datasets.filter(row => row.monitoring === 'fully_monitored').map(row => row.blockchain)).size],
+      [t('Fully monitored datasets','已完整监测的数据集'), watch.monitoring.summary.datasets_complete],
+      [t('Tables and views','表和视图'), watch.monitoring.summary.tables],
+      [t('Field paths','字段路径'), watch.monitoring.summary.fields],
+      [t('Confirmed additions','已确认新增'), watch.monitoring.summary.confirmed_table_additions],
+      [t('Confirmed deletions','已确认删除'), watch.monitoring.summary.confirmed_table_deletions],
+    ]}/>}
+    {watch.schedule && <section><h2>{t('Scheduled run','定时运行')}</h2>
+      <p><strong>{watch.schedule.status}</strong></p>
+      <p>{watch.schedule.reason}</p>
+      <p>{watch.schedule.recovery.label} · {watch.schedule.recovery.status} · <time>{watch.schedule.recovery.observed_at}</time></p>
+    </section>}
+    <h2>{t('Coverage','覆盖')}</h2>
+    <DataTable headers={[t('Blockchain','公链'), t('Dataset','数据集'), t('Monitoring','监测'), t('Tables','表'), t('Fields','字段')]}
+      rows={(watch.monitoring?.datasets ?? []).filter(row => !chain || row.blockchain === chain).map(row => [
+        row.blockchain, <code>{row.dataset}</code>, monitoringLabel[row.monitoring] ?? row.monitoring, row.tables, row.fields,
+      ])}/>
+    <h2>{t('Change timeline','变更时间线')}</h2>
+    <div className="filters">
+      <Select title={t('Change chain','变更公链')} value={chain} onChange={value => { setChain(value); setDataset(''); share({chain: value, dataset: '', table, kind}); }} options={[...new Set(changes.map(row => row.blockchain))].map(item => [item, item])}/>
+      <Select title={t('Change dataset','变更数据集')} value={dataset} onChange={value => { setDataset(value); share({chain, dataset: value, table, kind}); }} options={[...new Set(changes.filter(row => !chain || row.blockchain === chain).map(row => row.dataset))].map(item => [item, item])}/>
+      <label>{t('Table','表')}<input type="search" value={table} onChange={event => { setTable(event.target.value); share({chain, dataset, table: event.target.value, kind}); }}/></label>
+      <Select title={t('Change kind','变更类别')} value={kind} onChange={value => { setKind(value); share({chain, dataset, table, kind: value}); }} options={[...new Set(changes.map(row => row.kind))].map(item => [item, item])}/>
+    </div>
+    {visible.length ? <DataTable headers={[t('Kind','类别'), t('Object','对象'), t('Fields','字段')]} rows={visible.map(row => [
+      row.kind, <a href={href('history?table='+encodeURIComponent(row.id))}>{row.id}</a>, row.fields.length,
+    ])}/> : <Empty/>}
+    {selected && <section><h2>{t('Schema diff','结构差异')}</h2>
+      <p><code>{selected.id}</code> · {selected.table_type} · {t('Partition','分区')} {selected.partition_type ?? '—'} · {t('Clustering','聚簇')} {(selected.clustering_fields ?? []).join(', ') || '—'}</p>
+      <p>{t('Before this observation the table was absent from the 2026-11-26 baseline.','这次观察之前，该表不在 2026-11-26 基准中。')}</p>
+      <DataTable headers={[t('Field','字段'), t('Before','变更前'), t('After','变更后'), t('Parent','父字段')]} rows={selected.fields.map(field => [
+        <code>{field.field_path}</code>, '—', field.data_type + ' ' + field.mode, field.parent_field_path ?? '—',
+      ])}/>
+    </section>}
     <h2>{t('Current baseline','当前基准')}</h2>
-    <p><a href={source(history.source)}>{history.baseline}</a> · <time>{history.collected}</time></p>
-    <p>{t('Collection status','采集状态')} · {t('Archived public snapshot','已归档的公开快照')}</p>
-    {watch?.pilot && <section><h2>{t('BigQuery metadata pilot','BigQuery 元数据试点')}</h2>
+    <p><a href={source(site.history.source)}>{site.history.baseline}</a> · <time>{site.history.collected}</time></p>
+    {watch.pilot && <section><h2>{t('BigQuery metadata pilot','BigQuery 元数据试点')}</h2>
       <p><time>{watch.pilot.observed}</time> · {watch.pilot.datasets} {t('dataset','个数据集')} · {watch.pilot.tables} {t('tables and views','张表和视图')} · {watch.pilot.fields} {t('field paths','条字段路径')} · {watch.pilot.changes} {t('observed changes','项观测变更')} · {watch.pilot.queryJobs} {t('query jobs','个查询作业')}</p></section>}
-    {!report && <p>{t('History begins with this baseline. No reviewed change records are available yet.','历史追踪从此基准开始，目前尚无已审查的变更记录。')}</p>}
-    {report && <>
-      <h2>{t('Offline comparison','离线对比')}</h2>
-      <p>{report.before} → {report.after} · {t('Checked','检查时间')} {report.checkedAt}</p>
-      <label>{t('Filter dataset or table','筛选数据集或表')}<input type="search" value={query} onChange={e=>setQuery(e.target.value)}/></label>
-      <DataTable headers={[t('Change','变更'),t('Object','对象'),t('Field','字段'),t('Evidence status','证据状态')]}
-        rows={report.changes.filter(row=>row.id.toLowerCase().includes(query.toLowerCase())).map(row=>[row.kind,row.id,row.field ?? '—',row.status])}/>
-    </>}
     <h2>{t('Update history','更新历史')}</h2><Updates/>
     <p><a href={asset('downloads/tables.csv')} download>{t('Download baseline table dictionary','下载基准表目录')}</a></p>
   </>;
