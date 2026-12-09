@@ -1,5 +1,7 @@
 [中文](README.zh-CN.md)
 
+[Research v0.5.0 — Independent Token Transfer & Asset Movement](reports/token_transfer_modeling_v0.5.md) · [Model contract](catalog/token_movements/README.md)
+
 [Research v0.4.0 — Independent DEX Data Modeling](reports/independent_dex_modeling_v0.4.md) · [Model contract](catalog/dex_modeling/README.md)
 
 # Blockchain Schema Atlas
@@ -8,7 +10,7 @@
 
 Independent research on blockchain data architecture, data models, and warehouse design.
 
-**Current release: [v0.3.0](https://github.com/slowmoonship/blockchain-schema-atlas/releases/tag/v0.3.0)** · Independent Onchain Data Modeling
+**Current release: [v0.5.0](https://github.com/slowmoonship/blockchain-schema-atlas/releases/tag/v0.5.0)** · Independent Token Transfer & Asset Movement
 
 | Platform | Research |
 | --- | --- |

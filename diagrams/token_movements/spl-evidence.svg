@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+<rect width="1200" height="720" fill="#eef3f8"/>
+<text x="48" y="56" fill="#1d3a5f" font-family="Georgia, serif" font-size="28">SPL instruction versus balance change</text>
+<rect x="48" y="150" width="500" height="150" rx="8" fill="#fff" stroke="#1d3a5f"/>
+<text x="64" y="178" fill="#1d3a5f" font-family="sans-serif" font-size="16">Instruction evidence</text>
+<text x="64" y="200" fill="#445566" font-family="sans-serif" font-size="13">Transfer, MintTo, Burn, and checked forms</text><rect x="620" y="150" width="520" height="150" rx="8" fill="#fff" stroke="#1d3a5f"/>
+<text x="636" y="178" fill="#1d3a5f" font-family="sans-serif" font-size="16">Not the same evidence</text>
+<text x="636" y="200" fill="#445566" font-family="sans-serif" font-size="13">Close, SyncNative, and a raw balance delta</text>
+<text x="48" y="690" fill="#5c6b7a" font-family="sans-serif" font-size="14">slowmoonship · research v0.5 · verified 2026-12-09</text>
+</svg>

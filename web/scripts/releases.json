@@ -30,5 +30,13 @@
     "zh": "独立 DEX 数据建模",
     "stage": "Validate",
     "report": "reports/independent_dex_modeling_v0.4.md"
+  },
+  {
+    "version": "0.5.0",
+    "date": "2026-12-09",
+    "title": "Independent Token Transfer & Asset Movement",
+    "zh": "独立代币转移与资产流动",
+    "stage": "Extend",
+    "report": "reports/token_transfer_modeling_v0.5.md"
   }
 ]

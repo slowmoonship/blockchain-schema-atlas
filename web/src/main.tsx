@@ -4,6 +4,7 @@ import type { Site } from './lib/types';
 import { Heading, Link, Status } from './components/ui';
 import { Compare } from './pages/Compare';
 import { Dex } from './pages/Dex';
+import { TokenMovements } from './pages/Token';
 import { Home } from './pages/Home';
 import { ChainPage, Chains, Explorer, TablePage } from './pages/Schema';
 import { HistoryPage, ModelPage, Models, Providers, Report, Research, Search } from './pages/Research';
@@ -27,7 +28,7 @@ function Content({site,routes}: {site:Site;routes:string[]}) {
     case 'explorer': return table ? <TablePage id={table}/> : <Explorer site={site}/>;
     case 'compare': return <Compare site={site}/>;
     case 'providers': return <Providers id={id}/>;
-    case 'models': return id==='dex' ? <Dex/> : id ? <ModelPage id={id}/> : <Models site={site}/>;
+    case 'models': return id==='dex' ? <Dex/> : id==='token-movements' ? <TokenMovements/> : id ? <ModelPage id={id}/> : <Models site={site}/>;
     case 'research': return id && id!=='versions' ? <Report id={id} site={site}/> : <Research site={site} history={id==='versions'}/>;
     case 'history': return <HistoryPage site={site}/>;
     case 'search': return <Search/>;
@@ -58,7 +59,7 @@ function App() {
       <strong>A SlowMoonShip Project</strong>
       <div><a href={repo}>GitHub ↗</a><Link to="research/data_sources">{t('Data Sources','数据来源')}</Link>
         <Link to="research/methodology">{t('Methodology','研究方法')}</Link><a href={asset('downloads/LICENSE')}>{t('License','许可')}</a></div>
-      <div className="version"><Link to="research/versions">{t('Research','研究版本')} v{site?.data?.releases.at(-1)?.version ?? '—'}</Link><span>{t('Website','网站版本')} v0.2.0</span></div>
+      <div className="version"><Link to="research/versions">{t('Research','研究版本')} v{site?.data?.releases.at(-1)?.version ?? '—'}</Link><span>{t('Website','网站版本')} v0.3.0</span></div>
     </div></footer>
   </>;
 }

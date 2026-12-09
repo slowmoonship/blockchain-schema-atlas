@@ -1,0 +1,889 @@
+{
+  "summary": {
+    "observed_at": "2026-12-09T02:09:44+00:00",
+    "finished_at": "2026-12-09T02:14:54+00:00",
+    "baseline": "data/snapshots/2026-11-26-review",
+    "method": "datasets.get, tables.list, tables.get",
+    "query_jobs": 0,
+    "requests": {
+      "datasets.get": 53,
+      "tables.list": 53,
+      "tables.get": 539,
+      "retries": 0
+    },
+    "datasets_attempted": 53,
+    "datasets_complete": 53,
+    "datasets_failed": 0,
+    "tables": 539,
+    "fields": 12189,
+    "confirmed_table_additions": 16,
+    "confirmed_table_deletions": 0,
+    "confirmed_field_changes_on_existing_tables": 0,
+    "chains": [
+      "algorand",
+      "aptos",
+      "arbitrum",
+      "avalanche",
+      "band",
+      "bitcoin",
+      "bitcoin_cash",
+      "cronos",
+      "dash",
+      "dogecoin",
+      "ethereum",
+      "ethereum_classic",
+      "fantom",
+      "hedera",
+      "iotex",
+      "klaytn",
+      "litecoin",
+      "multiversx",
+      "near",
+      "optimism",
+      "polygon",
+      "solana",
+      "stellar",
+      "sui",
+      "tezos",
+      "theta",
+      "tron",
+      "xrp",
+      "zcash",
+      "zilliqa"
+    ]
+  },
+  "datasets": [
+    {
+      "blockchain": "base",
+      "dataset": "1035301635708.tektonic_x402",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "aleo",
+      "dataset": "871317139806.crypto_aleo_mainnet",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "arbitrum",
+      "dataset": "938420344946.arbitrum_one_eu",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "arbitrum",
+      "dataset": "938420344946.arbitrum_one_us",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "avalanche",
+      "dataset": "938420344946.avalanche_contract_chain_eu",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "avalanche",
+      "dataset": "938420344946.avalanche_contract_chain_us",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "cronos",
+      "dataset": "938420344946.cronos_mainnet_eu",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "cronos",
+      "dataset": "938420344946.cronos_mainnet_us",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "ethereum",
+      "dataset": "938420344946.ethereum_goerli_eu",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "ethereum",
+      "dataset": "938420344946.ethereum_goerli_us",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "ethereum",
+      "dataset": "938420344946.ethereum_mainnet_eu",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "ethereum",
+      "dataset": "938420344946.ethereum_mainnet_us",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "fantom",
+      "dataset": "938420344946.fantom_opera_eu",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "fantom",
+      "dataset": "938420344946.fantom_opera_us",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "optimism",
+      "dataset": "938420344946.optimism_mainnet_eu",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "optimism",
+      "dataset": "938420344946.optimism_mainnet_us",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "polygon",
+      "dataset": "938420344946.polygon_mainnet_eu",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "polygon",
+      "dataset": "938420344946.polygon_mainnet_us",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "tron",
+      "dataset": "938420344946.tron_mainnet_eu",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "tron",
+      "dataset": "938420344946.tron_mainnet_us",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "base",
+      "dataset": "base-data-pdp.base_mainnet",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "0g",
+      "dataset": "bigquery-public-data.0g_mainnet",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "aleo",
+      "dataset": "bigquery-public-data.aleo_blockchain",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "bitcoin",
+      "dataset": "bigquery-public-data.bitcoin_blockchain",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 2,
+      "fields": 49
+    },
+    {
+      "blockchain": "ethereum",
+      "dataset": "bigquery-public-data.blockchain_analytics_ethereum_mainnet_us",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 12,
+      "fields": 207
+    },
+    {
+      "blockchain": "aptos",
+      "dataset": "bigquery-public-data.crypto_aptos_mainnet_us",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 8,
+      "fields": 188
+    },
+    {
+      "blockchain": "aptos",
+      "dataset": "bigquery-public-data.crypto_aptos_testnet_us",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 8,
+      "fields": 188
+    },
+    {
+      "blockchain": "avalanche",
+      "dataset": "bigquery-public-data.crypto_avalanche",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "band",
+      "dataset": "bigquery-public-data.crypto_band",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 7,
+      "fields": 261
+    },
+    {
+      "blockchain": "bitcoin",
+      "dataset": "bigquery-public-data.crypto_bitcoin",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 4,
+      "fields": 72
+    },
+    {
+      "blockchain": "bitcoin_cash",
+      "dataset": "bigquery-public-data.crypto_bitcoin_cash",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 4,
+      "fields": 72
+    },
+    {
+      "blockchain": "dash",
+      "dataset": "bigquery-public-data.crypto_dash",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 4,
+      "fields": 72
+    },
+    {
+      "blockchain": "dogecoin",
+      "dataset": "bigquery-public-data.crypto_dogecoin",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 4,
+      "fields": 72
+    },
+    {
+      "blockchain": "ethereum",
+      "dataset": "bigquery-public-data.crypto_ethereum",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 11,
+      "fields": 149
+    },
+    {
+      "blockchain": "ethereum_classic",
+      "dataset": "bigquery-public-data.crypto_ethereum_classic",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 8,
+      "fields": 91
+    },
+    {
+      "blockchain": "iotex",
+      "dataset": "bigquery-public-data.crypto_iotex",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 6,
+      "fields": 176
+    },
+    {
+      "blockchain": "kusama",
+      "dataset": "bigquery-public-data.crypto_kusama",
+      "baseline_accessibility": "METADATA_ONLY",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "litecoin",
+      "dataset": "bigquery-public-data.crypto_litecoin",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 4,
+      "fields": 72
+    },
+    {
+      "blockchain": "multiversx",
+      "dataset": "bigquery-public-data.crypto_multiversx_mainnet_eu",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 18,
+      "fields": 484
+    },
+    {
+      "blockchain": "near",
+      "dataset": "bigquery-public-data.crypto_near_mainnet",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "near",
+      "dataset": "bigquery-public-data.crypto_near_mainnet_us",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 16,
+      "fields": 195
+    },
+    {
+      "blockchain": "polkadot",
+      "dataset": "bigquery-public-data.crypto_polkadot",
+      "baseline_accessibility": "METADATA_ONLY",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "polygon",
+      "dataset": "bigquery-public-data.crypto_polygon",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 8,
+      "fields": 99
+    },
+    {
+      "blockchain": "polygon",
+      "dataset": "bigquery-public-data.crypto_polygon_mumbai",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "solana",
+      "dataset": "bigquery-public-data.crypto_solana_mainnet_us",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 8,
+      "fields": 141
+    },
+    {
+      "blockchain": "sui",
+      "dataset": "bigquery-public-data.crypto_sui_mainnet_us",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 19,
+      "fields": 333
+    },
+    {
+      "blockchain": "tezos",
+      "dataset": "bigquery-public-data.crypto_tezos",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 19,
+      "fields": 316
+    },
+    {
+      "blockchain": "theta",
+      "dataset": "bigquery-public-data.crypto_theta",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 2,
+      "fields": 142
+    },
+    {
+      "blockchain": "zcash",
+      "dataset": "bigquery-public-data.crypto_zcash",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 4,
+      "fields": 72
+    },
+    {
+      "blockchain": "zilliqa",
+      "dataset": "bigquery-public-data.crypto_zilliqa",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 6,
+      "fields": 67
+    },
+    {
+      "blockchain": "ethereum",
+      "dataset": "bigquery-public-data.ethereum_blockchain",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 14,
+      "fields": 176
+    },
+    {
+      "blockchain": "arbitrum",
+      "dataset": "bigquery-public-data.goog_blockchain_arbitrum_one_us",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 5,
+      "fields": 88
+    },
+    {
+      "blockchain": "avalanche",
+      "dataset": "bigquery-public-data.goog_blockchain_avalanche_contract_chain_us",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 5,
+      "fields": 88
+    },
+    {
+      "blockchain": "cronos",
+      "dataset": "bigquery-public-data.goog_blockchain_cronos_mainnet_us",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 5,
+      "fields": 88
+    },
+    {
+      "blockchain": "ethereum",
+      "dataset": "bigquery-public-data.goog_blockchain_ethereum_goerli_us",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 5,
+      "fields": 88
+    },
+    {
+      "blockchain": "ethereum",
+      "dataset": "bigquery-public-data.goog_blockchain_ethereum_mainnet_us",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 12,
+      "fields": 207
+    },
+    {
+      "blockchain": "fantom",
+      "dataset": "bigquery-public-data.goog_blockchain_fantom_opera_us",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 5,
+      "fields": 88
+    },
+    {
+      "blockchain": "optimism",
+      "dataset": "bigquery-public-data.goog_blockchain_optimism_mainnet_us",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 5,
+      "fields": 88
+    },
+    {
+      "blockchain": "polygon",
+      "dataset": "bigquery-public-data.goog_blockchain_polygon_mainnet_us",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 5,
+      "fields": 88
+    },
+    {
+      "blockchain": "tron",
+      "dataset": "bigquery-public-data.goog_blockchain_tron_mainnet_us",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 6,
+      "fields": 102
+    },
+    {
+      "blockchain": "mantra",
+      "dataset": "bigquery-public-data.mantra_mainnet",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "ethereum_classic",
+      "dataset": "classix-etc-data.crypto_ethereum_classic",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 8,
+      "fields": 108
+    },
+    {
+      "blockchain": "stellar",
+      "dataset": "crypto-stellar.crypto_stellar",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 40,
+      "fields": 2115
+    },
+    {
+      "blockchain": "stellar",
+      "dataset": "crypto-stellar.crypto_stellar_dbt",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 25,
+      "fields": 969
+    },
+    {
+      "blockchain": "stellar",
+      "dataset": "crypto-stellar.crypto_stellar_views",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 21,
+      "fields": 1173
+    },
+    {
+      "blockchain": "stellar",
+      "dataset": "crypto-stellar.snapshots",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 25,
+      "fields": 445
+    },
+    {
+      "blockchain": "arbitrum",
+      "dataset": "goog-blockchain.arbitrum_one_eu",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "arbitrum",
+      "dataset": "goog-blockchain.arbitrum_one_us",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "avalanche",
+      "dataset": "goog-blockchain.avalanche_contract_chain_eu",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "avalanche",
+      "dataset": "goog-blockchain.avalanche_contract_chain_us",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "cronos",
+      "dataset": "goog-blockchain.cronos_mainnet_eu",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "cronos",
+      "dataset": "goog-blockchain.cronos_mainnet_us",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "ethereum",
+      "dataset": "goog-blockchain.ethereum_goerli_eu",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "ethereum",
+      "dataset": "goog-blockchain.ethereum_goerli_us",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "ethereum",
+      "dataset": "goog-blockchain.ethereum_mainnet_eu",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "ethereum",
+      "dataset": "goog-blockchain.ethereum_mainnet_us",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "fantom",
+      "dataset": "goog-blockchain.fantom_opera_eu",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "fantom",
+      "dataset": "goog-blockchain.fantom_opera_us",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "optimism",
+      "dataset": "goog-blockchain.optimism_mainnet_eu",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "optimism",
+      "dataset": "goog-blockchain.optimism_mainnet_us",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "polygon",
+      "dataset": "goog-blockchain.polygon_mainnet_eu",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "polygon",
+      "dataset": "goog-blockchain.polygon_mainnet_us",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "tron",
+      "dataset": "goog-blockchain.tron_mainnet_eu",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "tron",
+      "dataset": "goog-blockchain.tron_mainnet_us",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "hedera",
+      "dataset": "hedera-etl.mainnet",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 4,
+      "fields": 91
+    },
+    {
+      "blockchain": "ethereum",
+      "dataset": "lakehouse-public-data.crypto_ethereum",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "celo",
+      "dataset": "nansen-public-data.crypto_celo",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "fantom",
+      "dataset": "nansen-public-data.crypto_fantom",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "algorand",
+      "dataset": "nodely-data-pub.algorand_mainnet_daily",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 10,
+      "fields": 200
+    },
+    {
+      "blockchain": "band",
+      "dataset": "public-data-finance.crypto_band",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 7,
+      "fields": 261
+    },
+    {
+      "blockchain": "ethereum",
+      "dataset": "public-data-finance.crypto_ethereum2",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 5,
+      "fields": 107
+    },
+    {
+      "blockchain": "ethereum",
+      "dataset": "public-data-finance.crypto_ethereum2_medalla",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 3,
+      "fields": 81
+    },
+    {
+      "blockchain": "ethereum",
+      "dataset": "public-data-finance.crypto_ethereum_kovan",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 8,
+      "fields": 96
+    },
+    {
+      "blockchain": "iotex",
+      "dataset": "public-data-finance.crypto_iotex",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 6,
+      "fields": 176
+    },
+    {
+      "blockchain": "klaytn",
+      "dataset": "public-data-finance.crypto_klaytn",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 8,
+      "fields": 187
+    },
+    {
+      "blockchain": "polygon",
+      "dataset": "public-data-finance.crypto_polygon",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 8,
+      "fields": 99
+    },
+    {
+      "blockchain": "tezos",
+      "dataset": "public-data-finance.crypto_tezos",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 21,
+      "fields": 345
+    },
+    {
+      "blockchain": "theta",
+      "dataset": "public-data-finance.crypto_theta",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 2,
+      "fields": 142
+    },
+    {
+      "blockchain": "zilliqa",
+      "dataset": "public-data-finance.crypto_zilliqa",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 6,
+      "fields": 67
+    },
+    {
+      "blockchain": "solana",
+      "dataset": "solana-data-sandbox.crypto_solana_mainnet_us",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 8,
+      "fields": 141
+    },
+    {
+      "blockchain": "ethereum",
+      "dataset": "web3-publicgoods.ens",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 72,
+      "fields": 646
+    },
+    {
+      "blockchain": "ethereum",
+      "dataset": "web3-publicgoods.mempool_dumpster",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 1,
+      "fields": 18
+    },
+    {
+      "blockchain": "base",
+      "dataset": "web3-publicgoods.tektonic_x402",
+      "baseline_accessibility": "UNAVAILABLE",
+      "monitoring": "not_connected",
+      "tables": 0,
+      "fields": 0
+    },
+    {
+      "blockchain": "xrp",
+      "dataset": "xrpledgerdata.fullhistory",
+      "baseline_accessibility": "ACCESSIBLE",
+      "monitoring": "fully_monitored",
+      "tables": 2,
+      "fields": 103
+    }
+  ]
+}

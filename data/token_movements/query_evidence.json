@@ -1,0 +1,72 @@
+{
+  "per_job_limit_bytes": 268435456,
+  "cumulative_limit_bytes": 1073741824,
+  "actual_processed_bytes": 39910,
+  "actual_billed_bytes": 31457280,
+  "reserved_or_billed_bytes": 31457280,
+  "invoice_checked": false,
+  "jobs": {
+    "synthetic_movements": {
+      "state": "COMPLETE",
+      "checked_at": "2026-12-09T02:16:47+00:00",
+      "location": "US",
+      "sql_sha256": "ac70ddc85a293b8e54ccb9d98641d26b1ec1803fff51b497941a34c619b15078",
+      "expected_rows": 48,
+      "input": "synthetic_parameters",
+      "query_jobs_against_public_tables": 0,
+      "dry_run_bytes": 0,
+      "budget_bytes": 0,
+      "actual_processed_bytes": 0,
+      "actual_billed_bytes": 0,
+      "actual_rows": 48,
+      "mismatch_count": 0,
+      "field_mismatch_count": 0
+    },
+    "synthetic_movements_2026-12-09T02:15:17+00:00": {
+      "state": "FAILED_WITH_JOB",
+      "checked_at": "2026-12-09T02:15:17+00:00",
+      "location": "US",
+      "sql_sha256": "92894888a84ec1370b45aa05dd2234b48bb517a14b07d40e8dcebe3372a2a06e",
+      "expected_rows": 48,
+      "input": "synthetic_parameters",
+      "query_jobs_against_public_tables": 0,
+      "dry_run_bytes": 0,
+      "budget_bytes": 0,
+      "error": "400 GET https://bigquery.googleapis.com/bigquery/v2/projects/[project]/queries/[job]?maxResults=0&location=US&prettyPrint=false: Query error: JSONPath must be a constant at [154:1]\n\nLocation: US\nJob ID: [redacted]\n"
+    },
+    "synthetic_movements_2026-12-09T02:15:52+00:00": {
+      "state": "RESULT_MISMATCH",
+      "checked_at": "2026-12-09T02:15:52+00:00",
+      "location": "US",
+      "sql_sha256": "8d14f14356994f83a28958e0eac9c966902687962f12a7a18cb8e18d8f51acf6",
+      "expected_rows": 48,
+      "input": "synthetic_parameters",
+      "query_jobs_against_public_tables": 0,
+      "dry_run_bytes": 0,
+      "budget_bytes": 31457280,
+      "actual_processed_bytes": 39910,
+      "actual_billed_bytes": 31457280,
+      "actual_rows": 48,
+      "mismatch_count": 0,
+      "field_mismatch_count": 4
+    },
+    "historical_usdc_dry_run": {
+      "state": "DRY_RUN_OVER_CAP",
+      "checked_at": "2026-12-09T02:27:26+00:00",
+      "location": "US",
+      "dry_run_bytes": 308491355,
+      "actual_billed_bytes": 0,
+      "submitted": false,
+      "query_jobs_against_public_tables": 0
+    },
+    "synthetic_products": {
+      "state": "COMPLETE",
+      "checked_at": "2026-12-09T02:24:50+00:00",
+      "location": "US",
+      "input": "reconciled_movement_fact",
+      "actual_processed_bytes": 0,
+      "actual_billed_bytes": 0,
+      "query_jobs_against_public_tables": 0
+    }
+  }
+}

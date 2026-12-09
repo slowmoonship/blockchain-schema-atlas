@@ -1,0 +1,19 @@
+{
+  "case_id": "historical-usdc",
+  "block_number": 21000000,
+  "block_time": 1729345547,
+  "log_index": 69,
+  "receipt_fields_agree": true,
+  "independent_hex_amount": "7534659460",
+  "decoded_amount_raw": "7534659460",
+  "hand_amount_agrees": true,
+  "movement_type": "TRANSFER",
+  "verification_status": "INTERFACE_CONFIRMED",
+  "bigquery": {
+    "state": "DRY_RUN",
+    "dry_run_bytes": 308491355,
+    "checked_at": "2026-12-09T02:27:26+00:00",
+    "location": "US",
+    "sql_sha256": "3d71c5417f62685584fe73a8f9c4f95f036b268545fe3b05b8db24253bb96200"
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "collected_at": "2026-12-09T02:26:55Z",
+  "ethereum_recent": [
+    {
+      "case_id": "erc20-transfer",
+      "status": "RPC_OBSERVED",
+      "reason": "ERC-20 Transfer",
+      "block_number": 26589508,
+      "block_time": 1796781623,
+      "log_index": 12,
+      "topics": 3,
+      "data_bytes": 32,
+      "removed": false,
+      "receipt_fields_agree": true,
+      "independent_hex_amount": "101590000",
+      "decoded_amount_raw": "101590000",
+      "decoded_standard": "ERC20",
+      "decoded_movement": "TRANSFER",
+      "sql_amount_agrees": true,
+      "hand_amount_agrees": true,
+      "bigquery_log_verification": "NOT_RUN"
+    },
+    {
+      "case_id": "erc721-transfer",
+      "status": "RPC_OBSERVED",
+      "reason": "ERC-721 Transfer",
+      "block_number": 26589348,
+      "block_time": 1796779691,
+      "log_index": 107,
+      "topics": 4,
+      "data_bytes": 0,
+      "removed": false,
+      "receipt_fields_agree": true,
+      "independent_hex_amount": null,
+      "decoded_amount_raw": "1",
+      "decoded_standard": "ERC721",
+      "decoded_movement": "TRANSFER",
+      "sql_amount_agrees": true,
+      "hand_amount_agrees": true,
+      "bigquery_log_verification": "NOT_RUN",
+      "token_id": "7349",
+      "token_id_is_not_amount": true
+    },
+    {
+      "case_id": "erc1155-single",
+      "status": "RPC_OBSERVED",
+      "reason": "ERC-1155 TransferSingle",
+      "block_number": 26589287,
+      "block_time": 1796778959,
+      "log_index": 21,
+      "topics": 4,
+      "data_bytes": 64,
+      "removed": false,
+      "receipt_fields_agree": true,
+      "independent_hex_amount": null,
+      "decoded_amount_raw": "1",
+      "decoded_standard": "ERC1155",
+      "decoded_movement": "TRANSFER",
+      "sql_amount_agrees": true,
+      "hand_amount_agrees": true,
+      "bigquery_log_verification": "NOT_RUN"
+    },
+    {
+      "case_id": "erc1155-batch",
+      "status": "NOT_FOUND_IN_SAMPLED_WINDOW",
+      "reason": "ERC-1155 TransferBatch"
+    }
+  ],
+  "solana_recent": [
+    {
+      "case_id": "spl-inner-transfer",
+      "status": "RPC_OBSERVED",
+      "reason": "SPL Token parsed instruction",
+      "slot": 479227190,
+      "block_time": 1796783186,
+      "instruction_index": 3,
+      "inner_instruction_index": 5,
+      "instruction_type": "transfer",
+      "program_id": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "amount": "3394987",
+      "decimals": null,
+      "bigquery_instruction_verification": "NOT_RUN",
+      "independent_rpc_cross_check": false,
+      "cross_check_note": "Both reads used the first responding public endpoint. This is not a two-provider field check."
+    },
+    {
+      "case_id": "spl-transferChecked",
+      "status": "RPC_OBSERVED",
+      "reason": "SPL Token parsed instruction",
+      "slot": 479227190,
+      "block_time": 1796783186,
+      "instruction_index": 2,
+      "inner_instruction_index": null,
+      "instruction_type": "transferChecked",
+      "program_id": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "amount": "200000000",
+      "decimals": 9,
+      "bigquery_instruction_verification": "NOT_RUN",
+      "independent_rpc_cross_check": false,
+      "cross_check_note": "Both reads used the first responding public endpoint. This is not a two-provider field check."
+    },
+    {
+      "case_id": "spl-transfer",
+      "status": "RPC_OBSERVED",
+      "reason": "SPL Token parsed instruction",
+      "slot": 479227190,
+      "block_time": 1796783186,
+      "instruction_index": 2,
+      "inner_instruction_index": null,
+      "instruction_type": "transfer",
+      "program_id": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "amount": "475390",
+      "decimals": null,
+      "bigquery_instruction_verification": "NOT_RUN",
+      "independent_rpc_cross_check": false,
+      "cross_check_note": "Both reads used the first responding public endpoint. This is not a two-provider field check."
+    },
+    {
+      "case_id": "spl-burn",
+      "status": "NOT_FOUND_IN_SAMPLED_WINDOW",
+      "reason": "SPL Token parsed instruction"
+    },
+    {
+      "case_id": "spl-mintTo",
+      "status": "NOT_FOUND_IN_SAMPLED_WINDOW",
+      "reason": "SPL Token parsed instruction"
+    },
+    {
+      "case_id": "token2022-transfer",
+      "status": "RPC_OBSERVED_EXTENSIONS_UNVERIFIED",
+      "reason": "Token-2022 parsed transfer without a historical fee configuration in the transaction",
+      "slot": 479227316,
+      "block_time": 1796783214,
+      "instruction_type": "transferChecked",
+      "amount": "968892758",
+      "fee_observed": false,
+      "confidential_transfer": "UNSUPPORTED",
+      "transfer_hook": "UNSUPPORTED",
+      "program_id": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+      "extensions_verified": false
+    }
+  ],
+  "historical_usdc": {
+    "block_number": 21000000,
+    "block_time": 1729345547,
+    "log_index": 69,
+    "receipt_fields_agree": true,
+    "archive_endpoints": [
+      "eth.drpc.org",
+      "rpc.mevblocker.io"
+    ],
+    "decoded_amount_raw": "7534659460",
+    "hand_amount_agrees": true,
+    "movement_type": "TRANSFER",
+    "verification_status": "INTERFACE_CONFIRMED",
+    "bigquery_state": "NOT_SUBMITTED",
+    "bigquery_reason": "Dry run estimated 308491355 bytes, above the 256 MiB per-query cap.",
+    "dry_run_bytes": 308491355
+  },
+  "boundary": "RPC observations are not BigQuery instruction or log-table verification. Raw responses, transaction identifiers and account addresses are not published."
+}

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+<rect width="1200" height="720" fill="#eef3f8"/>
+<text x="48" y="56" fill="#1d3a5f" font-family="Georgia, serif" font-size="28">Schema Watch</text>
+<rect x="48" y="140" width="320" height="110" rx="8" fill="#fff" stroke="#1d3a5f"/>
+<text x="64" y="168" fill="#1d3a5f" font-family="sans-serif" font-size="16">Metadata only</text>
+<text x="64" y="190" fill="#445566" font-family="sans-serif" font-size="13">datasets.get, tables.list, tables.get</text><rect x="420" y="140" width="340" height="110" rx="8" fill="#fff" stroke="#1d3a5f"/>
+<text x="436" y="168" fill="#1d3a5f" font-family="sans-serif" font-size="16">2026-12-09 collection</text>
+<text x="436" y="190" fill="#445566" font-family="sans-serif" font-size="13">53 datasets · 539 tables · 12,189 fields</text><rect x="820" y="140" width="320" height="110" rx="8" fill="#fff" stroke="#1d3a5f"/>
+<text x="836" y="168" fill="#1d3a5f" font-family="sans-serif" font-size="16">Confirmed diff</text>
+<text x="836" y="190" fill="#445566" font-family="sans-serif" font-size="13">16 Stellar tables added · 0 deletions</text><rect x="48" y="360" width="1090" height="100" rx="8" fill="#fff" stroke="#1d3a5f"/>
+<text x="64" y="388" fill="#1d3a5f" font-family="sans-serif" font-size="16">2026-12-08 09:37</text>
+<text x="64" y="410" fill="#445566" font-family="sans-serif" font-size="13">schedule did not start; the host was off. No zero-change claim.</text>
+<text x="48" y="690" fill="#5c6b7a" font-family="sans-serif" font-size="14">slowmoonship · research v0.5 · verified 2026-12-09</text>
+</svg>

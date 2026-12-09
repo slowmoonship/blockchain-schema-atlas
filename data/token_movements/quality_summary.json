@@ -1,0 +1,48 @@
+{
+  "synthetic_cases": 45,
+  "synthetic_movement_rows": 48,
+  "products": {
+    "fungible_token_transfers": 21,
+    "nft_and_multi_token_movements": 7,
+    "mint_and_burn_activity": 4,
+    "account_flow_rows": 17
+  },
+  "engines": {
+    "python_rows": 48,
+    "duckdb_field_mismatches": 0,
+    "bigquery_field_mismatches": 0,
+    "duckdb_product_mismatches": 0,
+    "bigquery_product_mismatches": 0
+  },
+  "amount_checks": {
+    "uint256_max_preserved": true,
+    "seventy_eight_digit_text_preserved": true,
+    "solana_uint64_max_preserved": true,
+    "zero_amount_retained": true,
+    "missing_decimals_leave_display_empty": true,
+    "token_id_separated_from_amount": true,
+    "float_storage": false
+  },
+  "rpc": {
+    "ethereum_recent_observed": ["erc20-transfer", "erc721-transfer", "erc1155-single"],
+    "ethereum_recent_not_found": ["erc1155-batch"],
+    "ethereum_recent_two_providers_agree": 3,
+    "historical_usdc_block": 21000000,
+    "historical_two_archive_rpcs_agree": true,
+    "solana_observed": ["transfer", "transferChecked", "inner-transfer"],
+    "solana_not_found": ["mintTo", "burn"],
+    "solana_two_provider_field_check": false,
+    "token2022_transfer_checked_observed": true,
+    "token2022_extensions_verified": false
+  },
+  "bigquery_public_logs": {
+    "state": "NOT_SUBMITTED",
+    "reason": "The narrowest historical USDC block dry run estimated 308491355 bytes, above the 256 MiB cap."
+  },
+  "query": {
+    "actual_billed_bytes": 31457280,
+    "invoice_checked": false,
+    "per_query_cap_bytes": 268435456,
+    "stage_cap_bytes": 1073741824
+  }
+}

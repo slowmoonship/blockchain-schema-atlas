@@ -56,5 +56,30 @@
     "evidence": "https://github.com/slowmoonship/blockchain-schema-atlas/actions/runs/47017689836",
     "label": "Web v0.2.0 · Schema Compare",
     "zh": "Web v0.2.0 · Schema 比较"
+  },
+  {
+    "type": "SCHEMA_ADDED",
+    "time": "2026-12-09T02:14:54Z",
+    "blockchain": "stellar",
+    "dataset": "crypto-stellar.snapshots",
+    "object": "crypto-stellar.snapshots",
+    "change": "16 tables and 278 field paths added",
+    "evidence": "https://github.com/slowmoonship/blockchain-schema-atlas/blob/main/data/schema_watch/changes-2026-12-09.json",
+    "label": "Stellar snapshots: 16 tables added",
+    "zh": "Stellar 快照新增 16 张表"
+  },
+  {
+    "type": "RESEARCH_RELEASE",
+    "time": "2026-12-09T02:36:46Z",
+    "evidence": "https://github.com/slowmoonship/blockchain-schema-atlas/releases/tag/v0.5.0",
+    "label": "v0.5.0 · Independent Token Transfer & Asset Movement",
+    "zh": "v0.5.0 · 独立代币转移与资产流动"
+  },
+  {
+    "type": "WEB_RELEASE",
+    "time": "2026-12-09T02:36:47Z",
+    "evidence": "https://github.com/slowmoonship/blockchain-schema-atlas/releases/tag/web-v0.3.0",
+    "label": "Web v0.3.0 · Schema History",
+    "zh": "Web v0.3.0 · Schema 历史"
   }
 ]

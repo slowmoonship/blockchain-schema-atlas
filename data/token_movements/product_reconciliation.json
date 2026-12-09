@@ -1,0 +1,19 @@
+{
+  "duckdb_products_match_python": true,
+  "bigquery_products_match_python": true,
+  "mismatches": [],
+  "fungible_rows": 21,
+  "nft_rows": 7,
+  "mint_rows": 4,
+  "flow_rows": 17,
+  "bigquery": {
+    "state": "COMPLETE",
+    "checked_at": "2026-12-09T02:24:50+00:00",
+    "location": "US",
+    "sql_sha256": "536d7d4e5719d22803a8a6a44263d8c8b0fd80d93dec852677bcdda27cca7293",
+    "dry_run_bytes": 0,
+    "actual_processed_bytes": 0,
+    "actual_billed_bytes": 0,
+    "input": "reconciled_movement_fact"
+  }
+}
